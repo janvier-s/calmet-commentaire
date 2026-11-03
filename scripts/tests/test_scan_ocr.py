@@ -602,3 +602,10 @@ def test_italics_leave_a_notes_mark_out():  # Genèse p. 845: _vestiges^{(f)} du
 def test_no_word_differs_for_a_notes_letter():
     o = ocr(line(300, "il", "dit", "Ce", "que", "vous", "dites", wc=0.99))
     assert O.differs(o, page("il dit ^{(e)} que vous dites")) == []
+
+
+def test_words_the_json_has_in_italics_are_marked_for_the_underline():
+    o = ocr(line(300, "Il", "dit:", "Je", "suis", "votre", "Dieu"))
+    d = page("Il dit : _Je suis_ vo_tre_ Dieu")
+    words = O.mark_json_italics(O.align(o, d)["words"], d)
+    assert [w["t"] for w in words if w.get("it")] == ["Je", "suis"]
