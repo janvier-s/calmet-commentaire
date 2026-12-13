@@ -42,12 +42,12 @@
     <span id="counter" class="muted"></span>
     <button id="issue-next" class="icon-after" data-icon="fwd" title="Next issue (⌘])">Issue</button>
   </div>
+  <div id="filters">
+    <select id="f-status" title="Status"></select>
+    <select id="f-cat" title="Category"></select>
+    <select id="f-kind" title="Type of issue"></select>
+  </div>
   <div id="marks">
-    <div class="group">
-      <button id="mark-fp" class="warn" data-icon="flag" title="False positive (⌘P)">False positive</button>
-      <button id="mark-resolved-recheck" class="ok recheck" data-icon="check" title="Resolved after the page's re-check has finished, so the issues your edits fixed are already closed in the list (Alt+⏎)">Resolved + re-check</button>
-      <button id="mark-resolved" class="ok" data-icon="check" title="Resolved, go to the next issue at once; the re-check runs in the background (⌘⏎ / Ctrl+⏎)">Resolved</button>
-    </div>
     <div class="group">
       <div class="menu">
         <button id="menu-btn" class="icon" data-icon="more" title="More"></button>
@@ -67,14 +67,14 @@
       <button id="mark-hold" data-icon="pause" title="On hold: neither resolved nor a false positive; it waits for something done elsewhere (a to-do added while it is open puts it on hold, and frees it once done)">On hold</button>
       <button id="mark-reopen" data-icon="reopen" title="Reopen the issue you last marked resolved, false positive or skipped, and go back to it">Reopen</button>
     </div>
+    <div class="group">
+      <button id="mark-fp" class="warn" data-icon="flag" title="False positive (⌘P)">False positive</button>
+      <button id="mark-resolved-recheck" class="ok recheck" data-icon="check" title="Resolved after the page's re-check has finished, so the issues your edits fixed are already closed in the list (Alt+⏎)">Resolved + re-check</button>
+      <button id="mark-resolved" class="ok" data-icon="check" title="Resolved, go to the next issue at once; the re-check runs in the background (⌘⏎ / Ctrl+⏎)">Resolved</button>
+    </div>
   </div>
 </header>
 <section id="issuebar">
-  <div id="filters">
-    <select id="f-status" title="Status"></select>
-    <select id="f-cat" title="Category"></select>
-    <select id="f-kind" title="Type of issue"></select>
-  </div>
   <div id="current"></div>
   <div id="pageinfo">
     <div id="pills"></div>
@@ -89,7 +89,7 @@
       <button id="zoom-fit">Fit</button><button id="zoom-1">1:1</button>
       <label class="muted" title="Darken the scan">Dim <input type="range" id="dim" min="0" max="100" value="10"></label>
       <label class="muted dark-only" title="Show the scan light-on-dark in the dark theme"><input type="checkbox" id="invert" checked> Invert</label>
-      <span class="grow"></span><span class="muted small">drag to pan · ⌘ scroll to zoom</span>
+      <span class="grow"></span>
     </div>
     <div id="scan-view"><img id="scan-img" alt="" draggable="false"><div id="scan-dim"></div><p id="no-scan" hidden>No scan for this page</p></div>
   </section>

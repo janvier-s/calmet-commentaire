@@ -103,11 +103,16 @@ export function showScan(has) {
   }
 }
 
+/** The width at which the whole scan fits the pane's height: zoom 1 (and "Fit") is this. */
+function fitWidth(view, img) {
+  return Math.max(1, (view.clientHeight - 2) * img.naturalWidth / img.naturalHeight);
+}
+
 function layoutScan(focus) {
   const view = $("scan-view"), img = $("scan-img");
   if (!img.naturalWidth) return;
   const before = { w: img.width || 1, x: view.scrollLeft, y: view.scrollTop };
-  const w = Math.round((view.clientWidth - 2) * S.zoom);
+  const w = Math.round(fitWidth(view, img) * S.zoom);
   img.style.width = `${w}px`;
   const dim = $("scan-dim");
   Object.assign(dim.style, { width: `${img.width}px`, height: `${img.height}px`, opacity: S.dim / 100 });
@@ -133,7 +138,7 @@ function setupScan() {
   $("zoom-fit").onclick = () => { S.zoom = 1; layoutScan(); };
   $("zoom-1").onclick = () => {
     const img = $("scan-img");
-    if (img.naturalWidth) S.zoom = Math.min(5, Math.max(0.5, img.naturalWidth / (view.clientWidth - 2)));
+    if (img.naturalWidth) S.zoom = Math.min(5, Math.max(0.5, img.naturalWidth / fitWidth(view, img)));
     layoutScan();
   };
   $("dim").oninput = (e) => { S.dim = +e.target.value; layoutScan(); };

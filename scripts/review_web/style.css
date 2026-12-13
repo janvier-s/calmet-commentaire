@@ -475,3 +475,12 @@ body.turn-open #reviewed, body.batch-open #reviewed { display: none; }
 body:not(.no-ul) .f[data-name="french_commentary"] .it { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
 #scan-tools .ocr-phase { font-size: 11px; padding: 1px 6px; }
 .batch-more { display: flex; align-items: center; gap: 8px; justify-content: center; padding: 12px 0 24px; }
+
+/* compact chrome: filters and marks share the top bar; the page-info block and the scan toolbar's wrap are gone */
+#filters { display: flex; gap: 4px; align-items: center; }
+#filters #f-kind { grid-column: auto; font-size: 13px; font-weight: 600; padding: 4px 28px 4px 10px; border-radius: 8px; }
+#filters select { width: auto; max-width: 190px; }
+#marks { flex-direction: row; align-items: center; margin-left: auto; }
+#pageinfo { display: none; }
+#issuebar { grid-template-columns: 1fr; }
+#scan-tools { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; }
