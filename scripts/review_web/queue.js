@@ -259,9 +259,10 @@ function renderIssues() {
   const away = cur && !here ? el("div", { className: "away" },
     `You have left this issue's page (${cur.book_dir} p.${cur.page}). `,
     el("button", { className: "link", textContent: "Back to it", onclick: () => go(cur.book_dir, cur.page) })) : null;
-  const none = cur ? el("button", { className: "link", textContent: "Deselect issue", title: "Work on the page with no issue selected",
-    onclick: () => { Q.current = null; renderIssues(); remember(); } }) : null;
-  $("current").replaceChildren(...(cur ? [card(cur, true), none] : [el("div", { className: "muted", textContent: "No issue selected" })]),
+  const none = $("deselect");
+  none.hidden = !cur;
+  none.onclick = () => { Q.current = null; renderIssues(); remember(); };
+  $("current").replaceChildren(...(cur ? [card(cur, true)] : [el("div", { className: "muted", textContent: "No issue selected" })]),
                                ...(away ? [away] : []));
   if (hooks.afterIssues) hooks.afterIssues(cur, here);
   const here_ = S.issues.filter(inFilters), hidden = S.issues.length - here_.length;
