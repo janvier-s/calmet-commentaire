@@ -7,7 +7,7 @@ through most of it by Oct 30 (§14 says what is left). This is what was done to 
 order to do it, with the decisions behind it. `README.md` is the short command list; this is
 the full spec.
 
-## 1. Ground rules (from the user — don't relitigate)
+## 1. Ground rules (from the user; don't relitigate)
 
 - **The page JSONs stay as close to the printed page as possible in content, not in format.**
   Never reorder or renumber the notes or verses to match the Vulgate or the verse order (that

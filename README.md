@@ -55,7 +55,7 @@ volume sur lequel vous travaillez. Certaines vérifications demandent davantage 
 3. Validez (commit) les pages modifiées avec le `review.json` du livre, puis ouvrez une
    demande de fusion (pull request).
 
-Les conventions — ce qu'on modernise et ce qu'on garde tel que Calmet l'a écrit — sont dans
+Les conventions (ce qu'on modernise et ce qu'on garde tel que Calmet l'a écrit) sont dans
 [scripts/README.md](scripts/README.md) et [scripts/NEXT_VOLUMES.md](scripts/NEXT_VOLUMES.md). En
 bref : orthographe française moderne, formes modernes des noms (Maccabées, Israélites, Samuel), mais
 le latin de Calmet tel qu'il l'a imprimé (cœli, terrâ, cùm), et le latin cité dans les champs
