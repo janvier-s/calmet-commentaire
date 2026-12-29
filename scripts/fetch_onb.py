@@ -2,7 +2,7 @@
 """Download a volume's page images from the Austrian National Library (IIIF, one JPEG per page, full size).
 
     python3 fetch_onb.py                 the first edition, with both editions of Genesis (VOLS)
-    python3 fetch_onb.py <folder>=<Z id>...
+    python3 fetch_onb.py <folder>=<Z id>...    or a Munich id (bsb...), for the later editions Vienna lacks
     python3 fetch_onb.py --missing       only write the log of the images not there (also written after each volume)
 
 Into calmet_onb/<folder>/page_NNNN.jpg (NNNN = the library's image number), with manifest.json, the
@@ -57,6 +57,11 @@ def page(job):
     tmp.rename(out)
 
 
+def number(url):
+    """The image number in an address: .../<Z id>/00021/full/... (Vienna), .../bsb11408794_00021/full/... (Munich)."""
+    return int(url.split("/")[-5].rpartition("_")[2])
+
+
 def log_missing():
     """docs/editions/missing_images.tsv, and a copy beside the images: every image a manifest names that is not there,
     with its address. Volumes still downloading are in it too; running the download again tries them all again."""
@@ -64,11 +69,12 @@ def log_missing():
     for m in sorted(OUT.glob("*/manifest.json")):
         urls = [c["images"][0]["resource"]["@id"] for c in json.loads(m.read_text())["sequences"][0]["canvases"]]
         for u in urls:
-            n = int(u.split("/")[-5])
+            n = number(u)
             if not (m.parent / f"page_{n:04d}.jpg").exists():
                 rows.append(f"{m.parent.name}\t{u.split('/')[-6]}\t{n}\t{len(urls)}\t{u}")
     for f in (Path(__file__).resolve().parent.parent / "docs/editions/missing_images.tsv", OUT / "missing_images.tsv"):
-        f.write_text("\n".join(rows) + "\n")
+        if f.parent.is_dir():  # docs/editions is not in git: absent from another checkout
+            f.write_text("\n".join(rows) + "\n")
     return len(rows) - 1
 
 
@@ -79,9 +85,10 @@ def volume(name, z):
     d.mkdir(parents=True, exist_ok=True)
     m = d / "manifest.json"
     if not m.exists():
-        m.write_bytes(get(f"https://iiif.onb.ac.at/presentation/ABO/{z}/manifest"))
+        m.write_bytes(get(f"https://api.digitale-sammlungen.de/iiif/presentation/v2/{z}/manifest" if z.startswith("bsb") else
+                          f"https://iiif.onb.ac.at/presentation/ABO/{z}/manifest"))
     urls = [c["images"][0]["resource"]["@id"] for c in json.loads(m.read_text())["sequences"][0]["canvases"]]
-    jobs = [(u, d / f"page_{int(u.split('/')[-5]):04d}.jpg") for u in urls]
+    jobs = [(u, d / f"page_{number(u):04d}.jpg") for u in urls]
     todo = [j for j in jobs if not j[1].exists()]
     with cf.ThreadPoolExecutor(3) as ex:
         bad = [r for r in ex.map(page, todo) if r]
