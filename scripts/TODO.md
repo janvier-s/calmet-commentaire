@@ -41,8 +41,8 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
   Printed pp423 and 424 are commentary pp93 and 94. The errata change only the commentary there.
 - [x] Read p47 (f) again on a closer crop. Both the Greek and the Latin version comment
   are present. Cleared its rescan request.
-- [x] Kept Josué 15:3 on p63 (i) in light of 15:25. The note on p80 (d) now points to
-  the comment on Judith 3:13 on p58, which names both towns. See the [reference checks](../docs/changes/18_judith_refs.md).
+- [x] Kept Josué 15:3 on p63 (i) in light of 15:25. On p80 (d) restored the printed wording as `Judith 3:13.`,
+  matching the comment on p58 that names both towns. See the [reference checks](../docs/changes/18_judith_refs.md).
 - [x] On p74 corrected only the two calls as requested. On p131 (a) retained the printed
   position after Esther. Both scans agree, even though Bugæus fits the end of p130 better.
 - [x] Read enlarged pairs again for Ἄγγη (52), Κατεστρατοπέδευσεν (60), πόνῳ (71),
