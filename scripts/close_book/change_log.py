@@ -56,6 +56,8 @@ for line in git("log", "--reverse", "--format=%h %s", rng).splitlines():
         for k in sorted(old.keys() | new.keys()):
             if old.get(k) != new.get(k):
                 rows.append(f"| {f[-9:-5]} | {re.sub(r'#[0-9]+', '', k)} | " + " | ".join(cut(old.get(k, ""), new.get(k, ""))) + " |")
+    if not rows:
+        continue
     out += [f"## {sha} {subject}", "", f"{len(rows)} fields.", "", "| page | field | before | after |", "|---|---|---|---|", *rows, ""]
 (OUT / f"{vol}.md").write_text("\n".join(out))
 
@@ -96,10 +98,8 @@ for p in range(first, last + 1):
             one = lambda s: s.replace("\n", " ").replace("|", "\\|")
             rows.append(f"| {p} | {x['marker']} | {one(x['text'])} | {one(t)} |")
 (OUT / f"{vol}_refs.md").write_text("\n".join(
-    [f"# {vol}: footnote references that differ from the print", "",
-     f"{len(rows)} notes. Kept on purpose (a wrong reference in the print is corrected in our text), "
-     "but **not yet checked against the Vulgate**.",
-     "The print column is raw_json, an OCR of the page: confirm on the scan before reverting anything.",
-     "Only notes where a number was replaced are listed; commentary text is not covered.", "",
-     "| page | note | print (OCR) | our text |", "|---|---|---|---|", *rows, ""]))
+    [f"# {vol} footnote references that differ from raw_json", "",
+     f"{len(rows)} notes have a number replaced. Check each difference against the scans.",
+     "The OCR can put a number in the wrong note. This list excludes the commentary.", "",
+     "| page | note | raw_json (OCR) | our text |", "|---|---|---|---|", *rows, ""]))
 print(len(rows), "reference rows")

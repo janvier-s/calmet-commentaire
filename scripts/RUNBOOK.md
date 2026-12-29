@@ -180,3 +180,9 @@ pass in the editor, the merge's push, and publishing (§8).
 - On a short last page like Judith 60, notes can sit above the midpoint. With no first marker,
   the sheet now searches the whole page and falls back to a full view. Enlarge the lines below
   the final paragraph before reading them.
+- Read the gaps and differing words in the italics report too. On Judith 103 a short omission
+  between repeated words reversed the sense. Check the next page before restoring a verse
+  that runs across a page turn.
+- The reference log compares against OCR. On Judith 62 the OCR shifted the notes by one marker.
+  Check the adjacent calls and the titles stored alongside each note. Record the decisions
+  after the last run of `change_log.py`, which rewrites both reports.
