@@ -43,16 +43,23 @@ All 130 pages match at offset 550 with 0 exceptions in `book.py check`.
   for `Dixitque Mardochæus` (p147), leaked `An du M.` (p80), and line-start quotation marks removed
   (pp. 80, 144, 162). The closing marks on pp. 80, 144 and 163 are ours: the print has none.
 
+- **The 141 cards the review left open (Dec 29, 2026):** 138 applied. The disputed readings in the footnotes were read on
+  enlarged Vienna images. Ours had Greek that is not in the print, e.g. pp. 104 (a), 121 (a), 135 (d), 149 (a), 159 (d).
+  The right-hand column of p172 (a) now stands in (b). Also p109 (a) `συσσιτικὸν` to `συγγενικὸν` (print).
+- **Print corrected on purpose:** p56 (e) `Judith 1:5` to `1:16`; p62 `Lysanias` to `Pausanias`; p63 (c) Josephus book `10` to `11`;
+  p66 `Zethar` added to the Latin verse; p70 (e) Diodorus book `14` to `17`; p91 (a) Masoretic text; p94 `Hensius` to
+  `Heinsius`; p106 (c) Seneca `3` to `31`; p109 `leur fête` to `leurs fêtes`; p112 `Combalus` to `Combabus`; p159 (d) `Ἴσους`
+  to `Ὅσους`; p158 (a) `ξενιζούσαις` to `ξενίζουσαν`; p79 (a) and p78 (i) to the usual forms of the words.
+
 ## Open / not yet done
 
+- **Kept against a card:** p130 (b) without a book name, p94 (d) `οὔτε` (Herodotus; print `οὔδε`), and the
+  p103 sentence that the print carries over to p104.
 - **p52 Herodotus reference:** print says `Livre 3. c. 42.`, ours keeps `92.` (3.92 lists the 20
   satrapies; parasangs are actually in 6.42).
 - **p130 (b) `xlvi. 9.`:** print omits the book name after `Sap. XII. 12.` (Sagesse has 19 chapters).
 - **p142 (a) Hebrew:** both scans print `מאוך` / `מרדו כי`; corrected to `מאוד` / `מרדכי`.
 - **p91 (a) Hebrew:** print reads `תורתיהם`; ours kept Masoretic `דתיהם`.
-- **141 open cards in the review editor** (66 held, 75 where the readers differ), mostly Greek and Hebrew.
-  So the Greek is less settled than "Fixed all 140 Greek notes" above says: e.g. p75 (b) `τῶ Σαου`
-  (print `τῷ θείῳ`), p159 (d) garbled Arrian quotation, p172 (a) whose right-hand column belongs to (b).
 - **Step 5 italics (`ocr_gaps.py`):** not run. The JesusMarie images in `source_images/commentaire/`
   are 4 pages behind `normalized/` from p53 on; the review used Vienna images instead.
 - **Publishing:** not done.
