@@ -16,7 +16,7 @@ const el = (tag, props = {}, ...kids) => {
 };
 
 const cache = new Map();  // item id -> proposal (or null), until something changes
-const generated = (p) => /\/(good_variant|footnote_writeout|ref_candidate|ref_context|ref_unsure|ocr_gap|ocr_italic|ocr_both|ocr_word|ocr_unscanned)\//.test(p.item || "");
+const generated = (p) => /\/(good_variant|footnote_writeout|ref_candidate|ref_context|ref_unsure|ocr_gap|ocr_italic|ocr_both|ocr_word|ocr_unscanned|agent_differ|agent_held|agent_sample)\//.test(p.item || "");
 const isItalic = (p) => /\/ocr_italic\//.test(p.item || "");
 
 function italicNoteText(p) {
@@ -35,6 +35,14 @@ function italicNoteText(p) {
 /** The diff of one change: green words added/changed in place. */
 export function diffLine(c) {
   const where = `p.${c.page} · ${(c.path[2] || c.path[0]).replace(/_/g, " ")}`;
+  if (Array.isArray(c.new)) {  // a whole verse, note or footnote put in or taken out
+    const key = (e) => JSON.stringify({ ...e, commentary_id: 0 });
+    const only = (list, other) => (list || []).filter((e) => !(other || []).some((o) => key(o) === key(e)));
+    const text = (e) => Object.entries(e).filter(([k, v]) => v && k !== "commentary_id" && k !== "chapter").map(([, v]) => v).join(" · ");
+    return el("div", { className: "diff" }, el("span", { className: "where", textContent: where }), el("span", { className: "dt" },
+      ...only(c.new, c.old).map((e) => el("ins", { textContent: text(e) })),
+      ...only(c.old, c.new).map((e) => el("del", { textContent: text(e) }))));
+  }
   return el("div", { className: "diff" }, el("span", { className: "where", textContent: where }),
     el("span", { className: "dt" }, ...wordDiff(c.old, c.new).filter(([op]) => op !== "-").map(([op, t]) =>
       op === "=" ? t : el("ins", { textContent: t }))));
@@ -140,7 +148,8 @@ function edit(p, option, inTurn) {
     const b = x.field.el.closest(".block");
     if (b) { b.classList.remove("flash"); void b.offsetWidth; b.classList.add("flash"); }
   }
-  if (missing) toast("Some fields are not shown: choose All in the section tabs");
+  if (p.options[option].changes.some((c) => Array.isArray(c.new))) toast("A whole entry: Accept it, then adjust it in the page");
+  else if (missing) toast("Some fields are not shown: choose All in the section tabs");
 }
 
 async function reject(p, inTurn, logItalicFp = false) {

@@ -13,17 +13,20 @@ the full spec.
   Never reorder or renumber the notes or verses to match the Vulgate or the verse order (that
   happens only in the export; a script that edited refs from the Vulgate wholesale was written
   once and had to be reverted). But Calmet's own mistakes (a wrong reference, a misremembered
-  book) are fixed when the context settles them, without any mark.
-- **Never OCR the scans into the text.** If text is missing, say so and list the pages; the user can
-  supply the original data. The one OCR is Kraken's (CATMuS-Print Large, `scan_ocr.py`, cached in
-  `scripts/cache/ocr/`), a witness drawn over the scan in the review editor: it flags words, the user
-  decides.
+  book) are fixed when the context settles them, without a mark in the text; those the agent review finds are
+  listed in `data/<vol>/errata.json` (page, what is printed, what our text has, why).
+- **The scans may be OCRed** (the user, Dec 26, 2026; the old rule against it is withdrawn). Kraken's reading
+  (CATMuS-Print Large, `scan_ocr.py`, cached in `scripts/cache/ocr/`) is also the witness drawn over the scan in the
+  review editor. `agent_review.py`, where at least two of three models read each page independently, adds missing text.
 - **LLM jobs may run in the background** (`llm_modernize.py`, `seam_check.py`, `ref_context.py`):
   they cache or log as they go, so an interrupted run picks up where it stopped.
 - **Stay on the Calmet modernization**: no detours into the Lectio booklet.
-- **Mechanical fixes may be applied; judgement calls are queued.** Anything that needs the scan
-  goes into the review queue for the user, with a clear message, not into the data.
-- **Commit and push as work is done**; deploy only when asked. `data/` (normalized pages) and
+- **Mechanical fixes may be applied; judgement calls are queued.** What needs the scan is settled by the
+  agent review (`agent_review.py`, §4 step 14: at least two of three models agree) and logged; what it
+  leaves open goes into the review queue for the user, with a clear message. Any other script
+  queues what needs the scan and does not write it into the data.
+- **One local commit per batch of work** (a batch of the agent review, a pass over a volume), so that each can be
+  undone alone; push and deploy only when asked. `data/` (normalized pages) and
   `scripts/` are in this one repository (`calmet-commentaire`); the website is a separate one.
 - Before a bulk change, run with `--dry-run`, look at a sample, then apply. Report counts and
   anything left for the user.
@@ -143,9 +146,15 @@ Do one volume at a time and check each step's output before the next. `<vol>` is
     Then `python3 ocr_reconcile_check.py <vol>:<page> …` on a few pages of different kinds (a verse
     page, a commentary page, a chapter opening). It writes nothing; it exits 1 if the alignment
     has lost a planted word or a red it used to show (§13).
-14. **The user reviews** in `review_web.py` (§7). Commit `data/` when they say.
+14. **The agent review**: `python3 agent_review.py read <vol> --write`, in batches as the accounts' limits
+    allow (scripts/README.md, "Agent review"; `status <vol>` shows how far it is). Claude Sonnet and Gemini read
+    every page against its scan and Opus breaks ties; missing text is added. One commit per batch.
+    Then **the user settles** in `review_web.py` (§7) what is left: the open cards, the sample of
+    applied changes, and the queue. A volume where more than 1% of the judged changes were undone is
+    held until the cause is found.
 15. **Footnotes** (§10): references and authors written out in French, Hebrew and Greek
-    checked, doubtful notes settled from context; what is left waits for the scans.
+    checked, doubtful notes settled from context. Of what is left, the agent review settles what it can on
+    the scans; Hebrew and Greek stay with the user.
 16. `python3 chapter_refs.py <vol>`, then with `--apply`: references naming no book
     ("Chapitre XXXI. 3." → "chapitre 31:3"). Then `python3 modernize_refs.py <vol>`, then with
     `--apply` (twice: a first pass can open a second), then `python3 roman_refs.py <vol>` and
@@ -232,10 +241,11 @@ From the Old Testament volumes; look for the same in new volumes:
 - verse numbers and refs as strings, Roman numerals, `℣.`, `"II"` meaning 11 or 2;
 - refs carried across a chapter start (step 6), wrong refs at the top of a chapter;
 - running heads ("COMMENTAIRE.", "ARGUMENT.") left inside `french_commentary`, sometimes with
-  text missing after them: report, don't remove without asking;
+  text missing after them: the agent review adds the missing text; a cut of more than 5 words is the user's;
 - pages that duplicate the next page; lost lines at page breaks;
 - misread margin years (1 for 2/3, swapped digits: 3648 for 3468);
-- OCR slips the LLM leaves (`flnem` for `finem`): fix only when certain, and say so;
+- OCR slips the LLM leaves (`flnem` for `finem`): fix only when certain (two of three models in the
+  agent review, or a rule with a test), and log it;
 - Psalms: titles missing or misread as "PSEAUME", verses filed under the wrong psalm, a refrain
   repeated in two psalms (don't "fix" one from the other);
 - verses accidentally formatted as commentary: a lowercase lemma identical to the verse text with
@@ -260,7 +270,7 @@ lemma was moved into `latin_quote` / `french_translation`.
 
 Calmet's notes are abbreviated Latin citations ("Aug. l. 22. contra Faust. c. 10.", "Joseph.
 Antiq. l. 5. c. 1."), Bible references, and quotations in Hebrew and Greek that the
-transcription often garbled. Volumes 01–21a went through all of this; 1,579 notes of about
+transcription often garbled. Volumes 01–21a went through all of this (Oct 18), when 1,579 notes of about
 25,000 are still held for the scans.
 
 ### What the user decided (memory: footnote-fix-conventions)
@@ -372,7 +382,7 @@ script finds them with `bible_refs.find_refs` and writes them as the notes are w
   "collet", "Genèse. Cet" (C = 100). These passed the Vulgate check, so don't loosen this.
 - Settled cases go in its `MANUAL` dict, keyed by page and the reference as printed: the
   reference it is, `None` (write out as printed), or `""` (not a reference: leave). The user
-  asked that **no tokens be spent on scans** for this: settle from the passage and the Vulgate
+  asked that **no tokens be spent on scans** for this script (the agent review reads the scans anyway): settle from the passage and the Vulgate
   (the Latin quoted, the theme of a list), star what is guessed, write the rest as printed.
 - What the review found in 01–21a: Hebrew numbering (Num 11:35 = Vulgate 11:34, Psalm 116:10 =
   115:10, Psalm 10:7, 14 = 9:28, 35), Roman numerals misread (XXVIII as XVIII, II as LII),
@@ -463,7 +473,8 @@ volume needs from them:
 ## 13. The scan's OCR and keeping its flags trustworthy (Oct 2026)
 
 Kraken reads the scans so the review editor can point at what the text got wrong. It is a
-witness only (§1): nothing it reads goes into `normalized/` unless the user accepts it.
+witness only (§1): nothing it reads goes into `normalized/` unless the user accepts it (the agent
+review does not use it; it reads the scans itself).
 `scripts/README.md` ("The scan's OCR in the editor" onward) has the editor's side in detail.
 
 ### The commands, in order (run from `scripts/`)
@@ -525,7 +536,7 @@ lost), and `python3 ocr_gaps.py --vols X,Y` to compare counts against the curren
 writing it. Then rebuild `ocr_gaps.py` for every volume. The tests never read the real Kraken
 cache.
 
-## 14. Current status & remaining work (as of Oct 30, 2026)
+## 14. Current status & remaining work (as of Dec 26, 2026)
 
 The only place for status: when a step is done, update it here, not in the sections above.
 
@@ -543,8 +554,8 @@ The only place for status: when a step is done, update it here, not in the secti
   - `21b_psaumes` through `26_ecclesiastique`: local checks run and applied into `normalized/` (over 1,440
     footnote updates applied across these volumes). Greek Hunspell queries cached in
     `cache/refs/grc_hunspell_asked.json` for fast replay.
-  - `27_isaie` through `46_2_maccabees`: ready to run with `uv run --no-project --with pillow python footnotes.py run <vol> --local`
-    and `python3 footnotes.py apply <vol>`.
+  - `27_isaie` through `47_matthieu`: the reports exist (`docs/footnotes/<vol>.json`); 714 notes of
+    `27_isaie`–`46_2_maccabees` and 114 of `47_matthieu` still have a proposal that is not in the text.
   - **The write-out (agy, Oct 24–25), still to do**, in this order (from scripts/):
     1. ~~Its checks into `footnotes.py`~~ (done, 027fadf12: `tidy_expansion` keeps lists on one
        line and the first capital; the `expand-changed-numbers` guard).
@@ -556,7 +567,7 @@ The only place for status: when a step is done, update it here, not in the secti
        began a line keeps "Saint" with a capital (131e046ae, the user's choice).
     4. The Haiku second pass on the notes Flash left unchanged (agreed Oct 24: Haiku is more
        thorough but once invented a reference; the `expand-changed-numbers` flag holds those).
-    5. Last: the 7,568 held notes (`python3 footnotes.py held` → `docs/footnotes/held.json`).
+    5. Last: the held notes, 3,934 in `docs/footnotes/held.json` on Dec 26 (`python3 footnotes.py held` lists them again).
        Most need their Greek or Hebrew read on the scan: a separate job.
 - **Scan OCR** (§13): Kraken has read every page of `01_genese` through `46_2_maccabees` (100%
   complete, all 148 pages of `23_ecclesiaste` included); `ocr_gaps.py` runs on all of them. Tesseract
@@ -565,12 +576,18 @@ The only place for status: when a step is done, update it here, not in the secti
   `07_juges`, `21a_psaumes`. `47_matthieu` not read yet. `ocr_gaps.py` uses the Tesseract cache since
   Nov 2, 2026: 287 "WORD DIFFERS (BOTH OCRS)" in `01_genese`–`05_deuteronome` (of 747 word differs).
   Not done: a "both" word under Kraken's 0.95 confidence still isn't flagged (47 more, mostly noise).
+- **Agent review** (§4 step 14): built Dec 26, 2026; no page applied yet. First a pilot of 20 pages of
+  `47_matthieu` with `--sample 100`, every change checked by the user. The volumes from `48_marc` on need
+  `normalized/` (steps 1–8) before it can read them.
+- **Good_Calmet** (Nov 2026): the Gallica set, the first edition (1708-1716) except Genesis (second, 1715), so mostly
+  an earlier text than ours (`docs/editions/README.md`), compared with ours, `good_*.py` and `merge_*.py`; its readings
+  are issues in the editor and units in the merge screen (`/merge`). Each script's docstring says what it does.
 - **Remaining Tasks before New Testament**:
   - Two to-dos in the review editor (`faire` or `être`?): `28_jeremie` p. 305 *Je ferai comme
     un vent brûlant*, `27_isaie` p. 333 *Je ferai à l'égard de Sennachérib*.
   - `books.json` still names the books `1 Maccabées` / `2 Maccabées` for the site (and the
     website's own book list): ask whether the site should say `Machabées` too.
-  - Run and apply local footnotes for remaining OT volumes (`27_isaie` through `46_2_maccabees`).
+  - Settle the footnote proposals still open (`27_isaie` through `46_2_maccabees`).
   - Review queue audit resolution with the editor (`review_web.py`).
   - Check with user on source directory for seeding the rest of the New Testament (`48_marc` onward).
   - Website adjustments for Psalms (`src/routes/[book]/[id]/+page.server.ts` chapter bounds & verse 0

@@ -1,0 +1,75 @@
+import kraken_set as K
+
+
+def line(read, text, raw=(), known=()):
+    texts, index = K.text_index([K.plain(text)])
+    return K.label(read, texts, index, {K.letters(w) for w in raw}, {K.letters(w) for w in known})
+
+
+def test_spelling_is_modernized():
+    assert line("il étoit dans le tems de Moyse,", "Or il était dans le temps de Moïse, qui") == (
+        "il était dans le temps de Moïse,", 0)
+
+
+def test_a_misreading_is_corrected():
+    assert line("toures les villes de Juda", "toutes les villes de Juda") == ("toutes les villes de Juda", 1)
+
+
+def test_a_change_of_word_drops_the_line():
+    assert line("la sorte de ses villes", "la forte de ses villes", known=["sorte"])[0] is None
+    assert line("la sorte de ses villes", "la forte de ses villes", raw=["forte"], known=["sorte"])[0]
+    assert line("un ver ou un vermisseau de terre", "un ver ou un vermillon de terre", known=["vermisseau"])[0] is None
+
+
+def test_a_word_both_readings_have_is_what_the_page_has():
+    assert line("étoient menteuses, c’est la phrase", "étaient mensongères, c'est la phrase", raw=["menteuses"])[0] is None
+
+
+def test_words_cut_at_the_line_ends():
+    assert line("tie de la Bata¬", "cette partie de la Batanée, qu'on")[0] == "tie de la Bata¬"
+    assert line("née, qu’on appela Gaulan", "la Batanée, qu'on appela Gaulan")[0] == "née, qu’on appela Gaulan"
+
+
+def test_a_half_word_misread_is_not_completed():
+    assert line("truics; ou, il les jettera", "seront détruits ; ou, il les jettera")[1] == "cut word"
+    assert line("Jettez les yeux sur", "5. Jetez les yeux sur")[1] == "number not read"
+    assert line("5. Jettez les yeux sur", "5. Jetez les yeux sur")[0] == "5. Jetez les yeux sur"
+
+
+def test_calls_and_italics():
+    assert line("saint Hilaire (4) ont même", "_saint Hilaire_^{(b)} ont même avancé")[0] == "saint Hilaire (b) ont même"
+    assert line("saint Hilaire (k) ont même", "_saint Hilaire_^{(b)} ont même avancé")[1] == "call differs"
+
+
+def test_rewritten_or_missing_words_drop_the_line():
+    assert line("Genes. XLVIII. 19. & seq.", "Genèse 48:19 et suivants.")[0] is None
+    assert line("il ne vint pas dans la ville", "il vint dans la ville")[0] is None
+
+
+def test_sets_do_not_share_pages():
+    kept = {f"{b}/{i:04d}": [{"fixed": i % 2}] * K.LEAST for b in ("01_a", "02_b", "19_h") for i in range(40)}
+    s = K.choose(kept, ("19_h",), (6, 4, 20), 5)
+    assert [len(s[k]) for k in ("test", "val", "train")] == [11, 4, 20]
+    assert not set(s["test"]) & set(s["train"] + s["val"]) and not set(s["val"]) & set(s["train"])
+    assert not any(p.startswith("19_h") for p in s["train"] + s["val"])
+
+
+def test_alto_keeps_only_labelled_lines():
+    ln = '<TextLine ID="%s" HPOS="10" VPOS="%d" WIDTH="100" HEIGHT="20" BASELINE="1 2 3 4"/>'
+    xml = f'<alto xmlns="{K.NS[1:-1]}"><Layout><TextBlock>{ln % ("a", 10)}{ln % ("b", 50)}</TextBlock></Layout></alto>'
+    out, n = K.alto(xml, [{"box": [10, 51, 100, 20], "label": "été", "read": "", "fixed": 0}])
+    assert n == 1 and 'ID="b"' in out and 'ID="a"' not in out and 'CONTENT="été"' in out
+
+
+def test_a_vienna_page_finds_its_text():
+    pages = {"page_0001.json": {K.letters(w) for w in ("terre", "Seigneur")},
+             "page_0002.json": {K.letters(w) for w in ("Jourdain", "montagne")}}
+    assert K.nearest("la montagne du Jourdain ; Seigneur", pages) == ("page_0002.json", 2 / 3)
+
+
+def test_score_leaves_old_spelling_aside():
+    assert K.compare("il étoit dans le tems", "il était dans le temps")[:2] == (0, 5)
+    assert K.compare("toures les villes", "toutes les villes")[:2] == (1, 3)
+    assert K.compare("les villes", "toutes les villes")[:2] == (1, 3)
+    assert K.compare("abc", "abd")[2:] == (1, 3)
+    assert K.compare("e\u0301te\u0301", "été") == (0, 1, 0, 3)

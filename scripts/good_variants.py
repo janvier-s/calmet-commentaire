@@ -1,4 +1,4 @@
-"""Where the Good_Calmet edition (a later printing: cache/good_ocr, good_calmet_kraken.py) differs from the
+"""Where the Good_Calmet edition (the first edition, except Genesis: the second; cache/good_ocr, good_calmet_kraken.py) differs from the
 normalized JSON, with the source scan's OCR (cache/ocr) as a third witness.
 
     python3 good_variants.py <vol> <chapter>[-<chapter>] [--out FILE]

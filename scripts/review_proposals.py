@@ -12,7 +12,7 @@ import json
 import re
 from collections import defaultdict
 
-from review_store import Conflict
+from review_store import KIND_LABELS, Conflict
 from review_turns import TURN_KINDS, seam_proposal, turn_of
 
 FIELD = re.compile(r"(\w+)\[(\d+)\]\.(\w+)")
@@ -428,6 +428,117 @@ def _good_note_items(store, volumes, pages=None):
     return sorted(out, key=lambda it: it["page"])
 
 
+AGENT_WHY = {"agent_differ": "The readers do not agree. Reject keeps the present text.",
+             "agent_held": "The readers agree; not applied yet. Reject keeps the present text.",
+             "agent_sample": "Already applied. Accept undoes it; Reject says the change was right."}
+
+
+def _agent_kind(e, run):
+    """The card an entry of the log becomes, or None: applied and not in the sample, or left as it was."""
+    if e["state"] in ("differ", "held"):
+        return "agent_differ" if e["state"] == "differ" else "agent_held"
+    if run["status"] == "logged":  # nothing was written: the owner applies it
+        return None if e["state"] == "kept" else "agent_held"
+    if e.get("sample"):
+        return "agent_differ" if e["state"] == "kept" else "agent_sample"
+    return None
+
+
+def _agent_card(vol, page, kind, e, run, where, options, msg):
+    names, opus = run["models"], e.get("opus") or {}
+    iid = f"{vol}/{page:04d}/{kind}/{e['id']}"
+    why = [AGENT_WHY[kind], *e["why"]]
+    for w in "ab":
+        if e[w] is not None and "notes" in e:
+            why.append(f"{names[w]}: {e['notes'][w]} (print: {e['printed'][w]})")
+    if opus:
+        why.append(f"Opus: {opus['choice']}: {opus['reason']}")
+    return {"id": iid, "book_dir": vol, "page": page, "kind": kind, "optional": False, "msg": msg,
+            **({"where": where} if where else {}),
+            "proposal": {"id": iid, "item": iid, "title": KIND_LABELS[kind].capitalize(), "why": why, "flags": [], "sure": False,
+                         "options": [{"label": label, "changes": [dict(vol=vol, page=page, **c)]} for label, c in options]}}
+
+
+def _agent_entry(data, texts, vol, page, kind, e, run):
+    """The card of a changed passage, found again by the words around it; None once it reads otherwise."""
+    import agent_gate as G
+    core = e["new"] if kind == "agent_sample" else e["old"]
+    # an entry added or deleted above it moves the field: looked for in the others of its sort
+    alike = [f for f in texts if re.sub(r"\d+", "", f) == re.sub(r"\d+", "", e["field"])]
+    found = [(f, at) for f in alike if (at := G.find(texts[f], core, e))]
+    here = [x for x in found if x[0] == e["field"]] or found
+    if len(here) != 1:
+        return None
+    field, at = here[0]
+    text, path, names = texts[field], G.path_of(field), run["models"]
+    if kind == "agent_sample":
+        opts = [("undo: put back the text before", e["old"])]
+    elif kind == "agent_held":
+        opts = [("agreed", e["new"])]
+    else:
+        opts = [(names[w], e[w]) for w in ("a", "b") if e[w] is not None]
+        opus = e.get("opus") or {}
+        if opus.get("choice") == "other" and opus["text"] and opus["text"] not in [t for _, t in opts]:
+            opts.append(("Opus", opus["text"]))
+    was = data.get(path[0]) if len(path) == 1 else data[path[0]][path[1]].get(path[2])
+    where = dict(zip(("section", "index", "field"), path)) if len(path) == 3 else None
+    return _agent_card(vol, page, kind, e, run, where,
+                       [(label, {"path": path, "old": was, "new": text[:at[0]] + t + text[at[1]:]}) for label, t in opts],
+                       " | ".join(f"{core[:60]} → {t[:60] or '(nothing)'}" for _, t in opts))
+
+
+def _agent_added(data, vol, page, kind, x, run):
+    """The card of a whole entry missing from the page (or put in, for a sample): its change is the
+    section's whole list."""
+    import agent_gate as G
+    section, now = x["section"], data.get(x["section"]) or []
+    body = lambda e: [e.get(k) or None for k in (G.NUMBERS[section], *G.SECTIONS[section])]
+    if kind == "agent_sample":
+        k = next((k for k, e in enumerate(now) if body(e) == body(x["new"])), None)
+        if k is None:
+            return None
+        opts = [("undo: take it out again", {"path": [section], "old": now, "new": G.with_entry(now, section, k, None)})]
+    else:
+        entries = [("agreed", x["new"])] if kind == "agent_held" else [(run["models"][w], x[w]) for w in "ab" if x[w]]
+        if any(G.there(data, section, e) for _, e in entries) and G.TWICE not in x["why"] + sum(x["guard"].values(), []):
+            return None  # put in since
+        k = min(x["after"] + 1, len(now))
+        opts = [(label, {"path": [section], "old": data.get(section), "new": G.with_entry(now, section, k, e)}) for label, e in entries]
+    near = {"section": section, "index": min(max(x["after"], 0), len(now) - 1), "field": G.SECTIONS[section][-1]} if now else None
+    return _agent_card(vol, page, kind, x, run, near, opts, f"missing from {section}: {x['number']}")
+
+
+def _agent_items(store, volumes, pages=None):
+    """agent_review.py's log (docs/agent_review/<vol>.json): what its readers left open, what was only logged,
+    and the sample of applied changes to judge. An entry whose words are no longer there was settled by hand."""
+    import agent_gate as G
+    out = {}
+    for vol in volumes:
+        runs = (_read_json(store.docs / "agent_review" / f"{vol}.json") or {}).get("runs") or []
+        last = {run["page"]: k for k, run in enumerate(runs)}
+        for k, run in enumerate(runs):
+            page = run["page"]
+            if (run["status"] not in ("applied", "logged", "unreadable") or pages is not None and page not in pages
+                    or run["status"] == "logged" and last[page] != k):  # read again since
+                continue
+            data = store._load(vol, page) or {}
+            texts = G.fields(data)
+            for p in run["problems"]:
+                path = G.path_of(p["field"])
+                iid = f"{vol}/{page:04d}/agent_problem/{_md5(run['read'], p['field'], p['note'])}"
+                out[iid] = {"id": iid, "book_dir": vol, "page": page, "kind": "agent_problem", "optional": False, "msg": p["note"],
+                            **({"where": dict(zip(("section", "index", "field"), path))} if path and len(path) == 3 else {})}
+            for e in run["entries"]:
+                card = (kind := _agent_kind(e, run)) and _agent_entry(data, texts, vol, page, kind, e, run)
+                if card:
+                    out[card["id"]] = card
+            for x in run["added"]:
+                card = (kind := _agent_kind(x, run)) and _agent_added(data, vol, page, kind, x, run)
+                if card:
+                    out[card["id"]] = card
+    return list(out.values())
+
+
 def json_notes_near(store, vol, page, reach=2):
     """The normalized footnotes of the pages around `page`: [{page, index, marker, text}]."""
     out = []
@@ -459,7 +570,8 @@ def good_notes_near(store, vol, page, reach=2):
 
 
 ITALIC_KINDS = ("ocr_italic",)
-GENERATED_KINDS = ("good_note", "good_variant", "footnote_writeout", "ref_candidate", "ref_context", "ref_unsure", "ocr_gap", "ocr_italic", "ocr_italic_word", "ocr_both", "ocr_word", "ocr_unscanned")
+GENERATED_KINDS = ("good_note", "good_variant", "footnote_writeout", "ref_candidate", "ref_context", "ref_unsure", "ocr_gap", "ocr_italic", "ocr_italic_word", "ocr_both", "ocr_word", "ocr_unscanned",
+                   "agent_differ", "agent_held", "agent_sample", "agent_problem")
 
 
 class _Snapshot:
@@ -490,7 +602,7 @@ def generated_items(store, volumes=None, pages=None):
     vset = set(volumes)
     return (out + _ref_items(store, vset, pset) + _context_items(store, vset, pset) + _gap_items(store, vset, pset) + _italic_items(store, vset, pset)
             + _differ_items(store, vset, pset) + _unscanned_items(store, vset, pset) + _good_items(store, vset, pset)
-            + _good_note_items(store, vset, pset))
+            + _good_note_items(store, vset, pset) + _agent_items(store, volumes, pset))
 
 
 

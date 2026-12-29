@@ -503,6 +503,10 @@ KIND_LABELS = {
     "ocr_unscanned": "NOT ON SCAN",
     "good_variant": "GOOD_CALMET READING",
     "good_note": "GOOD_CALMET NOTE PAIRING",
+    "agent_differ": "READERS DIFFER",
+    "agent_held": "AGREED, TO CONFIRM",
+    "agent_sample": "APPLIED BY AGENTS (SAMPLE)",
+    "agent_problem": "READER'S REMARK",
 }
 
 VERSE_KINDS = {
@@ -540,6 +544,7 @@ KIND_THEMES = [
                     "caps_in_commentary"]),
     ("Scan (OCR)", ["ocr_gap", "ocr_italic", "ocr_both", "ocr_word", "ocr_unscanned"]),
     ("Good_Calmet edition", ["good_variant", "good_note"]),
+    ("Agent review", ["agent_differ", "agent_held", "agent_sample", "agent_problem"]),
     ("To-dos", ["todo"]),
 ]
 
@@ -919,7 +924,8 @@ AUDIT_KINDS = frozenset(KIND_LABELS) - {
     "todo", "psalm_missing_verse", "psalm_missing_title", "psalm_number", "psalm_wrong_psalm",
     "psalm_unmatched", "chapter_vulgate", "chapter_heading", "hebrew_recheck", "latin_long_s",
     "seam_missing", "seam_repeat", "seam_unclear", "duplicate_verse", "footnote_writeout", "ref_candidate", "ref_context", "ref_unsure",
-    "ocr_gap", "ocr_italic", "ocr_both", "ocr_word", "ocr_unscanned", "good_variant", "good_note"}
+    "ocr_gap", "ocr_italic", "ocr_both", "ocr_word", "ocr_unscanned", "good_variant", "good_note",
+    "agent_differ", "agent_held", "agent_sample", "agent_problem"}
 
 
 def book_volumes(vol):

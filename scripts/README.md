@@ -190,6 +190,32 @@ The full spec, with the conventions and the reasons behind each step: `NEXT_VOLU
   `docs/manual_issues.json`) into them when it starts. Commit in `data/` after a session.
   Tests: `uv run --no-project --with pytest python -m pytest tests -q` and `node --test tests/js`.
 
+## Training Kraken (`kraken_set.py`)
+
+Lines of the Old Testament scans (Psalms left out) labelled with the corrected, modernized text, to teach Kraken this
+type and this spelling. `lines`, `pick`, `segment`, `write`, and `vienna FOLDER BOOK` for a test set on the Vienna
+scans; the rules are at the top of the script. `score MODEL` counts the words a model misreads, old
+spellings left aside. Train with `-u NFD`: the present model's accents are separate signs, and without it every é is
+learned anew. `cache/kraken_train/queue.sh` does it all in order, after the Vienna OCR; run it again to resume. Everything goes to `cache/kraken_train/`; nothing in `data/` is touched.
+Keep the present model as a second reading: one trained on modernized text can smooth over what the page has.
+
+## Agent review
+
+`python3 agent_review.py read <volume> <pages>`: Claude Sonnet and Gemini (`agy`) each read the page
+against its scan, unseen by the other; `agent_gate.py` compares their corrections and Opus breaks ties. Two of three
+settle a change; three of three for numbers, footnote calls and italics; Hebrew, Greek and long cuts
+are always left to you. Text missing from the page is added, whole verses and notes included.
+
+- Without an option: only a report, `reports/agent_review/<volume>.md`.
+- `--log`: every change becomes an issue in the review editor ("Agent review"); the pages are not touched.
+- `--write`: settled changes are saved to the pages; what is open, and a sample of what was applied
+  (`--sample`, 5%, twice that for Opus's), go to the editor. On a sampled change, Accept undoes it and Reject confirms it.
+- Batches: `read all --write` goes on until an account's limit; the same command later takes up where it
+  stopped. `--limit 40` makes a batch of 40 pages. `status all` shows how far it is.
+- Accuracy comes before the print: a plain error of the print (a wrong Bible reference above all) is right in our text and goes into `data/<volume>/errata.json`
+  (made again from the log after each `--write`, or by `errata <volume>`, which also takes in the cards you accepted).
+- `seed <volume> <pages>` plants errors in a copy and measures what each reader finds.
+
 ## Publish
 
 1. `python3 export.py <book key …>` or `python3 export.py --published`

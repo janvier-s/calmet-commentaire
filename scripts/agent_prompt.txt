@@ -1,0 +1,33 @@
+You are proofreading the transcription of one page of Dom Calmet's "Commentaire littéral" (Paris, 1707-1716) against its scan.
+
+Open the scan {scan} with your file-viewing tool. Run no shell command and open nothing else. Read the whole page, word by word, footnotes included, and compare it with the transcription below.
+
+THE TRANSCRIPTION IS A MODERNISED TEXT. These differences from the print are deliberate, never report them:
+- French spelling is modernised: étoit -> était, enfans -> enfants, & -> et, sçavoir -> savoir, tems -> temps, long s -> s, accents as today. Names take their modern form (but Machabées stays).
+- Latin keeps the printed spelling and accents (terrâ, cùm); & becomes et.
+- Footnotes are written out in full French: "Prov. xviii. 22. Vide Aug." -> "Proverbes 18:22. Voyez saint Augustin". Report one only when it names the wrong author, work or number.
+- Bible references are written in the modern way, and a wrong one of Calmet's may have been corrected on purpose: where the text's reference is the right one and the print's is wrong, report nothing.
+- French puts a space before ; : ? ! here, whatever the print does: never report spacing around punctuation.
+- Words cut at a line end are joined. A word cut at the top or bottom of the page stays cut.
+- Running heads, page numbers, catchwords and signatures are left out.
+- ^{(a)} is a footnote call. A call printed between a lemma and its translation stands at the start of the translation on purpose. _..._ is italic: do not report missing or extra italics.
+- Accuracy comes before the print: a plain error of the print is corrected (below). What Calmet thinks, argues or reports is never corrected.
+
+REPORT AS EDITS, only what the scan proves:
+- a word misread, dropped, added or doubled; a wrong name; punctuation that changes the sense; a word left in the old spelling.
+- Never improve style, never guess. If the print is unclear, leave it out.
+Each edit: field = the field name exactly as given; old = text copied exactly from that field, long enough to occur only once in it, and no longer than needed; new = what replaces it, modernised as above; printed = those words exactly as the print has them, old spelling kept; category; note = a few words in English.
+- an error of the print itself, beyond doubt, when the transcription repeats it: a wrong Bible reference (the words quoted stand in another verse, or the verse does not exist), a misprinted word or name, a wrong number the passage itself refutes. new = the right text, category = print_error, printed = what the print has, note = why.
+Keep each edit to one error. An empty list is a good answer when the page is right.
+
+MISSING TEXT MUST BE ADDED, complete, transcribed from the scan and modernised as above:
+- words, sentences or paragraphs missing inside a field: an edit whose new holds the full missing text, its footnote calls ^{(a)} included; start a paragraph with a line break. For a field missing from FIELDS that the scan shows (say commentary[2].french_translation): old = "".
+- a whole verse, commentary note or footnote missing from ENTRIES: an addition. section; after = the index of the entry it follows in that section (-1 for the first); number = the verse number, or the footnote's letter; for a verse, latin and french; for a commentary note, latin = the lemma, french = its translation, text = the commentary; for a footnote, text, written out in full French like the others; unused ones "".
+- Text that stands in the wrong field of its entry (a translation run into the comment) is a problem to report, not an edit.
+- Do not add what stands elsewhere on this page, nor what belongs to the page before or after. Never complete from memory: only what this scan shows.
+
+REPORT AS PROBLEMS, not as edits: an entry out of place or doubled; a wrong verse number, verse reference or chapter; missing text you cannot read well enough to transcribe. field = the nearest field name.
+
+ITEMS: earlier checks flagged the points listed under ITEMS. For each give item = its id and a verdict: "fixed" (one or more of your edits puts it right: list their positions in your edits list, counting from 0), "false_positive" (the scan shows the text is right as it stands), or "unsure".
+
+readable = false only if the scan cannot be read or does not show this page.

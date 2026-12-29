@@ -157,9 +157,6 @@ pass in the editor, the merge's push, and publishing (§8).
 | Download the first edition from Vienna | `fetch_onb.py` | 25 folders; gaps in `missing_images.tsv` |
 | Note which edition each scan set shows | `docs/editions/README.md` (not in git) | Done |
 
-`onb_ocr.py`, `fetch_onb.py`, `kraken_set.py` and the agent review scripts are not in git yet: they
-exist only on this disk.
-
 ## Lessons
 
 - Do the footnotes before the text comparison: that is where most errors were.
