@@ -25,8 +25,10 @@ from paths import DATA, SCRIPTS, STUDIUM
 
 OCR_CACHE = SCRIPTS / "cache" / "ocr"
 KRAKEN = Path(os.environ.get("CALMET_KRAKEN") or STUDIUM / ".kraken-venv" / "bin" / "kraken")
-MODEL = Path(os.environ.get("CALMET_KRAKEN_MODEL") or Path.home() / "Library" / "Application Support" / "htrmopo"
-             / "d96caf7a-122e-5576-ab2b-a246c4e64221" / "catmus-print-fondue-large.mlmodel")
+# CATMuS-Print Large fine-tuned on Calmet (kraken_set.py, Dec 28, 2026). It was trained on modernized text, so it
+# leans modern. The base model: htrmopo/d96caf7a-122e-5576-ab2b-a246c4e64221/catmus-print-fondue-large.mlmodel
+MODEL = Path(os.environ.get("CALMET_KRAKEN_MODEL")
+             or Path.home() / "Data" / "31.01-calmet" / "models" / "calmet-round12.safetensors")
 VENV_PYTHON = KRAKEN.parent / "python"  # numpy and Pillow, for the slant
 
 
