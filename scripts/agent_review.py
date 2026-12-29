@@ -68,7 +68,15 @@ def first_text(page):
     return ""
 
 
-def build_prompt(page, items, before="", after="", head=None):
+def edge_verses(page, last=False):
+    """The verse column can cross the page turn independently of the commentary."""
+    verses = (page or {}).get("verses") or []
+    edge = verses[-3:] if last else verses[:3]
+    return [{"chapter": v.get("chapter"), "verse": v.get("verse_number"),
+             "opening": (v.get("latin") or v.get("french") or "")[:55]} for v in edge]
+
+
+def build_prompt(page, items, before="", after="", head=None, near=()):
     """The question for one page. `{scan}` stays in it for the reader to fill in."""
     lines = []
     for section in ("verses", "commentary", "footnotes"):
@@ -80,6 +88,11 @@ def build_prompt(page, items, before="", after="", head=None):
         (head or PROMPT.read_text(encoding="utf-8")).strip(),
         "END OF THE PAGE BEFORE (context only): " + json.dumps(before[-200:], ensure_ascii=False),
         "START OF THE NEXT PAGE (context only): " + json.dumps(after[:200], ensure_ascii=False),
+        *(["VERSE COLUMNS ON NEIGHBOURING PAGES (context only). At a chapter break the previous chapter's "
+           "last verses can be filed on the previous page but printed above the heading on this scan. "
+           "Check chapter, number and opening words. Do not add a verse already filed there.\n" +
+           json.dumps({"previous": edge_verses(near[0], last=True), "next": edge_verses(near[1])},
+                      ensure_ascii=False)] if near else []),
         "ENTRIES:\n" + ("\n".join(lines) or "(none)"),
         "FIELDS (JSON):\n" + json.dumps(body, ensure_ascii=False, indent=1),
         "ITEMS:\n" + json.dumps([{k: it.get(k) for k in ("id", "kind", "msg", "where") if it.get(k)} for it in items],
@@ -113,7 +126,7 @@ def read_page(store, vol, page, items, models, ask=R.ask, suggest=True, respell=
     if not scan:
         raise R.ReaderError("no scan")
     near = [store.read(vol, p)[0] if store.path(vol, p).exists() else None for p in (page - 1, page + 1)]
-    prompt = build_prompt(data, items, last_text(near[0]), first_text(near[1]))
+    prompt = build_prompt(data, items, last_text(near[0]), first_text(near[1]), near=near)
     with ThreadPoolExecutor(2) as pool:
         jobs = [pool.submit(ask, m, prompt, scan) for m in models]
         a, b = [j.result() for j in jobs]

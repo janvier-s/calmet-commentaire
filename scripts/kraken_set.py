@@ -17,6 +17,9 @@ as are lines the text has rewritten (most footnotes: "Genes. XLVIII. 19" is "Gen
     python3 kraken_set.py score MODEL            read the lines of test.lst and vienna.lst with a model: words misread
                                                  (spelling left aside), and letters that differ from the label
 
+CALMET_KRAKEN_SET selects a separate output directory. For a fresh Vienna comparison, copy words.json and
+pages.json from the original training run into it. Use the same labelled lines to score both models.
+
 The labels are modernized and without italics. They follow the present model's signs: ’ for the apostrophe, ¬ for a word
 cut at the line's end. The test pages are whole pages drawn at random and are never trained on, nor are the books of HELD.
 The present model chose the lines, so those it reads worst are missing from the test as well: compare models on it, do
@@ -25,6 +28,7 @@ not take its score for the error rate of a page.
 import argparse
 import functools
 import json
+import os
 import random
 import re
 import subprocess
@@ -39,7 +43,7 @@ from pathlib import Path
 from paths import DATA, SCRIPTS
 from scan_ocr import KRAKEN, OCR_CACHE, _key, modern_key, scan_path
 
-OUT = SCRIPTS / "cache" / "kraken_train"
+OUT = Path(os.environ.get("CALMET_KRAKEN_SET") or SCRIPTS / "cache" / "kraken_train")
 SKIP = ("21",)                          # the Psalms: not corrected as the rest was
 HELD = ("19_esther", "35_amos")         # whole books kept for the test
 TEST, VAL, TRAIN = 60, 40, 400          # pages
@@ -345,6 +349,32 @@ def nearest(read, pages):
     return best, len(got & pages[best]) / max(1, len(got)) if best else 0
 
 
+def vienna_sample(folder, vol, images, pages, used, limit):
+    """For a mapped volume, sample only its pages, excluding training and validation before the draw."""
+    mapping = json.loads((SCRIPTS / "close_book" / "volumes.json").read_text()).get(vol, {})
+    if mapping and mapping["onb"] != folder:
+        raise ValueError(f"{vol} is in {mapping['onb']}, not {folder}")
+    offset = mapping.get("offset")
+    if offset is None:
+        candidates = sorted(images)[30:-30]
+    else:
+        candidates = []
+        for image in sorted(images):
+            p = int(image.stem[5:]) - offset
+            if f"page_{p:04d}.json" in pages and f"{vol}/{p:04d}" not in used:
+                candidates.append(image)
+    if len(candidates) <= limit:
+        return candidates
+    return [candidates[(2 * i + 1) * len(candidates) // (2 * limit)] for i in range(limit)]
+
+
+def keep_other_books(previous, out, files):
+    """Replace this book. Legacy lists used one directory for all books in the volume."""
+    replaced = {Path(f).name for f in files}
+    return [ln for ln in previous if Path(ln).parent != out
+            and not (Path(ln).parent == out.parent and Path(ln).name in replaced)]
+
+
 def vienna(folder, vol, limit=None, chunk=6):
     """Pages spread over the volume, cleaned, read with the present model and labelled from the page of `vol` they match;
     a page of the training or validation set is left out."""
@@ -357,10 +387,11 @@ def vienna(folder, vol, limit=None, chunk=6):
     for f in (DATA / vol / "normalized").glob("page_*.json"):
         t = fields(json.loads(f.read_text(encoding="utf-8")))
         pages[f.name] = {letters(w) for x in t for w in WORD.findall(x) if len(w) > 4}
-    scans = sorted((SCANS / folder).glob("page_*.jpg"))[30:-30]
-    limit = limit or 24
-    scans = scans[::max(1, len(scans) // limit)][:limit]
-    out = OUT / "vienna" / folder
+    root = Path(os.environ.get("CALMET_ONB") or SCANS)
+    scans = vienna_sample(folder, vol, (root / folder).glob("page_*.jpg"), pages, used, limit or 24)
+    if not scans:
+        raise SystemExit(f"No eligible Vienna scans for {vol} in {root / folder}")
+    out = OUT / "vienna" / folder / vol
     out.mkdir(parents=True, exist_ok=True)
     todo = [f for f in scans if not (out / f"{f.stem}.read.xml").exists()]
     for i in range(0, len(todo), chunk):
@@ -372,7 +403,7 @@ def vienna(folder, vol, limit=None, chunk=6):
         pairs = [a for f in part for a in ("-i", str(out / f"{f.stem}.png"), str(out / f"{f.stem}.part"))]
         if pairs:
             subprocess.run(["nice", str(KRAKEN), "-a", "-d", "mps", *pairs, "segment", "-bl", "ocr", "-B", "64",
-                            "-m", str(MODEL)], capture_output=True)
+                            "-m", str(MODEL)], check=True, stdout=subprocess.DEVNULL)
         for f in part:
             if (out / f"{f.stem}.part").exists():
                 (out / f"{f.stem}.part").rename(out / f"{f.stem}.read.xml")
@@ -395,7 +426,9 @@ def vienna(folder, vol, limit=None, chunk=6):
             files.append(str(out / f"{f.stem}.xml"))
             n += k
     lst = OUT / "vienna.lst"
-    keep = [ln for ln in (lst.read_text().splitlines() if lst.exists() else []) if f"/{folder}/" not in ln]
+    if not files:
+        raise SystemExit(f"No labelled pages for {vol}. Existing sets are unchanged.")
+    keep = keep_other_books(lst.read_text().splitlines() if lst.exists() else [], out, files)
     lst.write_text("".join(f + "\n" for f in keep + files))
     print(f"{folder}: {len(files)} pages, {n} of {total} lines labelled")
 
@@ -425,26 +458,34 @@ def alto_lines(xml):
     return out
 
 
+def score_lines(want, got):
+    """Keep missing lines in the denominator even if Kraken has changed all line IDs."""
+    if want.keys() & got.keys():
+        return [(text, got.get(k, "")) for k, text in want.items()]
+    reads = iter(got.values())
+    return [(text, next(reads, "")) for text in want.values()]
+
+
 def score(model, sets=("test", "vienna"), chunk=12):
     """Words the model misreads on each set. The lines are read on the shapes of the labels."""
     from tempfile import TemporaryDirectory
     result = {}
     for s in sets:
         lst = OUT / f"{s}.lst"
-        files = lst.read_text().split("\n")[:-1] if lst.exists() else []
+        files = lst.read_text().splitlines() if lst.exists() else []
         total, done, bad = [0, 0, 0, 0], 0, []
         for i in range(0, len(files), chunk):
             with TemporaryDirectory() as tmp:
                 part = [(f, Path(tmp) / f"{j}.xml") for j, f in enumerate(files[i:i + chunk])]
                 subprocess.run([str(KRAKEN), "-a", "-f", "alto", "-d", "mps", *(a for f, o in part for a in ("-i", f, str(o))),
-                                "ocr", "-B", "32", "-m", str(model)], capture_output=True)
+                                "ocr", "-B", "32", "-m", str(model)], check=True, stdout=subprocess.DEVNULL)
                 for f, o in part:
                     if not o.exists():
-                        continue
+                        raise RuntimeError(f"No OCR for {f}. Refusing to score an incomplete set.")
                     want, got = alto_lines(Path(f).read_text(encoding="utf-8")), alto_lines(o.read_text(encoding="utf-8"))
                     if len(got) != len(want):
                         print(f"  {Path(f).stem}: {len(got)} lines read of {len(want)}")
-                    ids = zip(want.values(), (got.get(k, "") for k in want)) if set(got) & set(want) else zip(want.values(), got.values())
+                    ids = score_lines(want, got)
                     for text, read in ids:
                         c = compare(read, text)
                         total = [x + y for x, y in zip(total, c)]

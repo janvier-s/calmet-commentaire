@@ -186,3 +186,34 @@ pass in the editor, the merge's push, and publishing (§8).
 - The reference log compares against OCR. On Judith 62 the OCR shifted the notes by one marker.
   Check the adjacent calls and the titles stored alongside each note. Record the decisions
   after the last run of `change_log.py`, which rewrites both reports.
+
+## After an approved agent review
+
+- In a separate worktree, set `CALMET_KRAKEN` to the main checkout's
+  `.kraken-venv/bin/kraken`. Linking just `bin` loses the environment's packages.
+  Keep `scripts/cache`, the volume's `raw_json` and the scan directories in the main
+  checkout. Keep `docs/agent_review/<volume>.json`, `reports/agent_review/<volume>.md`
+  and `data/<volume>/errata.json` there too. These ignored files include the editor cards.
+  Do not point all of `CALMET_DATA` at another checkout when using `--write`.
+- Try two pages including one with small type. Read the report before continuing.
+  Save the first report before the next batch replaces it. The JSON log retains both.
+  Check `python3 agent_review.py status "$CALMET_BOOK"` and the failed page count.
+- At a chapter break, compare the verse numbers and openings with both adjacent pages.
+  Judith 7:24-25 and 13:29-31 were already filed one page earlier. The readers now get
+  the adjacent verse columns separately from commentary. Check any proposed additions
+  against both columns before accepting them.
+- Check every proposed change to an erratum, a citation or a call against the earlier
+  decisions. On Judith 94 one reader proposed deleting the erratum again. On p74
+  the calls alone needed correction. Check the first paragraph before each new lemma
+  too. On pp59 and 156 the previous comment continued above the next verse marker.
+- Keep the owner's review sample open. Log editorial decisions separately. Run the tests
+  and refresh the field log and reference table after the last text change. Save any
+  hand-written decisions before regenerating those files.
+
+## Checking Kraken after a book closes
+
+Use the original training split, with the current text from the reviewed branch.
+See [the scoring procedure](README.md#training-kraken-kraken_setpy).
+Check that the two models score the same pages and words. Record how many lines could
+be labelled. Hard lines, rewritten footnotes and Greek often have no label. Check
+those on the scans even if the score looks good.

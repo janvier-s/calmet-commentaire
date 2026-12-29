@@ -73,3 +73,30 @@ def test_score_leaves_old_spelling_aside():
     assert K.compare("les villes", "toutes les villes")[:2] == (1, 3)
     assert K.compare("abc", "abd")[2:] == (1, 3)
     assert K.compare("e\u0301te\u0301", "été") == (0, 1, 0, 3)
+
+
+def test_vienna_shared_volume_excludes_siblings_and_training_before_sampling(tmp_path):
+    folder = "15_esdras_tobie_judith_esther_1712"
+    images = [tmp_path / f"page_{n:04d}.jpg" for n in range(1, 760)]
+    pages = {f"page_{n:04d}.json" for n in range(35, 166)}
+    used = {"18_judith/0060", "18_judith/0132"}
+    eligible = K.vienna_sample(folder, "18_judith", images, pages, used, 200)
+    assert eligible == [images[i-1] for i in range(427, 558) if i not in (452, 524)]
+    sample = K.vienna_sample(folder, "18_judith", reversed(images), pages, used, 12)
+    assert len(set(sample)) == 12 and set(sample) <= set(eligible)
+    assert sample[0] < images[440] and sample[-1] > images[542]
+
+
+def test_score_missing_line_is_counted_even_if_ids_change():
+    want = {"one": "la ville", "two": "de Juda"}
+    assert K.score_lines(want, {"two": "de Juda"}) == [("la ville", ""), ("de Juda", "de Juda")]
+    assert K.score_lines(want, {"a": "la ville"}) == [("la ville", "la ville"), ("de Juda", "")]
+    assert K.score_lines(want, {}) == [("la ville", ""), ("de Juda", "")]
+
+
+def test_replacing_judith_preserves_other_books_in_the_same_folder(tmp_path):
+    out = tmp_path / "volume" / "18_judith"
+    esther = str(out.parent / "19_esther" / "page_0620.xml")
+    old_tobit = str(out.parent / "page_0040.xml")
+    previous = [esther, old_tobit, str(out.parent / "page_0430.xml"), str(out / "page_0450.xml")]
+    assert K.keep_other_books(previous, out, [str(out / "page_0430.xml")]) == [esther, old_tobit]

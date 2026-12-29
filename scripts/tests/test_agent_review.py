@@ -307,3 +307,22 @@ def test_bad_answers_are_errors_and_not_cached(tmp_path):
         with pytest.raises(exc):
             R.ask("sonnet", "p {scan}", scan, cache=tmp_path / "c", run=fake(out)[0])
     assert not (tmp_path / "c").exists()
+
+
+def test_page_turn_has_separate_verse_context_even_with_commentary(st):
+    prev, version = st.read(VOL, 185)
+    prev["verses"] = [{"chapter": 13, "verse_number": n, "latin": f"Versus {n}", "french": "texte"}
+                      for n in range(28, 32)]
+    st.save(VOL, 185, prev, version)
+    prompts = []
+
+    def reader(model, prompt, scan):
+        prompts.append(prompt)
+        return asker(answer(), answer())(model, prompt, scan)
+
+    go(st, reader, write=False)
+    assert len(prompts) == 2
+    for prompt in prompts:
+        assert '"chapter": 13, "verse": 29, "opening": "Versus 29"' in prompt
+        assert 'Versus 31' in prompt and 'Versus 28' not in prompt
+        assert 'Versus 31' not in prompt.split("ENTRIES:")[-1]
