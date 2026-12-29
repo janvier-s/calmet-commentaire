@@ -383,3 +383,212 @@
 | page | field | before | after |
 |---|---|---|---|
 | 0107 | footnotes[(a)].text | …Eusèbe, Préparation évangélique, livre 14, chapitre 14, et livre 1, chapitre 7. Ἦ… | …Eusèbe, Préparation évangélique, livre 10, chapitre 14, et livre 1, chapitre 7. Ἦ… |
+
+## 7f3aac8f0 genese: log the changes and references, add the closing runbook and to-do
+
+0 fields.
+
+| page | field | before | after |
+|---|---|---|---|
+
+## 2275a15fa genese: fix Latin, French and Hebrew footnotes against the print
+
+195 fields.
+
+| page | field | before | after |
+|---|---|---|---|
+| 0100 | footnotes[(f)].text | ברא אלהים | אלהים ברא |
+| 0102 | footnotes[(a)].text | Rudis indigestaque moles, Nec quicquam nisi pondus iners, congestaque eode… | Rudis indigestaque moles, Nec quidquam nisi pondus iners, congestaque eode… |
+| 0103 | footnotes[(b)].text | מְרַחֶפֶת | מרחפת |
+| 0107 | footnotes[(e)].text | …enus, vitæque volantum, Et quæ marmoreo sert monstra sub æquore pontus. Virgile, … | …enus, vitæque volantum, Et quæ marmoreo fert monstra sub æquore pontus. Virgile, … |
+| 0110 | footnotes[(f)].text | Tu forsan cum eo fabricatus es Cœlos, qui solid… | Tu forsitan cum eo fabricatus es Cœlos, qui solid… |
+| 0113 | footnotes[(b)].text | … rivulis ; Ut unda flammas temperet Terra solum ne dissipent. | … rivulis ; Ut unda flammas temperet Terræ solum ne dissipent. |
+| 0114 | footnotes[(c)].text | Hexaemeron, sub initium. | Apologétique, au commencement. |
+| 0116 | footnotes[(c)].text | Linca. קו | Linea. קו |
+| 0116 | footnotes[(e)].text | Job 38:11. Jérémie, verset 22. | Job 38:11. Jérémie 5:22. |
+| 0116 | footnotes[(g)].text | Bonfrère ; Cornelius a Lapide. Au contraire, saint Ambroise, Hexaméron, livre 3, cha… | Bonfrère ; Cornelius a Lapide. Ainsi saint Ambroise, Hexaméron, livre 3, cha… |
+| 0121 | footnotes[(a)].text | … et Lunam septem stellis præesse arbitratur. Sextus Empiricus, Contre les mathém… | … et Lunam septem stellis præesse arbitrantur. Sextus Empiricus, Contre les mathém… |
+| 0127 | footnotes[(e)].text | Pline, Histoire naturelle, livre 1, chapitre 73. Serratorum et dentium carnivora sunt omnia. Ursi et fruge, fronde, vinidemiâ, pomis, vivunt et apibus, cancris … | Pline, Histoire naturelle, livre 10, chapitre 73. Serratorum dentium carnivora sunt omnia. Ursi et fruge, fronde, vindemiâ, pomis, vivunt et apibus, cancris … |
+| 0151 | footnotes[(b)].text | Adiabene nonnunquam Armenia adhærascit. Pline, Histoire naturelle, livre 1… | Adiabene nonnunquam Armenia adhærescit. Pline, Histoire naturelle, livre 1… |
+| 0153 | footnotes[(a)].text | …uphrates, quos non diversis fontibus edis Persis ---- Lucain, Pharsale, livre 3. Rupis Achemeniæ scopulis ubi versa sequentum Pelloribus figit spicula Persa fugax. Tigris… | …uphrates, quos non diversis fontibus edit Persis ---- Lucain, Pharsale, livre 3. Rupis Achemeniæ scopulis ubi versa sequentum Pectoribus figit spicula Persa fugax. Tigris… |
+| 0153 | footnotes[(b)].text | …ontes inter se distant ad stadia duo milia et quingenta. Livre 11, page 363. | …ontes inter se distant ad stadia duo millia et quingenta. Livre 11, page 363. |
+| 0154 | footnotes[(a)].text | …agno deinde aquarum divortio iter quod capere percurrunt. Duo millia et quingenta stadia emensi sunt, qui amplissimum intervallum circa Armeniæ montes notaverant. Quinte-Curce, livre 5. | …agno deinde aquarum divortio iter quod cœpere percurrunt. Duo millia et quingenta stadia emensi sunt, qui amplissimum intervallum circa Armeniæ montes notaverunt. Quinte-Curce, livre 5. |
+| 0155 | footnotes[(b)].text | פישון | פשון |
+| 0159 | footnotes[(b)].text | …, ab ea gente in qua reperiuntur appellantur ; nullius major austeritas nec minus vini, et quantum Smaragdi a gemmis distant,… | …, ab ea gente in qua reperiuntur appellati ; nullius major austeritas nec minus vitii, et quantum Smaragdi a gemmis distant,… |
+| 0160 | footnotes[(a)].text | … Euphrates VI. M. passuum intervallo, aususque amne Musi defertur in Caspium Mare… | … Euphrates VI. M. passuum intervallo, auctusque amne Musi defertur in Caspium Mare… |
+| 0165 | footnotes[(b)].text | Saint Justin, livre 1, et livre 2. | Justin, livre 1, et livre 2. |
+| 0193 | footnotes[(a)].text | Cantique des cantiques 2:17 ; 4:6. | Cantique des cantiques 2:17 ; 4:6. עד שיפוח היום |
+| 0193 | footnotes[(b)].text | עד שיפוח היום Hoc vero tempus incolis perjucundum, jam… | Hoc vero tempus incolis perjucundum, jam… |
+| 0203 | footnotes[(d)].tags[1] |  | latin |
+| 0203 | footnotes[(d)].text | כאחד ממנו לדעת טוב ורע | כאחד ממנו לדעת טוב ורע Ecce Adam sicut unus ex eo [Deo] ad cognoscendum bonum et malum. |
+| 0203 | footnotes[(e)].tags[0] | commentators | greek |
+| 0203 | footnotes[(e)].tags[1] | latin |  |
+| 0203 | footnotes[(e)].text | Ecce Adam sicut unus ex eo [Deo] ad cognoscendum bonum et malum. | Ἰδοὺ Αδαμ γέγονεν ὡς εἷς ἐξ ἡμῶν τοῦ γινώσκειν καλὸν καὶ πονήρον. |
+| 0203 | footnotes[(e)].marker | (e) |  |
+| 0203 | footnotes[(e)].tags[0] | greek |  |
+| 0203 | footnotes[(e)].text | Ἰδοὺ Αδαμ γέγονεν ὡς εἷς ἐξ ἡμῶν τοῦ γινώσκειν καλὸν καὶ πονήρον. |  |
+| 0205 | footnotes[(a)].text | …den, Du droit naturel et des gens, livres 3, 100, 9. | …den, Du droit naturel et des gens, livre 3, chapitre 11. |
+| 0210 | footnotes[(b)].text | קון | קין |
+| 0212 | footnotes[(g)].text | …es usi narrantur et herbis, Sponte sua se quas terra ferebat ais. Fastes, livre 4. | …es usi narrantur et herbis, Sponte sua si quas terra ferebat ait. Fastes, livre 4. |
+| 0227 | footnotes[(a)].text | Exstat in indicibus Kain, etc. | Ἑπτάκις ἐκδεδίκηται Κάϊν, etc. |
+| 0259 | footnotes[(b)].text | Nos quæ à prudentibus viris, et Hebræorum traditionum gnaris, atque veteribus … | Nos quæ à prudentibus viris, et Hebraïcarum traditionum gnaris, atque veteribus … |
+| 0279 | footnotes[(b)].text | …page 42, et livre 2, page 79, et livre 18, page 547. | …page 42, et livre 2, page 79, et livre 17, page 547. |
+| 0284 | footnotes[(e)].text | …de la Bibliothèque universelle, Juin 1695. Il faut voir le Livre du même Burnet, … | …de la Bibliothèque universelle, Juin 1693. Il faut voir le Livre du même Burnet, … |
+| 0285 | footnotes[(a)].text | 2 Pierre 3:5-7. Et edens, vel et edens omnino. | 2 Pierre 3:5-7. Ἐξ ὕδατος, καὶ δι' ὕδατος συνεστῶσα. |
+| 0289 | footnotes[(a)].text | בעצם היום הזה Genèse 17:23. Exode 12:41. | בעצם היום Genèse 17:23. Exode 12:41. |
+| 0296 | footnotes[(b)].text | Voyez Genèse 8:3 ; Ruth 1:16. | Voyez Genèse 8:3 ; Ruth 1:16 ; Ézéchiel 18:26. |
+| 0296 | footnotes[(c)].text | Ézéchiel 18:26. | יצא ושוב |
+| 0296 | footnotes[(d)].text | עד אשר Adad. Luth. | Matthieu 1:25. |
+| 0304 | footnotes[(e)].text | Les Oiseaux, page 417, édition Aurel. | Ἢ ψυχὴν ἐκπίνουσι. |
+| 0309 | footnotes[(e)].text | שפך דם האדם באדם דמו ישפך Voyez Selden, Des Sanhédrins, livre 1, … | דם האדם באדם Voyez Selden, Des Sanhédrins, livre 1, … |
+| 0317 | footnotes[(d)].text | ויחל נח איש האדמה ויטע כרם | ויחל נוח איש האדמה ויטע כרם |
+| 0318 | footnotes[(c)].text | ויתגל | יתגל |
+| 0323 | footnotes[(a)].text | Tanta Justitia fuisse fertur, ut neque servierit sub illo quisquam, neque quidquam privatæ rei habuerit, sed omnia communia et indivisa omnibus fuerint ; veluti unum cunctis patrimonium esset. Saint Justin, livre 43. | Tantæ Justitiæ fuisse fertur, ut neque servierit sub illo quisquam, neque quidquam privatæ rei habuerit, sed omnia communia et indivisa omnibus fuerint ; veluti unum cunctis patrimonium esset. Justin, livre 43. |
+| 0324 | footnotes[(a)].text | Jupiter imperium Neptuno dat Maris, ac Insulis omnibus, et quæ secundum Mare l… | Jupiter imperium Neptuno dat Maris, ut Insulis omnibus, et quæ secundum Mare l… |
+| 0326 | footnotes[(a)].text | …, præsertim Barbarorum, quemadmodum Dariæum, Darium, Pharsyrim vero ipsam Parysatim, atargatam, ataram, quam Cusias Derçeto vocavit, etc. Strabon, livre 16, pag… | …, præsertim Barbarorum, quemadmodum Dariacem, Darium, Pharsyrim vero ipsam Parysatim, atargatam, ataram, quam Ctesias Derceto vocavit, etc. Strabon, livre 16, pag… |
+| 0328 | footnotes[(d)].text | Ptolémée, livre 6, chapitres 2 et 13 ; et Pomponius Mela, livre 1, cha… | Ptolémée, livre 6, chapitres 11 et 13 ; et Pomponius Mela, livre 1, cha… |
+| 0331 | footnotes[(f)].text | Madi, vel Mœdi, Mœdian. Aristote, Des merveilles entendues ; P… | Μήδοι, vel Μάδοι, Μαιδικὴ. Aristote, Des merveilles entendues ; P… |
+| 0343 | footnotes[(a)].text | Saint Justin, livre 2, chapitre 1. | Justin, livre 2, chapitre 1. |
+| 0345 | footnotes[(a)].text | …or, chapitre 51 ; et Lucain, livre 3. Defexitur Taurique nemus, Persæque Tarsos. | …or, chapitre 51 ; et Lucain, livre 3. Deseritur Taurique nemus, Persæque Tarsos. |
+| 0358 | footnotes[(a)].text | Hérodote, livre 1, chapitre 1 ; Saint Justin, livre 18 ; Diodore de Sicile, li… | Hérodote, livre 1, chapitre 1 ; Justin, livre 18 ; Diodore de Sicile, li… |
+| 0360 | footnotes[(l)].text | Susidis Babylonica vicina ist Sitasena, quæ postea Apolloniatis-est appellata. Livre 15… | Susidi Babylonicæ vicina est Sitacena, quæ postea Apolloniatisest appellata. Livre 15… |
+| 0361 | footnotes[(a)].text | סבא | שבא |
+| 0368 | footnotes[(a)].text | …quam Ægyptii Colchorum. Hérodote, livre 1. | …quam Ægyptii Colchorum. Hérodote, livre 2. |
+| 0374 | footnotes[(a)].text | Saint Justin, livre 18. | Justin, livre 18. |
+| 0382 | footnotes[(b)].text | Strabon, livre 16. A'rtaxnvn, vel potius A'gaxnvn ut volunt Scaliger ; Casaubon ; et d'au… | Strabon, livre 16. Ἀρτακηνὴ, vel potius ἀρρακτήνη ut volunt Scaliger ; Casaubon ; et d'au… |
+| 0387 | footnotes[(b)].text | …das, au même endroit, et Jean d'Antioche. | …das, au même endroit, et Jean d'Antioche, dans Saumaise, sur Solin, page 1235. |
+| 0387 | footnotes[(c)].text | ארפכשד dans Saumaise, sur Solin, page 1235. | ארפכשד |
+| 0391 | footnotes[(d)].text | Didicy notior. | Πέδιον κοῖλον. |
+| 0391 | footnotes[(f)].text | A'pameæ regio. | Ἀμύκης πέδιον. |
+| 0408 | footnotes[(d)].text | חֲוִילָה | חוילה |
+| 0431 | footnotes[(b)].text | Actes 7:2. Deus apparuit … Abrahe dum esset in Mesopotamia, priusquam mor… | Actes 7:2. Deus apparuit … Abrahæ dum esset in Mesopotamia, priusquam mor… |
+| 0437 | footnotes[(c)].text | Saint Justin, livre 36, chapitre 2. | Justin, livre 36, chapitre 2. |
+| 0440 | footnotes[(b)].text | …, D'Abraham, livre 1, chapitre 2. Ut tueatur maritum mentita est germanitatem, et… | …, D'Abraham, livre 1, chapitre 2. Ut tueretur maritum mentita est germanitatem, et… |
+| 0440 | footnotes[(e)].text | …i sui infamissimum nundinatorem appellant, avaritiæ ac ventris causa duabus Regibus, Abimelech et Pharaoni diversis temporibus Saram conjugem suam, sororem mentitum … in concubitum asseris vendidisse, etc. | …i sui infamissimum nundinatorem appellans, avaritiæ ac ventris causa duobus Regibus, Abimelech et Pharaoni diversis temporibus Saram conjugem suam, sororem mentitum … in concubitum asserit venditasse, etc. |
+| 0441 | footnotes[(a)].text | ויגידו | יגדו |
+| 0441 | footnotes[(b)].text | ויראו | יראו |
+| 0447 | footnotes[(a)].text | מִקֶּדֶם | מקדם |
+| 0452 | footnotes[(d)].text | עמק השדים Siddim. | עמק השדים |
+| 0455 | footnotes[(a)].text | …e d'écrire ce nom, différente de חם, ou חמן qui puisse nous empêcher de croire que… | …e d'écrire ce nom, différente de חם, ou המון qui puisse nous empêcher de croire que… |
+| 0457 | footnotes[(e)].text | אלה | אלון |
+| 0460 | footnotes[(a)].text | את חניכיו ילידי ביתו | וירק את חניכיו ילידי ביתו |
+| 0462 | footnotes[(g)].text | …t Jérôme, Lettre à Évangélus, in qua Hypopolyr. Irenæum, et alios laudat. | …t Jérôme, Lettre à Évangélus, in qua Hyppolyt. Irenæum, et alios laudat. |
+| 0472 | footnotes[(c)].text | כרות ברית. et scindituripsum | כרות ברית, et ὁρκία τέμνειν. |
+| 0497 | footnotes[(f)].text | …6. Non tantùm circumcisi, sed etiam glans de cytis. | …6. Non tantùm circumcisi, sed etiam glande curti. |
+| 0498 | footnotes[(a)].text | אלון Voyez Genèse 13:18. | אלוני Voyez Genèse 13:18. |
+| 0499 | footnotes[(d)].text | Voyez Jacques 1. | Voyez saint Ambroise, D'Abraham, livre 1, chapitre 5 ; et saint Augustin, Sermon 179, sur les paroles de l'apôtre Jacques. |
+| 0501 | footnotes[(c)].text | על כן עברתם Quandoquidem. Voyez Genèse 19:8 et 33:1… | כי על כן Quandoquidem. Voyez Genèse 19:8 et 33:1… |
+| 0503 | footnotes[(c)].text | l'Hébreu בספל Symbulum. | l'Hébreu ספל Sympulum. |
+| 0507 | footnotes[(a)].text | …pitre 31 ; et Question 36 sur la Genèse. inquitib. acte 2, scène 4. | …pitre 31 ; et Question 36 sur la Genèse. |
+| 0507 | footnotes[(c)].text | …de Seigneur au mari : Par exemple ; Arparis et son Seigneur, c'est-à-dire, Arparis et son mari. Scoliaste d'Aristophane. | …de Seigneur au mari : Par exemple ; Arpatis et son Seigneur, c'est-à-dire, Arpatis et son mari. Scoliaste d'Aristophane, sur Les Cavaliers, acte 2, scène 4. |
+| 0509 | footnotes[(d)].text | הַכְּצַעֲקָתָהּ הַבָּאָה אֵלַי עָשׂוּ כָּלָה | הכצעקתה הבאה אלי עשו כלה |
+| 0516 | footnotes[(b)].text | ויעש משתה ומצות אפה | יעש משתה ומצות אפה |
+| 0519 | footnotes[(c)].text | כי על כן באו Quia propterea ; ou plutôt, Quandoquidem… | כי על כן Quia propterea ; ou plutôt, Quandoquidem… |
+| 0520 | footnotes[(c)].text | וילאוּ למצֹא הפתח 70. Negotium Dissoluti sunt. | וילאו למצא הפתח. 70. Παρελύθησαν. Dissoluti sunt. |
+| 0523 | footnotes[(b)].text | אדני | אדוני |
+| 0525 | footnotes[(e)].text | Sagesse 10:6. Descendens igne in Pentapolim. | Sagesse 10:6. Descendente igne in Pentapolim. |
+| 0547 | footnotes[(e)].text | Saint Justin, livre 18. | Justin, livre 18. |
+| 0549 | footnotes[(c)].text | והרן | ילדו |
+| 0563 | footnotes[(e)].text | נסה Esdras. | נסה Ἐδόξασε. |
+| 0569 | footnotes[(d)].text | Homère, Iliade, T. | Homère, Iliade, T. Ἀτρείδης δὲ ἐρυσσάμενος χείρεσσι μάχαιραν, Ἥ οἱ πὰρ ξίφεος μέγα κουλεὸν αἰὲν ἄωρτο. |
+| 0583 | footnotes[(c)].text | Voyez.vers. 17. שדה אשר במכפלה | Voyez verset 17. שדה אשר במכפלה |
+| 0584 | footnotes[(e)].text | אם אתה לי | אם אתה לו |
+| 0608 | footnotes[(c)].text | Livre 3, Contre Julien. Quamvis idem dici posset munus foecunditatis concess… | Livre 3, Contre Julien. Quamvis tamen dici posset munus foecunditatis concess… |
+| 0609 | footnotes[(c)].text | …drame Regia Cynædocolpitarum. gens est faelicis Arabiæ. | …drame Regia Cynædocolpitarum. gens est fœlicis Arabiæ. |
+| 0613 | footnotes[(a)].text | …itæ conviva recedis ? Et plus bas : Et nos opinatim mors ad caput astitit, ante Quam satur … | …itæ conviva recedis ? Et plus bas : Et nec opinanti mors ad caput astitit, ante Quam satur … |
+| 0615 | footnotes[(d)].text | …x Sanhédrin, chapitre 7 ; Rabbi Moïse Barvel ; Rabbi Saadias ; Rabbi Moïse bar Nac… | …x Sanhédrin, chapitre 7 ; Rabbi Moïse Batrel ; Rabbi Saadias ; Rabbi Moïse bar Nac… |
+| 0633 | footnotes[(f)].text | ועבדה רבה | עבדה רבה |
+| 0639 | footnotes[(a)].text | Voyez Drusius et Fuller תלי | Voyez Drusius et Fuller תלי סיף |
+| 0649 | footnotes[(c)].text | Pline, livre 18, 21. In Bæticis, Africa, Cyrene,. … siccitas coercet herbas, fruges nocturno taslas rore nutriente. | Pline, livre 18, 21. In Bactris, Africa, Cyrene,. … siccitas coercet herbas, fruges nocturno tactas rore nutriens. |
+| 0659 | footnotes[(a)].text | Osée 9:13. | Strabon, livre 16, page 501. |
+| 0663 | footnotes[(a)].text | מַצֵבָה | מצבה |
+| 0663 | footnotes[(d)].text | …tanquam inesset vis præsens adulabar, assabam. | …tanquam inesset vis præsens adulabar, astabam. |
+| 0669 | footnotes[(a)].text | Strabon, livre xv, d'après Hérodote. Persæ et Babylonii si notis et æqualibus in via occurrant eos osculantur ; Si humiliores sunt, adorant. | 4 Rois 18:26. Voyez aussi Jérémie 5:15 ; Baruch 4:15. |
+| 0669 | footnotes[(b)].text | רעה הוא | כי רעה הוא |
+| 0686 | footnotes[(k)].text | Brocard, Terra sancta descriptio, page 181. | Brocard, Terræ sanctæ descriptio, page 281. |
+| 0696 | footnotes[(b)].text | נקד | נקיד |
+| 0698 | footnotes[(a)].text | טָלוּא | טלוא |
+| 0699 | footnotes[(a)].text | מקּל לבנה לח ולוז וערמון \| καὶ πλατάνων. | מקל לבנת לח ולוז וערמון |
+| 0699 | footnotes[(b)].text | Ῥάβδον στυρακίνην χλωρὰν, καὶ καρυΐνην. | Ῥάβδον στυρακίνην χλωρὰν, καὶ καρυΐνην, καὶ πλατάνων. |
+| 0700 | footnotes[(b)].text | L'Hébreu : ברהטים | L'Hébreu : יצג |
+| 0700 | footnotes[(c)].text | Le Chaldéen : ברהטיא | Le Chaldéen : דעיץ |
+| 0705 | footnotes[(b)].text | …; j'en ai vu un dans les montagnes de Volge, qui était entièrement blanc, quoique… | …; j'en ai vu un dans les montagnes de Vosge, qui était entièrement blanc, quoique… |
+| 0708 | footnotes[(e)].text | Virgile, Églogues. Post aliquot, mea régna videns mirabor, aristas. | Virgile, Églogues. Post aliquot, mea regna videns mirabor, aristas. |
+| 0708 | footnotes[(g)].text | מנים | מונים |
+| 0710 | footnotes[(a)].text | עקדים נקדים varia, pyfasciata. | נקודים varia, עקודים fasciata. |
+| 0710 | footnotes[(b)].text | נכריות נחשבנו לו כי סכרנו ויאכל גם אכול את כספנו הלוא נכריות נחשבנו לו כי | הלוא נכריות נחשבנו לו כי מכרנו ויאכל גם אכל את כספנו |
+| 0714 | footnotes[(g)].text | Abducebat etiam Jacob dimidiam pecorum. Joseph ibidem. | Abducebat etiam Jacob dimidium pecorum. Joseph ibidem. |
+| 0716 | footnotes[(c)].text | חזק | תוף |
+| 0717 | footnotes[(a)].text | יד לאל ידי | יש לאל ידי |
+| 0717 | footnotes[(d)].text | Odyseum Vindex armatus et vindex. | Θεμιστεύει δὲ ἕκαστος παίδων ἠδ' ἀλόχων. |
+| 0719 | footnotes[(a)].text | אכל. 13. etc. Et le Poète. Primus in orbe Deos fecit timor. | אכל |
+| 0719 | footnotes[(b)].text | Voyez plus bas verset 53. Isaïe 8. | Voyez plus bas verset 53. Isaïe 8:13. etc. Et le Poète. Primus in orbe Deos fecit timor. |
+| 0721 | footnotes[(a)].text | יגר שהדותא | גלעד |
+| 0721 | footnotes[(b)].text | גלעד | המצפה |
+| 0729 | footnotes[(a)].text | יבק | יאבק |
+| 0733 | footnotes[(a)].text | Dominari שרר Prævalere. | Dominari שרה Prævalere. |
+| 0733 | footnotes[(c)].text | איש ראה אלהים Vir videns Deum. | איש ראה אל Vir videns Deum. |
+| 0735 | footnotes[(b)].text | ויחץ את הילדים על לאה וגו | יחץ את הילדים על לאה וגו |
+| 0737 | footnotes[(a)].text | על כן ראיתי פניך 70. Ἕνεκεν τούτου. | כי על כן 70. Ἕνεκεν τούτου. |
+| 0737 | footnotes[(b)].text | … signifie complaire, aussi bien que Raƶab רצה Voyez Genèse 34:15, 22. etc. | … signifie complaire, aussi bien que Raƶah רצה Voyez Genèse 34:15, 22. etc. |
+| 0739 | footnotes[(f)].text | אתנהלה לאטי להגל המלאכה אשר לפני | אתנהלה לאטי לרגל המלאכה אשר לפני |
+| 0742 | footnotes[(a)].text | קשיטה 70. Éκατὸν ἀμνῶν. | קשיטה 70. Ἑκατὸν ἀμνῶν. |
+| 0742 | footnotes[(b)].text | Le Chaldéen : דרפא ; les Septante : ἀμνάδας ; la Vulgat… | Le Chaldéen : חרפא ; les Septante : ἀμνάδας ; la Vulgat… |
+| 0748 | footnotes[(a)].text | ויענה 70. Ἐταπείνωσεν. | יענה 70. Ἐταπείνωσεν. |
+| 0748 | footnotes[(b)].text | וידבר על לב | ירהב - וידבר על לב |
+| 0760 | footnotes[(c)].text | ויקרא למקום אל אלהי ישראל כי שם נגלו אליו האלהים | ויקרא למקום אל בית אל כי שם נגלו אליו האלהים |
+| 0763 | footnotes[(a)].text | ברך | כרב |
+| 0763 | footnotes[(b)].text | רבך | כבר |
+| 0763 | footnotes[(c)].text | En le dérivant de הרב cibus, et sicut ב | En le dérivant de ברה cibus, et כ sicut. |
+| 0769 | footnotes[(a)].text | אלוּפיִם | אלופים |
+| 0773 | footnotes[(b)].text | אהליבמה signifie, ma tente est élevée, ou, l… | אהלי במה signifie, ma tente est élevée, ou, l… |
+| 0774 | footnotes[(a)].text | לארץ מפני יעקב אחיו | וילך אל ארץ מפני יעקב אחיו |
+| 0776 | footnotes[(f)].text | נשיאי Voyez les quatre premiers Chapitres des… | נשיאים Voyez les quatre premiers Chapitres des… |
+| 0779 | footnotes[(e)].text | Voyez Juges 1:5 ; 1 Rois 31:3 ; 3 Rois 13:24. | Voyez Bochart, De animalibus sacris, partie 1, livre 2, chapitre 1. Voyez aussi Juges 1:5 ; 1 Rois 31:3 ; 3 Rois 13:24. |
+| 0783 | footnotes[(f)].text | …ume 118. Nullum invenimus in divinarum série litterarum de venatoribus justum. Au… | …ume 118. Nullum invenimus in divinarum serie litterarum de venatoribus justum. Au… |
+| 0795 | footnotes[(a)].text | שאול N'asc. | שאל ᾅδης. |
+| 0804 | footnotes[(a)].text | ותתכס בצעיף ותתעלף ותשב בפתח עינים אשר על דרך תמנתה | ותתעלף ותשב בפתח עינים אשר על דרך תמנתה |
+| 0808 | footnotes[(e)].text | Papias. Armillæ propriè virorum sunt ab armorum virtutem, quæ quondam virilia … | Papias. Armillæ propriè virorum sunt ob armorum virtutem, quæ quondam virilia … |
+| 0808 | footnotes[(k)].text | Saint Justin, livre 43. | Justin, livre 43. |
+| 0811 | footnotes[(a)].text | …stin, Contre Fauste, livre 22, chapitre 84. Malignus vel sævus ante Dominum. | …stin, Contre Fauste, livre 22, chapitre 61. |
+| 0819 | footnotes[(a)].text | משקה vinarius. | משקה, Οἰνοχόος. |
+| 0820 | footnotes[(b)].text | יום | ימים |
+| 0821 | footnotes[(b)].text | Saint Justin, livre 36, chapitre 2. | Justin, livre 36, chapitre 2. |
+| 0824 | footnotes[(b)].text | Lamentations de Jérémie, verset 12. | Lamentations de Jérémie 5:12. |
+| 0835 | footnotes[(f)].text | ישק Arma. | נשק Arma. |
+| 0837 | footnotes[(d)].text | Rabbi Salomon, dans Drusius : רובא. | Rabbi Salomon, dans Drusius : ריבא. |
+| 0838 | footnotes[(b)].text | 2 Rois 3:39. מלך רך ומשח | 2 Rois 3:39. רך ומשוח מלך |
+| 0843 | footnotes[(d)].text | Il semble qu'il l'a dérivé de דחל craindre. | Il semble qu'il l'a dérivé de ירא craindre. |
+| 0851 | footnotes[(a)].text | צרור כספו | צרור כסף |
+| 0854 | footnotes[(a)].text | אני כאשר שכלתי שכלתי | ואני כאשר שכלתי שכלתי |
+| 0857 | footnotes[(b)].text | Plato in epistolis apud Athenæum. | Plato in epistolis apud Athenæum. Livre 12, chapitre 6. |
+| 0857 | footnotes[(c)].text | Livre 12, chapitre 6. להתגלל עלינו | להתגלל עלינו |
+| 0864 | footnotes[(a)].text | עתה כדבריכם כן הוא | גם עתה כדבריכם כן הוא |
+| 0871 | footnotes[(a)].text | טַעֲנוּ אֶת־בְּעִירְכֶם | טענו את־בעירכם |
+| 0871 | footnotes[(e)].text | חֵלֶב | חלב |
+| 0876 | footnotes[(b)].text | Diis precor hoc jubeant, ut euntibus ordine … | Dii precor hoc jubeant, ut euntibus ordine … |
+| 0883 | footnotes[(a)].text | צאן | צון |
+| 0887 | footnotes[(c)].text | מקצה אחיו ex parte, ex fine. du מקצה | מקצה pars, ou מקצה ex parte, ex fine. |
+| 0888 | footnotes[(a)].text | אנושי חיל | אנשי חיל |
+| 0894 | footnotes[(a)].text | והיינו עבדים לפרעה | החיתני נמצא חן בעני אדני והינו עבדים לפרעה |
+| 0903 | footnotes[(c)].text | …gladium justitiam vocat, per quam meruit. peregrinus et advena interfecto Sichem … | …gladium justitiam vocat, per quam meruit peregrinus et advena interfecto Sichem … |
+| 0911 | footnotes[(e)].text | לא יסור שבט מיהודה | לא יסר שבט מיהודה |
+| 0913 | footnotes[(a)].text | שליח Secundina. שיל Arabicè. profluvium, flu… | שליא Secundina. שיל Arabicè. profluvium, flu… |
+| 0913 | footnotes[(b)].text | Le Clerc שילה ou שאל en Arabe signifie, il est détr… | Le Clerc שלה ou שאל en Arabe signifie, il est détr… |
+| 0913 | footnotes[(c)].text | Ici שילה est mis pour שר Quidam, dans Origène, Homélie 17 sur la Genèse ; Saint Cyrille, Contre Julien, livre 8. | Ici שלה est mis pour שלו |
+| 0913 | footnotes[(d)].text | Saint Jérôme, sur Sophonie, chapitre 1. | Quidam, dans Origène, Homélie 17 sur la Genèse ; Saint Cyrille, Contre Julien, livre 8. Saint Jérôme, sur Sophonie, chapitre 1. |
+| 0918 | footnotes[(c)].text | …Hébreu : Audire. L'Arabe : custodire, dessendere, timere. Louis de Dieu. | …Hébreu : Audire. L'Arabe : custodire, defendere, timere. Louis de Dieu. |
+| 0918 | footnotes[(g)].text | Il lit עירו au lieu de עירה et שרקה au lieu de שרקו. | Il lit איתנו au lieu de אתנות. |
+| 0919 | footnotes[(f)].text | Cantique des Cantiques 5erset 12. | Cantique des Cantiques 5:12. |
+| 0925 | footnotes[(b)].text | גד גדוד יגודנו והוא יגוד עקב | גד גדוד יגודנו והוא יגד עקב |
+| 0925 | footnotes[(e)].text | 1 Paralipomènes, verset 18. | 1 Paralipomènes 5:18. |
+| 0928 | footnotes[(d)].text | וימררהו | מררהו |
+| 0928 | footnotes[(e)].text | רבו.de רוב | רבו de רוב |
+| 0928 | footnotes[(f)].text | Oude רבב jaculari. | Ou de רבב jaculari. |
+| 0929 | footnotes[(c)].text | ויפוזו זרועי ידיו | ויפזו זרעי ידיו |
+| 0929 | footnotes[(e)].text | Je lis משכם Mischem, au lieu de Mischam. | Je lis משם Mischem, au lieu de Mischam. |
+| 0932 | footnotes[(c)].text | בנימין זאב יטרף בבקר יאכל עד ולערב יחלק שלל 70. E Sicut en. comedet adhuc ; d'autres, comedet præda… | בנימין זאב יטרף בבקר יאכל עד. 70. Ἔδεται ἔτι, comedet adhuc ; d'autres, comedet præda… |
+| 0935 | footnotes[(b)].text | רופאים | רפאים |
+| 0938 | footnotes[(b)].text | …nius Mela, livre 1, chapitre 9. Mortuos simo obliti plangunt. | …nius Mela, livre 1, chapitre 9. Mortuos fimo obliti plangunt. |
+| 0940 | footnotes[(a)].text | Jérémie et Ézéchiel, verset 1. | Jérémie 41:5 ; Ézéchiel 5:1. |
+| 0942 | footnotes[(d)].text | Amos Verset 16. | Amos 5:16. |
