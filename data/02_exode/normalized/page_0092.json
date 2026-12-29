@@ -41,21 +41,23 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "Origène, Homélie 12 sur l'Exode.",
+      "text": "Eusèbe, sur les Psaumes 67, 76 et 77.",
+      "tags": [
+        "verse",
+        "fathers",
+        "bad-ref"
+      ]
+    },
+    {
+      "marker": "(b)",
+      "text": "Théodoret, Question 5 sur l'Exode.",
       "tags": [
         "fathers"
       ]
     },
     {
-      "marker": "(b)",
-      "text": "Ἀπέστρεψε πρόσωπον.",
-      "tags": [
-        "greek"
-      ]
-    },
-    {
       "marker": "(c)",
-      "text": "בְלַבַּת אֵשׁ ou לַבַּת est mis pour לֶהָבָה Flamma.",
+      "text": "בלבת אש où לבת est mis pour להבה Flamma.",
       "tags": [
         "hebrew"
       ]
@@ -83,19 +85,17 @@
     },
     {
       "marker": "(g)",
-      "text": "Οὐκ ἔιδον δ᾽ αὐτὸν ἀλλ᾽ ὡσεὶ διὰ πυρὸς φαίνοντα.",
+      "text": "Οὐκ οἶσθα δ᾽ αὐτόν· ποτὲ μὲν ὡς πῦρ φαίνεται.",
       "tags": [
-        "greek",
-        "classical"
+        "greek"
       ]
     },
     {
       "marker": "(h)",
-      "text": "Ἀνυπόδητος θύου καὶ προσκύνει. Dans Jamblique, dans sa vie.",
+      "text": "Ἀνυπόδητος θύε καὶ προσκύνει. Dans Jamblique, dans sa vie.",
       "tags": [
         "greek",
-        "classical",
-        "latin"
+        "classical"
       ]
     },
     {
@@ -115,21 +115,12 @@
     },
     {
       "marker": "(l)",
-      "text": "Satyr. 6.",
-      "tags": [
-        "classical",
-        "title"
-      ],
-      "titles": [
-        {
-          "fr": "Satyr",
-          "original": "Satyricon"
-        }
-      ]
+      "text": "Satire 6.",
+      "tags": []
     },
     {
       "marker": "(m)",
-      "text": "Tertullien, Du jeûne. Cum super Cœlum, et aret annus, nudipedalia denuntiantur.",
+      "text": "Tertullien, Du jeûne. Cum stupet Cœlum, et aret annus, nudipedalia denunciantur.",
       "tags": [
         "fathers",
         "title",
