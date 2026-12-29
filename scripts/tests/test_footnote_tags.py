@@ -18,6 +18,7 @@ def test_verse_forms():
 
 def test_old_and_bad_references():
     assert "old-ref" in tags("Marc. XV. 21.")
+    assert "old-ref" not in tags("2 Paralipomènes 29:4 et 32:6.")
     assert "old-ref" not in tags("Jean 12:31 ; 14:30 ; 16:11.")
     assert "bad-ref" in tags("Deutéronome 32:61.")
     assert "bad-ref" not in tags("Deutéronome 32:6.")

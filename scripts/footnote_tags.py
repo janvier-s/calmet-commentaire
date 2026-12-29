@@ -177,6 +177,7 @@ def old_ref(t, r):
     """Roman numerals, a long s, or the book under another name than the French one."""
     s = t[r.start:r.end]
     bk = re.match(r"\D*", s).group().strip(" .;,&")
+    bk = re.sub(r"^[Ee]t\b[ .]*", "", bk)  # "29:4 et 32:6": the joining word is not a book name
     return bool(re.search(r"\b[IVXLC]+\b|ſ", s) or (bk and B.plain(bk) not in FULL_BOOKS
                                                        and not B.plain(r.book).startswith(B.plain(bk))))
 
