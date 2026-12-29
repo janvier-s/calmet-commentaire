@@ -34,3 +34,8 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
 - [ ] Greek footnotes: the same rewriting is likely. Check every book against its print.
 - [ ] Latin and Hebrew footnotes (other books).
 - [ ] Each book's errata.
+
+## Judith
+- [x] Applied the three corrections on Vienna image 757. Printed p350, line 22, is dissertation
+  p20 in raw_json (untracked). The backup is in ~/Data/31.01-calmet/judith_raw_json_before_errata_2026-12-29_hLRcq6w1.
+  Printed pp423 and 424 are commentary pp93 and 94. The errata change only the commentary there.
