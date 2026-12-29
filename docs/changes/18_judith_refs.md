@@ -24,12 +24,13 @@ The page review ran separately. No paid reference checker ran.
 - On p154 (b) the print gives 2 Rois 23:13, where the Vulgate has the valley of the giants.
   A reviewer pointed out that the Greek name differs across passages. The
   [discussion of the Greek readings](https://mld.uaic.ro/ReceptareaSf.Scripturi9.pdf#page=158)
-  covers 5:18, 5:22 and 23:13. I retained the printed citation for the editor to check.
+  covers 5:18, 5:22 and 23:13. The editor chose 5:22. The local Septuagint
+  has ἐν τῇ κοιλάδι τῶν τιτάνων there and ἐν τῇ κοιλάδι Ραφαϊμ at 23:13.
 
 ## Selected source checks
 
 - On p44 (e) Achilles swears by his sceptre in [Iliad 1](https://etc.usf.edu/lit2go/117/the-iliad/1999/book-1-the-contention-of-achilles-and-agamemnon/).
-  Both scans appear to give Δ. The edited reference is book 1.
+  Both scans appear to give Δ. The editor restored the printed book 4.
 - On p77 [Justin 6.2](https://ancienttexts.org/library/latinlibrary/justin/6.html) names Conon,
   who refused to bow before the Persian king. I corrected Cimon and modernized Artaxerxès.
   The quotation in (h) is [Martial 10.72](https://www.lateinlex.de/?call=Puc&permalink=Mart_X_72).
@@ -87,7 +88,7 @@ The page review ran separately. No paid reference checker ran.
 | 133 | (a) | Heraclides Cuman. apud Athen. lib. 1. cap. 10. Καὶ ὁι μὲν χαμαὶ καθήμενοι, ὁ δὲ ἐπὶ κλίνης χρυσοποδὸς καθηγήσατο. | Héraclide de Cumes, dans Athénée, livre 5, chapitre 10. Καὶ οἱ μὲν χαμαὶ καθήμενοι, ὁ δὲ ἐπὶ κλίνης χρυσόποδος κατακείμενος. | Read book 5, chapter 10 on the scan. |
 | 153 | (f) | Nocco cum accuſat. Plaut. Milit. act. 9. Te non nociturum eſſe hominem nune de hac re neminem. | Noceo avec l’accusatif. Plaute, Le Soldat fanfaron, acte 5. Te non nociturum esse hominem nunc de hac re neminem. | Read act 5 on the scan. |
 | 154 | (a) | Geneſ. XIV. 14. Ioſue VI. 27. 4. Reg. XIII. 12. Iudith. XVI. 4. & paſſim. | Genèse 14:24 ; Josué 6:23 ; 4 Rois 8:12 ; Judith 16:6 ; et passim. | Restored 14:24, 8:12 and 16:6 from the scans. Kept Josué 6:23 for the printed 27. All four verses have juvenes. |
-| 154 | (b) | 2. Reg. XXXII. 18. Εν τῆ κοιλάδι τῶν τιτάνων. | 2 Rois 23:13. Ἐν τῇ κοιλάδι τῶν τιτάνων. | The scans and the valley of the giants support 23:13. |
+| 154 | (b) | 2. Reg. XXXII. 18. Εν τῆ κοιλάδι τῶν τιτάνων. | 2 Rois 5:22. Ἐν τῇ κοιλάδι τῶν τιτάνων. | The print gives 23:13. The Greek quotation matches 5:22. |
 | 163 | (a) | Apud Scalig. lib. 7. de Emend. temp. pag. 633 & 651. | Dans Scaliger, livre 7, De la correction du temps, pages 633 et 652. | Read 633 and 652 on the scan. |
 | 163 | (g) | Judith III. 35. | Judith 3:15. | The thirty days are in 3:15, as printed. |
 | 163 | (k) | 1. Macc. VII. 43 & 49. 2. Macc. XV. 56. & Joſeph Antiq. lib. XII. cap. 17. | 1 Machabées 7:43 et 49 ; 2 Machabées 15:36 ; et Josèphe, Antiquités judaïques, livre 12, chapitre 17. | The print gives 56. Verse 36 orders the yearly observance after the victory over Nicanor. |

@@ -12,7 +12,7 @@ including Greek. The Vienna OCR ran locally.
   untracked raw_json in the main checkout. On pp93 and 94 the corrections are
   “Elaï” and “que le père de Judith”. No other introductory work was requested.
 - Checked all 444 notes, including 134 Greek, 10 Hebrew, 112 Latin and 67 flagged
-  references. These groups overlap. Text changed in 208 notes, with metadata alone
+  references. These groups overlap. Text changed in 211 notes, with metadata alone
   changed in five more. No empty notes or unresolved old-ref, abbrev or bad-ref tags remain.
   The second reading of p47 (f) resolved the one rescan request.
 - The alignment matched 82.6% of words. Reviewed 60 A, 40 N and 173 B candidates,
@@ -24,7 +24,7 @@ including Greek. The Vienna OCR ran locally.
   The same report exposed wording errors on pp97, 103, 109, 116, 119 and 132.
   On p103 the scans read “non pas pour nous perdre, mais pour nous instruire”.
 - [Reference decisions](18_judith_refs.md) cover all 31 final rows.
-  The [Judith checklist](../../scripts/TODO.md#judith) records the remaining editor pass.
+  The [Judith checklist](../../scripts/TODO.md#judith) records the final review.
 
 ## Editorial choices
 
@@ -37,7 +37,7 @@ their existing distinct labels in the edited text.
 In the Greek I read κύκλῳ for κύπλω on p37 (c), τελευταῖοι for τελαῖοι on p37 (e)
 and νυκτὸς for νυκτὶς on p131 (d). On p73 (c) I expanded the author of
 *Contre Ctésiphon* as Eschine. On p119 (c) I used chant 3 for the line beginning
-“Οὐ νέμεσις”. Other difficult readings are listed for the editor.
+“Οὐ νέμεσις”. The final review below records later decisions.
 
 ## Second review
 
@@ -58,8 +58,24 @@ The counts describe the run before the corrections below.
   νουθέτεσιν and ὑπειφώνει for the editor. I left the erratum on p94 intact.
 - All 346 chapter and verse pairs are unique. Judith 7:24-25 and 13:29-31 are on pp92 and 138.
   The next scans show the same verses above the chapter heading. No duplicates were added.
-- After checking the cards, 18 disputed readings, one question about a Greek citation and
-  ten sample edits remain for the owner. None of the sample decisions were made on the owner’s behalf.
+
+## Final review
+
+The owner reviewed all 29 cards in chat. The review restored the printed Iliad book 4
+on p44 and corrected Greek readings including νουθέτησιν on p103 and ὑπεφώνει on p151.
+On p154 (b) the local Septuagint confirms 2 Rois 5:22 for the quoted Greek.
+
+The editor queue is empty. All seven scan alerts were false positives.
+Gemini read both scans. Sonnet checked enlargements of pp130 and 139.
+
+- Both copies have “dans la plaine” on p36, “se fit mordre” on p105 and “se para de” on p132.
+- The full list in 3:1 on p55 is present. The OCR repeated “la Mésopotamie” and
+  pulled 3348 from the margin. The date is already in the verse annotation.
+- On p130 the clearer Vienna copy shows the same italic a in both instances of
+  Bagoas. In the other copy the ink joins the letters before (c).
+- On p139 the OCR put part of 13:29-31 in the chapter summary. Those verses appear
+  once each on p138. The summary keeps the modern spelling Holopherne for printed
+  Holofernes. The large initial A in “Alors” at 14:1 is roman, as is the rest of the word.
 
 ## Kraken comparison
 
@@ -870,3 +886,93 @@ on pp37, 50, 76, 83, 122, 137, 144, 151, 152 and 165, allowing for modern spelli
 | 0156 | commentary[4].french_translation |  | Ils les ont tués comme de petits garçons qui s'enfuient. |
 | 0156 | commentary[4].latin_quote |  | SICUT PUEROS FUGIENTES OCCIDERUNT EOS. |
 | 0156 | commentary[4].verse_ref |  | 14 |
+
+## 2b1143f2d judith: record the first five chat review decisions
+
+3 fields.
+
+| page | field | before | after |
+|---|---|---|---|
+| 0036 | footnotes[(e)].text | …τουτοῖσι ἐπεθήκατο, καὶ πρώτους Μήδων ὑπεικόους ἐποίησε. Μετὰ δὲ ἔχων δύο ταῦτα ἔθ… | …τουτοῖσι ἐπεθήκατο, καὶ πρώτους Μήδων ὑπηκόους ἐποίησε. Μετὰ δὲ ἔχων δύο ταῦτα ἔθ… |
+| 0044 | footnotes[(e)].text | Homère, Iliade, chant 1. | Homère, Iliade, chant 4. |
+| 0047 | footnotes[(e)].text | …στόματος αὐτοῦ ; καὶ αὐτοὶ ἔκριναν ὀλοθροῦσαι πᾶσαν σάρκα, οἱ οὐκ ἐκολούθησαν τῷ … | …στόματος αὐτοῦ ; καὶ αὐτοὶ ἔκριναν ὀλοθρεῦσαι πᾶσαν σάρκα, οἱ οὐκ ἐκολούθησαν τῷ … |
+
+## 03614e149 judith: record two more chat review decisions
+
+2 fields.
+
+| page | field | before | after |
+|---|---|---|---|
+| 0055 | footnotes[(e)].text | Ptolémée, livre 5. Σαμουλίς. | Ptolémée, livre 5. Σαμυλίς. |
+| 0057 | footnotes[(c)].text | Καὶ ἐδέξαντο ἀυτὸν μετὰ στεφάνων, καὶ χορῶν, καὶ τυμπάν… | Καὶ ἐδέξαντο αὐτὸν μετὰ στεφάνων, καὶ χορῶν, καὶ τυμπάν… |
+
+## 0c2a14d2d judith: record two more chat review decisions
+
+1 field.
+
+| page | field | before | after |
+|---|---|---|---|
+| 0073 | footnotes[(c)].text | …ucydide, livre 3. ὕστερον δὲ καθελόντες ἀυτὴν ἐς ἔδαφος πᾶσαν ἐκ τῶν θεμελίων. Solo tenùs. Plutarque. Ἐξανδραποδισάμενος τὴν πόλιν εἰς ἔδαφος κατέβαλε. Eschine, Contre Ctésiphon. Hésychius. Voyez le Trésor de la langue grecque d’Henri Estienne. Josèphe, Antiquités juda… | …ucydide, livre 3. ὕστερον δὲ καθελόντες αὐτὴν ἐς ἔδαφος πᾶσαν ἐκ τῶν θεμελίων. Solo tenùs. Plutarque. Ἐξανδραποδισάμενος τὴν πόλιν εἰς ἔδαφος κατέβαλε. Eschine, Contre Ctésiphon. Hésychius. Voyez le Trésor de la langue grecque d'Henri Estienne. Josèphe, Antiquités juda… |
+
+## ec391b353 judith: remove a stray stop in a Greek note from chat review
+
+1 field.
+
+| page | field | before | after |
+|---|---|---|---|
+| 0096 | footnotes[(a)].text | Ἐποίησεν ἑαυτῇ σκηνὴν ἐπὶ δώματος. τοῦ οἴκου αὐτῆς. Ancienne version : Fec… | Ἐποίησεν ἑαυτῇ σκηνὴν ἐπὶ δώματος τοῦ οἴκου αὐτῆς. Ancienne version : Fec… |
+
+## 8ac7d9aec judith: correct a Greek breathing from chat review
+
+1 field.
+
+| page | field | before | after |
+|---|---|---|---|
+| 0096 | footnotes[(f)].text | …ὶ νουμηνιῶν, καὶ ἑορτῶν, καὶ Χαρμοσύνων ὄικου Ἰσραὴλ. | …ὶ νουμηνιῶν, καὶ ἑορτῶν, καὶ Χαρμοσύνων οἴκου Ἰσραὴλ. |
+
+## 2357ed03c judith: use correct Greek for ten printer slips, per review instruction
+
+14 fields.
+
+| page | field | before | after |
+|---|---|---|---|
+| 0103 | footnotes[(a)].text | … καὶ ἡμᾶς οὐκ ἐξεδίκησε, ἀλλ᾽ εἰς νουθέτεσιν μαστιγοῖ Κύριος τοὺς ἐγγίζοντας αὐτῷ… | … καὶ ἡμᾶς οὐκ ἐξεδίκησε, ἀλλ᾽ εἰς νουθέτησιν μαστιγοῖ Κύριος τοὺς ἐγγίζοντας αὐτῷ… |
+| 0105 | commentary[1].verse_ref | 32 | 32 |
+| 0105 | footnotes[(d)].text | Exode 2:5. Αἱ Ἅβραι ἀυτῆς παρεπορεύοντο παρὰ τὸν ποταμὸν. | Exode 2:5. Αἱ Ἅβραι αὐτῆς παρεπορεύοντο παρὰ τὸν ποταμὸν. |
+| 0117 | footnotes[(a)].text | Ἀσκοπυτίνην ὄινου. | Ἀσκοπυτίνην οἴνου. |
+| 0124 | footnotes[(b)].text | Ἐβουλεύσαντο ἐπιβαλλεῖν τοῖς κτήνεσι αὐτῶν, καὶ πάντα ὅσα διεστείλατο αὐτοῖς ὁ Θεὸς ἐν τοῖς νομοῖς αὐτοῦ μὴ φαγεῖν, διέγνωσαν δαπανῆσαι. | Ἐβουλεύσαντο ἐπιβαλεῖν τοῖς κτήνεσι αὐτῶν, καὶ πάντα ὅσα διεστείλατο αὐτοῖς ὁ Θεὸς ἐν τοῖς νόμοις αὐτοῦ μὴ φαγεῖν, διέγνωσαν δαπανῆσαι. |
+| 0127 | commentary[1].verse_ref | 1 | 1 |
+| 0127 | commentary[2].verse_ref | 2 | 2 |
+| 0127 | footnotes[(a)].text | …αὶ συνέταξε καταστρῶσαι ἀυτῇ, ἀπὸ τῶν ὀψόποιημάτων ἀυτοῦ, καὶ τοῦ ὄινου ἀυτοῦ πίν… | …αὶ συνέταξε καταστρῶσαι ἀυτῇ, ἀπὸ τῶν ὀψοποιημάτων ἀυτοῦ, καὶ τοῦ ὄινου ἀυτοῦ πίν… |
+| 0130 | footnotes[(a)].text | …ais au verset 11 il parle autrement : Οὐκ ὁμιλήσαντες αὐτῇ. | …ais au verset 11 il parle autrement : Οὐχ ὁμιλήσαντες αὐτῇ. |
+| 0131 | footnotes[(d)].text | … διατελοῦσι λύχνων καιομένων. Χρῆται δὲ ἀυταῖς, καὶ πολλάκις ὁ Βασιλεὺς, etc. | … διατελοῦσι λύχνων καιομένων. Χρῆται δὲ αὐταῖς, καὶ πολλάκις ὁ Βασιλεὺς, etc. |
+| 0132 | footnotes[(a)].text | …ὴν καθημερινὴν δίαιταν ἀυτῆς, ἐις τὸ ἐσθεῖν κατακλινομένην ἐπ᾽ ἀυτῶν. | …ὴν καθημερινὴν δίαιταν ἀυτῆς, ἐις τὸ ἐσθίειν κατακλινομένην ἐπ᾽ ἀυτῶν. |
+| 0151 | commentary[1].verse_ref | 1 | 1 |
+| 0151 | commentary[2].verse_ref | 2 | 2 |
+| 0151 | footnotes[(a)].text | …ολόγησιν ταύτην ἐν παντὶ Ἰσραὴλ, καὶ ὑπειφώνει πᾶς ὁ λαὸς τὴν αἴνεσιν ταύτην. | …ολόγησιν ταύτην ἐν παντὶ Ἰσραὴλ, καὶ ὑπεφώνει πᾶς ὁ λαὸς τὴν αἴνεσιν ταύτην. |
+
+## 6f06bd4ce judith: move misplaced Greek breathings to the second vowel
+
+3 fields.
+
+| page | field | before | after |
+|---|---|---|---|
+| 0127 | footnotes[(a)].text | Οὖ ἐτίθετο τὰ ἀργυρώματα ἀυτοῦ, καὶ συνέταξε καταστρῶσαι ἀυτῇ, ἀπὸ τῶν ὀψοποιημάτων ἀυτοῦ, καὶ τοῦ ὄινου ἀυτοῦ πίνειν. Je pense qu'il faut lire : Καταστρῶσαι ἀυτὴν, καὶ δοῦναι ἀυτῇ, etc. | Οὖ ἐτίθετο τὰ ἀργυρώματα αὐτοῦ, καὶ συνέταξε καταστρῶσαι αὐτῇ, ἀπὸ τῶν ὀψοποιημάτων αὐτοῦ, καὶ τοῦ οἴνου αὐτοῦ πίνειν. Je pense qu'il faut lire : Καταστρῶσαι αὐτὴν, καὶ δοῦναι αὐτῇ, etc. |
+| 0132 | footnotes[(a)].text | Ἔστρωσε ἀυτῇ κατέναντι Ὁλοφέρνου χαμαὶ τὰ κωδία, ἃ ἔλαβε παρὰ βαγώου, ἐις τὴν καθημερινὴν δίαιταν ἀυτῆς, ἐις τὸ ἐσθίειν κατακλινομένην ἐπ᾽ ἀυτῶν. | Ἔστρωσε αὐτῇ κατέναντι Ὁλοφέρνου χαμαὶ τὰ κωδία, ἃ ἔλαβε παρὰ βαγώου, εἰς τὴν καθημερινὴν δίαιταν αὐτῆς, εἰς τὸ ἐσθίειν κατακλινομένην ἐπ᾽ αὐτῶν. |
+| 0134 | footnotes[(a)].text | …αὶ Ὁλοφέρνης προπεπτωκὼς ἐπὶ τὴν κλίνην ἀυτοῦ, ἦν γὰρ περικεχυμένος ἀυτῷ ὁ οἶνος. | …αὶ Ὁλοφέρνης προπεπτωκὼς ἐπὶ τὴν κλίνην αὐτοῦ, ἦν γὰρ περικεχυμένος αὐτῷ ὁ οἶνος. |
+
+## b390a3866 judith: join a line break from chat review
+
+1 field.
+
+| page | field | before | after |
+|---|---|---|---|
+| 0139 | commentary[1].french_commentary | …obliger à aller à la tente d'Holopherne. Lorsqu'ils le verront mort, ne doutez pa… | …obliger à aller à la tente d'Holopherne. Lorsqu'ils le verront mort, ne doutez pa… |
+
+## c62c31257 judith: correct the 2 Kings reference on page 154 from chat review
+
+1 field.
+
+| page | field | before | after |
+|---|---|---|---|
+| 0154 | footnotes[(b)].text | 2 Rois 23:13. Ἐν τῇ κοιλάδι τῶν τιτάνων. | 2 Rois 5:22. Ἐν τῇ κοιλάδι τῶν τιτάνων. |

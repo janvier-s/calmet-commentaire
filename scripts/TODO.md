@@ -53,7 +53,7 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
   citations independently. The whole introduction and a full collation of every source
   remain outside this pass. The local quotation check left 226 references without an
   automatic verdict. The separate paid reference check was not run.
-- [ ] Owner’s editor pass before merging. The 29 open cards include ten samples,
-  18 disputed readings and the Greek citation on p154 (b). Check the printed
-  2 Rois 23:13 alongside 5:22. The [report](../docs/changes/18_judith.md) records
-  the decisions and the [reference table](../docs/changes/18_judith_refs.md) links the evidence.
+- [x] Closed all 29 cards in chat review. On p154 (b) the local Septuagint confirms
+  2 Rois 5:22 for the Greek quotation.
+- [x] Checked the seven remaining scan alerts against Vienna and JesusMarie. All seven
+  were false positives. The [report](../docs/changes/18_judith.md#final-review) records the readings.
