@@ -1,6 +1,7 @@
 # 01_genese: footnote references that differ from the print
 
-64 notes. Kept on purpose (a wrong reference in the print is corrected in our text), but **not yet checked against the Vulgate**.
+61 notes. Kept on purpose (a wrong reference in the print is corrected in our text). Checked against the Vulgate and the context, December 2026;
+p140 (c), p805 (d) and p919 (g) went back to the print and left this list.
 The print column is raw_json, an OCR of the page: confirm on the scan before reverting anything.
 Only notes where a number was replaced are listed; commentary text is not covered.
 
@@ -15,9 +16,8 @@ Only notes where a number was replaced are listed; commentary text is not covere
 | 105 | (l) | Pſ. CXIII. 16. | Psaumes 113:24. |
 | 106 | (g) | Pſal. XVII. IX. | Psaumes 17:12. |
 | 112 | (a) | Pſal. CLVIII. 4. | Psaumes 148:4. |
-| 127 | (e) | Plin. l. I. c. 73. _Serratorum & dentium carnivora ſunt omnia. Urſi & fruge, fronde, vinidemiâ, pomis, vivunt & apibus, cancris etiam & formicis; lupi ut diximus; & terrâ in fame._ Vide etiam _Origen. homil. 2. in Geneſ._ | Pline, Histoire naturelle, livre 10, chapitre 73. Serratorum dentium carnivora sunt omnia. Ursi et fruge, fronde, vindemiâ, pomis, vivunt et apibus, cancris etiam et formicis ; lupi ut diximus ; et terrâ in fame. Voyez etiam Origène, Homélie 2 sur la Genèse. |
+| 127 | (e) | Plin. l. I. c. 73. _Serratorum & dentium carnivora ſunt omnia. Urſi & fruge, fronde, vinidemiâ, pomis, vivunt & apibus, cancris etiam & formicis; lupi ut diximus; & terrâ in fame._ Vide etiam _Origen. homil. 2. in Geneſ._ | Pline, Histoire naturelle, livre 10, chapitre 73. Serratorum dentium carnivora sunt omnia. Ursi et fruge, fronde, vindemiâ, pomis, vivunt et apibus, cancris etiam et formicis ; lupi ut diximus ; et terrâ in fame. Voyez aussi Origène, Homélie 2 sur la Genèse. |
 | 130 | (c) | 2. Cor. III. 18. comparé à Coloſſ. III. 10. & Epheſ. IV. 24. & I. Petri. I. 4. | 2 Corinthiens 3:18, comparé à Colossiens 3:10 ; Éphésiens 4:24 ; 2 Pierre 1:4. |
-| 140 | (c) | Super montem Sinai deſcendiſti, & Sabbathum ſanctum tuum notum fecifti eis in manu Moïſi ſervi tui. 2. Eſdr. IX. 14. Vid. & Ezech. xx. 10. & Exod. XVI. 22. | Super montem Sinai descendisti, et Sabbathum sanctum tuum notum fecisti eis in manu Mosis servi tui. 2 Esdras 9:13. Voyez aussi Ézéchiel 20:10 ; et Exode 16:22. |
 | 176 | (a) | Vid. Rom. V. 6. | Voyez Romains 5:19. |
 | 181 | (a) | 1. Cor. II. 5. | 1 Corinthiens 11:8. |
 | 184 | (c) | Pſal. LVII. 3. | Psaumes 57:5. |
@@ -58,15 +58,13 @@ Only notes where a number was replaced are listed; commentary text is not covere
 | 732 | (c) | Oſe XII. 5. | Osée 12:4. |
 | 739 | (c) | Isai. XI. II. Εν γατρι εχουσαι. | Isaïe 40:11. Ἐν γαστρὶ ἐχούσας. |
 | 789 | (b) | Luc. 11. 19. | Luc 2:19. |
-| 805 | (d) | Vide ad Matth. v. 20. | Voyez Matthieu 5:28. |
 | 809 | (b) | Deut. XXIII. 9. | Deutéronome 23:17. |
 | 852 | (b) | 3. Reg. III. 7. & 1. Par. XXXIV. 3. | 3 Rois 3:7 ; 2 Paralipomènes 34:3. |
 | 856 | (a) | I. Reg. I. 12. | 1 Rois 14:24. |
 | 870 | (b) | Exod. I. 2. | Exode 1:11. |
 | 877 | (d) | I. Par. XIV. 24. | 1 Paralipomènes 4:24. |
 | 885 | (a) | Geneſ. XLVIII. 22. 26. | Genèse 47:22, 26. |
-| 900 | (f) | Tertull. de Baptiſmo c. 8. Ambroſ. de Bened. Patriarch. c. II. Aug. quæſt. 166. in Geneſ. Theodoret. quæſt. 109; Aug. in Pſal. LXXXVII. verſ. 9. &c. | Tertullien, Du baptême, chapitre 8 ; Saint Ambroise, Des bénédictions des patriarches, chapitre 1 ; Saint Augustin, Question 166 sur la Genèse ; Théodoret, Question 109 ; Saint Augustin, sur le Psaume 87:9, etc. |
+| 900 | (f) | Tertull. de Baptiſmo c. 8. Ambroſ. de Bened. Patriarch. c. II. Aug. quæſt. 166. in Geneſ. Theodoret. quæſt. 109; Aug. in Pſal. LXXXVII. verſ. 9. &c. | Tertullien, Du baptême, chapitre 8 ; Saint Ambroise, Des bénédictions des patriarches, chapitre 1 ; Saint Augustin, Question 166 sur la Genèse ; Théodoret, Question 109 ; Saint Augustin, sur le Psaume 77:9, etc. |
 | 904 | (a) | Geneſ. XXXIII. 20. | Genèse 33:19. |
 | 911 | (f) | 70. Αρχων. Ailleurs ils traduiſent in gr. Zach. x. II. | Les Septante : Ἄρχων. Ailleurs ils traduisent σκῆπτρον. Zacharie 10:11. |
-| 919 | (g) | Cant. IV. 2. | Cantique des cantiques 4:1. |
 | 926 | (d) | Judic. IV. 5. | Juges 4:8. |
