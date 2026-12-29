@@ -1,5 +1,41 @@
 {
  "false_positives": {
+  "19_esther/0052/lemma_unknown_word/393b9a32": {
+   "book_dir": "19_esther",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: VIGENTI in “QUI REGNAVIT AB INDIA, USQUE ÆTHIOPIAM, SUPER CENTUM VIGENTI”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 52
+  },
+  "19_esther/0079/lemma_unknown_word/2314f4a6": {
+   "book_dir": "19_esther",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: MANDATUMQUE in “MANDATUMQUE EST HISTORIIS, ET ANNALIBUS TRADITUM CORAM REGE.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 79
+  },
+  "19_esther/0113/lemma_unknown_word/c26eb8f9": {
+   "book_dir": "19_esther",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: SEMI in “CUI RESPONDERUNT SAPIENTES :… SI DE SEMI-”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 113
+  },
+  "19_esther/0120/lemma_unknown_word/e160affb": {
+   "book_dir": "19_esther",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: ARBONA in “DIXIT ARBONA.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 120
+  },
+  "19_esther/0122/lemma_unknown_word/0437261b": {
+   "book_dir": "19_esther",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: NULUM in “TULIT REX AN-NULUM, … ET TRADIDIT MARDOCHÆO.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 122
+  },
+  "19_esther/0122/lemma_unknown_word/f6157f57": {
+   "book_dir": "19_esther",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CONFESSA in “CONFESSA EST ESTHER QUOD ESSET SUUS PATRUUS.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 122
+  },
   "19_esther/0138/hebrew_in_translation/13a829ed": {
    "book_dir": "19_esther",
    "kind": "hebrew_in_translation",
@@ -14,6 +50,7 @@
  },
  "status": {
   "19_esther/0051/period_seam/d63e6485": "resolved",
+  "19_esther/0052/lemma_unknown_word/393b9a32": "false_positive",
   "19_esther/0052/seam_repeat/0051": "resolved",
   "19_esther/0053/seam_missing/0052": "resolved",
   "19_esther/0055/period_seam/1795d008": "resolved",
@@ -39,6 +76,7 @@
   "19_esther/0073/footnote_writeout/8bbc0789": "resolved",
   "19_esther/0074/footnote_writeout/6f03bd44": "resolved",
   "19_esther/0074/period_seam/321b2d43": "resolved",
+  "19_esther/0079/lemma_unknown_word/2314f4a6": "false_positive",
   "19_esther/0081/leading_call/fb6b8f83": "resolved",
   "19_esther/0083/period_seam/6a3f1433": "resolved",
   "19_esther/0084/long_translation/96afcdc6": "resolved",
@@ -83,6 +121,7 @@
   "19_esther/0112/footnote_writeout/04d04dac": "resolved",
   "19_esther/0112/footnote_writeout/0f48a889": "resolved",
   "19_esther/0112/seam_missing/0111": "resolved",
+  "19_esther/0113/lemma_unknown_word/c26eb8f9": "false_positive",
   "19_esther/0115/seam_missing/0114": "resolved",
   "19_esther/0116/footnote_writeout/3110ca5e": "resolved",
   "19_esther/0116/footnote_writeout/54b4e09c": "resolved",
@@ -91,7 +130,10 @@
   "19_esther/0117/seam_missing/0116": "resolved",
   "19_esther/0119/footnote_writeout/25ac2ed5": "resolved",
   "19_esther/0119/no_translation/e56a485b": "resolved",
+  "19_esther/0120/lemma_unknown_word/e160affb": "false_positive",
   "19_esther/0122/hebrew_in_translation/5939c369": "resolved",
+  "19_esther/0122/lemma_unknown_word/0437261b": "false_positive",
+  "19_esther/0122/lemma_unknown_word/f6157f57": "false_positive",
   "19_esther/0125/footnote_writeout/6b789a56": "resolved",
   "19_esther/0125/period_seam/5ac33400": "resolved",
   "19_esther/0129/footnote_asterisk/b78ad7d9": "resolved",
