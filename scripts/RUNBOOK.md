@@ -48,7 +48,7 @@ a real difference between editions: ask before applying it. See `docs/editions/R
 
 1. Images: `$CALMET_ONB` or `/Volumes/muzik4djay/commentary/archive/calmet_onb/<folder>/` (the SD card
    must be in; `python3 fetch_onb.py <folder>=<id>` fetches a missing folder).
-2. `python3 onb_ocr.py <folder>` -> `cache/onb_ocr/<folder>/`. Hours; run it in the background; it
+2. `python3 onb_ocr.py <folder> [first-last]` -> `cache/onb_ocr/<folder>/`. Hours; run it in the background; it
    resumes. A folder can hold several books.
 3. Add the volume to `close_book/volumes.json` (`onb` folder), then
    `python3 close_book/book.py offset` and write the number in as `offset`.
@@ -59,8 +59,8 @@ ask if it shifts for a whole run of pages).
 
 ## 2. The print's errata
 
-Errata pages: `raw_json/fin/` and the last page images of the Vienna volume (a shared volume has one
-set for all its books). Read the images: a transcribed summary missed entries in Genesis. Apply them
+Look in `raw_json/fin/`, `source_images/fin/` and the last page images of the Vienna volume. A shared volume
+may keep the errata under its last book, with no JSON transcription. Read the images: a transcribed summary missed entries in Genesis. Apply them
 **before** comparing. The errata wins over the print's reading.
 
 **Done when** every entry for this book is applied or already right.
@@ -169,3 +169,8 @@ pass in the editor, the merge's push, and publishing (§8).
   Read each held one on the scan; `--no-hold` only after that.
 - Not yet done, would help: compare with both readings (our model and the stock one) and look only where
   they agree against our text.
+- Judith shares a volume with Esdras, Tobie and Esther. For commentary pages 35 to 165, run
+  `python3 onb_ocr.py 15_esdras_tobie_judith_esther_1712 427-557`. Subtract 392 from the Vienna
+  image number or 330 from the printed page number to get our page. Check both ends of a shared book.
+- Judith's errata are on Vienna image 757 and `data/19_esther/source_images/fin/errata/page_0203.png`.
+  Read the whole Judith block. Its first entry concerns the dissertation, before the commentary.
