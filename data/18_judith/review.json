@@ -1,5 +1,18 @@
 {
- "false_positives": {},
+ "false_positives": {
+  "18_judith/0052/lemma_unknown_word/73b8d105": {
+   "book_dir": "18_judith",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: EFFREGIT in “EFFREGIT CIVITATEM OPINATISSIMAM MELOTHI.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 52
+  },
+  "18_judith/0060/first_no_lemma/d0adb0f2": {
+   "book_dir": "18_judith",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Le Grec ne parle point d'Idumée en cet endroit, et…”) has no latin_quote or french_translation, but the page before ends a sentence (…différemment _Adarezer_, ou _Adad-ezer_.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 60
+  }
+ },
  "reviewed": {
   "commentary": [],
   "footnotes": [],
@@ -18,12 +31,14 @@
   "18_judith/0048/italic_seam/c3138db8": "resolved",
   "18_judith/0049/period_seam/0a6fa4a5": "resolved",
   "18_judith/0050/no_translation/f7e0d551": "resolved",
+  "18_judith/0052/lemma_unknown_word/73b8d105": "false_positive",
   "18_judith/0053/footnote_asterisk/662559ec": "resolved",
   "18_judith/0053/period_seam/ce317d15": "resolved",
   "18_judith/0055/no_lemma/ca5880c4": "resolved",
   "18_judith/0055/no_translation/974b6317": "resolved",
   "18_judith/0055/ref_order/9d5caf92": "resolved",
   "18_judith/0056/ref_order/1ced6eda": "resolved",
+  "18_judith/0060/first_no_lemma/d0adb0f2": "false_positive",
   "18_judith/0062/extra_footnotes/a2263f6f": "resolved",
   "18_judith/0063/footnote_writeout/b6790a2e": "resolved",
   "18_judith/0065/long_translation/75432e0c": "resolved",
