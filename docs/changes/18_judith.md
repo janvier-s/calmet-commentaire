@@ -1,7 +1,7 @@
 # Judith closing report
 
 Pages 35 to 165 correspond to Vienna images 427 to 557 in the 1712 volume.
-All 131 pages matched at offset 392. The edited text or note data changed on 123 pages.
+All 131 pages matched at offset 392. The final comparison with main shows changes on 129 pages.
 Gemini read the errata. Sonnet read scans where Gemini struggled with the script,
 including Greek. The Vienna OCR ran locally.
 
@@ -12,8 +12,8 @@ including Greek. The Vienna OCR ran locally.
   untracked raw_json in the main checkout. On pp93 and 94 the corrections are
   “Elaï” and “que le père de Judith”. No other introductory work was requested.
 - Checked all 444 notes, including 134 Greek, 10 Hebrew, 112 Latin and 67 flagged
-  references. These groups overlap. Text changed in 200 notes, with metadata alone
-  changed in four more. No empty notes or unresolved old-ref, abbrev or bad-ref tags remain.
+  references. These groups overlap. Text changed in 208 notes, with metadata alone
+  changed in five more. No empty notes or unresolved old-ref, abbrev or bad-ref tags remain.
   The second reading of p47 (f) resolved the one rescan request.
 - The alignment matched 82.6% of words. Reviewed 60 A, 40 N and 173 B candidates,
   all six blocks missing from the text comparison and none missing from the OCR.
@@ -23,13 +23,14 @@ including Greek. The Vienna OCR ran locally.
 - Of 194 italic flags on 95 pages, changed 187 spans on 91 pages and declined seven.
   The same report exposed wording errors on pp97, 103, 109, 116, 119 and 132.
   On p103 the scans read “non pas pour nous perdre, mais pour nous instruire”.
-- [Reference decisions](18_judith_refs.md) cover all 28 final rows.
-  [Open items](../../scripts/TODO.md#judith) include the two unresolved references.
+- [Reference decisions](18_judith_refs.md) cover all 31 final rows.
+  The [Judith checklist](../../scripts/TODO.md#judith) records the remaining editor pass.
 
 ## Editorial choices
 
-I retained modern spelling and agreement in “divers supplices” (84), “commanda” (89),
-“jetés” (99) and “toutes vos actions” (138). On p147 the type and the Greek support
+I retained modern spelling and agreement in “divers supplices” (84), “commanda” (89) and “jetés” (99).
+On p138 the review restored “Rendez-lui tous vos actions de grâces”. Both scans
+read tous. I read it as the people being addressed, matching omnes in the Latin. On p147 the type and the Greek support
 “fonder”. Both scans support 3398 on p162. The two printed (a) markers on p142 keep
 their existing distinct labels in the edited text.
 
@@ -38,9 +39,44 @@ and νυκτὸς for νυκτὶς on p131 (d). On p73 (c) I expanded the autho
 *Contre Ctésiphon* as Eschine. On p119 (c) I used chant 3 for the line beginning
 “Οὐ νέμεσις”. Other difficult readings are listed for the editor.
 
+## Second review
+
+Sonnet and Gemini read all 131 pages, with no failed pages. They agreed on 69 applied changes.
+Opus settled another 69. The run left 35 proposals open, reported 17 problems and settled 24 queue
+items. The two batches are logged in the main checkout under `docs/agent_review/18_judith.json`.
+The counts describe the run before the corrections below.
+
+- On p38 I used hauts for the walls. On p39 the gate lemma belongs to 1:3.
+  The marginal date on p45 now sits in the annotation for 1:12 on p44.
+- On p59 I separated the end of 3:13 from 3:14 and on p156 the end of 16:12 from 16:13.
+  On p114 the commentary starts at “Elle les peigna”. Its first sentence had been in the translation.
+- On p72 the king of Hésébon is Séhon, as in Nombres 21:26. On p107 I retained the correction
+  to Léandre. On p135 the calls now match the Greek references to the heart and the bed.
+  On p149 “avec elle” refers to Judith.
+- On p154 (c) the two short strokes in πονούντων match. The closer scan and Calmet’s
+  “travail” support this reading. On pp103 and 151 I retained the unusual printed forms
+  νουθέτεσιν and ὑπειφώνει for the editor. I left the erratum on p94 intact.
+- All 346 chapter and verse pairs are unique. Judith 7:24-25 and 13:29-31 are on pp92 and 138.
+  The next scans show the same verses above the chapter heading. No duplicates were added.
+- After checking the cards, 18 disputed readings, one question about a Greek citation and
+  ten sample edits remain for the owner. None of the sample decisions were made on the owner’s behalf.
+
+## Kraken comparison
+
+The original training split excluded nine Judith pages from this draw. The stock model supplied
+line shapes on 12 other Vienna pages. After the review, 440 of 906 lines could be labelled from
+the text. The stock model missed 30 of 4,283 words (0.70%). Round 12 missed 21 (0.49%).
+Both scores use exactly the same lines. They do not measure performance on the omitted lines.
+The original test sets and model weights are unchanged.
+
+The read-only training audit found 330 saved line labels on nine Judith pages.
+Five changed on pp132, 140 and 146. One on p128 no longer aligns after the Latin correction.
+Recheck those six before reusing the labels. The audit and both score files are in the main
+checkout under `scripts/cache/judith_close_20261229_hLRcq6w1/`.
+
 ## Verification
 
-The test suite had 704 passes and four skips. The two fields with unmatched underscores
+The test suite had 709 Python passes, four skips and 54 JavaScript passes. The two fields with unmatched underscores
 still span the page turn between pp93 and 94. Note order is unchanged.
 Both scans agreed with ten random aligned passages on pp63, 67, 71, 72, 97, 120,
 140, 142, 145 and 155 and ten additional lines chosen independently of alignment
@@ -568,3 +604,269 @@ on pp37, 50, 76, 83, 122, 137, 144, 151, 152 and 165, allowing for modern spelli
 | 0142 | footnotes[(b)].titles[0].original | Antiquitates Judaicae |  |
 | 0154 | footnotes[(a)].text | Genèse 14:14 ; Josué 6:23 ; 4 Rois 13:12 ; Judith 16:4 ; et passim. | Genèse 14:24 ; Josué 6:23 ; 4 Rois 8:12 ; Judith 16:6 ; et passim. |
 | 0163 | footnotes[(e)].titles[0].fr | De Verbo Dei | Du Verbe de Dieu |
+
+## 74267dbae judith: review the scans of pages 52 and 60 with three readers
+
+2 fields.
+
+| page | field | before | after |
+|---|---|---|---|
+| 0060 | commentary[1].french_commentary | …Gabaa_, on entend _Gabaa de Saül_, près de Jérusalem, il faudra que le camp d'Holof… | …Gabaa_, on entend _Gabaa de Saül_, près Jérusalem, il faudra que le camp d'Holof… |
+| 0060 | commentary[1].verse_ref | 14 | 14 |
+
+## 7ca34a24f judith: apply the remaining 129 pages of the scan review and save queue decisions
+
+192 fields.
+
+| page | field | before | after |
+|---|---|---|---|
+| 0036 | commentary[1].verse_ref | 1 | 1 |
+| 0036 | commentary[2].french_commentary | …monde 3347. suivant la supputation d'Usserius. Ce fut cette année qu'il vainquit … | …monde 3347. suivant la supputation d'Ussérius. Ce fut cette année qu'il vainquit … |
+| 0036 | commentary[2].verse_ref | 1 | 1 |
+| 0038 | commentary[3].latin_quote | …UAGINTA, ET IN ALTITUDINEM CUBITORUM TRICINTA. | …UAGINTA, ET IN ALTITUDINEM CUBITORUM TRIGINTA. |
+| 0039 | verses[4].latin | Et gloriabatur, quasi potens in potentia exercitûs sui, et in gloriâ quadrigarum… | Et gloriabatur, quasi potens in potentiâ exercitûs sui, et in gloriâ quadrigarum… |
+| 0040 | commentary[1].french_commentary | …guerre, dans l'armée des enfants de Chélèul_. Il ne dit point distinctement de quel côté ces divers peuples se rangèrent ; et on ignore qui étaient ces _enfants de Chélèul_ ; ^{(a)} si c'était l'armée des Assy… | …guerre, dans l'armée des enfants de Chéléul_. Il ne dit point distinctement de quel côté ces divers peuples se rangèrent ; et on ignore qui étaient ces _enfants de Chéléul_ ; ^{(a)} si c'était l'armée des Assy… |
+| 0041 | commentary[1].french_commentary | …s Indes. On pourrait dire aussi que _Jadson_ est mis ici pour les monts _Jasons_… | …s Indes. On pourrait dire aussi que _Jadason_ est mis ici pour les monts _Jasons_… |
+| 0041 | commentary[1].verse_ref | 5 | 5 |
+| 0041 | commentary[2].verse_ref | 6 | 6 |
+| 0041 | verses[7].latin | …tabant in Cilicia, et Damasco, et Libano. | …tabant in Cilicia, et Damasco, et Libano, |
+| 0042 | commentary[1].verse_ref | 6 | 6 |
+| 0042 | commentary[2].verse_ref | 7 | 7 |
+| 0042 | commentary[3].french_commentary | …lo, et Cedam_. Les Cedmonéens, et Cédémonth sont connus dans l'Écriture. ^{(d)} L… | …lo, et Cedam_. Les Cedmonéens, et Cédémoth sont connus dans l'Écriture. ^{(d)} L… |
+| 0042 | commentary[3].verse_ref | 8 | 8 |
+| 0042 | commentary[4].verse_ref | 8 | 8 |
+| 0042 | footnotes[(b)].text | Voyez Pline ; Polybe ; Denys d'Halicarnasse. | Voyez Pline ; Polybe ; Denys. |
+| 0042 | footnotes[(e)].text | Voyez Judith 7:3 ; Juges 5:21. | Voyez ci-après Judith 7:3 ; Juges 5:21. |
+| 0043 | commentary[2].french_commentary | …on Italique : _Jusqu'à Jérusalem, à Ecbanates, à Celéto, à Cadés, sur le fleuve d'Égypte, à… | …on Italique : _Jusqu'à Jérusalem, à Ecbatanes, à Celléto, à Cadés, sur le fleuve d'Égypte, à… |
+| 0044 | footnotes[(a)].text | Ἄλλα ἦν ἐναντίον αὐτῶν ὡς ἀνὴρ ἴσος ; d’autres lisent ὡς ἀνὴρ εἷς. De même le Syriaque et l’édition de Complute. | Ἄλλα ἦν ἐναντίον αὐτῶν ὡς ἀνὴρ ἴσος ; d'autres lisent ὡς ἀνὴρ εἷς. De même le Syriaque et l'édition de Complute. |
+| 0044 | footnotes[(e)].text | Homère, Iliade, chant 4. | Homère, Iliade, chant 1. |
+| 0045 | commentary[1].french_commentary | _defendere_, se prend en ce sens, même dans les meilleurs Auteurs Latins ; An du m. 3347. ^{(a)} et dans l'Écriture, on l'emploie souvent de la même sorte. Par exemple : ^{(b)} _Moïse défendit les filles de Jétro :_ ^{(c)} Samgar défendit Israël ; et ci-après, dans Judith : ^{(d)} _Le Seigneur les défend ;_ et dans Isaïe : ^{(e)} _jugez les pauvres, défendez la veuve_. Tertullien lisait autrefois dans le Deutéronome : ^{(f)} _Mihi defensam, et ego defendam_ ; au lieu de ce qu'on y lit aujourd'hui : _Mihi vindictam, et ego retribuam_. On lisait aussi autrefois dans le Psaume huitième : _Ut destruas inimicum, et defensorem_ ; au lieu de : _Inimicum, et u… | _deffendere_, se prend en ce sens, même dans les meilleurs Auteurs Latins ; An du m. 3347. ^{(a)} et dans l'Écriture, on l'emploie souvent de la même sorte. Par exemple : ^{(b)} _Moïse défendit les filles de Jétro :_ ^{(c)} Samgar défendit Israël ; et ci-après, dans Judith : ^{(d)} _Le Seigneur les défend ;_ et dans Isaïe : ^{(e)} _jugez les pauvres, défendez la veuve_. Tertullien lisait autrefois dans le Deutéronome : ^{(f)} _Mihi defensam, et ego deffendam_ ; au lieu de ce qu'on y lit aujourd'hui : _Mihi vindictam, et ego retribuam_. On lisait aussi autrefois dans le Psaume huitième : _Ut destruas inimicum, et deffensorem_ ; au lieu de : _Inimicum, et u… |
+| 0045 | commentary[1].verse_ref | 12 | 12 |
+| 0050 | commentary[2].french_commentary | … de Crassus. Et Virgile : ^{(a)} _Fidentemque fugâ Parthum, versisque sagittis._ | … de Crassus. Et Virgile : ^{(a)} _Fidentémque fugâ Parthum, versisque sagittis._ |
+| 0051 | commentary[1].french_commentary | …ois jours de marche. Ptolémée marque _Battaiallé_ dans la Syrie Casiotide. ^{(d)} Strabon ^{(e)} place aussi dans la Cappadoce la grande campagne de _Bagdania_, entre les monts Argée, et Taurus. Tout cela est à la gauche, c'est-à-dire, au septentrion de la haute Cilicie, et revient fort bien à la Vulgate, qui ne parle point de _Bectilet_, mais qui met le mont _Angé, qui est à la gauche de la haute Cilicie_. On sait que chez les Hébreux, la gauche signifie le septentrion ; et le mont Angé, selon toutes les apparences, est le même que le mont Argée. Sa situation est directement à la gauche de la haute Cilicie. La Vulgate l'appelle _la grande montagne d'Angé_. En effet elle est la plus haute de toutes celles de ces contrées. Strabon assure qu'elle est toujours couverte de neige, et que ceux qui peuvent parvenir à son sommet, ce qui n'arrive que très rarement, et très difficilement, voient, quand l'air est serein, les deux mers, le Pont-Euxin, et la mer de Cilicie. ^{(f)} Le Grec ne dit rien de cette montagne d'Angé ; et c'est ce qui nous confirme dans le sentiment, que _Bectilet_, ou, comme l'appelle le Syriaque, _Beiktili-_ | …ois jours de marche. Ptolémée marque _Bactaïallé_ dans la Syrie Casiotide. ^{(d)} Strabon ^{(e)} place aussi dans la Cappadoce la grande campagne de _Bagdania_, entre les monts Argée, et Taurus. Tout cela est à la gauche, c'est-à-dire, au septentrion de la haute Cilicie, et revient fort bien à la Vulgate, qui ne parle point de _Bectilet_, mais qui met le mont _Angé, qui est à la gauche de la haute Cilicie_. On sait que chez les Hébreux, la gauche signifie le septentrion ; et le mont Angé, selon toutes les apparences, est le même que le mont Argée. Sa situation est directement à la gauche de la haute Cilicie. La Vulgate l'appelle _la grande montagne d'Angé_. En effet elle est la plus haute de toutes celles de ces contrées. Strabon assure qu'elle est toujours couverte de neige, et que ceux qui peuvent parvenir à son sommet, ce qui n'arrive que très rarement, et très difficilement, voient, quand l'air est serein, les deux mers, le Pont-Euxin, et la mer de Cilicie. ^{(f)} Le Grec ne dit rien de cette montagne d'Angé ; et c'est ce qui nous confirme dans le sentiment, que _Bectilet_, ou, comme l'appelle le Syriaque, _Betkcti-_ |
+| 0051 | commentary[1].verse_ref | 11 | 11 |
+| 0055 | commentary[1].french_commentary | …fleuve Chaboras, jusqu'au golfe Persique, l'Arabie, le pays de Madian ; et revint… | …fleuve Chaboras, jusqu'au golfe Persique ; l'Arabie, le pays de Madian ; et revint… |
+| 0056 | verses[3].latin | … colles, et campi, et armenta boum, gregesque ovium, et caprarum, equorúmque, et … | … colles, et campi, et armenta boum, gregésque ovium, et caprarum, equorúmque, et … |
+| 0057 | commentary[1].verse_ref | 3 | 3 |
+| 0057 | commentary[2].verse_ref | 7 | 7 |
+| 0057 | commentary[3].verse_ref | 10 | 10 |
+| 0057 | verses[12].latin | Nam et civitates corum destruxit, et lucos eorum excidit. | Nam et civitates eorum destruxit, et lucos eorum excîdit. |
+| 0057 | verses[7].french | Il descendit ensuite des montagnes avec la cavalerie, et de grandes troupes ; il … | Il descendit ensuite des montagnes avec sa cavalerie, et de grandes troupes ; il … |
+| 0057 | verses[7].latin | …inuit omnem civitatem, et omnem inhabitatem terræ. | …inuit omnem civitatem, et omnem inhabitantem terram. |
+| 0058 | commentary[1].verse_ref | 10 | 10 |
+| 0058 | commentary[2].french_commentary | …lofernes _vint devant Esdrélon, près Dothaïa, qui est vis-à-vis de la grande Scie… | …lofernes _vint devant Esdrélon, près Dotaïa, qui est vis-à-vis de la grande Scie… |
+| 0058 | commentary[2].verse_ref | 13 | 13 |
+| 0058 | verses[13].latin | … potuissent Holofernis potentiâ subjugarî. | … potuissent Holofernis potentiâ subjugari. |
+| 0059 | commentary[1].latin_quote | …EMQUE MESOPOTAMIAM, VENIT AD IDUMÆOS, INTERRAM GABAA. | …EMQUE MESOPOTAMIAM, VENIT AD IDUMÆOS, IN TERRAM GABAA. |
+| 0059 | commentary[1].verse_ref | 14 | 14 |
+| 0059 | verses[15].latin | Accépitque civitates eorum, et sedit ibi per t… | Accepítque civitates eorum, et sedit ibi per t… |
+| 0064 | commentary[1].verse_ref | 3 | 3 |
+| 0064 | commentary[2].french_commentary | …rlera ci-après. _Béthomesthaïm_, est _Besamés_, ou, selon la prononciation Syria… | …rlera ci-après. _Béthomesthaïm_, est _Betsamés_, ou, selon la prononciation Syria… |
+| 0064 | commentary[2].verse_ref | 5 | 5 |
+| 0066 | commentary[1].verse_ref | 9 | 9 |
+| 0066 | commentary[2].verse_ref | 10 | 10 |
+| 0066 | commentary[3].verse_ref | 11 | 11 |
+| 0066 | verses[10].latin | …eum Israël unanimiter, ne darentur in pradam infantes eorum, et uxores eorum in d… | …eum Israël unanimiter, ne darentur in prædam infantes eorum, et uxores eorum in d… |
+| 0068 | commentary[1].verse_ref | 1 | 1 |
+| 0068 | commentary[2].verse_ref | 2 | 2 |
+| 0068 | verses[2].latin | … nimio exarsit in iracundia magna, vocavitque omnes Principes Moab et duces Ammon… | … nimio exarsit in iracundia magna, vocavítque omnes Principes Moab et duces Ammon… |
+| 0070 | commentary[3].french_commentary | …de devant les Dieux de Chaldée. ^{(b)} _ils vinrent à Charan, et y demeurèrent un… | …de devant les Dieux de Chaldée. ^{(b)} _Ils vinrent à Charan, et y demeurèrent un… |
+| 0070 | verses[8].latin | Deserentes itaque cæremonias patrum suorum, quæ in multitudi… | Deserentes itaque ceremonias patrum suorum, quæ in multitudi… |
+| 0071 | commentary[1].french_commentary | _Égypte, etc_. Achior n'est pas tout à fai… | _gypte, etc_. Achior n'est pas tout à fai… |
+| 0072 | commentary[2].french_commentary | Ces Princes d'Hésebon sont Og, et Basan ; mais surtout ce dernier, qui était R… | Ces Princes d'Hésebon sont Og, et Séhon ; mais surtout ce dernier, qui était R… |
+| 0072 | commentary[2].latin_quote | HETHEUM, ET HEVÆUM, ET AMORRHÆUM, ET OMNES PO… | HETHÆUM, ET HEVÆUM, ET AMORRHÆUM, ET OMNES PO… |
+| 0072 | verses[15].latin | …er annos quadraginta annonam de cœlo confessi sunt. | …er annos quadraginta annonam de cœlo consecuti sunt. |
+| 0076 | verses[28].latin | Ut ergo agnoscas Achior quoniam fallit nos, ascendamus i… | Ut ergo agnoscat Achior quoniam fallit nos, ascendamus i… |
+| 0076 | verses[29].latin | Ut scias omnis gens, quoniam Nabuchodonosor Deus… | Ut sciat omnis gens, quoniam Nabuchodonosor Deus… |
+| 0077 | commentary[1].french_commentary | … ^{(a)} lui proposèrent de faire une Loi ; qui défendit sous peine d'être jeté dans la fosse aux lions, de demander aucune chose ni à Dieu, ni aux hommes, si ce n'est à lui, pendant l'espace d'un mois. Darius Condomanus marchait comme un Dieu au milieu de son armée, dit Quinte-Curce : ^{(b)} _Rex curru paulò antè vectus, et Deorum à suis honoribus cultus._ Alexandre le Grand ayant conçu le dessein d'exiger les honneurs divins, comme on les rendait aux Rois de Perse ses prédécesseurs, il se trouva des âmes assez lâches, pour louer cette impiété, et pour avancer que l'usage de mettre les Rois au-dessus de la condition des hommes mortels, était non seulement pieuse, mais aussi prudente, et avantageuse : ^{(c)} _Persas non piè tantùm, sed etiam prudenter, Reges suos inter Deos colère ; Majestatem enim Imperii salutis ess… | … ^{(a)} lui proposèrent de faire une Loi, qui défendît sous peine d'être jeté dans la fosse aux lions, de demander aucune chose ni à Dieu, ni aux hommes, si ce n'est à lui, pendant l'espace d'un mois. Darius Condomanus marchait comme un Dieu au milieu de son armée, dit Quinte-Curce : ^{(b)} _Rex curru paulò antè vectus, et Deorum à suis honoribus cultus._ Alexandre le Grand ayant conçu le dessein d'exiger les honneurs divins, comme on les rendait aux Rois de Perse ses prédécesseurs, il se trouva des âmes assez lâches, pour louer cette impiété, et pour avancer que l'usage de mettre les Rois au-dessus de la condition des hommes mortels, était non seulement pieuse, mais aussi prudente, et avantageuse : ^{(c)} _Persas non piè tantùm, sed etiam prudenter, Reges suos inter Deos colere ; Majestatem enim Imperii salutis ess… |
+| 0077 | commentary[1].verse_ref | 29 | 29 |
+| 0078 | commentary[1].french_commentary | …us les mercenaires d'Éphraïm ? ^{(a)} _ { toi, et ceux d'Éphraïm, qui n'êtes tous que des serviteurs à gages ; ou bien, toi, et tous ceux qui sont aux gages d'Éphraïm, ou plutôt des Juifs : qui sont payés, pour les vanter.} Le Syriaque : _Toi, Achior, et tous les… | …us les mercenaires d'Éphraïm ? ^{(a)} _ (toi, et ceux d'Éphraïm, qui n'êtes tous que des serviteurs à gage ; ou bien, toi, et tous ceux qui sont aux gages d'Éphraïm, ou plutôt des Juifs : qui sont payés, pour les vanter.) Le Syriaque : _Toi, Achior, et tous les… |
+| 0080 | commentary[1].verse_ref | 3 | 3 |
+| 0080 | commentary[2].latin_quote | UT PERDUCENT EUM IN BETHULIAM. | UT PERDUCERENT EUM IN BETHULIAM. |
+| 0080 | commentary[2].verse_ref | 7 | 7 |
+| 0080 | footnotes[(d)].text | Judith 7:3. | Judith 3:10. |
+| 0081 | commentary[1].french_commentary | …vons dans ce canton-là le torrent de _Caamon_, ou de _Cadumin_, qui est le même q… | …vons dans ce canton-là le torrent de _Cadmon_, ou de _Cadumin_, qui est le même q… |
+| 0081 | commentary[1].verse_ref | 7 | 7 |
+| 0081 | footnotes[(c)].text | Βαιτυλέια , ἡ τῶν Ἰουδαίων πόλις. | Βαιτυλέια, ἡ τῶν Ἰουδαίων πόλις. |
+| 0082 | commentary[1].verse_ref | 7 | 7 |
+| 0082 | commentary[2].verse_ref | 8 | 8 |
+| 0082 | verses[8].latin | … accipientes eum servi Holofernis, profesti sunt per campestria ; sed cùm appropi… | … accipientes eum servi Holofernis, profecti sunt per campestria ; sed cùm appropi… |
+| 0084 | verses[13].latin | …emadmodum ipse Holofernes iratus jusseris eum Israelitis hac de causa tradi : ut,… | …emadmodum ipse Holofernes iratus jusserit eum Israelitis hac de causa tradi : ut,… |
+| 0084 | verses[16].french | …ant tout le jour, ils consolèrent Achior. | …ant tout le jour, ils consolèrent Achior, |
+| 0084 | verses[16].latin | …opulorum completâ, consolati sunt Achior. | …opulorum completâ, consolati sunt Achior, |
+| 0084 | verses[18].french | … ses serviteurs en liberté, reconnaissez aussi pour votre Dieu, au milieu de nou… | … ses serviteurs en liberté, reconnaissez-le aussi pour votre Dieu, au milieu de nou… |
+| 0086 | commentary[1].french_commentary | … cheval._ Il n'est pas impossible qu'il y ait quelque faute dans les nombres de … | … cheval._ Il n'est pas impossible qu'il n'y ait quelque faute dans les nombres de … |
+| 0086 | verses[2].latin | …um, quos occupaverat captivitas, et abduxit fuerant de provinciis et urbibus univer… | …um, quos occupaverat captivitas, et abducti fuerant de provinciis et urbibus univer… |
+| 0087 | verses[3].french | Ils se mirent tous en état de combat contre les Israélites ; et ils vinrent par … | Ils se mirent tous en état de combattre les Israélites ; et ils vinrent par … |
+| 0089 | commentary[1].french_commentary | _neurs voisines, pour les observer ; afin … | _teurs voisines, pour les observer ; afin … |
+| 0092 | verses[17].latin | …rum nostrorum, qui ulciscitur nos secundum peccata nostra, ut jam tradatis civita… | …rum nostrorum, qui ulciscitur nos secundùm peccata nostra, ut jam tradatis civita… |
+| 0092 | verses[22].latin | …his clamoribus, et his fletibus lassati fuissent ; | …his clamoribus, et his fletibus lassati siluissent ; |
+| 0093 | commentary[1].verse_ref | 25 | 25 |
+| 0093 | commentary[2].french_commentary | …, fils d'Oziel, fils d'Elcia, fils d'Elim, fils de Chelcia, fils d'Eliab, fils de… | …, fils d'Oziel, fils d'Elcia, fils d'Eliu, fils de Chelcia, fils d'Eliab, fils de… |
+| 0093 | commentary[2].verse_ref | 1 | 1 |
+| 0093 | verses[1].french | …fils de Joseph, fils d'Ozias, fils d'Elai, fils de Jamnor, fils de Gédéon, fils d… | …fils de Joseph, fils d'Ozias, fils d'Elaï, fils de Jamnor, fils de Gédéon, fils d… |
+| 0093 | verses[1].latin | …dox, filii Joseph, filii Oziæ, filii Elai, filii Jamnor, filii Gedeon, filii Raph… | …dox, filii Joseph, filii Oziæ, filii Elaï, filii Jamnor, filii Gedeon, filii Raph… |
+| 0094 | commentary[1].french_commentary | … fils de Raphaïm, fils d'Achito, fils d'Élie, fils d'Eliab, fils de Nathanaël, fils de Samaliel, fils de Saladaï, fils d'Israël._ Le Syriaque est encore différent : _Judith fille de Mérari, fils d'Uz, fils de Jos… | … fils de Raphaïm, fils d'Achito, fils d'Eliu, fils d'Eliab, fils de Nathanaël, fils de Samaliel, fils de Saladaï, fils d'Israël._ Le Syriaque est encore différent : _Judith, fille de Mérari, fils d'Uz, fils de Jos… |
+| 0095 | commentary[1].french_commentary | …t par Salathiel, et Manassé par Sarisadai. Ainsi on concilie toutes les variétés … | …t par Salathiel, et Manassé par Sarisadaï. Ainsi on concilie toutes les variétés … |
+| 0097 | footnotes[(d)].text | …irent contre celle de Benjamin, le vingtquatre de Sebet. Le jeûne en mémoire de la prise de l'Arche, et de la mort du grand-Prêtre Héli, le dix de Jar. Le jeûne pour la mort de, Samuel, au vingt-neuf du même mois. Le jeûne pour la mort d'Aaron, le premier du mois Ab. Le jeûne à cause de la mort de Moïse, le septième d'Adar. Le jeûne pour le schisme des dix tribus, le vingt-trois de Sivan. Le jeûne pour la mort des Espions de la terre Promise, le sept d'Elul. On n'assure pas que tous ces jeûnes soient plus anciens que Judith ; mais on ne doute pas que dès lors, il n'y en eut déjà un nombre d'établis, comme on en … | …irent contre celle de Benjamin, le vingt-quatre de Sebet. Le jeûne en mémoire de la prise de l'Arche, et de la mort du grand-Prêtre Héli, le dix de Jar. Le jeûne pour la mort de Samuel, au vingt-neuf du même mois. Le jeûne pour la mort d'Aaron, le premier du mois Ab. Le jeûne à cause de la mort de Moïse, le septième d'Adar. Le jeûne pour le schisme des dix tribus, le vingt-trois de Sivan. Le jeûne pour la mort des Espions de la terre Promise, le sept d'Elul. On n'assure pas que tous ces jeûnes soient plus anciens que Judith ; mais on ne doute pas que dès lors, il n'y en eût déjà un nombre d'établis, comme on en … |
+| 0098 | commentary[1].french_commentary | L'incertitude de l'heure précise où la Lu… | l'incertitude de l'heure précise où la Lu… |
+| 0098 | commentary[1].verse_ref | 6 | 6 |
+| 0098 | commentary[2].verse_ref | 7 | 7 |
+| 0098 | commentary[3].verse_ref | 8 | 8 |
+| 0099 | commentary[1].french_commentary | … citò ad levem marcescit auram, levíque slatu corrumpitur ; maximè ubi ætas consentit ad vitium, et maritalis deest autoritas, cujus umbra tu tamen uxoris est._ | … citò ad levem marcescit auram, levíque flatu corrumpitur ; maximè ubi ætas consentit ad vitium, et maritalis deest autoritas, cujus umbra tutamen uxoris est._ |
+| 0100 | verses[14].latin | … quia patiens Dominus est, in hoc ipso pæniteamus, et indulgentiam ejus fusis lac… | … quia patiens Dominus est, in hoc ipso pœniteamus, et indulgentiam ejus fusis lac… |
+| 0102 | verses[19].latin | …uis : nos autem alterum Deum nescimus prater ipsum. | …uis : nos autem alterum Deum nescimus præter ipsum. |
+| 0102 | verses[20].latin | Expellemus humiles consolationem ejus, et exqu… | Expectemus humiles consolationem ejus, et exqu… |
+| 0104 | commentary[1].verse_ref | 25 | 25 |
+| 0104 | commentary[2].verse_ref | 31 | 31 |
+| 0104 | verses[27].french | …ces fléaux dont Dieu nous châtie, comme les serviteurs, nous sont envoyés pour no… | …ces fléaux dont Dieu nous châtie, comme ses serviteurs, nous sont envoyés pour no… |
+| 0104 | verses[27].latin | Sed reputantes peccatis nostris hec ipsa supplicia minora esse, flagella Domini, quibus quasi servi corripimur, ad emendationem, et non ad perditionem noftram eveniße credamus. | Sed reputantes peccatis nostris hæc ipsa supplicia minora esse, flagella Domini, quibus quasi servi corripimur, ad emendationem, et non ad perditionem nostram evenisse credamus. |
+| 0107 | commentary[1].french_commentary | …é de Dieu, qui permit que cet attentat fut vengé d'une manière si violente. Mais … | …é de Dieu, qui permit que cet attentat fût vengé d'une manière si violente. Mais … |
+| 0107 | commentary[1].verse_ref | 2 | 2 |
+| 0107 | commentary[2].verse_ref | 2 | 2 |
+| 0107 | commentary[3].verse_ref | 3 | 3 |
+| 0107 | footnotes[(f)].text | … Scripserat, Ἔλυσαν μίτραν. Musée, sur Lisandre. Ὁ δ᾽ αὐτίκα λύσατο μίτρην. Le Syr… | … Scripserat, Ἔλυσαν μίτραν. Musée, sur Léandre. Ὁ δ᾽ αὐτίκα λύσατο μίτρην. Le Syr… |
+| 0110 | commentary[1].verse_ref | 7 | 7 |
+| 0110 | commentary[2].latin_quote | PROMITTUNT DEIJ CERE GLADIO CORNV ALTARIS TUI. | PROMITTUNT DEJICERE GLADIO CORNU ALTARIS TUI. |
+| 0110 | commentary[2].verse_ref | 11 | 11 |
+| 0110 | commentary[3].verse_ref | 13 | 13 |
+| 0111 | commentary[1].french_commentary | …mis : ^{(a)} _Dolus, an virtus quis in hôte requirat ?_ On peut déguiser, dissimuler, feindre, cacher ses desseins ; personne n'est obligé de découvrir son secret. Si l'ennemi prend le change, et explique en un sens, ce que son adversaire entend en un autre, on n'en fait un crime à personne : mais qu'on forge exprès des mensonges ; qu'on cherche directement à tromper, à séduire l'ennemi ; qu'on aille lui donner des louanges flatteuses, et lui inspirer de mauvais conseils ; qu'on lui expose l'état de la ville tout autre qu'il n'est pas ; qu'on fasse même intervenir la Religion dans tout cela, et qu'on assure qu'on ne parle, que parce qu'on est animé de l'esprit de Dieu, et rempli du zèle de sa Religion, comme le fait Judith dans tout le chapitre 11 c'est ce que la morale chrétienne, et l… | …mis : ^{(a)} _Dolus, an virtus quis in hoste requirat ?_ On peut déguiser, dissimuler, feindre, cacher ses desseins ; personne n'est obligé de découvrir son secret. Si l'ennemi prend le change, et explique en un sens, ce que son adversaire entend en un autre, on n'en fait un crime à personne : mais qu'on forge exprès des mensonges ; qu'on cherche directement à tromper, à séduire l'ennemi ; qu'on aille lui donner des louanges flatteuses, et lui inspirer de mauvais conseils ; qu'on lui expose l'état de la ville tout autre qu'il n'est pas ; qu'on fasse même intervenir la Religion dans tout cela, et qu'on assure qu'on ne parle, que parce qu'on est animé de l'esprit de Dieu, et rempli du zèle de sa Religion, comme le fait Judith dans tout le chapitre 11, c'est ce que la morale chrétienne, et l… |
+| 0111 | commentary[1].verse_ref | 13 | 13 |
+| 0111 | verses[15].latin | …m hoc memoriale nominis tui, cùm manus fœminæ dejecerit eum. | …m hoc memoriale nominis tui, cùm manus feminæ dejecerit eum. |
+| 0113 | commentary[3].french_commentary | …s_, par opposition aux huiles de senteur, qui étaient liquides, et qu'on versait en gouttes. Quelques Exemplaires lisaient, _Myro optimo_, avant les corrections romaines : mais la vraie leçon est celle que nous avons ; car quoiqu'il y ait de l'huile, ou du parfum de myrrhe, | …s_, par opposition aux huiles de senteurs, qui étaient liquides, et qu'on versait en gouttes. Quelques Exemplaires lisaient, _Myrtho optimo_, avant les corrections romaines : mais la vraie leçon est celle que nous avons ; car quoiqu'il y ait de l'huile, ou du parfum de myrte, |
+| 0116 | verses[5].latin | … palathas, et panes, et caseum, et profesta est. | … palathas, et panes, et caseum, et profecta est. |
+| 0117 | commentary[1].verse_ref | 5 | 5 |
+| 0117 | commentary[2].french_commentary | …fie proprement de la farine d'orge broyée, desséchée, et rôtie au feu.^{(b)} On le prend aussi pour de… | …fie proprement de la farine d'orge broyé, desséché, et rôti au feu.^{(b)} On le prend aussi pour de… |
+| 0117 | commentary[2].verse_ref | 5 | 5 |
+| 0117 | commentary[3].verse_ref | 5 | 5 |
+| 0117 | commentary[4].verse_ref | 5 | 5 |
+| 0121 | commentary[1].french_commentary | …t un rideau de lit, nommé en Grec _conopæon_, inventé dans les pays chauds, pour se délivrer de l'importunité des cousins. C'était sous ce pavillon qu'Holofernes dormait. Judith l'emporta à Béthulie, après avoir coupé la tête à ce Général. Les Romains n'auraient eu garde de souffrir dans leurs armées une délicatesse pareille à celle d'Holofernes. Horace parlant de la victoire d'Auguste sur Antoine, dit que le soleil vit avec une espèce d'horreur, un pavillon dans le camp de ce dernier : ^{(a)} _Intérque signa (turpè !) militaria,_ _Sol aspicit conopæum._ | …t un rideau de lit, nommé en Grec _conopœon_, inventé dans les pays chauds, pour se délivrer de l'importunité des cousins. C'était sous ce pavillon qu'Holofernes dormait. Judith l'emporta à Béthulie, après avoir coupé la tête à ce Général. Les Romains n'auraient eu garde de souffrir dans leurs armées une délicatesse pareille à celle d'Holofernes. Horace parlant de la victoire d'Auguste sur Antoine, dit que le soleil vit avec une espèce d'horreur, un pavillon dans le camp de ce dernier : ^{(a)} _Intérque signa (turpè !) militaria,_ _Sol aspicit conopœum._ |
+| 0121 | commentary[1].verse_ref | 16 | 16 |
+| 0121 | commentary[2].french_commentary | …der cela avec ce qui a été dit ci-devant. ^{(b)} | …der cela avec ce qui a été dit ci-devant, ^{(b)} |
+| 0121 | commentary[2].verse_ref | 3 | 3 |
+| 0121 | verses[1].latin | …oli pavere in corde tuo : quoniam ego nunquam nocui viro, qui voluit servire Nabu… | …oli pavere in corde tuo : quoniam ego numquam nocui viro, qui voluit servire Nabu… |
+| 0122 | commentary[3].french_commentary | …Nabuchodonosor. Manière de serment usitée parmi les peuples d'Orient, de jurer pa… | …Nabuchodonosor. Manière de serment usité parmi les peuples d'Orient, de jurer pa… |
+| 0122 | verses[5].latin | …ium animarum errantium : quoniam non solum homines serviunt illi per te, sed et b… | …ium animarum errantium : quoniam non solùm homines serviunt illi per te, sed et b… |
+| 0125 | footnotes[(a)].text | De même l’auteur du, sermon 49, Appendice, tome 5, nouvelle … | De même l'auteur du sermon 49, Appendice, tome 5, nouvelle … |
+| 0126 | commentary[1].verse_ref | 16 | 16 |
+| 0126 | commentary[2].verse_ref | 20 | 20 |
+| 0126 | commentary[3].french_commentary | Il est malaisé de croire qu'Holophernes parle sérieusement ; ou il ne savait pas que le Dieu d'Israël ne souffrait pas qu'on adorât aucun autre Dieu avec lui. Sa conversion aurait été un trop grand obstacle à sa fortune. Il voulut apparemment par là flatter Judith, voyant qu'elle paraissait femme de piété, et attachée à sa Religion. Il cherche à s'insinuer dans son esprit, et à gagner son cœur ; car, comme remarque l'Écriture, il en avait été épris dès qu'il l'avait vu : ^{(b)} _Cúmque intrasset ante faciem ejus, statim captus est in suis oculis Holofernes._ Il lève adroitement la difficulté qu'il prévoyait devoir nuire à passion, en déclarant à Judith, que la … | Il est malaisé de croire qu'Holofernes parle sérieusement ; ou il ne savait pas que le Dieu d'Israël ne souffrait pas qu'on adorât aucun autre Dieu avec lui. Sa conversion aurait été un trop grand obstacle à sa fortune. Il voulut apparemment par là flatter Judith, voyant qu'elle paraissait femme de piété, et attachée à sa Religion. Il cherche à s'insinuer dans son esprit, et à gagner son cœur ; car, comme remarque l'Écriture, il en avait été épris dès qu'il l'avait vu : ^{(b)} _Cúmque intrasset ante faciem ejus, statim captus est in suis oculis Holofernes._ Il lève adroitement la difficulté qu'il prévoyait devoir nuire à sa passion, en déclarant à Judith, que la … |
+| 0126 | commentary[3].verse_ref | 21 | 21 |
+| 0128 | commentary[1].french_commentary | …ndaliser ses frères : ^{(a)} _Non enim æsti nostra dignum est fingere_, disait-il. | …ndaliser ses frères : ^{(a)} _Non enim ætati nostræ dignum est fingere_, disait-il. |
+| 0128 | commentary[1].verse_ref | 2 | 2 |
+| 0128 | commentary[2].verse_ref | 5 | 5 |
+| 0129 | commentary[2].french_commentary | …chez les Juifs. Nous la remarquons même en Égypte, dès le temps de Moïse. Pharaon allait tous les matins sur le Nil, pour s'y laver. ^{(b)} C'est un des premiers exercices des Rois d'Égypte, selon la remarque de Diodore de Sicile. ^{(c)} Dès qu'il se lève, il reçoit les Lettres qu… | …chez les Juifs. Nous la remarquons même dans l'Égypte, dès le temps de Moïse. Pharaon allait tous les matins sur le Nil, pour s'y laver. ^{(b)} C'est un des premiers exercices des Rois d'Égypte, selon la remarque de Diodore de Sicile. ^{(c)} D'abord qu'il se lève, il reçoit les Lettres qu… |
+| 0130 | verses[11].latin | Factum est enim apud Assyrios, si femina irr… | Fœdum est enim apud Assyrios, si femina irr… |
+| 0131 | verses[13].latin | Cui Judith respondit : Quia ego sum, ut contradicam Domino meo ? | Cui Judith respondit : Quæ ego sum, ut contradicam Domino meo ? |
+| 0133 | verses[20].latin | …s est Holofernes ad eam, bibitque vinum nimis, quantum numquam biberat in vita s… | …s est Holofernes ad eam, bibitque vinum multum nimis, quantum numquam biberat in vita s… |
+| 0134 | commentary[2].french_commentary | 1°. Le Grec explique tout ceci plus distinct… | Le Grec explique tout ceci plus distinct… |
+| 0134 | commentary[2].latin_quote | DIXIT PUELLE SUÆ UT STARET FORIS. | DIXIT PUELLÆ SUÆ UT STARET FORIS. |
+| 0135 | commentary[2].french_commentary | …ourtant qu'elle ne pria que de cœur. ^{(c)} | …ourtant qu'elle ne pria que de cœur. ^{(b)} |
+| 0135 | commentary[3].french_commentary | Le Grec porte : ^{(b)} _La règle du lit_ ; mais c'est une fa… | Le Grec porte : ^{(c)} _La règle du lit_ ; mais c'est une fa… |
+| 0135 | verses[7].latin | … erigas : et hoc, quod credens per te poße fieri cogitavi, perficiam. | … erigas : et hoc, quod credens per te posse fieri cogitavi, perficiam. |
+| 0135 | verses[8].latin | Et cum hæc dixißet, acceßit ad columnam, quæ erat ad caput lectul… | Et cum hæc dixisset, accessit ad columnam, quæ erat ad caput lectul… |
+| 0135 | verses[9].latin | Cúmque evaginaßet illum, apprehendit comam capitis ejus… | Cúmque evaginasset illum, apprehendit comam capitis ejus… |
+| 0136 | footnotes[(a)].text | …᾿ ὧν ὁ τελαμὼν ἐξῆπτο. Voyez le Trésor d’Henri Estienne et Serarius sur ce passag… | …᾿ ὧν ὁ τελαμὼν ἐξῆπτο. Voyez le Trésor d'Henri Estienne et Serarius sur ce passag… |
+| 0136 | verses[11].french | … donna à sa servante la tête d'Holofernes, lui commandant de la mettre dans son s… | … donna à sa servante la tête d'Holoferne, lui commandant de la mettre dans son s… |
+| 0137 | commentary[1].verse_ref | 14 | 14 |
+| 0137 | commentary[2].verse_ref | 20 | 20 |
+| 0137 | verses[19].latin | …um, et ecce conopeum illius, in quo recubabat in ebrietate sua, ubi per manum femi… | …um, et ecce conopeum illius, in quo recumbebat in ebrietate sua, ubi per manum femi… |
+| 0138 | commentary[1].verse_ref | 20 | 20 |
+| 0138 | commentary[2].verse_ref | 27 | 27 |
+| 0138 | verses[21].french | Rendez-lui toutes vos actions de grâces, parce qu'il est… | Rendez-lui tous vos actions de grâces, parce qu'il est… |
+| 0138 | verses[28].latin | … et tibi interitum minabatur, dicens : Cum captus fuerit populus Israël, gladio p… | … et tibi interitum minabatur, dicens : Cùm captus fuerit populus Israël, gladio p… |
+| 0139 | commentary[1].french_commentary | …tête un Capitaine, et faites une sortie_ ; | …tête un Capitaine, et faites une sortie_, |
+| 0140 | commentary[4].french_commentary | … ; ou il s'était imaginé que le Seigneur le Dieu d'Israël était de ces Divinités… | … ; ou il s'était imaginé que le Seigneur, le Dieu d'Israël était de ces Divinités… |
+| 0143 | verses[10].latin | Nullus enim audebat cubiculum viriùs Assyriorum pulsando, aut intrando aper… | Nullus enim audebat cubiculum virtutis Assyriorum pulsando, aut intrando aper… |
+| 0143 | verses[9].french | 9 Ceux qui étaient dans la tente vinrent à la porte de sa chambre ; et ils tâchaient, en y faisant quelque bruit, d'interrompre son sommeil, afin qu'Holophernes fût plutôt éveillé par ce bruit co… | Ceux qui étaient dans la tente vinrent à la porte de sa chambre ; et ils tâchaient, en y faisant quelque bruit, d'interrompre son sommeil, afin qu'Holofernes fût plutôt éveillé par ce bruit co… |
+| 0145 | footnotes[(a)].text | …ιθέντες, au lieu de ἐκχυθέντες, parce qu’il traduit ; _inclinato capite_, comme s’il avait traduit sur le Grec, et non sur le Caldéen. | …ιθέντες, au lieu de ἐκχυθέντες, parce qu'il traduit ; _inclinato capite_, comme s'il avait traduit sur le Grec, et non sur le Chaldéen. |
+| 0146 | commentary[2].french_commentary | …thomaste_, apparemment _Betsamés_, _Cobai_, ou _Cocab_, et _Chola_. Quelques Exemplaires ajoutent _Bébai_. Ces lieux nous sont inconnus, et le S… | …thomaste_, apparemment _Betsamés_, _Cobaï_, ou _Cocab_, et _Chola_. Quelques Exemplaires ajoutent _Bébaï_. Ces lieux nous sont inconnus, et le S… |
+| 0148 | commentary[1].verse_ref | 11 | 11 |
+| 0148 | commentary[2].french_commentary | Le Grec paraît plus incroyable.^{(b)} _Tout le peuple pilla le camp pen… | Le Grec paraît plus incroyable : ^{(b)} _Tout le peuple pilla le camp pen… |
+| 0148 | commentary[2].verse_ref | 13 | 13 |
+| 0148 | commentary[3].verse_ref | 14 | 14 |
+| 0148 | verses[13].french | Trente jours suffisent à peine au peuple d'Israël, pour rec… | Trente jours suffirent à peine au peuple d'Israël, pour rec… |
+| 0150 | footnotes[(e)].text | …ire naturelle, livre 15, chapitre 4. Olea honorem Romana majestas magnum tribuit,… | …ire naturelle, livre 15, chapitre 4. Oleæ honorem Romana majestas magnum tribuit,… |
+| 0152 | commentary[1].verse_ref | 3 | 3 |
+| 0152 | commentary[2].verse_ref | 4 | 4 |
+| 0152 | commentary[3].verse_ref | 5 | 5 |
+| 0152 | footnotes[(g)].text | … 41:25 ; Jérémie 1:13-15 ; 3:12 ; 3:18, passim ; Ézéchiel 1:4 ; 8:3 etc. | … 41:25 ; Jérémie 1:13-15 ; 3:12 ; 3:18, et passim ; Ézéchiel 1:4 ; 8:3 etc. |
+| 0156 | commentary[1].french_commentary | …èrent jusque près du camp d'Holofernes. ils jetèrent quelques cris mais l'épouvante les ayant pris, ils re… | …èrent jusque près du camp d'Holofernes. Ils jetèrent quelques cris : mais l'épouvante les ayant pris, ils re… |
+| 0158 | commentary[3].french_commentary | …é, et vivant, était réellement brûlé de sa | …é, et vivant, était réellement brûlé de la |
+| 0160 | commentary[1].verse_ref | 23 | 23 |
+| 0160 | commentary[2].verse_ref | 24 | 24 |
+| 0160 | commentary[3].french_commentary | …anase, ^{(a)} dit qu'étant retournée à Bethulie, elle continua dans ses exercices… | …anase, ^{(a)} dit qu'étant retournée à Béthulie, elle continua dans ses exercices… |
+| 0160 | commentary[3].verse_ref | 26 | 26 |
+| 0160 | commentary[4].verse_ref | 27 | 27 |
+| 0160 | commentary[5].verse_ref | 28 | 28 |
+| 0160 | verses[26].french | … connut point d'homme, tout le reste de la vie. | … connut point d'homme, tout le reste de sa vie. |
+| 0160 | verses[26].latin | Erat enim virtuti castitas adjuncta, ita ut non … | Erat etiam virtuti castitas adjuncta, ita ut non … |
+| 0161 | commentary[1].verse_ref | 28 | 28 |
+| 0161 | commentary[2].verse_ref | 28 | 28 |
+| 0161 | commentary[3].verse_ref | 29 | 29 |
+| 0161 | commentary[4].verse_ref | 30 | 30 |
+| 0161 | verses[29].latin | Luxitque illum omnis populus diebus septem. | Luxitque illam omnis populus diebus septem. |
+| 0162 | commentary[1].verse_ref | 30 | 30 |
+| 0162 | commentary[2].french_commentary | …driers des Juifs. ^{(b)} Léon de Modène (^{(c)}) dit pourtant qu'il y en a qui croient qu'on célébrait la fête de la victoire de Judith, le jour de la Dédicace, ou du renouvellement du Temple par Judas Machabée, le vingt-cinq de Casleu ; et dans quelques Rituels Hébreux, ^{(d)} on lit pour ce jour-là une hymne, où il est fait mention de la victoire remportée par Judith sur Holofernes. Saint Thomas, (^{(e)}) ou l'Auteur du Commentaire sur les Mach… | …driers des Juifs. ^{(b)} Léon de Modène ^{(c)} dit pourtant qu'il y en a qui croient qu'on célébrait la fête de la victoire de Judith, le jour de la Dédicace, ou du renouvellement du Temple par Judas Machabée, le vingt-cinq de Casleu ; et dans quelques Rituels Hébreux, ^{(d)} on lit pour ce jour-là une hymne, où il est fait mention de la victoire remportée par Judith sur Holofernes. Saint Thomas, ^{(e)} ou l'Auteur du Commentaire sur les Mach… |
+| 0162 | commentary[2].verse_ref | 31 | 31 |
+| 0162 | footnotes[(a)].text | Ainsi l’entend l’auteur de la Chronologie biblique, dans … | Ainsi l'entend l'auteur de la Chronologie biblique, dans … |
+| 0164 | commentary[1].french_commentary | …'oubli, et le non-usage. Du temps de Joseph, on célébrait encore la fête de la vict… | …'oubli, et le non-usage. Du temps de Josèphe, on célébrait encore la fête de la vict… |
+| 0164 | commentary[1].verse_ref | 31 | 31 |
+
+## de318982c judith: correct the calls for Simon and Luke on page 74, keeping printed note order
+
+1 fields.
+
+| page | field | before | after |
+|---|---|---|---|
+| 0074 | commentary[1].french_commentary | … au grand-Prêtre Simon cette prière :^{(b)} _Que les méchants ne puissent pas se glorifier, en disant : Nous avons foulé aux pieds le Temple saint, de même qu'on foule aux pieds les lieux profanes_. Et le Sauveur prédisant la prise de Jérusalem par les Romains,^{(c)} dit que _Jérusalem sera foulée aux pi… | … au grand-Prêtre Simon cette prière :^{(c)} _Que les méchants ne puissent pas se glorifier, en disant : Nous avons foulé aux pieds le Temple saint, de même qu'on foule aux pieds les lieux profanes_. Et le Sauveur prédisant la prise de Jérusalem par les Romains,^{(b)} dit que _Jérusalem sera foulée aux pi… |
+
+## 3f54282d2 judith: resolve disputed readings, citations and comments across page turns
+
+43 fields.
+
+| page | field | before | after |
+|---|---|---|---|
+| 0038 | commentary[3].french_commentary | …cinquante coudées de Roi, ^{(c)} et hautes de deux cents coudées. ^{(d)} Ctésias … | …cinquante coudées de Roi, ^{(c)} et hauts de deux cents coudées. ^{(d)} Ctésias … |
+| 0039 | commentary[3].verse_ref | 2 | 3 |
+| 0044 | verses[12].annotations | None | An du M. 3347. |
+| 0045 | commentary[1].french_commentary | …ême dans les meilleurs Auteurs Latins ; An du m. 3347. ^{(a)} et dans l'Écriture, on l'emploie … | …ême dans les meilleurs Auteurs Latins ; ^{(a)} et dans l'Écriture, on l'emploie … |
+| 0059 | commentary[1].french_commentary | …agnes qui séparent la Judée de l'Idumée. L'Apamée, dont il parle ici, est la petite Province de ce nom, dans la Syrie, dont la Capitale était Apamée, sur l'Oronte. Ptolémée parle de l'Apamène, où il met les villes de Nazabe, de Telmisse, et d'Émèse. La Mésopotamie en cet endroit, est apparemment le pays d'entre l'Oronte, et l'Éleuthère. Cette description du voyage d'Holofernes, paraît fort difficile à concilier avec ce qui précède ; car quand on le prendrait pour une récapitulation des conquêtes, et des courses d'Holofernes, il est visible qu'étant venu camper à Esdrélon, près de Dothaïm, et des montagnes d'Éphraïm, il n'a pu en même temps aller dans l'Idumée, et dans le canton de Gabaa, ce dernier étant au septentrion de Jérusalem, et assez près des montagnes d'Éphraïm, et l'Idumée étant au midi de la Judée, bien loin de là. Je voudrais donc lire _Rama_, au lieu de l'Idumée ; et alors tout s'accorderait aisément. De Dothaïm, Holofernes s'avança vers la Judée, et alla se poster à _Rama_, située sur le chemin des terres de Juda, et dans les montagnes dont on a parlé ; et de là il vint dans le canton de Gabaa, sur la même route. Mais, dira-t-on, comment faire _Rama_ de l'_Idumée ?_ Ces deux mots, et ces deux choses sont si différentes ? En Chaldéen, et en Hébreu, la différence est très peu sensible. Il y a dans les Livres des Rois ^{(a)} des exemples, où les Copistes ont mis _Edom_, pour _Aram_. _Aram_, et _Rama_, sont très semblables. Les lettres _Daleth_, et _Resch_, se confondent dans un grand nombre de noms propres Hébreux. On lit presque indifféremment _Adarezer_, ou _Adad-ezer_. | …agnes qui séparent la Judée de l'Idumée. |
+| 0059 | commentary[1].french_translation | Ayant donc parcouru la Syrie de Sobal, toute l'Apamée, et toute la Mésopotamie, il vint au pays d'Idumée, dans la terre de Gabaa. | None |
+| 0059 | commentary[1].latin_quote | PERTRANSIENS SYRIAM SOBAL, ET OMNEM APAMEAM, OMNEMQUE MESOPOTAMIAM, VENIT AD IDUMÆOS, IN TERRAM GABAA. | None |
+| 0059 | commentary[1].verse_ref | 14 | 13 |
+| 0059 | commentary[2].chapter |  | 3 |
+| 0059 | commentary[2].commentary_id |  | 2 |
+| 0059 | commentary[2].french_commentary |  | L'Apamée, dont il parle ici, est la petite Province de ce nom, dans la Syrie, dont la Capitale était Apamée, sur l'Oronte. Ptolémée parle de l'Apamène, où il met les villes de Nazabe, de Telmisse, et d'Émèse. La Mésopotamie en cet endroit, est apparemment le pays d'entre l'Oronte, et l'Éleuthère. Cette description du voyage d'Holofernes, paraît fort difficile à concilier avec ce qui précède ; car quand on le prendrait pour une récapitulation des conquêtes, et des courses d'Holofernes, il est visible qu'étant venu camper à Esdrélon, près de Dothaïm, et des montagnes d'Éphraïm, il n'a pu en même temps aller dans l'Idumée, et dans le canton de Gabaa, ce dernier étant au septentrion de Jérusalem, et assez près des montagnes d'Éphraïm, et l'Idumée étant au midi de la Judée, bien loin de là. Je voudrais donc lire _Rama_, au lieu de l'Idumée ; et alors tout s'accorderait aisément. De Dothaïm, Holofernes s'avança vers la Judée, et alla se poster à _Rama_, située sur le chemin des terres de Juda, et dans les montagnes dont on a parlé ; et de là il vint dans le canton de Gabaa, sur la même route. Mais, dira-t-on, comment faire _Rama_ de l'_Idumée ?_ Ces deux mots, et ces deux choses sont si différentes ? En Chaldéen, et en Hébreu, la différence est très peu sensible. Il y a dans les Livres des Rois ^{(a)} des exemples, où les Copistes ont mis _Edom_, pour _Aram_. _Aram_, et _Rama_, sont très semblables. Les lettres _Daleth_, et _Resch_, se confondent dans un grand nombre de noms propres Hébreux. On lit presque indifféremment _Adarezer_, ou _Adad-ezer_. |
+| 0059 | commentary[2].french_translation |  | Ayant donc parcouru la Syrie de Sobal, toute l'Apamée, et toute la Mésopotamie, il vint au pays d'Idumée, dans la terre de Gabaa. |
+| 0059 | commentary[2].latin_quote |  | PERTRANSIENS SYRIAM SOBAL, ET OMNEM APAMEAM, OMNEMQUE MESOPOTAMIAM, VENIT AD IDUMÆOS, IN TERRAM GABAA. |
+| 0059 | commentary[2].verse_ref |  | 14 |
+| 0077 | commentary[1].french_commentary | …ur avoir adoré le Roi de Perse. ^{(e)} Cimon l'Athénien ne put rien faire avec Artaxercès, parce qu'il ne put se résoudre à se … | …ur avoir adoré le Roi de Perse. ^{(e)} Conon l'Athénien ne put rien faire avec Artaxerxès, parce qu'il ne put se résoudre à se … |
+| 0077 | footnotes[(f)].tags[0] | fathers | classical |
+| 0077 | footnotes[(h)].text | Martial, Épigrammes, livre 10, 62. | Martial, Épigrammes, livre 10, 72. |
+| 0080 | footnotes[(d)].text | Judith 3:10. | Voyez le commentaire sur Judith 3:13. |
+| 0114 | commentary[2].french_commentary | C'est ce qu'Ovide appelle _Colligere inc… | Elle les peigna, et les mit en différentes tresses. C'est ce qu'Ovide appelle _Colligere inc… |
+| 0114 | commentary[2].french_translation | Elle sépara ses cheveux. Elle les peigna, et les mit en différentes tresses. | Elle sépara ses cheveux. |
+| 0117 | footnotes[(c)].text | … in morem laterum figurantes, ut diu illasa permaneant, calcant atque compingunt. | … in morem laterum figurantes, ut diu illæsæ permaneant, calcant atque compingunt. |
+| 0128 | footnotes[(a)].text | 2 Machabées 6:21-23. | 2 Machabées 6:21-24. |
+| 0132 | footnotes[(b)].text | Homère, Iliade, chant Ι. … Στορεσὰν λέχος ὡς ἐκέλευε, Κώεά τε ῥ… | Homère, Iliade, chant 9. … Στορεσὰν λέχος ὡς ἐκέλευε, Κώεά τε ῥ… |
+| 0138 | verses[21].annotations | An dum. 3348. | An du M. 3348. |
+| 0149 | commentary[1].french_commentary | …n donna aux femmes qui étaient avec elles. Elle se couronna d'une branche d'olivi… | …n donna aux femmes qui étaient avec elle. Elle se couronna d'une branche d'olivi… |
+| 0154 | footnotes[(c)].text | Εἰς ὕψος τῶν ποιούντων ἐν Ἰσραήλ. La Vulgate lit, Exulta… | Εἰς ὕψος τῶν πονούντων ἐν Ἰσραήλ. La Vulgate lit, Exulta… |
+| 0156 | commentary[1].french_commentary | …pirent de rage de voir une telle audace. Le Grec est assez différent. Il ne parle point des Assyriens : ^{(b)} _Alors mon pauvre peuple a commencé à crier ; mes faibles citoyens ont été troublés ; ils ont élevé leurs voix, et s'en sont retournés._ Elle veut marquer apparemment ce qui se passa lors de la première sortie de ceux de Béthulie. Ils s'avancèrent jusque près du camp d'Holofernes. Ils jetèrent quelques cris : mais l'épouvante les ayant pris, ils revinrent à la ville, et n'osèrent plus attaquer l'ennemi, jusqu'à ce qu'ils lui virent prendre la fuite. Le Syriaque l'explique en un autre sens : _Alors cette armée consternée a commencé à crier : ils ont jeté des cris, mes faibles ennemis ; ils sont tombés par terre ; ils ont élevé leurs voix ; ils ont été froissés._ Cela ne peut s'entendre que des ennemis. Elle les appelle ses faibles, ses consternés, ses abattus, par une espèce de compassion méprisante. On peut fort bien donner ce sens au Grec, et je ne doute pas que ce ne soit la vraie explication du passage. | …pirent de rage de voir une telle audace. |
+| 0156 | commentary[1].french_translation | Alors le camp des Assyriens a été rempli d'hurlements, quand mes pauvres citoyens ont commencé à paraître. | None |
+| 0156 | commentary[1].latin_quote | TUNC ULULAVERUNT CASTRA ASSYRIORUM, QUANDO APPARUERUNT HUMILES MEI. | None |
+| 0156 | commentary[1].verse_ref | 13 | 12 |
+| 0156 | commentary[2].french_commentary | Des enfants encore tendres, encore jeunes. Ils n'ont fait aucune résistance ; des enfants les auraient percés. Le Syriaque est assez singulier : _Ils les ont percés, comme si c'eussent été des jeunes filles._ Ils se sont laissés mettre à mort sans combat. | Le Grec est assez différent. Il ne parle point des Assyriens : ^{(b)} _Alors mon pauvre peuple a commencé à crier ; mes faibles citoyens ont été troublés ; ils ont élevé leurs voix, et s'en sont retournés._ Elle veut marquer apparemment ce qui se passa lors de la première sortie de ceux de Béthulie. Ils s'avancèrent jusque près du camp d'Holofernes. Ils jetèrent quelques cris : mais l'épouvante les ayant pris, ils revinrent à la ville, et n'osèrent plus attaquer l'ennemi, jusqu'à ce qu'ils lui virent prendre la fuite. Le Syriaque l'explique en un autre sens : _Alors cette armée consternée a commencé à crier : ils ont jeté des cris, mes faibles ennemis ; ils sont tombés par terre ; ils ont élevé leurs voix ; ils ont été froissés._ Cela ne peut s'entendre que des ennemis. Elle les appelle ses faibles, ses consternés, ses abattus, par une espèce de compassion méprisante. On peut fort bien donner ce sens au Grec, et je ne doute pas que ce ne soit la vraie explication du passage. |
+| 0156 | commentary[2].french_translation | Les enfants des jeunes femmes les ont percés de coups. | Alors le camp des Assyriens a été rempli d'hurlements, quand mes pauvres citoyens ont commencé à paraître. |
+| 0156 | commentary[2].latin_quote | FILII PUELLARUM COMPUNXERUNT EOS. | TUNC ULULAVERUNT CASTRA ASSYRIORUM, QUANDO APPARUERUNT HUMILES MEI. |
+| 0156 | commentary[2].verse_ref | 14 | 13 |
+| 0156 | commentary[3].french_commentary | J'aimerais mieux suivre le Syriaque : _ils les ont tués comme des esclaves fugitifs._ Le Grec, et la Vulgate se peuvent très naturellement prendre en ce sens. Des esclaves surpris dans | Des enfants encore tendres, encore jeunes. Ils n'ont fait aucune résistance ; des enfants les auraient percés. Le Syriaque est assez singulier : _Ils les ont percés, comme si c'eussent été des jeunes filles._ Ils se sont laissés mettre à mort sans combat. |
+| 0156 | commentary[3].french_translation | Ils les ont tués comme de petits garçons qui s'enfuient. | Les enfants des jeunes femmes les ont percés de coups. |
+| 0156 | commentary[3].latin_quote | SICUT PUEROS FUGIENTES OCCIDERUNT EOS. | FILII PUELLARUM COMPUNXERUNT EOS. |
+| 0156 | commentary[4].chapter |  | 16 |
+| 0156 | commentary[4].commentary_id |  | 4 |
+| 0156 | commentary[4].french_commentary |  | J'aimerais mieux suivre le Syriaque : _ils les ont tués comme des esclaves fugitifs._ Le Grec, et la Vulgate se peuvent très naturellement prendre en ce sens. Des esclaves surpris dans |
+| 0156 | commentary[4].french_translation |  | Ils les ont tués comme de petits garçons qui s'enfuient. |
+| 0156 | commentary[4].latin_quote |  | SICUT PUEROS FUGIENTES OCCIDERUNT EOS. |
+| 0156 | commentary[4].verse_ref |  | 14 |
