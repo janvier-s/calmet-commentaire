@@ -12,7 +12,7 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
 - [ ] References left as they are but not certain: p181 (a) 1 Cor. (print II. 5, ours 11:8); p610 (g) Ezekiel (print XXII. 13, ours 25:13; 38:13 also possible); p127 (e) and others outside the Bible were not looked up in the cited work.
 - [x] Unclear Greek notes: p551 (a), p711 (b), p711 (f) were right; p828 (d) is Κρυφιαστάς (ϛ = στ).
 - [ ] Second look at accents and breathings in the Greek notes fixed in December 2026; most were read on the Vienna scan only.
-- [ ] Non-Bible references to confirm: p811 (a) Augustine (print ch. 61, ours 84), p685 (c) Dioscorides (ours now follows the print, chapter 16; the mandrake chapter may be another).
+- [ ] Non-Bible references to confirm: p397 (b) Jerome on Matthew (print IV. 9, ours 14:9), p811 (a) Augustine (print ch. 61, ours 84), p685 (c) Dioscorides (ours now follows the print, chapter 16; the mandrake chapter may be another).
 - [ ] Choices listed under "For you to decide" in `~/Work/00-09-system/02-scratch/calmet-compare/verification.md`.
 - [x] Preface errata (Vienna image 986) applied to `data/01_genese/raw_json/intro` (old spelling, not in git): p11, p39, p40 (two), p59, p68, p71; the others were already right.
 - [ ] Preface and dissertations: no modernized text yet; `raw_json/intro/04_dissertation/page_0054.json` is not valid JSON; running heads still say PREFACE where the errata wants DISSERTATIONS.
