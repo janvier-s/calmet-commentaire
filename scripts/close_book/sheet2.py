@@ -9,7 +9,8 @@ def rng(s):
     return out
 import sys
 ids=rng(sys.argv[1])
-def path(n): return "/Volumes/muzik4djay/commentary/archive/calmet_onb/01_genese_1707/page_%04d.jpg"%n
+import book
+def path(n): return str(book.image(n))
 font=ImageFont.truetype("/System/Library/Fonts/Helvetica.ttc",20)
 cells=[];cache={}
 for k in ids:

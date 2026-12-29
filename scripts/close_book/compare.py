@@ -1,5 +1,7 @@
 import json,glob,os,re,unicodedata,bisect,difflib,collections,pickle
-P=os.path.expanduser("~/Work/30-39-publications/31-calmet/31.01-calmet-commentaire")
+import sys
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import book
 def fold(w):
     w=w.lower().replace("æ","ae").replace("œ","oe").replace("&","et")
     w="".join(c for c in unicodedata.normalize("NFD",w) if not unicodedata.combining(c))
@@ -21,14 +23,13 @@ def walk(o):
         for k,v in o.items():
             if k in("footnotes","tags","marker","verse_ref","book_title","chapter_number","book_end_marker","commentary_id","chapter","verse_number","number","type","id"): continue
             yield from walk(v)
-for f in sorted(glob.glob(P+"/data/01_genese/normalized/page_*.json")):
-    pg=int(f[-9:-5])
-    for s in walk(json.load(open(f))):
+for pg in book.PAGES:
+    for s in walk(book.page(pg)):
         s=re.sub(r"\^\{[^}]*\}|\([a-z]\)|[_*{}^]"," ",s)
         M+=[(a,b,pg) for a,b in toks(s)]
 # OCR
 O=[]  # (fold, raw, image, box, conf)
-for f in sorted(glob.glob(P+"/scripts/cache/onb_ocr/01_genese_1707/page_*.json")):
+for f in map(str,book.ocr_files()):
     pg=int(f[-9:-5]); d=json.load(open(f)); H=d["size"][1]; note=False; ws=[]
     for n,l in enumerate(d["lines"]):
         t=" ".join(w["t"] for w in l["words"]); y=l["box"][1]
@@ -76,6 +77,6 @@ for o in ops:
     if o[2]==o[1] and o[4]==o[3]: continue
     if mg and o[0]=="equal"==mg[-1][0]: mg[-1]=("equal",mg[-1][1],o[2],mg[-1][3],o[4])
     else: mg.append(o)
-pickle.dump((M,O,mg),open(os.path.dirname(__file__)+"/align.pkl","wb"))
+pickle.dump((M,O,mg),open("align.pkl","wb"))
 eq=sum(o[2]-o[1] for o in mg if o[0]=="equal")
 print("modern",len(A),"ocr",len(B),"anchors",len(ch),"matched %.1f%% of modern"%(100*eq/len(A)))

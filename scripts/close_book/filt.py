@@ -1,5 +1,6 @@
 import pickle,re,collections,glob,json,os
-exec(open("compare.py").read().split("# modernised text")[0])
+import sys
+exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"compare.py")).read().split("# modernised text")[0])
 M,O,ops=pickle.load(open("align.pkl","rb"));C=pickle.load(open("rest.pkl","rb"))
 def rom(s):
     v={"i":1,"v":5,"x":10,"l":50,"c":100};t=0
@@ -23,7 +24,7 @@ fm=collections.Counter(m[0] for m in M); fo=collections.Counter(o[0] for o in O)
 pages={}
 def page(n):
     if n not in pages:
-        f=P+"/scripts/cache/onb_ocr/01_genese_1707/page_%04d.json"%n
+        f=str(book.ocr_file(n))
         t=" ".join(w["t"] for l in json.load(open(f))["lines"] for w in l["words"]) if os.path.exists(f) else ""
         pages[n]="".join(a for a,b in toks(re.sub(r"[¬\-] ","",t)))
     return pages[n]

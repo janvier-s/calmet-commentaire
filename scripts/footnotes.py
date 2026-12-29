@@ -683,6 +683,21 @@ def script_kept(old, new):
     return all(x in b or (not HEB_SEG.fullmatch(x) and len(x.split()) <= 3) for x in a)
 
 
+def script_letters(t):
+    """The Greek and Hebrew letters of a text: no accents, breathings, points or final forms."""
+    t = unicodedata.normalize("NFD", t or "").lower().replace("ς", "σ")
+    return "".join(c for c in t if "α" <= c <= "ω" or "א" <= c <= "ת")
+
+
+def script_from_print(old, new, raw):
+    """May `new` replace `old` without a reading of the scan? Yes if it keeps the Greek and Hebrew letters
+    (or only writes a short title out in French), or gives exactly those of the first transcription. A model
+    or a Bible lookup that puts in the classical or Septuagint wording is caught here."""
+    letters = script_letters(new)
+    return (letters == script_letters(old) or script_kept(old, new)
+            or bool(letters) and letters == script_letters(raw))
+
+
 def numbers(t):
     """The numbers a text holds, arabic or Roman (XXXII., cxiii)."""
     out = {int(x) for x in re.findall(r"\d+", t or "")}
@@ -1207,8 +1222,9 @@ HOLD = {"hebrew", "hebrew-recheck", "uncertain-fill-unclear", "uncertain-fill-as
 
 
 def apply(volume, lo, hi, hold=True):
-    """Write the proposals into normalized/. Notes whose flags need a look are left (listed),
-    unless hold is False (--no-hold)."""
+    """Write the proposals into normalized/. Notes whose flags need a look are left (listed), and notes
+    whose Greek or Hebrew would differ from the first transcription (script_from_print), unless hold is
+    False (--no-hold)."""
     data = json.loads((OUT_DIR / f"{volume}.json").read_text(encoding="utf-8"))
     by_page = defaultdict(dict)
     held = []
@@ -1224,9 +1240,18 @@ def apply(volume, lo, hi, hold=True):
         p = DATA / volume / "normalized" / f"{page}.json"
         raw = p.read_text(encoding="utf-8")
         d = json.loads(raw)
+        printed = {}
+        try:
+            rd = json.loads((DATA / volume / "raw_json" / "commentaire" / f"{page}.json").read_text(encoding="utf-8"))
+            printed = {marker_key(x.get("marker")): x.get("text") or "" for x in rd.get("footnotes") or []}
+        except (OSError, json.JSONDecodeError):
+            pass  # no transcription to compare with: a changed note is held
         for fn in d.get("footnotes") or []:
             n = ns.get(fn["marker"])
             if n and fn["text"] == n["text"]:
+                if hold and not script_from_print(n["text"], n["proposed"], printed.get(marker_key(fn["marker"]), "")):
+                    held.append(n["id"])
+                    continue
                 fn["text"] = n["proposed"]
                 changed += 1
         p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + ("\n" if raw.endswith("\n") else ""), encoding="utf-8")

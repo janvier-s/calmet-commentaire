@@ -1,6 +1,8 @@
 """Flag reference notes whose numbers or names differ from the first transcription (raw_json)."""
 import json,re,collections,unicodedata,sys
-B='data/01_genese'
+import book
+from book import DATA
+B=str(DATA/book.VOL)
 V=dict(i=1,v=5,x=10,l=50,c=100)
 def rom(s): return sum(-V[c] if i+1<len(s) and V[c]<V[s[i+1]] else V[c] for i,c in enumerate(s))
 def nums(s):
@@ -18,7 +20,7 @@ def match(n,ours):
     n2=ALIAS.get(n,n)
     return any(o.startswith(n2[:3]) or o.startswith(n[:3]) for o in ours)
 out=[];total=0;noraw=[]
-for p in range(99,953):
+for p in book.PAGES:
     try: n=json.load(open(f'{B}/normalized/page_{p:04d}.json'));r=json.loads(open(f'{B}/raw_json/commentaire/page_{p:04d}.json').read(),strict=False)
     except (FileNotFoundError,json.JSONDecodeError): print('skip',p);continue
     rm={x['marker']:x['text'] for x in r.get('footnotes',[])}
