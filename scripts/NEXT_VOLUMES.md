@@ -154,7 +154,10 @@ Do one volume at a time and check each step's output before the next. `<vol>` is
     held until the cause is found.
 15. **Footnotes** (§10): references and authors written out in French, Hebrew and Greek
     checked, doubtful notes settled from context. Of what is left, the agent review settles what it can on
-    the scans; Hebrew and Greek stay with the user.
+    the scans, Hebrew and Greek included (the user, Dec 29, 2026: they cannot read them, so no card waits for them).
+    What it leaves open in Greek or Hebrew the agent settles on an enlarged Vienna image: the print's reading, or the
+    correct form where the printer slipped, listed in the book's report. The review reads the Vienna image wherever
+    `close_book/volumes.json` maps the volume to the same edition.
 16. `python3 chapter_refs.py <vol>`, then with `--apply`: references naming no book
     ("Chapitre XXXI. 3." → "chapitre 31:3"). Then `python3 modernize_refs.py <vol>`, then with
     `--apply` (twice: a first pass can open a second), then `python3 roman_refs.py <vol>` and

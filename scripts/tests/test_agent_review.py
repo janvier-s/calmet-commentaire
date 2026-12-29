@@ -326,3 +326,18 @@ def test_page_turn_has_separate_verse_context_even_with_commentary(st):
         assert '"chapter": 13, "verse": 29, "opening": "Versus 29"' in prompt
         assert 'Versus 31' in prompt and 'Versus 28' not in prompt
         assert 'Versus 31' not in prompt.split("ENTRIES:")[-1]
+
+
+def test_the_vienna_image_is_read_where_it_shows_the_same_edition(tmp_path):
+    class Store:
+        def scan(self, vol, page):
+            return "own scan"
+    table = tmp_path / "volumes.json"
+    table.write_text('{"19_esther": {"onb": "esther_1712", "offset": 550}, "20_job": {"onb": "job"}}')
+    img = tmp_path / "esther_1712" / "page_0601.jpg"
+    img.parent.mkdir()
+    img.write_bytes(b"x")
+    best = lambda vol, page: A.best_scan(Store(), vol, page, table, tmp_path)
+    assert best("19_esther", 51) == img
+    assert best("19_esther", 52) == "own scan"  # image missing
+    assert best("20_job", 51) == best("47_matthieu", 51) == "own scan"  # no offset, not mapped

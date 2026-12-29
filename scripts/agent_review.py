@@ -25,6 +25,7 @@ Options: --write --log --sample N --again --force --no-suggest (no Opus) --jobs 
 import argparse
 import hashlib
 import json
+import os
 import random
 import re
 import sys
@@ -41,6 +42,8 @@ from paths import DATA, DOCS, SCRIPTS, STUDIUM
 
 REPORTS = STUDIUM / "reports" / "agent_review"
 PROMPT = SCRIPTS / "agent_prompt.txt"
+VIENNA = SCRIPTS / "close_book" / "volumes.json"
+ONB = Path(os.environ.get("CALMET_ONB") or "/Volumes/muzik4djay/commentary/archive/calmet_onb")
 WRONG_MAX = 0.01     # agreed changes the owner undid, of those judged: above it the volume is held
 FAIL_MAX = 0.10      # pages a reader failed on: above it the run stops...
 FAIL_AFTER = 10      # ...once this many were tried
@@ -119,10 +122,20 @@ def respell(text):
 
 # ---- one page ---------------------------------------------------------------------
 
+def best_scan(store, vol, page, table=VIENNA, onb=ONB):
+    """The Vienna image where close_book/volumes.json gives the same edition there, else the page's own scan."""
+    v = json.loads(Path(table).read_text(encoding="utf-8")).get(vol, {})
+    if v.get("offset") is not None:
+        img = Path(onb) / v["onb"] / f"page_{page + v['offset']:04d}.jpg"
+        if img.exists():
+            return img
+    return store.scan(vol, page)
+
+
 def read_page(store, vol, page, items, models, ask=R.ask, suggest=True, respell=respell):
     """Both readings of a page and what the gate makes of them. Nothing is written."""
     data, version = store.read(vol, page)
-    scan = store.scan(vol, page)
+    scan = best_scan(store, vol, page)
     if not scan:
         raise R.ReaderError("no scan")
     near = [store.read(vol, p)[0] if store.path(vol, p).exists() else None for p in (page - 1, page + 1)]
@@ -505,7 +518,7 @@ def seed(store, vol, pages, models, count, jobs=6, ask=R.ask, say=print, plausib
     def work(p, m):
         page, _ = store.read(vol, p)
         bad, planted = plant(page, count, random.Random(f"{vol}/{p}"), plausible)
-        got = ask(m, build_prompt(bad, []), store.scan(vol, p + 10 if wrong_scan else p))
+        got = ask(m, build_prompt(bad, []), best_scan(store, vol, p + 10 if wrong_scan else p))
         right, extra = score(bad, planted, got["answer"]["edits"])
         return {"page": p, "model": m, "planted": planted, "right": right, "extra": extra,
                 "problems": got["answer"]["problems"], "readable": got["answer"]["readable"], "seconds": got["seconds"], "usage": got["usage"]}

@@ -60,6 +60,6 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
 
 ## Esther (19_esther)
 
-- [ ] 141 open cards in the review editor, mostly Greek and Hebrew (p75 (b), p159 (d), p172 (a)).
+- [x] Settled the 141 open cards, mostly Greek and Hebrew, on enlarged Vienna images.
 - [ ] The JesusMarie images in `source_images/commentaire/` are 4 pages behind the text from p53 on.
 - [ ] Italics check (`ocr_gaps.py`) not run. See the [report](../docs/changes/19_esther.md).

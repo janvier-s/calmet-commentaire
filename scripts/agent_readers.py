@@ -98,7 +98,7 @@ def ask(model, prompt, scan, schema=SCHEMA, cache=None, run=subprocess.run):
         return dict(json.loads(f.read_text(encoding="utf-8")), cached=True)
     folder = Path(tempfile.mkdtemp(prefix="calmet_reader_")).resolve()
     try:
-        img = folder / "scan.png"
+        img = folder / f"scan{Path(scan).suffix.lower()}"
         shutil.copyfile(scan, img)
         argv, on_stdin = command(model, folder, schema)
         text = prompt.replace("{scan}", str(img))
