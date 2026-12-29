@@ -4,18 +4,30 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
 
 ## Genesis
 - [x] Compare the Latin footnotes with the print (78 fixes; `scripts/close_book/latin.py`, `fix_latin*.py`).
-- [ ] p382 (b): Greek letters unclear on both scans. (p139 (a) and p275 (a): both scans have "aliquam lucernem" and "universa"; ours keeps the correct forms.)
+- [x] p382 (b): settled on the Vienna scan enlarged: one rho, the second is the ρα ligature; now ἀρακτήνη (agrees with « l'Aracene » in the commentary). (p139 (a) and p275 (a): both scans have "aliquam lucernem" and "universa"; ours keeps the correct forms.)
 - [x] French reference notes: compared with the first transcription (`scripts/close_book/refs.py`), differences checked on the print (`fix_refs.py`).
 - [x] Hebrew footnotes compared with the Vienna print (scripts/close_book/fix_hebrew.py, 2026-12-29).
 - [x] Print misprinted on both scans, ours kept: p244 (c) נוה; p406 (g) דחלה; p472 (d) אברהם; p474 (e) תחבר; p511 (b) נה; p556 (c) מנגב; p762 (b) עד; p764 (c) כיוב.
 - [x] References that differ from the print checked against the Vulgate (`docs/changes/01_genese_refs.md`): p140 (c), p805 (d), p919 (g) back to the print; p900 (f) Augustine is on Psalm 77:9 (the OCR read 87).
-- [ ] References left as they are but not certain: p181 (a) 1 Cor. (print II. 5, ours 11:8); p610 (g) Ezekiel (print XXII. 13, ours 25:13; 38:13 also possible); p127 (e) and others outside the Bible were not looked up in the cited work.
+- [x] p181 (a) 1 Cor.: both scans print « II. 5 » (II = 11). Ours 11:8 kept: 11:8 (mulier ex viro) is what the sentence needs; the 5 is taken as a misprint.
+- [x] p610 (g) Ezekiel: both scans print « XXII. 13 & XXVII. 15 ». Ours 25:13 kept: it names Dedan in Idumea, the city the sentence is about (XXII for XXV); 27:15 covers the merchants. 38:13 fits less.
+- [ ] p127 (e) and other references outside the Bible not listed below: not looked up in the cited work.
 - [x] Unclear Greek notes: p551 (a), p711 (b), p711 (f) were right; p828 (d) is Κρυφιαστάς (ϛ = στ).
 - [ ] Second look at accents and breathings in the Greek notes fixed in December 2026; most were read on the Vienna scan only.
-- [ ] Non-Bible references to confirm: p397 (b) Jerome on Matthew (print IV. 9, ours 14:9), p811 (a) Augustine (print ch. 61, ours 84), p685 (c) Dioscorides (ours now follows the print, chapter 16; the mandrake chapter may be another).
+- [x] p397 (b) Jerome on Matthew 14:9: the comment on « contristatus est rex » is Jerome's remark that Scripture speaks by the common opinion (seen in English quotation only, not in a Latin edition). Print IV. 9 = XIV. 9 with the X lost.
+- [ ] p397 (b) « livre 2, Contre Helvidius » (print II): that work is usually one book; not looked into.
+- [x] p811 (a) Augustine, Contra Faustum 22.61: right (ours was already back to 61 since 2275a15fa). Ch. 61 treats Judah and Tamar and quotes Ezekiel 16:52, note (b).
+- [ ] p685 (c) Dioscorides: both scans print « c. 16 »; ours follows. The mandrake chapter is IV.75 in Wellmann's edition; the numbering of the editions Calmet used (76 would explain the print) was not verified, so left.
 - [ ] Choices listed under "For you to decide" in `~/Work/00-09-system/02-scratch/calmet-compare/verification.md`.
-- [x] Preface errata (Vienna image 986) applied to `data/01_genese/raw_json/intro` (old spelling, not in git): p11, p39, p40 (two), p59, p68, p71; the others were already right.
-- [ ] Preface and dissertations: no modernized text yet; `raw_json/intro/04_dissertation/page_0054.json` is not valid JSON; running heads still say PREFACE where the errata wants DISSERTATIONS.
+- [x] Preface errata (Vienna image 986) applied to `data/01_genese/raw_json/intro` (old spelling, not in git): p11, p39, p40 (two), p59, p68, p71, and p6 (« en rebutent » → « rebutent », missed the first time).
+- [x] Preface (intro pages 9-28) modernized, read page by page against the print: `data/01_genese/intro/03_preface/` (copy of the first version in `~/Data/31.01-calmet/genese_modern_preface_2026-12-29/`). Edits: `scripts/close_book/intro/fixes.py`.
+- [ ] Where should modernized preface and dissertations live in the repo? `normalized/page_0001-0098` numbers are free, but export and the audit would read them as commentary pages. User to decide.
+- [ ] Dissertations (intro pages 29-93): not modernized. The first transcription drops and rewrites text there often (see RUNBOOK 6c); the word diffs list the places. Footnotes not checked.
+- [ ] Front matter (pages 1-8) and chronological table (94-98): not modernized.
+- [x] `page_0054.json` repaired (the end of note (c) typed from the Vienna page), dissertation running heads now DISSERTATIONS (raw_json, pages 30-93).
+- [ ] `raw_json/intro/03_preface` itself still has the omissions and wrong words found (only the modernized copy is corrected).
+- [ ] Preface footnotes are kept as printed (long s, & written « et »), not written out in French as in the commentary.
+- [ ] Preface, to check: two readings taken against both scans for sense: « inspiré de Dieu » (p22, print « inspiré Dieu »), « sens complet » (p19, print « compler »). p17 differs between the two scans (« supposé pourtant … ne soit pas » in ours, « quoique pourtant … soit » in Vienna); ours kept, as the errata wants.
 - [ ] Commentary errata listed as not applied in `raw_json/fin/02_errata/preface_corrections.json`: not rechecked.
 
 ## Other books

@@ -91,6 +91,26 @@ The last printed errata block is "Errata de la préface" (Genesis: Vienna image 
 only raw_json: old spelling, not in git, so copy the folder before editing. The JSON summary in
 `raw_json/fin/02_errata` missed two entries: read the image.
 
+## 6c. Modernizing the preface and dissertations
+
+`raw_json/intro` is not a faithful transcription: it drops clauses, swaps words and rewrites Greek
+(Genesis preface: about ten passages lost or changed, one paragraph end at a page turn). Never
+modernize it without reading the print.
+
+`close_book/intro/` (Genesis, paths fixed): `lib.py` runs the rule pass (`clean_mechanical`,
+`modernize_inplace`, then `gfix.py` for what they leave: -ez plurals, -oit, très-) and diffs the
+words against the Vienna OCR (`cache/onb_ocr`, Vienna image = intro page + 6). `review.py PAGES`
+lists the differences, `page_text.py PAGE 0|1` prints a page, `fixes.py` holds every hand edit,
+`apply.py` writes `intro/`, `verify.py` checks the result. Then write the footnotes out in French (`expand_notes.py`;
+rerunning `apply.py` undoes it).
+
+- Read each whole page image (`source_images/intro/done/page_NNNN.png`): the diff alone misses
+  single small words and the two ends of a page.
+- Check every page turn: the text can stop mid-word on one page and the rest be missing.
+- Compare each Greek note with the print: the transcription gives dictionary forms (Τίτλος for Τίτλους).
+- Before changing a word because Vienna differs, look at our own scan and the errata: the two copies
+  are not the same printing everywhere.
+
 ## 7. Verify and log
 
 - Tests: `uv run --no-project --with pytest --with pillow --with numpy python -m pytest tests -q`.
