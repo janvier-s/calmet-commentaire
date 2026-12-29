@@ -39,3 +39,15 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
 - [x] Applied the three corrections on Vienna image 757. Printed p350, line 22, is dissertation
   p20 in raw_json (untracked). The backup is in ~/Data/31.01-calmet/judith_raw_json_before_errata_2026-12-29_hLRcq6w1.
   Printed pp423 and 424 are commentary pp93 and 94. The errata change only the commentary there.
+- [x] Read p47 (f) again on a closer crop. Both the Greek and the Latin version comment
+  are present. Cleared its rescan request.
+- [ ] Decide whether to retain Josué 15:3 on p63 (i) or use 15:23, and whether to point
+  p80 (d) back to the commentary on Judith 3:13-14. See the [reference checks](../docs/changes/18_judith_refs.md).
+- [ ] Review the placement of p131 (a). Both copies put the call by Vasthi, though the name
+  in the note fits the end of p130. The printed position is preserved.
+- [ ] Check the least clear Greek type on pp52 (a) Ἄγγη, 60 (a) Κατεστρατοπέδευσεν,
+  71 (a) πόνῳ, 74 (c) αἱ οἰκίαι, 115 (d) Χλιδόσπουν, 132 (b) chant Ι and 155 (a) ἐοῦσα.
+  Note 150 (e) retains the apparent printed Olea. The end of the word is faint.
+- [ ] Non-biblical citations were read on the scans only. No independent collation
+  of the works cited, general introduction pass or paid agent review was done.
+  The local quotation check alone leaves 226 references without an automatic verdict.
