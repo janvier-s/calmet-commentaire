@@ -62,19 +62,18 @@
     },
     {
       "marker": "(d)",
-      "text": "ותפדע Sym. Ἀπολύσεις. Interficies. Samar. Παραδόσεις. 70. Ἀλλάξεις. Theodot. Ναζαρέσεις. Decollabis.",
+      "text": "ערפתו Symmaque : Ἀποκτενεῖς. Interficies. Le Samaritain : Παραδώσεις. Les Septante : Λυτρώσῃ. Théodotion : Νωτοκοπήσεις. Decollabis.",
       "tags": [
         "hebrew",
         "greek",
-        "versions",
-        "latin",
-        "abbrev"
+        "versions"
       ]
     },
     {
       "marker": "(e)",
-      "text": "Aquila. Tenóntóseis.",
+      "text": "Aquila : Τενοντώσεις.",
       "tags": [
+        "greek",
         "versions"
       ]
     },
@@ -94,7 +93,7 @@
     },
     {
       "marker": "(h)",
-      "text": "Ovide, Fastes, livre 1. Hellespontiaca hostia grata Deo.",
+      "text": "Ovide, Fastes, livre 1. Hellespontiaco hostia grata Deo.",
       "tags": [
         "classical",
         "latin"
@@ -102,10 +101,16 @@
     },
     {
       "marker": "(i)",
-      "text": "De Iside et Osiride.",
+      "text": "D'Isis et d'Osiris.",
       "tags": [
         "classical",
-        "latin"
+        "title"
+      ],
+      "titles": [
+        {
+          "fr": "D'Isis et d'Osiris",
+          "original": "De Iside et Osiride"
+        }
       ]
     }
   ],
