@@ -174,3 +174,6 @@ pass in the editor, the merge's push, and publishing (§8).
   image number or 330 from the printed page number to get our page. Check both ends of a shared book.
 - Judith's errata are on Vienna image 757 and `data/19_esther/source_images/fin/errata/page_0203.png`.
   Read the whole Judith block. Its first entry concerns the dissertation, before the commentary.
+- Include tagged notes and placeholders such as [UNCERTAIN GREEK] and [HEBREW] in the language
+  sheets. Looking only for letters missed Judith 36 (e) and 153 (a). Check both columns together
+  when a note crosses the divider, especially if a second marker appears in its transcription.
