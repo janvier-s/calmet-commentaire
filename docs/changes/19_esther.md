@@ -25,7 +25,7 @@ All 130 pages match at offset 550 with 0 exceptions in `book.py check`.
   (e.g. `méritent pas` to `par`, `confiance` to `constance`, `faudra` to `saura`, `seul sceau`,
   `dans lesquels`, `Mardochæus, Soratha`, `Principum`, `residebat`, `ferebatur`, `confirma la`,
   `Bugæus`, `Bugatha` on p124, `Holopherne` to `Holofernes`, `Myse-macédoniens`, `cæsim`, `picturæ`,
-  `VIGINTI-SEPTEM`, `hoc Imperio`, `lassam`, `confeßos jußit` to `confessos jussit`, `An du M. 3495.`
+  `VIGINTI-SEPTEM`, `hoc Imperio`, `confeßos jußit` to `confessos jussit`, `An du M. 3495.`
   fixes including leaked `An du M.` on p90), plus 14 commentary/verse/footnote punctuation fixes.
   Kept `boisson` as the modern equivalent of 18c `boite`/`boitte` (pp. 63, 120) and `Bagatha`/
   `Bagathan` outside p124's Greek `Bugatha`.
@@ -34,17 +34,28 @@ All 130 pages match at offset 550 with 0 exceptions in `book.py check`.
   `25:13`, matching the print, and `Sophonie 1:3`); confirmed `p98 (b)` (`3 Rois 20:31-32`),
   `p143 (a)` (`Deutéronome 17:18`), and the rest were already right on the shifted pages.
 
-## Open / not yet done (asking the user)
+- **Agent review (all 130 pages, 0 failed):** 211 changes applied, 124 of them settled by Opus.
+  Pages 51 to 126 were read by Sonnet and Gemini, 127 to 180 by Sonnet and Opus (Gemini was at its
+  limit), so on those Opus was both reader and tie-breaker. Undone afterwards, to keep the user's
+  decisions: `boite` (pp. 63, 120) and Herodotus `42.` (p52).
+- **Fixed by hand from the review's problem notes:** comment printed in roman moved out of the
+  translation (pp. 99, 155, 177), the end of the previous note split from the verse 12 note (p168), verse 4
+  for `Dixitque Mardochæus` (p147), leaked `An du M.` (p80), and line-start quotation marks removed
+  (pp. 80, 144, 162). The closing marks on pp. 80, 144 and 163 are ours: the print has none.
+
+## Open / not yet done
 
 - **p52 Herodotus reference:** print says `Livre 3. c. 42.`, ours keeps `92.` (3.92 lists the 20
   satrapies; parasangs are actually in 6.42).
 - **p130 (b) `xlvi. 9.`:** print omits the book name after `Sap. XII. 12.` (Sagesse has 19 chapters).
 - **p142 (a) Hebrew:** both scans print `מאוך` / `מרדו כי`; corrected to `מאוד` / `מרדכי`.
 - **p91 (a) Hebrew:** print reads `תורתיהם`; ours kept Masoretic `דתיהם`.
-- **Step 5 italics (`ocr_gaps.py`)** and **10 random whole-page re-reads:** not yet run (JesusMarie
-  `source_images/commentaire/` is still unshifted by 4 pages relative to `normalized/page_0053..0180`).
-- **Paid agent review, merge to `main`, push, closing GitHub issue #19, and publishing:** waiting on
-  the user's OK.
+- **141 open cards in the review editor** (66 held, 75 where the readers differ), mostly Greek and Hebrew.
+  So the Greek is less settled than "Fixed all 140 Greek notes" above says: e.g. p75 (b) `τῶ Σαου`
+  (print `τῷ θείῳ`), p159 (d) garbled Arrian quotation, p172 (a) whose right-hand column belongs to (b).
+- **Step 5 italics (`ocr_gaps.py`):** not run. The JesusMarie images in `source_images/commentaire/`
+  are 4 pages behind `normalized/` from p53 on; the review used Vienna images instead.
+- **Publishing:** not done.
 - **Intro / dissertations** and full collation of non-Bible sources: outside this pass.
 
 ## Field changes by commit
@@ -6995,3 +7006,312 @@ All 130 pages match at offset 550 with 0 exceptions in `book.py check`.
 | 0169 | commentary[2].french_commentary | …ût vu le visage d'un Dieu, ou d'un Ange : Et Achis dit à David : ^{(c)} _Vous ête… | …ût vu le visage d'un Dieu, ou d'un Ange ; Et Achis dit à David : ^{(c)} _Vous ête… |
 | 0174 | commentary[2].french_commentary | …s _Macédoniens Caduéniens_ dans la Lydie ;^{(d)} des _Macédoniens Hircaniens_ dans l'Ionie ;^{(e)} des _Macédoniens Aschilaces_ dans… | …s _Macédoniens Caduéniens_ dans la Lydie,^{(d)} des _Macédoniens Hircaniens_ dans l'Ionie,^{(e)} des _Macédoniens Aschilaces_ dans… |
 | 0175 | commentary[1].french_commentary | …à fait au temps auquel vivait ce Prince ; mais les Hébreux n'avaient pas là-dessu… | …à fait au temps auquel vivait ce Prince : mais les Hébreux n'avaient pas là-dessu… |
+
+## 8d1b3d73e esther: apply agent review batch 1 (pp. 51-126, keep p52 3.92)
+
+136 fields.
+
+| page | field | before | after |
+|---|---|---|---|
+| 0052 | commentary[1].verse_ref | 1 | 1 |
+| 0052 | commentary[2].verse_ref | 1 | 1 |
+| 0055 | commentary[1].verse_ref | 3 | 3 |
+| 0055 | commentary[2].verse_ref | 3 | 3 |
+| 0055 | verses[3].french | …e à tous les Princes de sa Cour, à tous les Officiers, aux plus braves d'entre le… | …e à tous les Princes de sa Cour, à tous ses Officiers, aux plus braves d'entre le… |
+| 0055 | verses[3].latin | …is fortissimis Persarum, et Medorum inclitis, et præfectis Provinciarum coram se. | …is fortissimis Persarum, et Medorum inclytis, et præfectis Provinciarum coram se. |
+| 0056 | commentary[1].french_commentary | …quatre cents talents, qui font deux cents quarante mille écus, en ne prenant le t… | …quatre cents talents, qui font deux cent quarante mille écus, en ne prenant le t… |
+| 0056 | commentary[1].verse_ref | 4 | 4 |
+| 0056 | commentary[2].verse_ref | 4 | 4 |
+| 0058 | footnotes[(c)].text | … domestique, livre 5, page 830. Voyez, si places, Cicéron, De la vieillesse. | … domestique, livre 5, page 830. Voyez, s'il vous plaît, Cicéron, De la vieillesse. |
+| 0059 | commentary[2].french_commentary | …ait d'Espagne, et dont les femmes se parent comme des choses les plus fines, et … | …ait d'Espagne, et dont les femmes se paraient comme des choses les plus fines, et … |
+| 0059 | verses[6].latin | Et pendebant ex omni parte tentoria aerii coloris, et carbasini ac hyacinthini, sustentata funibus byssinis, atque purpureis, qui eburneis circulis inserti erant, et columnis marmoreis fulciebantur. Lectuli quoque aurei et argentei, super pavimentum, smaragdino, et pario stratum lapide, dispositi erant : quod mira varietate pictura decorabat. | Et pendebant ex omni parte tentoria aërii coloris, et carbasini ac hyacinthini, sustentata funibus byssinis, atque purpureis, qui eburneis circulis inserti erant, et columnis marmoreis fulciebantur. Lectuli quoque aurei et argentei, super pavimentum, smaragdino, et pario stratum lapide, dispositi erant : quod mirâ varietate pictura decorabat. |
+| 0061 | commentary[1].french_commentary | … où l'on avait inséré des onyx : _Calcatusque tuo sub pede lucet onyx_. Et Sénèque parlant du luxe des Romains : ^{(b)} _Eo deliciarum pervenimus, ut nisi gemmas c… | … où l'on avait inséré des onyx : _Calcatúsque tuo sub pede lucet onyx_. Et Sénèque parlant du luxe des Romains : ^{(b)} _Eò deliciarum pervenimus, ut nisi gemmas c… |
+| 0061 | commentary[1].verse_ref | 6 | 6 |
+| 0061 | commentary[2].french_commentary | …ses couleurs : _Parvis è testulis, tinctisque in varios colores_. Agrippa mit un … | …ses couleurs : _Parvis è testulis, tinctísque in varios colores_. Agrippa mit un … |
+| 0061 | commentary[2].verse_ref | 6 | 6 |
+| 0061 | footnotes[(b)].text | Sénèque, Lettre 85. | Sénèque, Lettre 86. |
+| 0061 | footnotes[(h)].text | …e, Des pierres ; Horace, Satires, livre 2, satire 2 ; Silius Italicus, livre 12, … | …e, Des pierres ; Horace, Satires, livre 1, satire 2 ; Silius Italicus, livre 12, … |
+| 0062 | commentary[1].verse_ref | 6 | 6 |
+| 0062 | commentary[2].verse_ref | 7 | 7 |
+| 0062 | footnotes[(b)].text | Pline, Histoire naturelle, livre 35, chapitre 3. | Pline, Histoire naturelle, livre 33, chapitre 3. |
+| 0062 | verses[7].latin | …erebantur. Vinum quoque, ut magnificentia Regia dignum erat, abundans, et præcipuum pon… | …erebantur. Vinum quoque, ut magnificentiâ Regiâ dignum erat, abundans, et præcipuum pon… |
+| 0063 | commentary[1].french_commentary | …excellent, et en abondance, et de la boisson du Roi._ Un Exemplaire Grec ancien, don… | …excellent, et en abondance, et de la boite du Roi._ Un Exemplaire Grec ancien, don… |
+| 0063 | commentary[1].verse_ref | 7 | 7 |
+| 0063 | commentary[2].verse_ref | 8 | 8 |
+| 0064 | commentary[1].french_commentary | An du M. repas, il envoya à chaque table un homme de sa part, pour y présider, et pour y conserver l'honnête liberté dont il voulait que chacun jouît. On remarque dans l'Écriture, et dans les Profanes la coutume que l'on vient de toucher, d'établir à table un Roi du festin : ^{(a)} _Vous ont-ils établi Chef du repas ?_ dit l'Ecclésiastique, _ne vous en élevez point ; mais soyez au milieu d'eux comme l'un d'entre eux. Ayez soin de tout, et ne vous asseyez point, que vous n'ayez donné ordre à tout ce qui leur est nécessaire._ Ordinairement on les tirait au sort : ^{(b)} _Nec Régna vini sortiere talis_, dit Horace ; et ils imposaien… | repas, il envoya à chaque table un homme de sa part, pour y présider, et pour y conserver l'honnête liberté dont il voulait que chacun jouît. On remarque dans l'Écriture, et dans les Profanes la coutume que l'on vient de toucher, d'établir à table un Roi du festin : ^{(a)} _Vous ont-ils établi Chef du repas ?_ dit l'Ecclésiastique, _ne vous en élevez point ; mais soyez au milieu d'eux comme l'un d'entre eux. Ayez soin de tout, et ne vous asseyez point, que vous n'ayez donné ordre à tout ce qui leur est nécessaire._ Ordinairement on les tirait au sort : ^{(b)} _Nec Régna vini sortiêre talis_, dit Horace ; et ils imposaien… |
+| 0065 | commentary[1].french_commentary | …és._ On ne suivit pas la loi du pays, qui voulait qu'on fît boire les conviés malgré eux ; m… | …és._ On ne suivit pas la loi du pays, qu'on fît boire les conviés malgré eux ; m… |
+| 0066 | commentary[2].french_commentary | …dition Italique : Maosma, Narbona, Nabatha, Zathi, Echides, Thares, et Taresta. Les Perses avaient une espèce de sup… | …dition Italique : Maosma, Narbona, Nabattha, Zathi, Æchides, Thares, et Tarecta. Les Perses avaient une espèce de sup… |
+| 0066 | verses[11].french | … peuples, et aux premières personnes de la Cour, parce qu'elle était extrêmement … | … peuples, et aux premières personnes de sa Cour, parce qu'elle était extrêmement … |
+| 0068 | commentary[1].verse_ref | 13 | 13 |
+| 0068 | commentary[2].verse_ref | 14 | 14 |
+| 0068 | commentary[3].french_commentary | None | Le |
+| 0068 | commentary[3].verse_ref | 16 | 16 |
+| 0068 | footnotes[(e)].text | …e, livre 3 ; Xénophon, Cyropédie, livre 1 ; Plutarque, Artaxerxès ; Élien, Histoi… | …e, livre 3 ; Xénophon, Cyropédie, livre 8 ; Plutarque, Artaxerxès ; Élien, Histoi… |
+| 0069 | commentary[1].verse_ref | 16 | 16 |
+| 0069 | commentary[2].verse_ref | 18 | 18 |
+| 0069 | commentary[3].verse_ref | 19 | 19 |
+| 0069 | verses[17].latin | …contemnant viros suos, et dicant : Rex Aßuerus jußit ut Regina Vasthi intraret ad eum, et … | …contemnant viros suos, et dicant : Rex Assuerus jussit ut Regina Vasthi intraret ad eum, et … |
+| 0070 | commentary[1].french_commentary | … à mort. Darius étant bientôt revenu de la promptitude, voulut délivrer Charidème… | … à mort. Darius étant bientôt revenu de sa promptitude, voulut délivrer Charidème… |
+| 0070 | commentary[1].verse_ref | 19 | 19 |
+| 0070 | commentary[2].verse_ref | 22 | 22 |
+| 0071 | verses[22].french | …ar les peuples différents de son Royaume. qui ordonnaient que les maris eussent t… | …ar les peuples différents de son Royaume, qui ordonnaient que les maris eussent t… |
+| 0071 | verses[22].latin | …ad universas Provincias regni sui, ut quaque gens audire et legere poterat, diver… | …ad universas Provincias regni sui, ut quæque gens audire et legere poterat, diver… |
+| 0073 | verses[5].latin | …bulo Mardochæus, filius Jaïr, filii Semei, filii Cis, de stirpe Jemini, | …bulo Mardochæus, filius Jaïr, filii Semeï, filii Cis, de stirpe Jemini, |
+| 0074 | commentary[1].verse_ref | 5 | 5 |
+| 0074 | commentary[2].verse_ref | 5 | 5 |
+| 0074 | commentary[3].verse_ref | 6 | 6 |
+| 0074 | verses[6].latin | …alem, eo tempore quo Jechoniam Regem Judæ, Nabuchodonosor Rex Babylonis transtule… | …alem, eo tempore quo Jechoniam Regem Juda, Nabuchodonosor Rex Babylonis transtule… |
+| 0075 | footnotes[(b)].text | …riaque, l'ancienne version latine : filiæ fratris ejus. Suyátris. De même le Syriaque. | …riaque, l'ancienne version latine : filia fratris ejus. |
+| 0075 | footnotes[(e)].text | …olim Sulpice Sévère, Histoire sacrée. A : Mardochæo patruelis educata. | …olim Sulpice Sévère, Histoire sacrée. A Mardochæo patruele educata. |
+| 0075 | verses[8].latin | …i tradita est, ut servaretur in numero fœminarum. | …i tradita est, ut servaretur in numero feminarum. |
+| 0076 | verses[9].french | …tait destinée, avec sept filles parfaites, et les plus belles de la maison du Roi, pour la ser… | …tait destinée, avec sept filles parfaitement belles de la maison du Roi, pour la ser… |
+| 0077 | commentary[3].french_commentary | …is à se parfumer d'autres aromates. Le Caldéen dit qu'elles usaient d'une huile … | …is à se parfumer d'autres aromates. Le Chaldéen dit qu'elles usaient d'une huile … |
+| 0078 | verses[13].latin | … eis placuerat, compositæ de triclinio fœminarum ad Regis cubiculum transibant. | … eis placuerat, compositæ de triclinio feminarum ad Regis cubiculum transibant. |
+| 0080 | commentary[1].verse_ref | 17 | 17 |
+| 0080 | footnotes[(f)].text | Rainnerius tom. 2. fol. 33. et 42. | Raineccius tom. 2. fol. 32. et 42. |
+| 0082 | commentary[1].verse_ref | 19 | 19 |
+| 0082 | commentary[2].verse_ref | 21 | 21 |
+| 0082 | footnotes[(e)].text | …oit ; mais vers le commencement du Livre, l'ancienne Version Italique les nomme _Bariagous_, et _Thedestes_. | …oit ; mais vers le commencement du Livre. L'ancienne Version Italique les nomme _Bartageus_, et _Thedestes_. |
+| 0083 | commentary[1].verse_ref | 21 | 21 |
+| 0083 | commentary[2].verse_ref | 23 | 23 |
+| 0083 | footnotes[(b)].text | Pagnin ; Inn. ; Piscator ; Vatable. | Pagnin ; Junius ; Piscator ; Vatable. |
+| 0083 | footnotes[(d)].text | Cornelius a Lapide ; Manéthon. | Cornelius a Lapide ; Ménochius. |
+| 0083 | verses[21].latin | Eo igitur tempore, quo Mardo-chæus ad Regis januam morabatur, ira-ti sunt Bagathan et Thares, duo eunuchi … | Eo igitur tempore, quo Mardochæus ad Regis januam morabatur, irati sunt Bagathan et Thares, duo eunuchi … |
+| 0086 | commentary[1].verse_ref | 1 | 1 |
+| 0086 | commentary[2].verse_ref | 1 | 1 |
+| 0086 | commentary[3].verse_ref | 2 | 2 |
+| 0086 | verses[2].latin | …: sic enim præceperat eis Imperator, solius Mardochæus non flectebat genu, neque … | …: sic enim præceperat eis Imperator, solus Mardochæus non flectebat genu, neque … |
+| 0087 | commentary[1].french_commentary | …dans Nabuchodonosor, maître d'Holophernes,^{(a)} et comme nous l'apprennent les a… | …dans Nabuchodonosor, maître d'Holopherne,^{(a)} et comme nous l'apprennent les a… |
+| 0089 | commentary[1].verse_ref | 3 | 3 |
+| 0089 | commentary[2].french_translation | La première année du Roi Assuérus, au premier mois… | La douzième année du Roi Assuérus, au premier mois… |
+| 0089 | commentary[2].verse_ref | 7 | 7 |
+| 0090 | commentary[1].french_commentary | …ur sortibus_ : disait Cicéron, ^{(b)} _ceteris verò in locis sortes planè refrixe… | …ur sortibus_ : disait Cicéron, ^{(b)} _cæteris verò in locis sortes planè refrixe… |
+| 0090 | commentary[1].verse_ref | 7 | 7 |
+| 0090 | commentary[2].verse_ref | 8 | 8 |
+| 0091 | commentary[1].french_commentary | …ósque cæteris mortalibus indidit, (Moses) profana illic omnia, quæ apud nos sacr… | …ósque cæteris mortalibus indidit, (Moses ;) profana illic omnia, quæ apud nos sacr… |
+| 0092 | verses[11].latin | Dixitque ad eum : argentum, quod tu pollicer… | Dixítque ad eum : argentum, quod tu pollicer… |
+| 0093 | commentary[1].french_commentary | …ment la racine, d'où l'on a tiré _Satrape_. Louis de Dieu veut, que le terme orig… | …ment la racine, d'où l'on a tiré _Satrapæ_. Louis de Dieu veut, que le terme orig… |
+| 0093 | commentary[1].latin_quote | ET SCRIPTUM EST AD OMNES SATRAPAS REGI. | ET SCRIPTUM EST AD OMNES SATRAPAS REGIS. |
+| 0093 | verses[12].latin | …Regis, et judices Provinciarum, diversarumque gentium, ut quaque gens legere poterat, et audire pro v… | …Regis, et judices Provinciarum, diversarúmque gentium, ut quæque gens legere poterat, et audire pro v… |
+| 0094 | commentary[1].french_commentary | … pour eux. Les Perses appelaient _Astanda_ et _Angari_, ^{(a)} les messagers qui … | … pour eux. Les Perses appelaient _Astandæ_ et _Angari_, ^{(a)} les messagers qui … |
+| 0094 | footnotes[(a)].text | Cursores, Astanda. Suid. Ἄγγαροι. Cursus, Ἀγγαρήιον. Héro… | Cursores, Astandæ. Suid. Ἄγγαροι. Cursus, Ἀγγαρήιον. Héro… |
+| 0095 | footnotes[(b)].text | …s César, Commentaires, livre 3. Nisi nunciis de morte Cæsaris, per dispositos equite… | …s César, Commentaires, livre 3. Nisi nuntii de morte Cæsaris, per dispositos equite… |
+| 0095 | footnotes[(c)].text | …rimo modicis intervallis, deinde vehiculis disposuit. | …rimo modicis intervallis, deinde vehicula disposuit. |
+| 0095 | verses[15].french | …rande hâte de tous côtés, pour exécuter les ordres. Aussitôt cet Édit fut affiché… | …rande hâte de tous côtés, pour exécuter ses ordres. Aussitôt cet Édit fut affiché… |
+| 0096 | footnotes[(d)].text | Voyez Genèse 37:29, 34 ; Josué 7:2, 6 ; 2 Rois 1:11 ; Job 1:20 ; 2:12, et pa… | Voyez Genèse 37:29, 34 ; Josué 7:6 ; 2 Rois 1:11 ; Job 1:20 ; 2:12, et pa… |
+| 0097 | footnotes[(d)].text | Lévitique 21:1-2 etc.. Voyez aussi Lévitique 10:6-7. | Lévitique 21:1-2 etc. Voyez aussi Lévitique 10:6-7. |
+| 0099 | verses[8].latin | Exemplar quoque Ediƈti, quod pendebat in Susan, dedit ei, ut… | Exemplar quoque Edicti, quod pendebat in Susan, dedit ei, ut… |
+| 0099 | verses[9].latin | …ssus Athach, nuntiavit Esther, omnia, que Mardochæus dixerat. | …ssus Athach, nuntiavit Esther, omnia, quæ Mardochæus dixerat. |
+| 0100 | commentary[1].french_commentary | …d'_atrium interius_, parvis, ou salle inférieure. Il y avait peine de mort contre… | …d'_atrium interius_, parvis, ou salle intérieure. Il y avait peine de mort contre… |
+| 0100 | commentary[1].verse_ref | 11 | 11 |
+| 0100 | footnotes[(a)].text | …des Perses, livre_ 1, _page_ 23 _ ; et Saravia, sur ce passage._ | …des Perses, livre_ 1, _page_ 23 _ ; et Serarius, sur ce passage._ |
+| 0100 | footnotes[(g)].text | …νετο, ὁ δὲ τῷ ἀεὶ ἐμφανὴς εἶναι ἠγάλλετο.… Ὁ μὲν τῷ δυσπρόσοδος εἶναι ἐσεμνύνετο,… | …νετο, ὁ δὲ τῷ ἀεὶ ἐμφανὴς εἶναι ἠγάλλετο… Ὁ μὲν τῷ δυσπρόσοδος εἶναι ἐσεμνύνετο,… |
+| 0101 | commentary[1].verse_ref | 13 | 13 |
+| 0101 | commentary[2].verse_ref | 14 | 14 |
+| 0101 | verses[15].latin | Rursumque Esther hæc Mardo-chæo verba mandavit : | Rursúmque Esther hæc Mardochæo verba mandavit : |
+| 0103 | verses[1].french | …hambre, tout vis-à-vis la porte même de la chambre. | …hambre, tout vis-à-vis la porte même de sa chambre. |
+| 0106 | verses[3].latin | Dixitque ad eam Rex : Quid vis Esther Regina… | Dixítque ad eam Rex : Quid vis Esther Regina… |
+| 0109 | commentary[2].latin_quote | JUBE PARARI EXCELSA M TRABEM. | JUBE PARARI EXCELSAM TRABEM. |
+| 0110 | commentary[1].french_commentary | …er des deux Eunuques Hastagée, et Théderstée, qui l'avaient voulu tuer. Le Lecteur lut le bienfait de Mardochée, et le Roi se rappelant dans sa mémoire, l'interromp… | …er des deux Eunuques Hastagée, et Thédertée, qui l'avaient voulu tuer. Le Lecteur lut le bienfait de Mardochée, et le Roi le rappelant dans sa mémoire, l'interromp… |
+| 0111 | commentary[2].french_commentary | …re le Livre des Mémoires, et qu'ayant en-« tendu la conspiration des deux Eunuques, découverte par Mardochée, « sans qu'il lui en eût donné de récompense, il en fut surpris, et dit : Je suis « aujourd'hui assis sur mon trône, et je n'ai rien fait pour lui ; je n'ai pas « bien fait. Le Roi demanda ensuite à ses gens : Que ferons-nous à Mardo-« chée, qui nous a garanti de ce danger ? Mais les gardes en voulaient à Mar-« dochée, parce qu'ils craignaient Aman dans leur cœur ; et le Roi s'en a-« perçut. L'aurore étant venue, Assuérus demanda qui était dehors. Et c'é-« tait Aman, qui était venu de grand matin… | …re le Livre des Mémoires, et qu'ayant entendu la conspiration des deux Eunuques, découverte par Mardochée, sans qu'il lui en eût donné de récompense, il en fut surpris, et dit : Je suis aujourd'hui assis sur mon trône, et je n'ai rien fait pour lui ; je n'ai pas bien fait. Le Roi demanda ensuite à ses gens : Que ferons-nous à Mardochée, qui nous a garanti de ce danger ? Mais les gardes en voulaient à Mardochée, parce qu'ils craignaient Aman dans leur cœur ; et le Roi s'en aperçut. L'aurore étant venue, Assuérus demanda qui était dehors. Et c'était Aman, qui était venu de grand matin… |
+| 0111 | verses[3].french | …erviteurs et ses officiers lui dirent : il n'en a reçu aucune récompense. | …erviteurs et ses officiers lui dirent : Il n'en a reçu aucune récompense. |
+| 0111 | verses[3].latin | …uid pro hac fide honoris ac præmii Mardo-chæus consecutus est ? Dixerunt ei servi… | …uid pro hac fide honoris ac præmii Mardochæus consecutus est ? Dixerunt ei servi… |
+| 0112 | verses[5].latin | …onderunt pueri : Aman stat in atrio. Dixitque Rex : Ingrediatur. | …onderunt pueri : Aman stat in atrio. Dixítque Rex : Ingrediatur. |
+| 0113 | commentary[4].french_commentary | …leur de pourpre, avec des raies blanches, C'est ce qui distinguait le Roi des gra… | …leur de pourpre, avec des raies blanches. C'est ce qui distinguait le Roi des gra… |
+| 0114 | commentary[1].french_commentary | … Le jeune Cyrus donna à un nommé Artapaté, dont il avait éprouvé la fidélité en p… | … Le jeune Cyrus donna à un nommé Artapate, dont il avait éprouvé la fidélité en p… |
+| 0115 | commentary[1].verse_ref | 8 | 8 |
+| 0115 | commentary[2].verse_ref | 9 | 9 |
+| 0115 | commentary[3].verse_ref | 9 | 9 |
+| 0115 | verses[9].latin | …lamet, et dicat : Sic honorabitur, quemcunque voluerit Rex honorare. | …lamet, et dicat : Sic honorabitur, quemcúmque voluerit Rex honorare. |
+| 0116 | commentary[2].french_commentary | …on visage fut changée en pâleur. ^{(g)} il prit donc un habit, et un cheval, craignant Mardochée, parce qu'il avait dessein de le faire attacher à une potence dans cette même heure ; et il dit à Mardochée : ^{(h)} Quittez votre sac, et revêtez-vous de cet habit Royal, et montez sur le cheval du Roi. Et Mardochée fut troublé comme un homme qu'on mène au supplice. Il se dépouilla de ses habits de deuil, et prit des ornements de joie. Et Mardochée croyait voir un prodige ; et il était comme hors de lui-même, sans pouvoir parler, et son cœur était élevé vers Dieu._ Le Caldéen ajoute aussi diverses particularités à cette Histoire. Il fait parler ainsi Aman au Roi, lorsqu'il lui dit de faire tous ces honneurs à Mardochée : Et quel Mardochée ? A Mardochée le Juif. Mais il y a plusieur… | …on visage fut changée en pâleur. ^{(g)} Il prit donc un habit, et un cheval, craignant Mardochée, parce qu'il avait dessein de le faire attacher à une potence dans cette même heure ; et il dit à Mardochée : ^{(h)} Quittez votre sac, et revêtez-vous de cet habit Royal, et montez sur le cheval du Roi. Et Mardochée fut troublé comme un homme qu'on mène au supplice. Il se dépouilla de ses habits de deuil, et prit des ornements de joie. Et Mardochée croyait voir un prodige ; et il était comme hors de lui-même, sans pouvoir parler, et son cœur était élevé vers Dieu._ Le Caldéen ajoute aussi diverses particularités à cette Histoire. Il fait parler ainsi Aman au Roi, lorsqu'il lui dit de faire tous ces honneurs à Mardochée : Et quel Mardochée ? À Mardochée le Juif. Mais il y a plusieur… |
+| 0116 | footnotes[(b)].text | Genèse 41:41. | Genèse 41:43. |
+| 0116 | verses[10].latin | Dixitque ei Rex : Festina et sumptâ stolâ et equo, fac, ut locutus es, Mardochæo Judæo, qui sedet ante fores Palatii. Cave ne quidquam de bis, quæ locutus es, pretermittas. | Dixítque ei Rex : Festina et sumptâ stolâ et equo, fac, ut locutus es, Mardochæo Judæo, qui sedet ante fores Palatii. Cave ne quidquam de his, quæ locutus es, prætermittas. |
+| 0117 | commentary[1].verse_ref | 10 | 10 |
+| 0117 | commentary[2].verse_ref | 12 | 12 |
+| 0117 | commentary[3].verse_ref | 13 | 13 |
+| 0117 | verses[11].latin | …an stolam, et equum ; indutúmque Mardochaum in platea civitatis, et impositum equ… | …an stolam, et equum ; indutúmque Mardochæum in platea civitatis, et impositum equ… |
+| 0118 | commentary[1].french_commentary | …uifs par eux-mêmes. Cette Nation avait souvent éprouvé les effets de la puissanc… | …uifs par eux-mêmes. Cette Nation avait si souvent éprouvé les effets de la puissanc… |
+| 0118 | commentary[1].verse_ref | 13 | 13 |
+| 0118 | verses[13].latin | Narravitque Zares uxori suæ, et amicis, omnia q… | Narravítque Zares uxori suæ, et amicis, omnia q… |
+| 0118 | verses[14].french | Lorsqu'il lui parlait encore, les Eunuques du Roi survinrent… | Lorsqu'ils lui parlaient encore, les Eunuques du Roi survinrent… |
+| 0119 | commentary[2].french_commentary | …ou plutôt, parce qu'on ne buvait guère de vin, que dans les festins, ou dans les … | …ou plutôt, parce qu'on ne buvait guère du vin, que dans les festins, ou dans les … |
+| 0120 | commentary[1].french_commentary | …parce qu'elle était destinée pour la boisson du Roi seul, et de son fils aîné. Soixante et dix fontaines leur étaient réservées, et il était défendu à tous autres d'en boire sous peine de mort. Pour du vin, leur boisson ordinaire était du vin de Chalybon, ou … | …parce qu'elle était destinée pour la boite du Roi seul, et de son fils aîné. Soixante et dix fontaines leur étaient réservées, et il était défendu à tous autres d'en boire sous peine de mort. Pour du vin, leur boite ordinaire était du vin de Chalybon, ou … |
+| 0120 | footnotes[(a)].text | …vre 1, chapitre 6, d'après Hérodote et Cles. | …vre 1, chapitre 6, d'après Hérodote et Ctésias. |
+| 0121 | commentary[1].french_commentary | …cesse de causer du dommage au Roi._ Le Caldéen : _Notre ennemi ne se met pas en … | …cesse de causer du dommage au Roi._ Le Chaldéen : _Notre ennemi ne se met pas en … |
+| 0121 | footnotes[(c)].text | …culi, quidam homines vocabantur : per quos officia genera, Rex ille ab hominibus Deus esse credeba-tur, cum omnia quæ ubique gererentur, ille otia-cusarum delatione discebat. | …culi, quidam homines vocabantur : per quæ officiorum genera, Rex ille ab hominibus Deus esse credebatur, cum omnia quæ ubique gererentur, ille otacustarum delatione discebat. |
+| 0124 | commentary[1].verse_ref | 8 | 8 |
+| 0124 | commentary[2].verse_ref | 9 | 9 |
+| 0124 | commentary[3].verse_ref | 10 | 10 |
+| 0124 | footnotes[(b)].text | …risson, Du royaume des Perses, livre 2. Evardens. sur Esther 6, page 525. | …risson, Du royaume des Perses, livre 2. Feuardent sur Esther 6, page 523. |
+| 0124 | footnotes[(c)].text | …, Des fins, livre 5 ; Hérodote, livres 3 et 9. | …, Des fins, livre 5 ; Hérodote, livres 3, 6 et 9. |
+| 0125 | commentary[1].verse_ref | 1 | 1 |
+| 0125 | commentary[2].verse_ref | 1 | 1 |
+| 0125 | footnotes[(c)].text | Voyez Esther 9:10 ; 8:2. | Voyez ci-après Esther 9:10 ; 8:11. |
+| 0125 | footnotes[(d)].text | Voyez Tobie 12:15 ; Esther 1:13-14. | Voyez ce qu'on a dit sur Tobie 12:15 ; Esther 1:13-14. |
+| 0126 | verses[4].french | …marques de sa bonté. Et la Reine se leva, et se tenant en sa présence, | …marques de sa bonté. Et la Reine se levant, et se tenant en sa présence, |
+
+## 7318b714c esther: fix leaked An du M. on p80 and translation split on p99
+
+3 fields.
+
+| page | field | before | after |
+|---|---|---|---|
+| 0080 | commentary[1].french_commentary | An du M. 3486. suivant Dinon. Le diadème, qui était la … | suivant Dinon. Le diadème, qui était la … |
+| 0099 | commentary[2].french_commentary | à moins que le Roi n'étende vers lui son sceptre d'or. On a déjà remarqué, que les Rois d'Orien… | On a déjà remarqué, que les Rois d'Orien… |
+| 0099 | commentary[2].french_translation | … appelé, est mis à mort infailliblement, | … appelé, est mis à mort infailliblement, à moins que le Roi n'étende vers lui son sceptre d'or. |
+
+## c3ffe2eaf esther: keep boisson on pp63 and 120
+
+2 fields.
+
+| page | field | before | after |
+|---|---|---|---|
+| 0063 | commentary[1].french_commentary | …excellent, et en abondance, et de la boite du Roi._ Un Exemplaire Grec ancien, don… | …excellent, et en abondance, et de la boisson du Roi._ Un Exemplaire Grec ancien, don… |
+| 0120 | commentary[1].french_commentary | …parce qu'elle était destinée pour la boite du Roi seul, et de son fils aîné. Soixante et dix fontaines leur étaient réservées, et il était défendu à tous autres d'en boire sous peine de mort. Pour du vin, leur boite ordinaire était du vin de Chalybon, ou … | …parce qu'elle était destinée pour la boisson du Roi seul, et de son fils aîné. Soixante et dix fontaines leur étaient réservées, et il était défendu à tous autres d'en boire sous peine de mort. Pour du vin, leur boisson ordinaire était du vin de Chalybon, ou … |
+
+## 1ff933646 esther: apply agent review batch 2 (pp. 127-180), fix the problems it reported
+
+140 fields.
+
+| page | field | before | after |
+|---|---|---|---|
+| 0080 | commentary[1].french_commentary | …après, au Chapitre xiv. ℣. 15. et suiv. » Vous savez que je déteste le lit des incirconcis, et de tout étranger. Vous savez » la nécessité où je me trouve, et qu'aux jours où je parais dans la magnificence, et dans l'éclat, j'ai en abomination la marque superbe de ma gloire, que je porte sur ma tête, et que je la déteste comme un linge souillé, » et que je ne la porte point dans les jours, auxquels je ne suis pas obligée de » paraître : Que je n'ai point mangé à la table d'Aman, ni pris plaisir au festin du Roi ; que je n'ai point bu de vin, dont on avait fait des libations » aux Idoles. Quelques Auteurs ont recherché si Esthe… | …après, au Chapitre xiv. ℣. 15. et suiv. « Vous savez que je déteste le lit des incirconcis, et de tout étranger. Vous savez la nécessité où je me trouve, et qu'aux jours où je parais dans la magnificence, et dans l'éclat, j'ai en abomination la marque superbe de ma gloire, que je porte sur ma tête, et que je la déteste comme un linge souillé, et que je ne la porte point dans les jours, auxquels je ne suis pas obligée de paraître : Que je n'ai point mangé à la table d'Aman, ni pris plaisir au festin du Roi ; que je n'ai point bu de vin, dont on avait fait des libations aux Idoles. » Quelques Auteurs ont recherché si Esthe… |
+| 0127 | commentary[1].verse_ref | 5 | 5 |
+| 0127 | verses[7].latin | Responditque Rex Assuerus Esther Reginæ, et Mard… | Respondítque Rex Assuerus Esther Reginæ, et Mard… |
+| 0127 | verses[8].latin | …egis nomine mittebantur, et illius annulo signatæ erant, nemo auderet contradice… | …egis nomine mittebantur, et illius annullo signatæ erant, nemo auderet contradice… |
+| 0127 | verses[9].latin | Accitisque Scribis et Librariis Regis, erat au… | Accitísque Scribis et Librariis Regis, erat au… |
+| 0128 | commentary[1].verse_ref | 9 | 9 |
+| 0128 | commentary[2].verse_ref | 10 | 10 |
+| 0128 | verses[10].latin | Ipsaque epistola, quæ Regis nomine mittebantur, annulo ipsius obsignatæ sunt, et missæ per veredarios : qui per omnes Provincias discurrentes, veteres literas novis nuntiis prævenirent. | Ipsæque epistolæ, quæ Regis nomine mittebantur, annulo ipsius obsignatæ sunt, et missæ per veredarios : qui per omnes Provincias discurrentes, veteres litteras novis nuntiis prævenirent. |
+| 0131 | commentary[1].verse_ref | 11 | 11 |
+| 0131 | commentary[2].verse_ref | 11 | 11 |
+| 0131 | verses[14].latin | Egressique sunt veredarii celeres nuntia perfer… | Egressíque sunt veredarii celeres nuntia perfer… |
+| 0132 | commentary[1].verse_ref | 11 | 11 |
+| 0132 | commentary[2].verse_ref | 15 | 15 |
+| 0132 | verses[15].latin | … Regis egrediens, fulgebat vestibus Regis, hyacinthinis videlicet et aëreis, coronam auream portans in capite, et amictus serico pallio atque purpureo. Omnisque civitas, exultavit, atque lætata es… | … Regis egrediens, fulgebat vestibus Regiis, hyacinthinis videlicet et aëreis, coronam auream portans in capite, et amictus serico pallio atque purpureo. Omnísque civitas, exultavit, atque lætata es… |
+| 0133 | verses[17].latin | …s gentis et sectæ, eorum Religioni, et cæremoniis jungerentur. Grandis enim cunct… | …s gentis et sectæ, eorum Religioni, et ceremoniis jungerentur. Grandis enim cunct… |
+| 0134 | commentary[1].verse_ref | 1 | 1 |
+| 0134 | commentary[2].verse_ref | 3 | 3 |
+| 0134 | verses[2].latin | …tra inimicos, et persecutores suos. Nullusque ausus est resistere, eò quòd omnes populos magnitudinis eorum formi… | …tra inimicos, et persecutores suos. Nullúsque ausus est resistere, eò quod omnes populos magnitudinis eorum formi… |
+| 0134 | verses[3].french | …r la crainte qu'ils avaient de Mardochée. | …r la crainte qu'ils avaient de Mardochée, |
+| 0134 | verses[3].latin | … Judices, et Duces, et Procuratores, omnisque dignitas, quæ singulis locis ac operibus præerat, extollebant Judæos timore Mardochæi. | … Judices, et Duces, et Procuratores, omnísque dignitas, quæ singulis locis ac operibus præerat, extollebant Judæos timore Mardochæi, |
+| 0135 | commentary[1].french_commentary | …s ceux qui faisaient l'ouvrage du Roi ; les Gouverneurs, et les Intendants ; ceux qui avaient le gouvernement des Provinces, et l'intendance des Finances._ Le Grec : ^{(b)} _Les Princes des Satrapes, (ou plutôt, les Gouverneurs des Satrapies, des Gouvernements,) les Tyrans, (les Rois dépendants, et tributaires,) et les Scribes du Roi, honorèrent les Juifs._ | …s ceux qui faisaient l'ouvrage du Roi ; ses Gouverneurs, et ses Intendants ; ceux qui avaient le gouvernement des Provinces, et l'intendance des Finances._ Le Grec : ^{(b)} _Les Princes des Satrapes, (ou plutôt, les Gouverneurs des Satrapies, des Gouvernements,) les Tyrans, (les Rois dépendants, et tributaires,) et les Scribes du Roi, honoraient les Juifs._ |
+| 0135 | commentary[2].french_commentary | …rouve en ces termes dans l'Édition d'Usserius : ^{(d)} _Et Mardochée allait toujo… | …rouve en ces termes dans l'Édition d'Ussérius : ^{(d)} _Et Mardochée allait toujo… |
+| 0135 | verses[5].latin | …ue percusserunt Judæi inimicos suos plaga magna, et occiderunt eos, reddentes eis quod … | …ue percusserunt Judæi inimicos suos plagâ magnâ, et occiderunt eos, reddentes eis quod … |
+| 0136 | commentary[1].french_commentary | …poteau, qu'après le treizième d'Adar. Fevardent croit que cette période de l'Édit… | …poteau, qu'après le treizième d'Adar. Feuardent croit que cette période de l'Édit… |
+| 0136 | verses[9].french | Phermesta, Arisaï, Aridaï, et Jezatha. | Phermesta, Arisaï, Aridaï, et Jézatha. |
+| 0137 | commentary[1].verse_ref | 10 | 10 |
+| 0137 | commentary[2].verse_ref | 13 | 13 |
+| 0137 | commentary[3].verse_ref | 13 | 13 |
+| 0137 | verses[12].french | …ille de Suses, outre les dix fils d'Aman : Combien grand croyez-vous que doive êtr… | …ille de Suses, outre les dix fils d'Aman. Combien grand croyez-vous que doive êtr… |
+| 0137 | verses[13].latin | … Regi placet, detur potestas Judæis, ut hodie in Susan, sic et cras faciant, et … | … Regi placet, detur potestas Judæis, ut sicut fecerunt hodie in Susan, sic et cras faciant, et … |
+| 0139 | commentary[2].latin_quote | SCRIPSIT MARDOCHÆVS OMNIA HÆC. | SCRIPSIT MARDOCHÆUS OMNIA HÆC. |
+| 0139 | commentary[3].french_translation | …atorzième, et le quinzième jour du mois d'Adar, leur fussent jours de fêtes. | …atorzième, et le quinzième jour du mois Adar, leur fussent jours de fêtes. |
+| 0139 | verses[19].latin | …n muratis, ac villis morabantur, quartum-decimum diem mensis Adar, conviviorum et… | …n muratis, ac villis morabantur, quartum decimum diem mensis Adar, conviviorum et… |
+| 0139 | verses[20].french | …plus proches, ou dans les plus éloignées. | …plus proches, ou dans les plus éloignées, |
+| 0139 | verses[22].latin | …tus atque tristitia in hilaritatem gaudiumque conversa sunt, essentque dies isti … | …tus atque tristitia in hilaritatem gaudiúmque conversa sunt, essentque dies isti … |
+| 0140 | commentary[1].french_commentary | …is. Comparez les versets 18. et 19. et 2. Matt. xv. 37. | …is. Comparez les versets 18. et 19. et 2 Machabées 15:37. |
+| 0140 | footnotes[(a)].text | Voyez Esther 16:22-23. | Voyez ci-après Esther 16:22-23. |
+| 0140 | footnotes[(b)].text | Voyez Sicarai, Discours sur la fête de Purim, et Buxtorf fils, Synagogue judaïque, chapitre 24. | Voyez Schickard, Discours sur la fête de Purim, et Buxtorf, Synagogue judaïque, chapitre 24. |
+| 0141 | commentary[1].verse_ref | 23 | 23 |
+| 0141 | verses[25].latin | …ad Regem, obsecrans ut conatus ejus, literis Regis irritis fierent : et malum, quod contra Judæos … | …ad Regem, obsecrans ut conatus ejus, litteris Regis irriti fierent : et malum, quod contra Judæos … |
+| 0142 | footnotes[(d)].text | Code, De Judais et Cælicolis, loi Judæos. Judæos quosdam festivitatis suæ solemni, Aman, ad pœnæ quondam sumptæ recordationem, incendere, et sanctæ Crucis adsimulatam speciem in contemptum Christianæ Fidei sacrilegâ mente exurere, Provinciarum Rectores prohibeant : ne locis suis fidei nostræ signum immisceant ; sed suos ritus citra contemptum Christianæ Legis reti… | Code, De Judæis et Cælicolis, loi Judæos. Judæos quosdam festivitatis suæ solemni, Aman, ad pœnæ quondam sumptæ recordationem, incendere, et sanctæ Crucis adsimulatam speciem in contemptum Christianæ Fidei sacrilegâ mente exurere, Provinciarum Rectores prohibeant : neve locis suis fidei nostræ signum immisceant ; sed ritus suos citra contemptum Christianæ Legis reti… |
+| 0143 | verses[27].french | … voudraient se joindre à leur Religion, à en faire en ces deux jours une fête sole… | … voudraient se joindre à leur Religion, d'en faire en ces deux jours une fête sole… |
+| 0143 | verses[27].latin | …ut nulli liceat duos hos dies absque solemnitate transigere : quod scriptura tes… | …ut nulli liceat duos hos dies absque sollemnitate transigere : quod scriptura tes… |
+| 0143 | verses[28].latin | Isti sunt dies, quos nulla unquam delebit oblivio : et per singulas generationes, cunctæ in toto orbe Provinciæ celebrabunt : nec est ulla civitas, in qua dies Phurim, id est sortium, non observentur à Judæis, et ab eorum progenie, quæ his cæremoniis obligata est. | Isti sunt dies, quos nulla umquam delebit oblivio : et per singulas generationes, cunctæ in toto orbe Provinciæ celebrabunt : nec est ulla civitas, in qua dies Phurim, id est sortium, non observentur à Judæis, et ab eorum progenie, quæ his ceremoniis obligata est. |
+| 0143 | verses[29].latin | Scripserúntque Esther Reginæ filia Abihail, et Mardochæus Judæus, et… | Scripserúntque Esther Regina, filia Abihail, et Mardochæus Judæus, et… |
+| 0144 | commentary[1].french_commentary | …tre, et pour le suivant, jusqu'au ℣. 9. » La Reine Esther, fille d'Aminadab,^{(a)} et le Juif Mardochée écrivirent tout ce qu'ils avaient fait, et » l'établissement de la Fête de Phrura,^{(b)} qu'ils avaient ordonnée par leur » Lettre. Ils les mirent à part, (apparemment ces Lettres) pendant leur » vie, et par leur conseil.^{(c)} Ils l'établirent pour toujours comme un » monument éternel. Mon Peuple est Israël, etc. | …tre, et pour le suivant, jusqu'au ℣. 9. « La Reine Esther, fille d'Aminadab,^{(a)} et le Juif Mardochée écrivirent tout ce qu'ils avaient fait, et l'établissement de la Fête de Phrura,^{(b)} qu'ils avaient ordonnée par leur Lettre. Ils les mirent à part, (apparemment ces Lettres) pendant leur vie, et par leur conseil.^{(c)} Ils l'établirent pour toujours comme un monument éternel. Mon Peuple est Israël, etc. » |
+| 0144 | verses[31].latin | …rtium, et suo tempore cum gaudio celebrabant : sicut constituerant Mardochæus, et … | …rtium, et suo tempore cum gaudio celebrarent : sicut constituerant Mardochæus, et … |
+| 0145 | footnotes[(b)].text | Scaliger ; Drusius, sur ce passage. Voyez aussi Sihardi notas in orationem suam de Purim. | Joseph Scaliger ; Drusius, sur ce passage. Voyez aussi Sikardi notas in orationem suam de Purim. |
+| 0146 | commentary[1].verse_ref | 1 | 1 |
+| 0146 | commentary[2].verse_ref | 2 | 2 |
+| 0146 | verses[2].french | … des Perses, et des Mèdes, quelle a été la puissance, et son empire, et le haut p… | … des Perses, et des Mèdes, quelle a été sa puissance, et son empire, et le haut p… |
+| 0147 | commentary[1].verse_ref | 3 | 3 |
+| 0147 | commentary[2].verse_ref | 3 | 4 |
+| 0147 | verses[3].french | …la paix, et la prospérité de son peuple. | …la paix, et la prospérité de son peuple. _J'ai traduit fidèlement jusqu'ici ce qui se trouve dans le Texte Hébreu. Mais ce qui suit, je l'ai trouvé écrit dans l'édition Vulgate, où il est traduit sur les Exemplaires Grecs. Cependant comme cet article se rencontrait à la fin du Livre, nous l'avons marqué, selon notre coutume, d'un_ OBÈLE +—, _c'est-à-dire, d'une petite broche._ |
+| 0147 | verses[3].latin | …ea quæ ad pacem seminis sui pertinerent. | …ea quæ ad pacem seminis sui pertinerent. Quæ habentur in Hebræo, plena fide expressi. Hæc autem, quæ sequuntur, scripta reperi in editione Vulgata, quæ Græcorum linguâ, et litteris continentur : et interim post finem Libri hoc capitulum ferebatur : quod juxta consuetudinem nostram Obelo, id est, veru prænotavimus. |
+| 0149 | commentary[1].verse_ref | 10 | 10 |
+| 0149 | commentary[2].latin_quote | MISERTUS EST HÆREDITATI SUÆ. | MISERTUS EST HÆREDITATIS SUÆ. |
+| 0149 | commentary[2].verse_ref | 12 | 12 |
+| 0149 | verses[11].latin | Venitque utraque sors in statum ex illo jam tempore diem, coram Deo un… | Venitque utraque sors in statutum ex illo jam tempore diem, coram Deo un… |
+| 0149 | verses[12].latin | …st Dominus populi sui, ac misertus est hæreditatis suæ. | …st Dominus populi sui, ac misertus est hereditatis suæ. |
+| 0150 | commentary[1].french_commentary | …casions des marques de sa confiance. Usserius croit même que Dosithée, qui est no… | …casions des marques de sa confiance. Ussérius croit même que Dosithée, qui est no… |
+| 0150 | commentary[1].verse_ref | 1 | 1 |
+| 0152 | verses[6].latin | Et ecce duo dracones magni, paratique contra se in prœlium. | Et ecce duo dracones magni, paratíque contra se in prœlium. |
+| 0152 | verses[8].latin | Fuitque dies illa tenebrarum et discriminis… | Fuítque dies illa tenebrarum et discriminis… |
+| 0152 | verses[9].latin | Conturbataque est gens Justorum timentium mala sua… | Conturbatáque est gens Justorum timentium mala sua… |
+| 0154 | commentary[3].latin_quote | DEUTROQUE HABITA QUÆSTIONE, CONFESSOS, | DE UTROQUE HABITA QUÆSTIONE, CONFESSOS, |
+| 0155 | commentary[4].french_commentary | Plusieurs Interprètes^{(c)} semblent | qui étaient apparemment tout dévoués à Aman. Plusieurs Interprètes^{(c)} semblent |
+| 0155 | commentary[4].french_translation | …Mardochée, à cause de ces deux Eunuques, qui étaient apparemment tout dévoués à Aman. | …Mardochée, à cause de ces deux Eunuques, |
+| 0155 | verses[6].latin | Epistola autem hoc exemplar fuit. | Epistolæ autem hoc exemplar fuit. |
+| 0156 | commentary[1].french_commentary | …, et à la vie du Roi : _Ut Regno privaretur nosteretur, et spiritu._ | …, et à la vie du Roi : _Ut Regno privare nos niteretur, et spiritu._ |
+| 0156 | verses[1].latin | Rex maximus Artaxerxes, ab India, usque Æthiopiam, centum vi… | Rex maximus Artaxerces, ab India, usque Æthiopiam, centum vi… |
+| 0158 | commentary[1].french_commentary | … Nation toute différente des autres. Joseph est plus court. Voici ce qu'il dit pour… | … Nation toute différente des autres. Josèphe est plus court. Voici ce qu'il dit pour… |
+| 0158 | verses[5].latin | Quòd cùm didicissemus, videntes unam Gentem… | Quod cùm didicissemus, videntes unam Gentem… |
+| 0158 | verses[6].latin | …beris, deleantur ab inimicis suis ; nulliusque eorum misereatur, quartâ-decimâ die… | …beris, deleantur ab inimicis suis ; nullúsque eorum misereatur, quartâ-decimâ die… |
+| 0160 | commentary[1].french_commentary | …apitre 8. et dans le Latin, au Chapitre 20. marque expressément que le treizième j… | …apitre 8. et dans le Latin, au Chapitre 16. marque expressément que le treizième j… |
+| 0161 | verses[10].latin | Tu fecisti cælum, et terram, et quidquid cœli ambitu … | Tu fecisti cœlum, et terram, et quidquid cœli ambitu … |
+| 0162 | commentary[2].french_commentary | …ve ici. Elle commence par ces paroles : » Dieu » d'Abraham, Dieu d'Isaac, Dieu de Jacob, vous êtes béni. Secourez- » moi, seule, et abandonnée que je suis, et n'ayant aucun défenseur hors » de vous, Seigneur ; parce que le danger est dans mes mains. J'ai appris » dans les Livres de mes Pères, Seigneur, que vous avez conservé Noé des » eaux du déluge. J'ai appris dans les Livres de mes Pères, Seigneur, que » vous avez livré les neuf Rois à Abraham, et aux trois cents trente-huit » hommes qui l'accompagnaient. J'ai appris dans les Livres de mes Pères, ô » Seigneur, que vous avez délivré Jonas du ventre de la baleine. J'ai appris » dans les Livres de mes Pères, Seigneur, que vous avez garanti Ananias, » Azarias, et Misaël de la fournaise embrasée. J'ai appris des Livres de mes » Pères, Seigneur, que vous avez sauvé Daniel de la fosse aux lions. J'ai » appris des Livres de mes Pères, Seigneur, que vous avez eu compassion » d'Ézéchias, Roi des Juifs, condamné à mourir, lorsqu'il vous a prié de lui » accorder la vie ; et que vous lui avez accordé une prolongation de quinze » ans de vie. J'ai appris dans les Livres de mes Pères, Seigneur, que vous » avez donné à Anne la grâce de devenir mère, qu'elle vous demandait de » toute l'ardeur de son âme. J'ai appris dans les Livres de mes Pères, Sei- » gneur, que vous délivrez ceux qui vous plaisent. Et à présent, Seigneur, » secourez-moi, puisque je suis seule, et que je n'ai espérance de secours » qu'en vous seul. Vous savez, Seigneur, … | …ve ici. Elle commence par ces paroles : « Dieu d'Abraham, Dieu d'Isaac, Dieu de Jacob, vous êtes béni. Secourez-moi, seule, et abandonnée que je suis, et n'ayant aucun défenseur hors de vous, Seigneur ; parce que le danger est dans mes mains. J'ai appris dans les Livres de mes Pères, Seigneur, que vous avez conservé Noé des eaux du déluge. J'ai appris dans les Livres de mes Pères, Seigneur, que vous avez livré les neuf Rois à Abraham, et aux trois cent trente-huit hommes qui l'accompagnaient. J'ai appris dans les Livres de mes Pères, ô Seigneur, que vous avez délivré Jonas du ventre de la baleine. J'ai appris dans les Livres de mes Pères, Seigneur, que vous avez garanti Ananias, Azarias, et Misaël de la fournaise embrasée. J'ai appris des Livres de mes Pères, Seigneur, que vous avez sauvé Daniel de la fosse aux lions. J'ai appris des Livres de mes Pères, Seigneur, que vous avez eu compassion d'Ézéchias, Roi des Juifs, condamné à mourir, lorsqu'il vous a prié de lui accorder la vie ; et que vous lui avez accordé une prolongation de quinze ans de vie. J'ai appris dans les Livres de mes Pères, Seigneur, que vous avez donné à Anne la grâce de devenir mère, qu'elle vous demandait de toute l'ardeur de son âme. J'ai appris dans les Livres de mes Pères, Seigneur, que vous délivrez ceux qui vous plaisent. Et à présent, Seigneur, secourez-moi, puisque je suis seule, et que je n'ai espérance de secours qu'en vous seul. Vous savez, Seigneur, … |
+| 0163 | commentary[1].french_commentary | des incirconcis. Et le reste, d'une manière fort différen… | des incirconcis. » Et le reste, d'une manière fort différen… |
+| 0163 | verses[2].latin | Cumque deposuisset vestes Regias, fletibus, et luctui apta indumenta suscepit, et pro unguentis variis, cinere, et stercore implevit caput, et corpus suum humiliavit jejuniis ; omniáque loca, in quibus antea lætari consueverat, crinium laceratione… | Cúmque deposuisset vestes Regias, fletibus, et luctui apta indumenta suscepit, et pro unguentis variis, cinere, et stercore implevit caput, et corpus suum humiliavit jejuniis ; omniáque loca, in quibus anteà lætari consueverat, crinium laceratione… |
+| 0163 | verses[5].latin | …possideres hæreditatem sempiternam ; fecísque eis sicut locutus es. | …possideres hæreditatem sempiternam ; fecistíque eis sicut locutus es. |
+| 0164 | commentary[3].latin_quote | NE TRADAS SCEPTUM TUUM HIS QUI NON SUNT. | NE TRADAS SCEPTRUM TUUM HIS QUI NON SUNT. |
+| 0164 | verses[10].french | pour faire louer la puissance de leurs I… | Pour ouvrir la bouche des Nations, pour faire louer la puissance de leurs I… |
+| 0164 | verses[8].latin | …uum suarum, Idolorum potentiæ deputantes. | …uum suarum, Idolorum potentiæ deputantes, |
+| 0165 | commentary[1].verse_ref | 11 | 11 |
+| 0165 | commentary[2].verse_ref | 11 | 11 |
+| 0165 | commentary[3].verse_ref | 13 | 13 |
+| 0165 | footnotes[(a)].text | Origène, Homélie 3 sur le Psaume 36 ; et 1 Corinthiens 1:2… | Origène, Homélie 5 sur le Psaume 36 ; et 1 Corinthiens 1:2… |
+| 0166 | commentary[1].verse_ref | 16 | 16 |
+| 0166 | commentary[2].verse_ref | 16 | 16 |
+| 0166 | commentary[3].verse_ref | 16 | 16 |
+| 0166 | verses[17].latin | Et quòd non comederim in mensa Aman, nec mihi placuerit convivium Regi… | Et quòd non comederim in mensâ Aman, nec mihi placuerit convivium Regi… |
+| 0167 | commentary[1].verse_ref | 1 | 1 |
+| 0167 | commentary[2].verse_ref | 2 | 2 |
+| 0167 | verses[1].french | Il manda Esther, (c'est-à-dire sans dout… | J'ai trouvé aussi dans l'édition Vulgate, l'addition qui suit. Il manda Esther, (c'est-à-dire sans dout… |
+| 0167 | verses[1].latin | Et mandavit ei, (haud dubium quin Esther… | Hæc quoque addita reperi in editione Vulgatâ. Et mandavit ei, (haud dubium quin Esther… |
+| 0167 | verses[4].french | Le troisième jour Esther quitta les habi… | J'y ai trouvé pareillement ce qui suit. Le troisième jour Esther quitta les habi… |
+| 0167 | verses[4].latin | Die autem tertio, deposuit vestimenta ornatus sui, et circumdata est gloriâ suâ. | Necnon et ista quæ subdita sunt. Die autem tertio, deposuit vestimenta ornatûs sui, et circumdata est gloriâ suâ. |
+| 0168 | commentary[1].french_commentary | …s Grecs n'en disent rien en cet endroit. Ce nom de frère, dans les Auteurs sacrés,^{(a)} et profanes, marque souvent une forte liaison d'amitié. | …s Grecs n'en disent rien en cet endroit. |
+| 0168 | commentary[1].french_translation | Je suis votre frère. | None |
+| 0168 | commentary[1].latin_quote | EGO SUM FRATER TUUS. | None |
+| 0168 | commentary[1].verse_ref | 12 | 2 |
+| 0168 | commentary[2].french_commentary | Le Grec :^{(b)} _Le Commandement est commun entre vous, et moi._ Cette Ordonnance ne vous regarde pas ; elle ne regarde que nos sujets, à vous, et à moi. Dès que je vous ai fait part de la qualité de Reine, je vous ai mis au-dessus de ces Lois. Dans le Droit Romain, quoique l'Impératrice, dans la rigueur, ne fût pas exempte des Lois, elle jouissait toutefois des mêmes privilèges que | Ce nom de frère, dans les Auteurs sacrés,^{(a)} et profanes, marque souvent une forte liaison d'amitié. |
+| 0168 | commentary[2].french_translation | Cette Loi n'a pas été faite pour vous ; mais pour tous les autres. | Je suis votre frère. |
+| 0168 | commentary[2].latin_quote | NON PRO TE, SED PRO OMNIBUS LEX POSITA EST. | EGO SUM FRATER TUUS. |
+| 0168 | commentary[2].verse_ref | 13 | 12 |
+| 0168 | commentary[3].chapter |  | 15 |
+| 0168 | commentary[3].commentary_id |  | 3 |
+| 0168 | commentary[3].french_commentary |  | Le Grec :^{(b)} _Le Commandement est commun entre vous, et moi._ Cette Ordonnance ne vous regarde pas ; elle ne regarde que nos sujets, à vous, et à moi. Dès que je vous ai fait part de la qualité de Reine, je vous ai mis au-dessus de ces Lois. Dans le Droit Romain, quoique l'Impératrice, dans la rigueur, ne fût pas exempte des Lois, elle jouissait toutefois des mêmes privilèges que |
+| 0168 | commentary[3].french_translation |  | Cette Loi n'a pas été faite pour vous ; mais pour tous les autres. |
+| 0168 | commentary[3].latin_quote |  | NON PRO TE, SED PRO OMNIBUS LEX POSITA EST. |
+| 0168 | commentary[3].verse_ref |  | 13 |
+| 0168 | footnotes[(a)].text | …ue des cantiques 8:1 ; 4:9-10 ; 5:1 ; 8:1. | …ue des cantiques 8:1 ; 4:9-10 ; 5:1 ; 8:8. |
+| 0168 | verses[10].latin | …uit ; et in pallorem colore mutato, lassam super ancillulam reclinavit caput. | …uit ; et in pallorem colore mutato, lassum super ancillulam reclinavit caput. |
+| 0170 | chapter_summary | …érus, qui révoque l'Édit obtenu par Aman ; contre les Juifs. | …érus, qui révoque l'Édit obtenu par Aman, contre les Juifs. |
+| 0170 | verses[1].french | Le grand Roi Artaxerxès, qui règne depui… | Copie de la Lettre, que le Roi Artaxerxès envoya en faveur des Juifs, dans toutes les Provinces de son Royaume ; laquelle Lettre ne se trouve point non plus dans le Texte Hébreu. Le grand Roi Artaxerxès, qui règne depui… |
+| 0170 | verses[1].latin | Rex magnus Artaxerces, ab Indiâ, usque Æ… | Exemplar Epistolæ Regis Artaxercis, quam pro Judæis ad totas Regni sui Provincias misit ; quod et ipsum in Hebraico Volumine non habetur. Rex magnus Artaxerces, ab Indiâ, usque Æ… |
+| 0171 | commentary[1].verse_ref | 2 | 2 |
+| 0171 | commentary[2].latin_quote | NEC CONTENTI GRALIAS NON AGERE BENEFICIIS, ET HUMANITATIS… | NEC CONTENTI GRATIAS NON AGERE BENEFICIIS, ET HUMANITATIS… |
+| 0171 | commentary[2].verse_ref | 4 | 4 |
+| 0172 | verses[5].french | … par leurs mensonges, et leurs artifices. | … par leurs mensonges, et leurs artifices, |
+| 0172 | verses[5].latin | …endaciorum cuniculis conentur subvertere. | …endaciorum cuniculis conentur subvertere, |
+| 0173 | commentary[1].french_commentary | … ont en main la souveraine autorité. Joseph l'a pris dans un sens qui revient à not… | … ont en main la souveraine autorité. Josèphe l'a pris dans un sens qui revient à not… |
+| 0173 | verses[9].latin | Nec putare debetis, si diversa jubeamus pro qualitate, et necessitate temporum, ut Reipublicæ possit utilitas, ferre sententiam. | Nec putare debetis, si diversa jubeamus, ex animi nostri venire levitate ; sed pro qualitate, et necessitate temporum, ut Reipublicæ poscit utilitas, ferre sententiam. |
+| 0174 | commentary[1].verse_ref | 9 | 9 |
+| 0174 | commentary[2].verse_ref | 10 | 10 |
+| 0174 | verses[10].latin | …ilius Amadathi, et animo, et Gente Maceda, alienisque à Persarum sanguine, et pietatem nostram suâ crudelitate commaculans, peregrinus à nobis susceptus est. | …ilius Amadathi, et animo, et Gente Macedo, alienúsque à Persarum sanguine, et pietatem nostram suâ crudelitate commaculans, peregrinus à nobis susceptus est, |
+| 0176 | commentary[1].verse_ref | 12 | 12 |
+| 0176 | commentary[2].verse_ref | 16 | 16 |
+| 0176 | footnotes[(a)].text | Servius, sur ce passage, question 16. | Serarius, sur ce passage, question 16. |
+| 0176 | verses[15].latin | …m Judæos neci destinatos, in nullâ penitus culpâ reperimus, sed è contrario justi… | …m Judæos neci destinatos, in nullâ penitùs culpâ reperimus, sed è contrario justi… |
+| 0176 | verses[16].latin | Et filios altissimi, et maximi, semperque viventis Dei, cujus beneficio, et p… | Et filios altissimi, et maximi, sempérque viventis Dei, cujus beneficio, et p… |
+| 0176 | verses[17].french | …tre nom, sont nulles, et de nulle valeur. | …tre nom, sont nulles, et de nulle valeur, |
+| 0177 | commentary[1].french_commentary | None | Voyez ce qui a été remarqué sur ceci, chapitres 9:6 et 7:10. |
+| 0177 | commentary[1].french_translation | …us ses proches, devant la porte de Suse. Voyez ce qui a été remarqué sur ceci, chapitres 9:6 et 7:10. | …us ses proches, devant la porte de Suse. |
+| 0177 | commentary[1].verse_ref | 18 | 18 |
+| 0177 | commentary[2].verse_ref | 19 | 19 |
+| 0177 | commentary[3].verse_ref | 22 | 22 |
+| 0177 | verses[21].latin | Hanc enim diem, Deus omnipotens, mæroris, et luctûs, eis vertit in gaudium. | Hanc enim diem, Deus omnipotens, mœroris, et luctûs, eis vertit in gaudium. |
+| 0179 | commentary[1].verse_ref | 24 | 24 |
+| 0179 | footnotes[(a)].text | Paul Lucas, tome, chapitre 19. | Paul Lucas, tome, chapitre 10. |
