@@ -59,7 +59,17 @@ The write-out pass had replaced many Greek notes with other wording or nonsense,
    error. For Bible references it is usually a deliberate correction.
 4. Reading tips: the sign like `&` inside Greek is καὶ; `ȣ` is ου; `ϛ` is στ; a print "11" looks
    like "II".
-5. Latin and Hebrew notes: not done yet, see `TODO.md`.
+5. Latin notes: `latin.py`, sheets with the print above our text (78 fixes in Genesis).
+6. French reference notes: `refs.py` flags numbers and names that differ from raw_json; check each on
+   the print. Some held another note's text or invented text.
+7. Hebrew notes: `hebrew.py`, one crop per page with our notes under it; enlarge every doubtful one
+   before changing it (about 100 fixes). The print has no vowel points. A rendering can show
+   "Hebrew 70. Greek" out of order: check the stored string.
+8. A print letter that is wrong on both scans is a misprint: keep the correct one and list it.
+9. The JesusMarie page (`data/<vol>/source_images/commentaire/page_NNNN.png`, our page number) settles
+   what the Vienna page lacks or blurs.
+10. Last, clear the `old-ref`, `abbrev` and `bad-ref` tags (`footnote_tags.py`): write the abbreviations
+    out in French. In Genesis most of these tags were stale, not errors.
 
 ## 6. Bible references against the Vulgate
 
