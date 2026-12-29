@@ -100,3 +100,24 @@ def test_replacing_judith_preserves_other_books_in_the_same_folder(tmp_path):
     old_tobit = str(out.parent / "page_0040.xml")
     previous = [esther, old_tobit, str(out.parent / "page_0430.xml"), str(out / "page_0450.xml")]
     assert K.keep_other_books(previous, out, [str(out / "page_0430.xml")]) == [esther, old_tobit]
+
+
+def test_audit_checks_only_saved_training_labels_and_writes_nothing(tmp_path, monkeypatch, capsys):
+    import json
+    for key in ("OUT", "DATA", "OCR_CACHE"):
+        monkeypatch.setattr(K, key, tmp_path)
+    for folder in ("normalized", "raw_json/commentaire", "."):
+        path = tmp_path / "book" / folder / "page_0132.json"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text("{}")
+    (tmp_path / "pages.json").write_text(json.dumps({"train": ["book/0132", "other/0001"], "val": ["book/0001"]}))
+    old = [{"box": [1, y, 100, 20], "label": t} for y, t in enumerate(["kept", "les propositions", "lost"])]
+    (tmp_path / "lines.json").write_text(json.dumps({"book/0132": old}))
+    current = [dict(old[1], label="ses propositions"), old[0]]
+    monkeypatch.setattr(K, "label_page", lambda vol, name: (current, {}))
+    before = {p: p.read_bytes() for p in tmp_path.rglob("*") if p.is_file()}
+    K.audit("book")
+    report = capsys.readouterr().out
+    assert "3 saved labels, 1 changed, 1 unmatched" in report
+    assert "ses propositions" in report and "kept" not in report
+    assert before == {p: p.read_bytes() for p in tmp_path.rglob("*") if p.is_file()}

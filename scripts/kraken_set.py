@@ -2,6 +2,7 @@
 """Training and test lines for Kraken, labelled with the corrected (modernized) text.
 
     python3 kraken_set.py lines                  every line of the Old Testament the text can label (a minute); a report
+    python3 kraken_set.py audit BOOK             compare stored training labels with current text, without writing
     python3 kraken_set.py pick                   choose the pages of each set -> cache/kraken_train/pages.json
     python3 kraken_set.py segment [--limit N]    Kraken's line shapes for those pages (about 7 s a page); resumes
     python3 kraken_set.py vienna FOLDER BOOK [--limit N]
@@ -255,6 +256,34 @@ def lines(sample=None):
     fixed = sum(1 for p in kept.values() for x in p if x["fixed"])
     print(f"{len(pages)} pages, {ok + sum(why.values())} lines: {ok} labelled, {fixed} of them with a misread word")
     print("left out:", ", ".join(f"{k} {n}" for k, n in why.most_common()))
+
+
+def audit(vol):
+    """Report changed and lost labels on this book's training pages. Keep the original split and vocabulary."""
+    train = json.loads((OUT / "pages.json").read_text(encoding="utf-8"))["train"]
+    selected = [p for p in train if p.split("/")[0] == vol]
+    if not selected:
+        raise SystemExit(f"No training pages for {vol}")
+    saved = json.loads((OUT / "lines.json").read_text(encoding="utf-8"))
+    count = changed = lost = 0
+    for p in selected:
+        name = f"page_{p.split('/')[1]}.json"
+        for source in (DATA / vol / "normalized", DATA / vol / "raw_json" / "commentaire", OCR_CACHE / vol):
+            if not (source / name).is_file():
+                raise SystemExit(f"Missing input for the label audit: {source / name}")
+        current, why = label_page(vol, name)
+        if not current and not why:
+            raise SystemExit(f"No readable lines for {p}")
+        by_box = {tuple(line["box"]): line["label"] for line in current}
+        for old in saved[p]:
+            count += 1
+            new = by_box.get(tuple(old["box"]))
+            if new == old["label"]:
+                continue
+            lost += new is None
+            changed += new is not None
+            print(p, old["box"], old["label"], new if new is not None else "[no matching label]", sep="\t")
+    print(f"{vol}: {len(selected)} training pages, {count} saved labels, {changed} changed, {lost} unmatched")
 
 
 def choose(kept, held=HELD, sizes=(TEST, VAL, TRAIN), held_pages=HELD_PAGES, seed=1):
@@ -527,12 +556,12 @@ def write():
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("command", choices=("lines", "pick", "segment", "vienna", "score", "write"))
-    ap.add_argument("folder", nargs="?", help="the Vienna folder, or the model to score")
+    ap.add_argument("command", choices=("lines", "audit", "pick", "segment", "vienna", "score", "write"))
+    ap.add_argument("folder", nargs="?", help="the Vienna folder, model to score or book to audit")
     ap.add_argument("book", nargs="?")
     ap.add_argument("--limit", type=int)
     a = ap.parse_args()
-    {"lines": lambda: lines(a.limit), "pick": pick, "segment": lambda: segment(a.limit), "write": write,
+    {"lines": lambda: lines(a.limit), "audit": lambda: audit(a.folder), "pick": pick, "segment": lambda: segment(a.limit), "write": write,
      "vienna": lambda: vienna(a.folder, a.book, a.limit), "score": lambda: score(a.folder)}[a.command]()
 
 

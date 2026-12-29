@@ -212,7 +212,11 @@ pass in the editor, the merge's push, and publishing (§8).
 
 ## Checking Kraken after a book closes
 
-Use the original training split, with the current text from the reviewed branch.
+From the reviewed branch, run `python3 kraken_set.py audit "$CALMET_BOOK"` against
+the original training cache before setting `CALMET_KRAKEN_SET`. This read-only check
+lists saved training labels that changed or no longer match. Review those lines
+before the next training run. Keep the original split and vocabulary for comparison.
+Judith had five changed labels and one unmatched line among 330 saved labels.
 See [the scoring procedure](README.md#training-kraken-kraken_setpy).
 Check that the two models score the same pages and words. Record how many lines could
 be labelled. Hard lines, rewritten footnotes and Greek often have no label. Check

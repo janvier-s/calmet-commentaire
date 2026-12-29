@@ -201,6 +201,11 @@ Keep the original CATMuS model as a second reading. The model trained on modern 
 what the page has. The default in `scan_ocr.py` is already the trained model. Check which model a local
 training queue uses as its starting point before running it.
 
+After a book changes, `python3 kraken_set.py audit "$CALMET_BOOK"` compares the training
+labels in `lines.json` with that book’s current text. It reads the saved vocabulary, original
+OCR and raw transcription. It writes nothing. A missing match needs a look at the scan
+before that line is reused. The check covers previously saved lines, not newly eligible lines.
+
 For a separate Vienna comparison, set `STOCK` to the original CATMuS model path and `FOLDER` to the
 book's Vienna folder. From `scripts/`, use a fresh directory in the main checkout's cache.
 
