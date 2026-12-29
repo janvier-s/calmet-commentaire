@@ -73,8 +73,23 @@ The write-out pass had replaced many Greek notes with other wording or nonsense,
 
 ## 6. Bible references against the Vulgate
 
-Separate step, not done for Genesis: `ref_context.py <book> --local`, then `footnotes.py`'s checks;
-start from `docs/changes/<vol>_refs.md`.
+Start from `docs/changes/<vol>_refs.md` (the references that differ from raw_json). `ref_context.py
+<book> --local` only settles those quoted in Latin; the rest were read by eye in Genesis (about 60):
+for each, print the note, the sentence that calls it and `bible_refs.vulgate_text()` of the reference.
+Then read the print on both scans for every doubtful one.
+- A change of ours that came from an OCR misreading of raw_json is the usual mistake: the print
+  already had the right number.
+- `Vide ad Matth. v. 20` points at the commentators on a verse: do not "correct" it to the verse
+  that has the words.
+- A quotation can run over two verses; keep the print's one if it holds the words quoted.
+- Look at the neighbouring marker too: (f) Cant. 5:12 and (g) 4:2 were both right in print.
+
+## 6b. Preface errata
+
+The last printed errata block is "Errata de la préface" (Genesis: Vienna image 986). Its page p is
+`raw_json/intro` page p + 8, Vienna image p + 14 (the commentary is image = page + 8). The intro is
+only raw_json: old spelling, not in git, so copy the folder before editing. The JSON summary in
+`raw_json/fin/02_errata` missed two entries: read the image.
 
 ## 7. Verify and log
 
