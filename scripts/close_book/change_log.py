@@ -60,8 +60,14 @@ for line in git("log", "--reverse", "--format=%h %s", rng).splitlines():
     sha, subject = line.split(" ", 1)
     rows = []
     for f in git("diff", "--name-only", f"{sha}~1", sha, "--", f"data/{vol}/normalized").split():
-        old = dict(fields(json.loads(git("show", f"{sha}~1:{f}"))))
-        new = dict(fields(json.loads(git("show", f"{sha}:{f}"))))
+        try:
+            old = dict(fields(json.loads(git("show", f"{sha}~1:{f}"))))
+        except subprocess.CalledProcessError:
+            old = {}
+        try:
+            new = dict(fields(json.loads(git("show", f"{sha}:{f}"))))
+        except subprocess.CalledProcessError:
+            new = {}
         for k in sorted(old.keys() | new.keys()):
             if old.get(k) != new.get(k):
                 rows.append(f"| {f[-9:-5]} | {re.sub(r'#[0-9]+', '', k)} | " + " | ".join(cut(old.get(k, ""), new.get(k, ""))) + " |")
