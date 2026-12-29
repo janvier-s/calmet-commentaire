@@ -1,7 +1,8 @@
 import pickle,re,collections
 M,O,ops=pickle.load(open("align.pkl","rb"));m,e,nums,words=pickle.load(open("cats.pkl","rb"))
 import book
-body=lambda j:min(book.PAGES)+book.OFFSET<=O[j][2]<=max(book.PAGES)+book.OFFSET
+IMAGES={book.vienna(p) for p in book.PAGES}
+body=lambda j:O[j][2] in IMAGES
 def norm(s):
     for a,b in(("ae","e"),("oe","e"),("y","i"),("ph","f"),("th","t"),("ch","c"),("h",""),("j","i"),("ss","s")): s=s.replace(a,b)
     s=re.sub(r"(.)\1",r"\1",s)

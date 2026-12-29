@@ -30,7 +30,8 @@ def runs(seq,other,n=3,minlen=12):
 A=[m[0] for m in M];B=[o[0] for o in O]
 x=runs(A,G(raw())); y=runs(B,G(A))
 def words(s): return sum(len(w)>2 for w in s)/max(1,len(s))
-y=[(i,j) for i,j in y if words(B[i:j])>.6 and sum(O[k][4] for k in range(i,j))/(j-i)>.93 and min(book.PAGES)+book.OFFSET<=O[i][2]<=max(book.PAGES)+book.OFFSET]
+IMAGES={book.vienna(p) for p in book.PAGES}
+y=[(i,j) for i,j in y if words(B[i:j])>.6 and sum(O[k][4] for k in range(i,j))/(j-i)>.93 and O[i][2] in IMAGES]
 for name,rs,S,pg in (("absent_in_ocr.md",x,M,lambda i:f"text p.{M[i][2]}"),("absent_in_text.md",y,O,lambda i:f"img {O[i][2]}")):
     rs.sort(key=lambda r:r[0]-r[1])
     with open(name,"w") as f:

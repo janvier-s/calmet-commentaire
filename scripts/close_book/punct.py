@@ -47,8 +47,8 @@ def tokenize_ocr(raw):
 
 
 def ocr_words(p, footer_only=False):
-    f = book.ocr_file(p + book.OFFSET)
-    if not f.exists():
+    n = book.vienna(p)
+    if n is None or not (f := book.ocr_file(n)).exists():
         return []
     d = json.loads(f.read_text(encoding="utf-8"))
     lines = d["lines"]

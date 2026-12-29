@@ -4,6 +4,8 @@
     CALMET_BOOK=18_judith python3 close_book/book.py check     pages where that offset does not hold
 
 The volume comes from CALMET_BOOK; its Vienna folder and offset (image = our page + offset) from volumes.json.
+Where the folder repeats or skips leaves, "ranges" replaces "offset": [first page, last page, offset], our page
+numbers; a page in no range has no Vienna image.
 """
 import collections
 import json
@@ -21,12 +23,22 @@ TABLE = Path(__file__).with_name("volumes.json")
 VOL = os.environ.get("CALMET_BOOK") or sys.exit("set CALMET_BOOK to a volume folder, e.g. 01_genese")
 ENTRY = json.loads(TABLE.read_text()).get(VOL) or sys.exit(f"add {VOL} to {TABLE}: {{\"onb\": folder, \"offset\": n}}")
 FOLDER, OFFSET = ENTRY["onb"], ENTRY.get("offset")
+RANGES = ENTRY.get("ranges")
 OCR = SCRIPTS / "cache" / "onb_ocr" / FOLDER
 PAGES = {int(p.stem[-4:]): p for p in pages(VOL)}
 
 
 def page(p):
     return json.loads(PAGES[p].read_text(encoding="utf-8"))
+
+
+def vienna(p):
+    """The Vienna image number of our page, or None where the folder lacks it."""
+    if RANGES is not None:
+        return next((p + o for a, b, o in RANGES if a <= p <= b), None)
+    if OFFSET is None:
+        sys.exit("no offset yet: run book.py offset and put it in volumes.json")
+    return p + OFFSET
 
 
 def image(n):
@@ -39,9 +51,7 @@ def ocr_file(n):
 
 def ocr_files():
     """This volume's OCR pages, in order: a Vienna folder can hold several books."""
-    if OFFSET is None:
-        sys.exit("no offset yet: run book.py offset and put it in volumes.json")
-    return [f for n in range(min(PAGES) + OFFSET, max(PAGES) + OFFSET + 1) if (f := ocr_file(n)).exists()]
+    return [f for p in sorted(PAGES) if (n := vienna(p)) is not None and (f := ocr_file(n)).exists()]
 
 
 def words(s):
@@ -78,7 +88,7 @@ if __name__ == "__main__":
         c = collections.Counter(o for o, share in found.values() if share > .4)
         print("offset: pages", c.most_common(5), "of", len(found))
     elif sys.argv[1:] == ["check"]:
-        bad = [(p, o, round(s, 2)) for p, (o, s) in found.items() if o != OFFSET or s < .4]
+        bad = [(p, o, round(s, 2)) for p, (o, s) in found.items() if (n := vienna(p)) is None or o != n - p or s < .4]
         print(len(found), "pages checked,", len(bad), "to look at (page, offset found, share):", bad[:80])
     else:
         sys.exit(__doc__)

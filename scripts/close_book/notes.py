@@ -63,15 +63,15 @@ for p in book.PAGES:
     notes = [x for x in book.page(p).get("footnotes", []) if kind in x.get("tags", []) or WANT(x["text"])]
     if not notes:
         continue
-    f = book.ocr_file(p + book.OFFSET)
-    if not f.exists():
+    n = book.vienna(p)
+    if n is None or not (f := book.ocr_file(n)).exists():
         unfound += [(p, x["marker"]) for x in notes]
         continue
     d = json.loads(f.read_text())
     W, H = d["size"]
     lines = [(l["box"], " ".join(w["t"] for w in l["words"])) for l in d["lines"]]
     firsts = [b for b, t in lines if b[1] > H * .4 and (m := MARK.match(t)) and m[1] == "a"]
-    scan = Image.open(book.image(p + book.OFFSET)).convert("L")
+    scan = Image.open(book.image(n)).convert("L")
     scale = scan.width / W
     # A short final page can put every note above the midpoint (Judith 60).
     # If the first marker is missing, never restrict the search to the bottom third.
