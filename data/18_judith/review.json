@@ -1,10 +1,22 @@
 {
  "false_positives": {
+  "18_judith/0043/agent_sample/b76c7cf6": {
+   "book_dir": "18_judith",
+   "kind": "agent_sample",
+   "msg": "Ecbatanes, → Ecbanates,",
+   "page": 43
+  },
   "18_judith/0047/footnote_asterisk/2160dcbc": {
    "book_dir": "18_judith",
    "kind": "footnote_asterisk",
    "msg": "Footnote (f): words marked * were guessed: check them against the scan, then remove the asterisks",
    "page": 47
+  },
+  "18_judith/0051/agent_sample/8059d552": {
+   "book_dir": "18_judith",
+   "kind": "agent_sample",
+   "msg": "_Betkcti-_ → _Beiktili-_",
+   "page": 51
   },
   "18_judith/0051/lemma_unknown_word/b9f323da": {
    "book_dir": "18_judith",
@@ -241,6 +253,7 @@
   "verses": []
  },
  "status": {
+  "18_judith/0036/agent_held/8aebb1fd": "resolved",
   "18_judith/0038/hebrew_in_translation/27a1c388": "resolved",
   "18_judith/0038/lemma_unknown_word/601b603c": "resolved",
   "18_judith/0038/period_seam/14cd6457": "resolved",
@@ -248,9 +261,12 @@
   "18_judith/0039/agent_problem/403da195": "resolved",
   "18_judith/0039/seam_missing/0038": "resolved",
   "18_judith/0040/seam_repeat/0039": "resolved",
+  "18_judith/0043/agent_sample/b76c7cf6": "false_positive",
+  "18_judith/0044/agent_sample/d6ea1cee": "resolved",
   "18_judith/0044/seam_repeat/0043": "resolved",
   "18_judith/0045/agent_problem/93249301": "resolved",
   "18_judith/0046/hyphen_cut/9038ade4": "resolved",
+  "18_judith/0047/agent_differ/807471b4": "resolved",
   "18_judith/0047/footnote_asterisk/2160dcbc": "false_positive",
   "18_judith/0047/footnote_writeout/3481a6cd": "resolved",
   "18_judith/0047/long_translation/4b83bf7e": "resolved",
@@ -258,6 +274,7 @@
   "18_judith/0048/italic_seam/c3138db8": "resolved",
   "18_judith/0049/period_seam/0a6fa4a5": "resolved",
   "18_judith/0050/no_translation/f7e0d551": "resolved",
+  "18_judith/0051/agent_sample/8059d552": "false_positive",
   "18_judith/0051/lemma_unknown_word/b9f323da": "false_positive",
   "18_judith/0052/lemma_unknown_word/73b8d105": "false_positive",
   "18_judith/0053/footnote_asterisk/662559ec": "resolved",
