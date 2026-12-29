@@ -73,7 +73,9 @@ for p in book.PAGES:
     firsts = [b for b, t in lines if b[1] > H * .4 and (m := MARK.match(t)) and m[1] == "a"]
     scan = Image.open(book.image(p + book.OFFSET)).convert("L")
     scale = scan.width / W
-    top = max(b[1] for b in firsts) - 12 if firsts else H * .65
+    # A short final page can put every note above the midpoint (Judith 60).
+    # If the first marker is missing, never restrict the search to the bottom third.
+    top = max(b[1] for b in firsts) - 12 if firsts else 0
     area = [(b, t) for b, t in lines if b[1] >= top and b[2] > 40]
     mid = (min(b[0] for b, t in area) if area else 0) + W * .30
     order = [(col, b, t) for col in (0, 1) for b, t in sorted(area, key=lambda x: x[0][1]) if (b[0] > mid) == col]
@@ -87,8 +89,9 @@ for p in book.PAGES:
                     break
                 seg.append((c, b))
         parts = [crop(scan, scale, bs, W * .31) for col in (0, 1) if (bs := [b for c, b in seg[:30] if c == col])]
-        if not parts and area:
-            parts = [crop(scan, scale, [b for b, t in area], W * .31)]
+        if not parts:
+            parts = [crop(scan, scale, [b for b, t in area], W * .31)] if firsts and area else [
+                scan.resize((690, round(scan.height * 690 / scan.width)))]
             unfound.append((p, x["marker"]))
         text = [s for ln in x["text"].split("\n") for s in (textwrap.wrap(ln, 66) or [""])]
         height = 26 + sum(q.height for q in parts) + len(text) * 27 + 10

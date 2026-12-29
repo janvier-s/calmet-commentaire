@@ -177,3 +177,6 @@ pass in the editor, the merge's push, and publishing (§8).
 - Include tagged notes and placeholders such as [UNCERTAIN GREEK] and [HEBREW] in the language
   sheets. Looking only for letters missed Judith 36 (e) and 153 (a). Check both columns together
   when a note crosses the divider, especially if a second marker appears in its transcription.
+- On a short last page like Judith 60, notes can sit above the midpoint. With no first marker,
+  the sheet now searches the whole page and falls back to a full view. Enlarge the lines below
+  the final paragraph before reading them.
