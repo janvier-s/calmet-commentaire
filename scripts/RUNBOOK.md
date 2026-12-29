@@ -13,20 +13,25 @@ footnotes). Add what a book teaches to "Lessons" at the end.
 - a step would spend money or a large share of a usage limit (the agent review, any script that
   calls a model), delete something that is not in git, push, publish or post.
 
-Ask once, with all the open questions together, and go on with whatever does not depend on the answer.
+Ask in plain chat text, never in a pop-up question box: the user may not see it in a terminal tab. Ask
+once, with all the open questions together, and go on with whatever does not depend on the answer.
+One agent does the whole book, review cards included. Do not hand over to another agent or chat unless
+the user asks.
 
 **Rules for the text**
 - Content as close to the printed page as possible; modern spelling and Calmet's updated wording stay
   (`README.md` conventions). Never reorder or renumber notes or verses.
 - A plain mistake of the print is corrected: a wrong Bible reference, a letter wrong on both scans.
   List each one.
-- Greek and Hebrew are copied from the print, not from a modern or Septuagint edition. No vowel points
-  in Hebrew.
+- Greek and Hebrew are copied from the print, not from a modern or Septuagint edition. A plain printer's
+  slip in Greek (accent, breathing, letter) gets the correct form, in every note of the book, and is
+  listed. No vowel points in Hebrew.
 - Footnotes are written out in French; Latin quotations stay Latin.
 - No em dashes outside quoted source text.
 - Change only what you have seen on a scan or checked in the Vulgate. List the rest in `TODO.md`.
 
-**Git.** Work on a branch `close-<volume>`. Commit after each step, naming only your own paths (the
+**Git.** Work in the project folder, on a branch `close-<volume>`. No worktree or second copy unless the
+user asks; if the folder is busy, ask. Commit after each step, naming only your own paths (the
 tree may hold someone else's uncommitted work). No pull request per step: merge into `main` once, when
 the book is done. `raw_json` and `cache/` are not in git: copy a folder to `~/Data/31.01-calmet/`
 before editing it.
@@ -99,6 +104,10 @@ python3 $C/sheet2.py "0-99"                                        # r01.png...:
 python3 $C/absent.py      # passages missing on one side
 ```
 
+The comparison looks at words only. It misses punctuation, æ printed for e, capitals and accents, and
+raw_json gets those wrong too: in Judith at least 33 marks were still wrong after closing. Compare the mark
+after each aligned word with the Vienna reading, and look at each difference on the image.
+
 Look at every A and N candidate and every passage in the two "absent" files; sample the B ones and go
 through them all if the sample holds real errors. Check each change on **both** scans (ours:
 `data/<vol>/source_images/commentaire/page_NNNN.png`, our page number).
@@ -122,6 +131,7 @@ reference. Read the print on both scans for each doubtful one.
 - `Vide ad Matth. v. 20` points at the commentators on that verse, not at the verse with the words.
 - A quotation can run over two verses: keep the print's if it holds the words quoted.
 - Check the neighbouring marker too.
+- Correct only a wrong number. Ask before turning a reference into other words or widening its range.
 
 **Done when** each row is confirmed, corrected or listed.
 
@@ -140,8 +150,11 @@ errata page p is intro page p + 8, Vienna image p + 14.
 
 - Tests: `uv run --no-project --with pytest --with pillow --with numpy python -m pytest tests -q`.
 - Unbalanced underscores: the same count or fewer than before.
-- Ten random passages against the scans.
+- Ten whole pages, drawn at random, read against the scan: words, punctuation, italics, names, notes.
+  An error on more than one page means the step that missed it is run again on the whole book.
+- One spelling for each name through the book (Judith had Holofernes, Holopherne and Holophernes).
 - `change_log.py` as in step 6 -> `docs/changes/`.
+- `change_log.py` rewrites both reports. Run it after the last text change, then add your decisions.
 - Clear the page to-dos in `data/<vol>/review.json` (`review_store.Progress.delete_todo`), each only
   once its note is read on the scan.
 - What stays open goes in `TODO.md`. Never drop an open item without saying why.
@@ -169,55 +182,27 @@ pass in the editor, the merge's push, and publishing (§8).
   Read each held one on the scan; `--no-hold` only after that.
 - Not yet done, would help: compare with both readings (our model and the stock one) and look only where
   they agree against our text.
-- Judith shares a volume with Esdras, Tobie and Esther. For commentary pages 35 to 165, run
-  `python3 onb_ocr.py 15_esdras_tobie_judith_esther_1712 427-557`. Subtract 392 from the Vienna
-  image number or 330 from the printed page number to get our page. Check both ends of a shared book.
-- Judith's errata are on Vienna image 757 and `data/19_esther/source_images/fin/errata/page_0203.png`.
-  Read the whole Judith block. Its first entry concerns the dissertation, before the commentary.
-- Include tagged notes and placeholders such as [UNCERTAIN GREEK] and [HEBREW] in the language
-  sheets. Looking only for letters missed Judith 36 (e) and 153 (a). Check both columns together
-  when a note crosses the divider, especially if a second marker appears in its transcription.
-- On a short last page like Judith 60, notes can sit above the midpoint. With no first marker,
-  the sheet now searches the whole page and falls back to a full view. Enlarge the lines below
-  the final paragraph before reading them.
-- Read the gaps and differing words in the italics report too. On Judith 103 a short omission
-  between repeated words reversed the sense. Check the next page before restoring a verse
-  that runs across a page turn.
-- The reference log compares against OCR. On Judith 62 the OCR shifted the notes by one marker.
-  Check the adjacent calls and the titles stored alongside each note. Record the decisions
-  after the last run of `change_log.py`, which rewrites both reports.
+- Several books can share a Vienna folder: give `onb_ocr.py` the page range and check both ends of the book.
+- A note can cross the column divider, or sit above the middle of a short last page. Check both columns.
+- The reference log compares against OCR, which can shift every note by one marker (Judith 62).
+- Read the gaps and differing words in the italics report too: on Judith 103 a short omission reversed the
+  sense. It also misses roman words inside an italic passage (Judith 156).
+- Check the next page before restoring a verse, or a comment, that runs across a page turn.
 
 ## After an approved agent review
 
-- In a separate worktree, set `CALMET_KRAKEN` to the main checkout's
-  `.kraken-venv/bin/kraken`. Linking just `bin` loses the environment's packages.
-  Keep `scripts/cache`, the volume's `raw_json` and the scan directories in the main
-  checkout. Keep `docs/agent_review/<volume>.json`, `reports/agent_review/<volume>.md`
-  and `data/<volume>/errata.json` there too. These ignored files include the editor cards.
-  Do not point all of `CALMET_DATA` at another checkout when using `--write`.
-- Try two pages including one with small type. Read the report before continuing.
-  Save the first report before the next batch replaces it. The JSON log retains both.
-  Check `python3 agent_review.py status "$CALMET_BOOK"` and the failed page count.
-- At a chapter break, compare the verse numbers and openings with both adjacent pages.
-  Judith 7:24-25 and 13:29-31 were already filed one page earlier. The readers now get
-  the adjacent verse columns separately from commentary. Check any proposed additions
-  against both columns before accepting them.
-- Check every proposed change to an erratum, a citation or a call against the earlier
-  decisions. On Judith 94 one reader proposed deleting the erratum again. On p74
-  the calls alone needed correction. Check the first paragraph before each new lemma
-  too. On pp59 and 156 the previous comment continued above the next verse marker.
-- Keep the owner's review sample open. Log editorial decisions separately. Run the tests
-  and refresh the field log and reference table after the last text change. Save any
-  hand-written decisions before regenerating those files.
+- Try two pages first, one with small type, and read the report before the rest. Save it: the next batch
+  replaces it. Then check `python3 agent_review.py status "$CALMET_BOOK"` and the failed page count.
+- Check every proposed change to an erratum, a citation, a call or a verse at a chapter break against
+  your earlier decisions and the pages before and after.
+- For Greek or Hebrew, enlarge the print beside the same letter elsewhere before you accept a change or
+  make a card. On Judith 55 (e) the readers took `ȣ` for υ, and a right reading was replaced by a wrong one.
+- Go through the cards with the user in this chat, one at a time: a crop, the text now, the text proposed.
+  Save each answer before the next card. Leave skipped cards open.
+- When an answer changes a reading, update its entry in `data/<vol>/errata.json` too.
 
-## Checking Kraken after a book closes
+## Kraken labels
 
-From the reviewed branch, run `python3 kraken_set.py audit "$CALMET_BOOK"` against
-the original training cache before setting `CALMET_KRAKEN_SET`. This read-only check
-lists saved training labels that changed or no longer match. Review those lines
-before the next training run. Keep the original split and vocabulary for comparison.
-Judith had five changed labels and one unmatched line among 330 saved labels.
-See [the scoring procedure](README.md#training-kraken-kraken_setpy).
-Check that the two models score the same pages and words. Record how many lines could
-be labelled. Hard lines, rewritten footnotes and Greek often have no label. Check
-those on the scans even if the score looks good.
+Run `python3 kraken_set.py audit "$CALMET_BOOK"` (it writes nothing) and list the labels that changed for
+the next training run. Comparing models is not part of closing a book: see
+[the README](README.md#training-kraken-kraken_setpy).
