@@ -64,3 +64,13 @@ def test_lost_text_fails_verification():
     _, book = made("judith")
     with pytest.raises(ValueError, match="differ"):
         tei.verify(book, tei.make(book).replace(b"Jadason", b"", 1))
+
+
+def test_page_of_verses_only():
+    book = {"book": "Exode", "id": "exodus", "volumes": ["02_exode"], "intro": [], "title": None,
+            "pages": [{"id": "exodus.p1", "page": 1, "part": None}], "end": [], "notes": [],
+            "chapters": [{"chapter": 1, "id": "exodus.1", "title": None, "intro": None, "argument": None,
+                          "summary": None, "comments": [], "verses": [{"id": "exodus.1.1", "verse": 1,
+                          "parts": [{"latin": {"page_id": "exodus.p1", "text": "Hæc"},
+                                     "french": {"page_id": "exodus.p1", "text": "Voici"}, "annotations": None}]}]}]}
+    assert tei.verify(book, tei.make(book)) == 2

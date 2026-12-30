@@ -134,6 +134,14 @@ def make(book):
     seen = set()
     pages = {p["id"]: p for p in book["pages"]}
 
+    # A page with verses only has no place in the commentary stream.
+    continuous_pages = {p["id"] for p in book["pages"] if p["part"]}
+    comments = {c["id"] for ch in book["chapters"] for c in ch["comments"]}
+    for holder, name, f in fields(book):
+        if holder in comments or name == "intro":
+            continuous_pages.add(f["page_id"])
+            continuous_pages.update(t["page_id"] for t in f.get("turns", []))
+
     def page_break(node, part):
         pid = part["page_id"]
         if pid in seen:
@@ -153,7 +161,7 @@ def make(book):
         if kind == "translation":
             attrs["rend"] = "italic"
         node = sub(parent, tag, attrs)
-        if continuous:
+        if continuous or f["page_id"] not in continuous_pages:
             page_break(node, f)
         inline(node, f, page_break)
 

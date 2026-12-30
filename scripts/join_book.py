@@ -111,14 +111,13 @@ class Joiner:
         self.vocab, self.notes, self.used = vocab, notes, set()
 
     def field(self, pieces):
-        """The FIELD of [(page id, page number, text or None), ...]; None if there is no text."""
+        """Join (page id, number, text[, field path]) pieces. Keep the span of each named source for errata."""
         out, origins = None, []
         for pid, page, text, *path in pieces:
             text = (text or "").strip()
             if not text:
                 continue
-            if path:
-                origins.append((self.volumes[pid], page, path[0]))
+            origins.append((self.volumes[pid], page, path[0]) if path else None)
             if out is None:
                 out = {"page": page, "page_id": pid, "text": text, "turns": [], "calls": [], "refs": []}
                 spans = [(0, pid)]
@@ -138,7 +137,8 @@ class Joiner:
         result = {k: v for k, v in out.items() if v != []}
         ends = [t["at"] - len(t["glue"]) for t in out["turns"]] + [len(out["text"])]
         for origin, (start, _), end in zip(origins, spans, ends):
-            self.sources[origin] = result, start, end
+            if origin:
+                self.sources[origin] = result, start, end
         return result
 
 
@@ -193,13 +193,14 @@ def build(key, book_pages=None):
     """The joined book. `book_pages`: as read() gives them."""
     bid = book_id(key)
     book_pages = book_pages or read(key)
-    ids, notes = {}, []
+    ids, notes, used_ids = {}, [], set()
     for pid, page, vol, part, d in book_pages:
         for i, f in enumerate(d.get("footnotes") or []):
             base = nid = f"{pid}.{f['marker'].strip('()').replace('&', 'amp')}"
             k = 2
-            while nid in ids.values():
+            while nid in used_ids:
                 nid, k = f"{base}-{k}", k + 1
+            used_ids.add(nid)
             ids.setdefault((pid, f["marker"]), nid)
             notes.append((nid, pid, page, f, i))
     joiner = Joiner(Vocabulary(t for *_, d in book_pages for t in strings(d)), ids,
