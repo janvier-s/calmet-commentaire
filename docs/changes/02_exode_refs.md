@@ -1,6 +1,6 @@
 # 02_exode footnote references that differ from raw_json
 
-147 notes have a number replaced. Check each difference against the scans.
+151 notes have a number replaced. Check each difference against the scans.
 The OCR can put a number in the wrong note. This list excludes the commentary.
 
 | page | note | raw_json (OCR) | our text |
@@ -119,11 +119,15 @@ The OCR can put a number in the wrong note. This list excludes the commentary.
 | 426 | (d) | Sup. XVII. 33. _Sume vas unum, & mitte ibi man, & repone coram Domino._ | Ci-dessus, Exode 16:33. Sume vas unum, et mitte ibi man, et repone coram Domino. |
 | 428 | (h) | _Geneſ._ III. 23. | Genèse 3:24. |
 | 437 | (b) | 1. Par. XXIII. 29. Ex. 1. Sacerdotes autem ſuper panes propoſitionis, & ſimila ſacrificium. &c. | 1 Paralipomènes 23:29 ; 9:32. Sacerdotes autem super panes propositionis, et similæ sacrificium, etc. |
+| 444 | (c) | _Vide Cap. XXV. 4._ | Voyez Chapitre 36:14. |
 | 445 | (a) | Vide ℣. 5. | Voyez verset 2. |
 | 459 | (c) | Lévit. 1. 7. 11. 17. & III. 5. & paſſim. | Lévitique 1:7, 12, 17 ; 3:5 ; et ailleurs. |
 | 466 | (d) | Υποδύτην, comme Levit. VIII. 6. Exod. XXVIII. 34. & XXXIX. 24. | Ὑποδύτην, comme Lévitique 8:7 ; Exode 28:34 ; 39:24. |
+| 466 | (f) | Herodot. l. 2. c. 87. | Hérodote, livre 2, chapitre 81. |
 | 467 | (b) | _Vide Exod._ XXVIII. 40. XXIX. 25. _Joſeph. Antiq. l. 3. c. 8. & Philo l. 3. de vita Moſ._ | Voyez Exode 28:40 ; 39:25 ; Josèphe, Antiquités judaïques, livre 3, chapitre 8 ; et Philon, Vie de Moïse, livre 3. |
+| 467 | (g) | Joſeph. _l. 2. Antiq. c. 8._ | Josèphe, Antiquités judaïques, livre 3, chapitre 8. |
 | 468 | (c) | Exod. XXVIII. 33. & 30. | Exode 28:13, 20. |
+| 470 | (b) | Joſeph. Antiq. l. 2. c. 8. Ἀμφιδεον οὐκ εἰς ἅλας. | Josèphe, Antiquités judaïques, livre 3, chapitre 8. Ἁρπεδόσιν ἐκ τῆς ὤας καὶ τῶν κατὰ στέρνον καὶ μετάφρενον ἠρτημέναις ἀναδεῖται, ὑπὲρ ἑκατέραν κατακλεῖδα. |
 | 471 | (b) | _Vide Guliuum. l. 6. c. 19. & l. 7. c. 11._ | Voyez Aulu-Gelle, livre 6, chapitre 10 ; et livre 7, chapitre 12. |
 | 472 | (f) | _Ezech. XXIX. 17. Corona tua circumligata ſit tibi._ | Ézéchiel 24:17. Corona tua circumligata sit tibi. |
 | 473 | (b) | Iſai LXI. 22. צניף מלוכה בכף אלהיך Vide Briſſon. l. 1. de Regno Perſar. | Isaïe 62:3. צניף מלוכה בכף אלהיך |
