@@ -139,6 +139,10 @@ have been reviewed. (Genesis: 133 candidates, 112 fixed.)
 `NEXT_VOLUMES.md`). Look at each flag on the image. It skips footnotes, `latin_quote` and
 `french_translation`.
 
+It also misses short supplied words in the verses (`_ceci_`, `_d'or_`: seven in Leviticus). Run
+`CALMET_BOOK=<volume> uv run --no-project --with pillow --with numpy python
+close_book/verse_italics.py <first-last page>` and look at each word it lists, and at the pages on its last line.
+
 ## 6. Bible references against the Vulgate
 
 List those that differ from raw_json: `python3 close_book/change_log.py <volume> <first-last page>
