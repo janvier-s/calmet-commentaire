@@ -176,21 +176,77 @@ First verify, from `scripts/`:
 - Ten whole pages, drawn at random, read against the scan: words, punctuation, italics, names, notes.
   An error on more than one page means the step that missed it is run again on the whole book.
 
-Then run the agent review (`NEXT_VOLUMES.md` §4 step 14), without asking for the first batch:
+### Trial and first batch
+
+Choose two file numbers, including a page with small type. Set `trial_a` and `trial_b` to those numbers.
+The trial writes a report and caches replies. It leaves the text and review log alone.
 
 ```sh
-python3 agent_review.py read "$CALMET_BOOK" <two pages> --sonnet sonnet --gemini opus --jobs 2     # trial, writes nothing
-python3 agent_review.py read "$CALMET_BOOK" --write --limit 50 --sonnet sonnet --gemini opus       # first batch
+export FORCE_PROMPT_CACHING_5M=1
+review_book() {
+  python3 -u agent_review.py read "$CALMET_BOOK" "$@" --sonnet sonnet --gemini opus --opus opus
+}
+review_book "${trial_a:?}" "${trial_b:?}" --jobs 2
 ```
 
 `--gemini opus` puts Opus in the place of the second reader. Keep that pair: on 12 pages with 58 known
 corrections Sonnet and Opus found 39, two Sonnets 36 (missing the ones that change the meaning), Haiku 3. On Exodus 50 pages took two minutes
 and cost $8.70.
-- Trial: two pages, one with small type. Read the report before going on. Save it: the next batch
-  replaces it. Then check `python3 agent_review.py status "$CALMET_BOOK"` and the failed page count.
-- Commit before the batch, so that its changes can be read as one diff. Read that diff whole.
-- After the batch, give the user one line: real errors found per page, wrong changes undone, cost of the
-  rest of the book. **Ask** once whether to go on; the answer covers the rest of the book.
+
+Read the trial report before continuing. Save each new report under a unique name in `$W`.
+Only copy it when the command prints a new `Report:` path. A run with zero completed pages
+leaves the previous report in place. Commit your earlier changes so the batch has a clean diff.
+
+```sh
+review_book --write --limit 50 --jobs 6
+python3 agent_review.py status "$CALMET_BOOK"
+```
+
+Read the whole diff and check the cards below. Report confirmed errors per page, wrong changes
+undone and estimated remaining cost. Ask once before continuing unless the user already approved the rest.
+
+### Resume and verify coverage
+
+After approval run `review_book --write --jobs 6`. Repeat it after a quota reset in the same checkout.
+In a new shell restore the setup and function above. Keep the same readers and judge unless the user
+requests a switch. The command skips applied pages and fills gaps. Avoid `--again` for retries.
+Exodus reached p. 437 with pp. 432, 435 and 436 still missing.
+
+Check the summary for failures and stops even on a successful shell exit. Check coverage from
+the local log. Add recorded costs before rounding. This includes repeated applied reads.
+Trials, failed calls and missing prices can leave costs unrecorded.
+
+```sh
+python3 - <<'PY'
+import os
+import agent_review as a
+v = os.environ["CALMET_BOOK"]
+pages = set(a.rs.Store(a.DATA, a.DOCS).pages(v))
+log = a.load_log(a.DOCS / "agent_review", v)
+missing = pages - a.done_pages(log, ("applied",))
+print("Pages left", len(missing), sorted(missing))
+usage = [u for r in log["runs"] if r["status"] == "applied" for u in r["usage"].values()]
+costs = [u["cost_usd"] for u in usage if u.get("cost_usd") is not None]
+print(f"Recorded ${sum(costs):.2f} across {len(costs)} of {len(usage)} reader calls")
+PY
+```
+
+If coverage falls after changing checkout, locate the original `docs/agent_review/<volume>.json`
+before starting more paid calls. Record the branch, checkout, scratch path, last verified commit,
+models and remaining pages at handoff.
+
+### Check the edits and record doubts
+
+- Read both the cards and the separate problem flags. Group repeated flags for the same passage.
+  Count pages applied, changes verified and unresolved readings separately.
+- For each doubt, give the file and printed page numbers, field or note, exact words, proposed change,
+  evidence and decision. Link a crop or source. Distinguish unreadable type from a clear reading
+  whose meaning is uncertain. Keep a clear reading when the proposed correction lacks evidence.
+- Check the edition and numbering. Read both the passage cited and the proposed replacement.
+  Compare the actual words of quotations. Check each occurrence of a repeated name separately.
+- Check both sides of page turns for missing or doubled lines. Keep the footnote call on its page
+  even if the quotation begins on the next one (Exodus 553-554). Check italics where translation
+  gives way to commentary and match every changed note marker to its call.
 - Check every proposed change to an erratum, a citation, a call or a verse at a chapter break against
   your earlier decisions and the pages before and after.
 - For Greek or Hebrew, enlarge the print beside the same letter elsewhere before you accept a change or
@@ -201,12 +257,19 @@ and cost $8.70.
 - When an answer changes a reading, update `data/<vol>/errata.json`, `scripts/TODO.md` and
   `docs/changes/<vol>_refs.md` too.
 
+After settling cards, run `python3 agent_review.py errata "$CALMET_BOOK"`. Check that manual
+corrections marked `"by": "hand"` survived and that rejected proposals are absent. A full page count
+can still leave editorial doubts. List each one in the report and link it from `TODO.md`.
+
 ## 9. Log, close out and hand over
 
 - Run `python3 close_book/change_log.py <volume> <first-last page> <git range>` after the last text
   change. It preserves anything written above `## Field changes by commit` in `docs/changes/<vol>.md`,
   and writes `<vol>_refs.auto.md` if `<vol>_refs.md` already exists (pass `--overwrite-refs` only to
   replace it). Add your editorial decisions above that heading.
+- Diff the generated reference table against the existing one. Check changed markers by matching the
+  actual note text. On Exodus 536 a shifted marker paired Ezekiel with an unrelated note. Correct
+  false matches and the row count before replacing the table.
 - Clear the page to-dos in `data/<vol>/review.json` (`review_store.Progress.delete_todo`), each only
   once its note is read on the scan.
 - Run `python3 kraken_set.py audit "$CALMET_BOOK"` (read-only) and list any changed training labels
