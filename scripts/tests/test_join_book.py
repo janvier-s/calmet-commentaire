@@ -56,7 +56,7 @@ def test_nothing_lost_doubled_or_moved(key):
         assert flat(c[name] for c in comments) == said(book_pages, of("commentary", field))
     for name in ("latin", "french", "annotations"):
         # a verse the print gives twice keeps its two texts under the one verse
-        assert sorted(flat(p[name] for p in parts)) == sorted(said(book_pages, of("verses", name)))
+        assert flat(p[name] for p in parts) == said(book_pages, of("verses", name))
     assert [p["page"] for p in parts] == sorted(p["page"] for p in parts)
     for name in ("summary", "intro", "argument"):
         assert flat(ch[name] for ch in book["chapters"]) == said(book_pages, whole(f"chapter_{name}"))

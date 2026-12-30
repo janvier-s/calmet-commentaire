@@ -312,6 +312,10 @@ def main(argv):
         print(f"  {len(book['chapters'])} chapters, {sum(len(c['verses']) for c in book['chapters'])} verses, "
               f"{sum(len(c['comments']) for c in book['chapters'])} comments, {len(book['notes'])} notes; "
               f"page turns joined: {', '.join(f'{n} {k}' for k, n in kinds.most_common())}")
+        counts = Counter(r["by"] for _, _, f in fields(book) for r in f.get("refs", []))
+        left = Counter(r["why"] for _, _, f in fields(book) for r in f.get("unresolved", []))
+        print(f"  references: {sum(counts.values())} resolved ({counts['context']} by context), "
+              f"{sum(left.values())} unresolved {dict(left)}")
         lost = [c for _, _, f in fields(book) for c in f.get("calls", []) if not c["note"]]
         idle = [n["id"] for n in book["notes"] if not n["called"]]
         if lost or idle:
