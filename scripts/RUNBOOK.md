@@ -324,3 +324,5 @@ Then **ask** before:
   page's first comment. Look there before you say that words are missing (Leviticus 58, 135, 233).
 - The same sentence stands in the verse and in the lemma with different punctuation. Check which one a mark
   belongs to before changing it (Leviticus 266, 267, 300).
+- After the agent review, read the numbers in the notes once more on enlarged strips: neither reader saw `l. 2` typed as
+  `livre 1`, `§ 2` as `§ 1`, or chapters printed in Greek numerals (`κέ` is 25, `κζ` 27) on Leviticus 174, 184, 273, 357.
