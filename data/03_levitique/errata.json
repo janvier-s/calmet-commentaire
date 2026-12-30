@@ -39,12 +39,75 @@
   "why": "Print heading reads \"Indutisque alii s\", a slip for the verse's \"indutúsque aliis\" (Vulgate indutusque)."
  },
  {
+  "page": 110,
+  "field": "footnotes[1].text",
+  "printed": "שמרתכם",
+  "text": "שמרתם",
+  "why": "Print reads \"שמרתכם את משמרת יהוה\", but Leviticus 8:35 has שמרתם, so the כ is a misprint."
+ },
+ {
+  "page": 144,
+  "field": "verses[2].latin",
+  "printed": "cameleum,",
+  "text": "chamaeleon,",
+  "why": "The print reads \"Mygale, & camaleum\" (or \"cameleum\"), a misprint of the Vulgate's \"chamaeleon\", which the present text correctly gives."
+ },
+ {
+  "page": 148,
+  "field": "verses[2].french",
+  "printed": "cella",
+  "text": "cela",
+  "why": "Verse 38 prints \"qu'aprés cella\", but the commentary repeats it as \"qu'aprés cela\", so \"cella\" is a certain misprint for \"cela\"."
+ },
+ {
   "page": 158,
   "field": "footnotes[0].text",
   "printed": "2. Esdr. III. 19",
   "text": "Nahum 3:19",
   "why": "Both scans give 2 Esdras. Nahum 3:19 speaks of an incurable wound and uses כהה. 2 Esdras 3:19 describes the rebuilding of the wall.",
   "by": "hand"
+ },
+ {
+  "page": 160,
+  "field": "footnotes[1].text",
+  "printed": "פרח",
+  "text": "פרוח",
+  "why": "The print reads \"ואם פרח תפרח\" without the vav, but the Masoretic text of Lev 13:12 has פרוח, so the present text is correct."
+ },
+ {
+  "page": 162,
+  "field": "verses[2].latin",
+  "printed": "qua ulcus natum et est",
+  "text": "qua ulcus natum est et",
+  "why": "Print reads \"in quâ ulcus natum & est sanatum\", but the commentary lemma gives \"NATUM EST, ET SANATUM\" as in the Vulgate."
+ },
+ {
+  "page": 168,
+  "field": "footnotes[6].text",
+  "printed": "2,",
+  "text": "1,",
+  "why": "The note reads \"Herodot. l. 1. c. 138.\", and Herodotus 1.138 is the passage about Persian lepers."
+ },
+ {
+  "page": 171,
+  "field": "verses[1].french",
+  "printed": "tour",
+  "text": "tout",
+  "why": "tout misread as tour / sense requires 'le tout' (the whole)"
+ },
+ {
+  "page": 175,
+  "field": "verses[3].latin",
+  "printed": "aniculam",
+  "text": "anniculam",
+  "why": "Print reads \"ovem aniculam absque maculâ\", a misprint for the Vulgate's \"anniculam\" (yearling), which the present text correctly gives."
+ },
+ {
+  "page": 203,
+  "field": "verses[0].latin",
+  "printed": "hominem",
+  "text": "hominum",
+  "why": "The verse prints \"Nullus hominem sit\", a misprint; the commentary lemma on the same page reads \"Nullus hominum sit in Tabernaculo\", which matches the Vulgate."
  },
  {
   "page": 204,
@@ -77,6 +140,20 @@
   "text": "Genèse 20:12",
   "why": "Abraham dit que Sara est sa sœur, fille de son père, en Genèse 20:12.",
   "by": "hand"
+ },
+ {
+  "page": 239,
+  "field": "footnotes[2].text",
+  "printed": "18.",
+  "text": "14.",
+  "why": "The print reads \"Juvenal. Satyr. 18.\" but the lines \"Non monstrare vias…\" are Juvenal 14.103–104, so the correction to 14 is certain."
+ },
+ {
+  "page": 241,
+  "field": "commentary[1].french_commentary",
+  "printed": "pour se",
+  "text": "se",
+  "why": "Print repeats the word (\"cœur pour pour se venger\"), and dropping the extra \"pour\" is a certain fix."
  },
  {
   "page": 250,
@@ -135,6 +212,13 @@
   "by": "hand"
  },
  {
+  "page": 268,
+  "field": "footnotes[4].text",
+  "printed": "Mori",
+  "text": "Moris",
+  "why": "Print reads \"Mori Romanis fuerat\", a misprint for the genitive \"Moris\" which the present text correctly gives."
+ },
+ {
   "page": 272,
   "field": "footnotes[1].text",
   "printed": "Exod. XXII. 16. & 27. & Deut. XXII. 39",
@@ -151,6 +235,20 @@
   "by": "hand"
  },
  {
+  "page": 279,
+  "field": "commentary[2].latin_quote",
+  "printed": "JUGIEM",
+  "text": "JUGEM",
+  "why": "The print's \"SI IUGIEM SCABIEM\" is a misprint, since the Vulgate of Leviticus 21:20 reads \"si jugem scabiem\" (\"galle continuelle\")."
+ },
+ {
+  "page": 282,
+  "field": "commentary[1].french_commentary",
+  "printed": "il",
+  "text": "ils",
+  "why": "Print reads \"& il ne mourront point\", a singular pronoun with a plural verb; \"ils\" is right."
+ },
+ {
   "page": 323,
   "field": "footnotes[1].text",
   "printed": "καταχέσεως",
@@ -165,6 +263,27 @@
   "text": "Proverbes 26:8",
   "why": "Le monceau de Mercure (acervum Mercurii) est en Proverbes 26:8.",
   "by": "hand"
+ },
+ {
+  "page": 339,
+  "field": "commentary[2].french_commentary",
+  "printed": "_chamanins_",
+  "text": "_chamanim_",
+  "why": "The print reads \"les chamanins étoient de grands enclos\", but above it gives \"terme Hébreu : chamanim\" (Hebrew חמנים), so the present \"chamanim\" is correct."
+ },
+ {
+  "page": 349,
+  "field": "verses[0].latin",
+  "printed": "potest",
+  "text": "post",
+  "why": "Print reads \"Sin autem potest aliquantum temporis\", a misprint for the Vulgate's \"post aliquantum temporis\"."
+ },
+ {
+  "page": 354,
+  "field": "commentary[0].french_commentary",
+  "printed": "opportuit",
+  "text": "oportuit",
+  "why": "The print has \"Illa non opportuit omittere\", but the Vulgate of Luke 11:42 reads \"oportuit\", so the present text is right."
  },
  {
   "page": 355,
