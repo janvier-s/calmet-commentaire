@@ -76,7 +76,8 @@ ask if it shifts for a whole run of pages).
 Look in `raw_json/fin/`, `source_images/fin/` and the last page images of the Vienna volume. A shared
 volume may keep the errata under its last book, with no JSON transcription. Read the images: a
 transcribed summary missed entries in Genesis. Apply them **before** comparing. The errata wins over
-the print's reading. Record accepted corrections in `data/<vol>/errata.json`.
+the print's reading. Record accepted corrections in `data/<vol>/errata.json`,
+each with `"by": "hand"`: the review rebuilds the file from its log and keeps only those.
 
 **Done when** every entry for this book is applied or already right.
 
@@ -182,7 +183,8 @@ python3 agent_review.py read "$CALMET_BOOK" <two pages> --sonnet sonnet --gemini
 python3 agent_review.py read "$CALMET_BOOK" --write --limit 50 --sonnet sonnet --gemini opus       # first batch
 ```
 
-`--gemini opus` puts Opus in the place of the second reader. It cost about $0.26 a page on Exodus.
+`--gemini opus` puts Opus in the place of the second reader. On Exodus 50 pages took two minutes
+and cost $8.70.
 - Trial: two pages, one with small type. Read the report before going on. Save it: the next batch
   replaces it. Then check `python3 agent_review.py status "$CALMET_BOOK"` and the failed page count.
 - Commit before the batch, so that its changes can be read as one diff. Read that diff whole.
@@ -246,3 +248,7 @@ Then **ask** before:
 - Keep `punct.py` and `names.py` read-only and verify every hit on the scan before editing.
 - A copy can jump from one phrase to the same phrase lower down (Exodus 402 lost six lines). Only `skipped.md`
   shows it when the lost words also occur elsewhere in the book.
+- The word comparison does not see small slips (`il` for `ils`, `que l'il` for `qu'il`, a lost `y`): the review
+  found about one a page on Exodus 63-112 after every other step was done.
+- Before changing a cross-reference to Calmet's own notes, read the note it points to (Exodus 72: the print's
+  12:37 was right, and we had "corrected" it).

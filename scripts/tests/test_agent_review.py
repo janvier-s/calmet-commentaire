@@ -192,6 +192,16 @@ def test_references_the_print_has_wrong_become_errata(st):
     assert [(x["page"], x["printed"], x["text"]) for x in got] == [(186, "32:15.", "31:15."), (187, "32:15.", "31:15.")]
 
 
+def test_errata_added_by_hand_outlive_a_batch(st, monkeypatch):
+    monkeypatch.setattr(A, "DATA", st.data)
+    monkeypatch.setattr(A, "DOCS", st.docs)
+    f = st.data / VOL / "errata.json"
+    row = {"page": 5, "field": "footnotes[0].text", "printed": "x", "text": "y", "why": "z"}
+    f.write_text(json.dumps([dict(row, by="hand"), dict(row, page=6)]))
+    assert [e["page"] for e in A.write_errata(VOL, Progress(st.data))] == [5]
+    assert [e["page"] for e in json.loads(f.read_text())] == [5]
+
+
 def test_opus_is_given_the_verses_in_question(st):
     d, v = st.read(VOL, 186)
     d["commentary"][0]["french_commentary"] = "Voyez Jérémie 31:15. Rachel pleure."
