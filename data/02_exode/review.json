@@ -1,16 +1,82 @@
 {
  "false_positives": {
+  "02_exode/0070/first_no_lemma/9d0f18ff": {
+   "book_dir": "02_exode",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Après deux cent cinquante-neuf ans et dix mois de …”) has no latin_quote or french_translation, but the page before ends a sentence (… Salatis, prit le titre de roi d'Égypte.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 70
+  },
+  "02_exode/0072/lemma_unknown_word/1dce0d55": {
+   "book_dir": "02_exode",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: PHITOM in “PHITOM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 72
+  },
+  "02_exode/0072/no_translation/3273c351": {
+   "book_dir": "02_exode",
+   "kind": "no_translation",
+   "msg": "Note 4 (℣ 11): latin_quote “PHITOM.” has no french_translation; the comment starts “La ville de Phitom dont parle ici Moïse, est apparemment la …”: a name Calmet leaves untranslated?",
+   "page": 72
+  },
+  "02_exode/0073/lemma_unknown_word/f021920e": {
+   "book_dir": "02_exode",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: ODERANTQUE in “ODERANTQUE FILIOS ISRÆL ÆGYPTII.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 73
+  },
+  "02_exode/0073/no_translation/77d1db74": {
+   "book_dir": "02_exode",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 11): latin_quote “RAMESSES.” has no french_translation; the comment starts “Sésostris Roi d'Égypte, eut pour successeur son fils, nommé …”: the translation run into the commentary?",
+   "page": 73
+  },
+  "02_exode/0075/agent_differ/a5ba6674": {
+   "book_dir": "02_exode",
+   "kind": "agent_differ",
+   "msg": "Rois → Samuel",
+   "page": 75
+  },
   "02_exode/0076/hebrew_in_translation/3c149dde": {
    "book_dir": "02_exode",
    "kind": "hebrew_in_translation",
    "msg": "“ou” in the translation of “”: “Et elles sont toutes Sages-femmes, ou elles savent accoucher.…”: commentary or a variant run into the translation?",
    "page": 76
   },
+  "02_exode/0076/lemma_unknown_word/06dd6ce3": {
+   "book_dir": "02_exode",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: ÆDIFI in “QUIA TIMUERUNT OBSTETRICES DEUM, ÆDIFI-”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 76
+  },
+  "02_exode/0077/lemma_unknown_word/1a073f63": {
+   "book_dir": "02_exode",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CAVIT in “CAVIT EIS DOMOS.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 77
+  },
+  "02_exode/0080/lemma_unknown_word/9917e85c": {
+   "book_dir": "02_exode",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CARECIO in “IN CARECIO RIPÆ FLUMINIS.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 80
+  },
+  "02_exode/0084/first_no_lemma/07284130": {
+   "book_dir": "02_exode",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Quelques-uns^{(a)} rejettent toute cette histoire,…”) has no latin_quote or french_translation, but the page before ends a sentence (…sorte il mit fin à la guerre d'Éthiopie.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 84
+  },
   "02_exode/0088/footnote_no_period/9f10ed39": {
    "book_dir": "02_exode",
    "kind": "footnote_no_period",
    "msg": "Footnote (c) does not end with a full stop: “…חתן choten”",
    "page": 88
+  },
+  "02_exode/0095/lemma_unknown_word/7bc9bf09": {
+   "book_dir": "02_exode",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CANANÆI in “IN TERRAM CANANÆI.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 95
   },
   "02_exode/0098/ocr_italic/59d45848": {
    "book_dir": "02_exode",
@@ -23,6 +89,24 @@
    "kind": "etc_for_et",
    "msg": "Last commentary ends with “etc. »”: “…x Hébreux leurs enfants mis à mort et noyés, etc. »” — an “&” (et) at the page turn misread as etc.? (fine if the scan has &c.)",
    "page": 103
+  },
+  "02_exode/0104/first_no_lemma/54ab1094": {
+   "book_dir": "02_exode",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Saint Augustin soutient contre Fauste le Manichéen…”) has no latin_quote or french_translation, but the page before ends a sentence (…eurs enfants mis à mort et noyés, etc. »): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 104
+  },
+  "02_exode/0106/lemma_unknown_word/bba209cc": {
+   "book_dir": "02_exode",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: NUDIUS in “NON SUM ELOQUENS AB HERI ET NUDIUS-TERTIUS, ETC.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 106
+  },
+  "02_exode/0108/first_no_lemma/4a688462": {
+   "book_dir": "02_exode",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“On peut remarquer dans Ézéchiel,^{(a)} que cette f…”) has no latin_quote or french_translation, but the page before ends a sentence (…il en demeura bègue toute sa vie. Fable.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 108
   },
   "02_exode/0117/ocr_italic/46a9b450": {
    "book_dir": "02_exode",
@@ -277,31 +361,43 @@
   "02_exode/0066/footnote_writeout/72acacbe": "resolved",
   "02_exode/0066/ocr_italic/08fb1a6a": "resolved",
   "02_exode/0066/ocr_italic/8a14b788": "resolved",
+  "02_exode/0070/first_no_lemma/9d0f18ff": "false_positive",
   "02_exode/0072/footnote_writeout/9ad84c05": "resolved",
   "02_exode/0072/leading_call/4f5e64b6": "resolved",
+  "02_exode/0072/lemma_unknown_word/1dce0d55": "false_positive",
+  "02_exode/0072/no_translation/3273c351": "false_positive",
   "02_exode/0073/lemma_no_punct/8a527227": "resolved",
+  "02_exode/0073/lemma_unknown_word/f021920e": "false_positive",
   "02_exode/0073/no_translation/5d0f9ee8": "resolved",
+  "02_exode/0073/no_translation/77d1db74": "false_positive",
   "02_exode/0073/no_translation/7ed1e9e8": "resolved",
   "02_exode/0073/ocr_italic/102f16bb": "resolved",
   "02_exode/0073/ocr_italic/90bd4d80": "resolved",
   "02_exode/0073/ocr_italic/bff04758": "resolved",
   "02_exode/0074/footnote_writeout/cc4b1038": "resolved",
   "02_exode/0074/ocr_italic/0d32612b": "resolved",
+  "02_exode/0075/agent_differ/a5ba6674": "false_positive",
   "02_exode/0075/ocr_italic/3fec870a": "resolved",
   "02_exode/0076/empty_commentary/641f8283": "resolved",
   "02_exode/0076/etc_for_et/09e039be": "resolved",
   "02_exode/0076/etc_for_et/6d853509": "resolved",
   "02_exode/0076/hebrew_in_translation/3c149dde": "false_positive",
+  "02_exode/0076/lemma_unknown_word/06dd6ce3": "false_positive",
   "02_exode/0076/ocr_italic/15ad1c5b": "resolved",
   "02_exode/0076/ocr_italic/4f150989": "resolved",
+  "02_exode/0077/lemma_unknown_word/1a073f63": "false_positive",
   "02_exode/0077/ocr_italic/4e86201d": "resolved",
   "02_exode/0078/broken_marker/372918ed": "resolved",
   "02_exode/0078/broken_marker/7a476266": "resolved",
   "02_exode/0078/broken_marker/f93c8983": "resolved",
   "02_exode/0079/seam_unclear/0078": "resolved",
+  "02_exode/0080/lemma_unknown_word/9917e85c": "false_positive",
   "02_exode/0080/long_translation/347bdc90": "resolved",
+  "02_exode/0082/agent_held/5046de6f": "resolved",
+  "02_exode/0082/agent_held/784971e7": "resolved",
   "02_exode/0082/ocr_italic/0131503d": "resolved",
   "02_exode/0082/ocr_italic/a29eebda": "resolved",
+  "02_exode/0084/first_no_lemma/07284130": "false_positive",
   "02_exode/0086/footnote_writeout/17da6fb8": "resolved",
   "02_exode/0086/long_translation/fe30e71b": "resolved",
   "02_exode/0086/ocr_italic/9c579af1": "resolved",
@@ -318,8 +414,10 @@
   "02_exode/0093/ocr_italic/902b71fb": "resolved",
   "02_exode/0093/ocr_italic/ec4f890a": "resolved",
   "02_exode/0094/footnote_writeout/b4374a04": "resolved",
+  "02_exode/0095/lemma_unknown_word/7bc9bf09": "false_positive",
   "02_exode/0096/ocr_italic/790f3bfb": "resolved",
   "02_exode/0096/ocr_italic/f4217896": "resolved",
+  "02_exode/0097/agent_differ/101d0025": "resolved",
   "02_exode/0097/etc_for_et/7837aa0c": "resolved",
   "02_exode/0097/footnote_writeout/5ddece66": "resolved",
   "02_exode/0097/ocr_italic/2cd585b3": "resolved",
@@ -332,10 +430,14 @@
   "02_exode/0103/etc_for_et/a4d9a430": "false_positive",
   "02_exode/0103/footnote_no_period/a39344a6": "resolved",
   "02_exode/0103/footnote_no_period/eeaf77fb": "resolved",
+  "02_exode/0104/first_no_lemma/54ab1094": "false_positive",
+  "02_exode/0106/lemma_unknown_word/bba209cc": "false_positive",
   "02_exode/0106/ocr_italic/734437e0": "resolved",
   "02_exode/0106/ocr_italic/dda15521": "resolved",
   "02_exode/0107/footnote_no_period/68c5e203": "resolved",
+  "02_exode/0108/first_no_lemma/4a688462": "false_positive",
   "02_exode/0108/ocr_italic/e165195e": "resolved",
+  "02_exode/0109/agent_differ/8d5a78c2": "resolved",
   "02_exode/0109/long_translation/9a802ac6": "resolved",
   "02_exode/0109/ocr_gap/703e9b81": "resolved",
   "02_exode/0109/ocr_italic/c09c555b": "resolved",

@@ -22,6 +22,13 @@ Agreement with the Vienna OCR on the 509 pages: median 98.56%, quartiles 97.66 a
   one paragraph break inside a sentence (190) and one broken italic mark (422). Both faults were then searched for in
   the whole book: one more, p. 156.
 
+## Agent review, pp. 63-112
+
+Sonnet and Opus read the 50 pages against the scan: 95 small changes applied (letters, accents, punctuation, a few
+words), 5 left open. Doubtful ones were checked on the Vienna scan; none was wrong. Open cards: "moï" twice on p. 82,
+"JE SUIS CELUI QUI EST" on p. 97 and a full stop on p. 109 accepted; "1 Rois 4:19" on p. 75 kept (Vulgate book names).
+On p. 72 an earlier correction of ours was undone: the print's Exode 12:37 is right, Calmet's conjecture is in that note.
+
 ## Introduction (`data/02_exode/intro/`)
 
 Preface (pp. 7-19), three dissertations (miracles 20-34, Red Sea 35-49, Hebrew poetry 50-60) and the chronological
@@ -61,6 +68,10 @@ On p. 49 the calls (c) to (f) are one letter behind their notes in the print (Pl
 
 | page | where | printed | our text |
 |---|---|---|---|
+| 64 | commentary | il sont à la fin | ils sont à la fin |
+| 65 | note (e) | ברו | פרו |
+| 97 | commentary | Onomanite | Onomacrite |
+| 109 | commentary | ma bouche (b) L'Hébreu | ma bouche. L'Hébreu (full stop added) |
 | 268 | commentary | elle ne se démentirent | elles ne se démentirent |
 | 422 | commentary | que portent nos Héros dans les cérémonies | que portent nos Hérauts |
 
@@ -71,7 +82,6 @@ Also in `data/02_exode/errata.json` (not in git).
 | page | where | printed | our text |
 |---|---|---|---|
 | 70 | note (d) | 1. Reg. I. 18 | 2 Rois 1:18 |
-| 72 | commentary | Exode XII. 37 | Exode 1:11 |
 | 86 | note (g) | Num. II. 1 | Nombres 12:1 |
 | 88 | note (d) | Num. X. 2 | Nombres 10:29 |
 | 131 | note (a) | Jerem. XXVII. 8 | Jérémie 27:9 |
