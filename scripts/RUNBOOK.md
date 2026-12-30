@@ -37,7 +37,7 @@ the user asks.
 - When a later decision changes an earlier one, update `data/<vol>/errata.json`, `scripts/TODO.md`
   and `docs/changes/<vol>_refs.md` in the same step so they never disagree.
 
-**Git.** Work in the project folder, on a branch `close-<volume>`. No worktree or second copy unless the
+**Git.** Start from an up-to-date `main` with nothing uncommitted. Work in the project folder, on a branch `close-<volume>`. No worktree or second copy unless the
 user asks; if the folder is busy, ask. Commit after each step, naming only your own paths (the
 tree may hold someone else's uncommitted work). Push the branch after each step, as the backup; never
 force-push. No pull request per step: merge into `main` once, when
@@ -364,10 +364,35 @@ another run, the TEI text matches the joined book and `xmllint` reports that it 
 Account for every erratum. Report how many references are linked and how many set aside. Keep the two outputs in
 `../exports/` out of git. Rebuild both after any change to the pages or errata.
 
-Then **ask** before:
-- merging `close-<volume>` into `main`;
-- closing the book's GitHub issue (`gh issue close <n> --comment ...` linking `docs/changes/<vol>.md`);
-- publishing (`NEXT_VOLUMES.md` §8).
+### Merge and return to main
+
+A book is finished only when it is merged and the folder is back on `main`.
+
+1. Look for work git does not track: `git status --short --ignored`, in every copy of the repository
+   (`git worktree list`). `data/<vol>/errata.json` must show in `git ls-files`. The Exodus and Esther
+   lists were left in a temporary copy and missing from the export until December 2026.
+2. Push the branch and open one pull request with the counts, the checks and what stays open.
+3. **Ask once**, in one message, for: the merge, closing the book's GitHub issue, and publishing
+   (`NEXT_VOLUMES.md` §8). Give the pull request link and the open doubts.
+4. After a yes to the merge, from the top of the repository:
+
+   ```sh
+   gh pr merge <number> --merge --match-head-commit "$(git rev-parse HEAD)"
+   git fetch origin main:main && git switch main
+   git diff --quiet "close-$CALMET_BOOK" main && git branch -d "close-$CALMET_BOOK"
+   git push origin --delete "close-$CALMET_BOOK"
+   git fetch --prune
+   ```
+
+   Fetch `main` before switching: an old commit can replace the link `data/good_calmet` with a folder.
+   If `git diff` finds a difference, someone else changed `main`: look at it and run the tests before
+   deleting the branch.
+5. If agreed, close the issue (`gh issue close <n> --comment ...`, linking `docs/changes/<vol>.md`).
+6. Compare any temporary copy with `main`, ignored files included. Save what exists only there, then ask
+   before removing it.
+
+**Done when** `git status -sb` shows `main` level with `origin/main` and nothing uncommitted, the
+branch is gone here and on GitHub, no temporary copy is left, and `TODO.md` names the next book.
 
 ## Once for all books (done)
 
@@ -379,6 +404,11 @@ Then **ask** before:
 
 ## Lessons
 
+- An erratum is a fault of the print. If the print already has our reading, the slip was in our first
+  transcription and does not belong in `errata.json`. Five such entries were found in Exodus and Esther.
+  Read each `why` against its `printed` before the export.
+- When an erratum corrects a Bible reference, let it cover the whole reference on both sides, « et suivants »
+  included (Exodus 302).
 - Do the footnotes before the text comparison: that is where most errors were.
 - Reading tips: the sign like `&` inside Greek is καὶ; `ȣ` is ου; `ϛ` is στ; a print "11" looks like "II".
 - A rendering can show "Hebrew 70. Greek" out of order: check the stored string.

@@ -7,11 +7,11 @@ scripts using them.
 | Book | Pages incl. intro | Comments after joining | References linked | Set aside | Paragraph breaks | Latin passages | Errata placed | Words in both outputs |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Genesis | 874 | 1,257 | 1,777 | 103 | 864 | 1,202 | 6 | 409,984 |
-| Exodus | 613 | 925 | 1,780 | 74 | 832 | 943 | 0 | 311,531 |
+| Exodus | 613 | 925 | 1,780 | 74 | 832 | 943 | 161 | 311,531 |
 | Leviticus | 357 | 659 | 771 | 26 | 355 | 484 | 61 | 170,323 |
 | Judith | 131 | 210 | 348 | 6 | 50 | 102 | 11 | 61,053 |
-| Esther | 130 | 198 | 283 | 9 | 70 | 91 | 0 | 61,464 |
-| Total | 2,105 | 3,249 | 4,959 | 218 | 2,171 | 2,822 | 78 | 1,014,355 |
+| Esther | 130 | 198 | 283 | 9 | 70 | 91 | 9 | 61,464 |
+| Total | 2,105 | 3,249 | 4,959 | 218 | 2,171 | 2,822 | 248 | 1,014,355 |
 
 ## What changed on the pages
 
@@ -89,8 +89,10 @@ corrected after a look at the scans.
   the place exists. It cannot establish that the author meant that passage.
 - All five files passed [TEI P5 4.12.0](https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-choice.html)
   validation with `tei_all.rng`. The corrected reading matched field by field, including
-  headings, dates and note labels. No errata were left unplaced. Genesis, Leviticus and
-  Judith have `errata.json`. Judith's existing file was added to git unchanged.
+  headings, dates and note labels. No errata were left unplaced. All five books have
+  `errata.json`. Judith's existing file was added to git unchanged. The Exodus and Esther
+  lists were found later in a temporary copy, never committed. Five of their 176 entries were
+  not faults of the print and one was a heading number, so 170 are placed.
 - The website export built all 149 chapters locally. Renumbering changed an audit ID at
   Genesis 374 and exposed a missing translation flag at 616. The scan goes directly
   from the Latin names to commentary there. The site now retains the (&) note after
