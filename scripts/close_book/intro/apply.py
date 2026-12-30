@@ -17,7 +17,7 @@ for n in sorted(F):
             out[k]=t
         elif k=='footnotes':
             out[k]=[{'marker':f['marker'],'text':FN.get(n,{}).get(f['marker'],typo(f['text']))} for f in v]
-        elif k=='section_title': out[k]=TITLE.get(n,'PRÉFACE')
+        elif k=='section_title': out[k]=TITLE.get(n) or ('PRÉFACE' if 'preface' in path(n) else re.sub(r'\.\s*[xlvij]*$','',mod(v),flags=re.I))
         else: out[k]=v
     dst=path(n).replace('/raw_json/intro/','/intro/')
     os.makedirs(os.path.dirname(dst),exist_ok=True)
