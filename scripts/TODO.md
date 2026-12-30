@@ -66,7 +66,7 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
 
 ## Exodus (02_exode)
 
-- [x] Agent review complete for pp. 63-619 (557 pages). See the [report](../docs/changes/02_exode.md).
+- [x] Agent review complete for pp. 63-619 (557 pages). The editor corrected p. 584 and kept pp. 546, 559 and 599 as printed. See the [report](../docs/changes/02_exode.md).
 - [x] Introduction: preface, three dissertations, chronological table (56 pages).
 - [ ] 48 pages have no Vienna image and were checked on our own scans only.
 - [ ] Doubtful readings kept as printed are listed in the report.

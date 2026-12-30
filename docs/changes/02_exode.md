@@ -193,11 +193,13 @@ All 557 pages now have a completed review.
   P. 618 uses [Bassarus](https://journals.pan.pl/Content/112970/PDF/ROrient%2072%20z.%201-19%205TAK%C3%81CS.pdf?handler=pdf#page=4).
 - P. 619 ends with the printer's line « FIN DE L'EXODE. » outside the commentary and footnotes.
 
-Four readings remain as printed pending further evidence.
+On p. 584 (printed p. 522), the editor approved changing « Deutéronome 9:1, 18 » to
+« Deutéronome 9:9, 18 ». Both verses describe forty days of fasting.
+
+The editor kept three readings as printed.
 
 - P. 546 cites Xenophon's Cyropaedia, book 14, chapter 8. The intended passage is unclear.
 - P. 559 prints « Aaron voyant » three times. The Greek in note (e) names Moses. The repetition may be Calmet's own.
-- P. 584 cites Deuteronomy 9:1, 18. Verse 18 mentions the fast. The first number is unclear.
 - P. 599 cites Exodus 25:34 after the anointing oil. Exodus 30:34 concerns incense, so a change remains uncertain.
 
 ## Introduction (`data/02_exode/intro/`)
@@ -4325,3 +4327,11 @@ Also in `data/02_exode/errata.json` (not in git).
 | 0618 | verses[30].latin | Cum ingrederentur Tectum foederis, et acce… | Cùm ingrederentur Tectum foederis, et acce… |
 | 0619 | verses[34].latin | …m deserebat, proficiscebantur filii Israel per turmas suas. | …m deserebat, proficiscebantur filii Israël per turmas suas. |
 | 0619 | verses[36].latin | Nubes quippe Domini incubabat per diem Tabernaculo, et ignis in nocte, videntibus cunctis populis Israel, per cunctas mansiones suas. | Nubes quippè Domini incubabat per diem Tabernaculo, et ignis in nocte, videntibus cunctis populis Israël, per cunctas mansiones suas. |
+
+## db33bc2f3 Exode: correct Deuteronomy 9:9, 18 on p. 584 and settle four readings
+
+1 field.
+
+| page | field | before | after |
+|---|---|---|---|
+| 0584 | commentary[1].french_commentary | Deutéronome 9:1, 18 | Deutéronome 9:9, 18 |
