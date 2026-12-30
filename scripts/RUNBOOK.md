@@ -152,10 +152,11 @@ reference. Read the print on both scans for each doubtful one.
 
 Only if asked for this volume. `raw_json/intro` is not a faithful transcription: it drops clauses, swaps
 words and rewrites Greek, so each page is read against its image, not only its word diff. Output:
-`data/<vol>/intro/<part>/page_NNNN.json` (tracked). The scripts in `close_book/intro/` are still Genesis
-only (`lib.py` has the paths): make them take the volume before using them. Order: rule pass (`lib.py`),
-`review.py PAGES` for the differences, hand edits in `fixes.py`, `apply.py`, `verify.py`, then the
-footnotes written out in French (rerunning `apply.py` undoes that). Check every page turn: the text can
+`data/<vol>/intro/<part>/page_NNNN.json` (tracked). The scripts in `close_book/intro/` take
+the volume from `CALMET_BOOK`; `"intro"` in `volumes.json` gives the Vienna image of a page (one offset or
+page ranges). Order: rule pass (`lib.py`), `review.py PAGES` for the differences, hand edits and the footnotes written
+out in French in `fixes_<vol>.py`, `apply.py`, `verify.py`. (Genesis: the notes are in
+`expand_notes_01_genese.py`, run after `apply.py`.) Check every page turn: the text can
 stop mid-word with the rest missing. The preface errata are the last errata block of the volume; Genesis:
 errata page p is intro page p + 8, Vienna image p + 14.
 

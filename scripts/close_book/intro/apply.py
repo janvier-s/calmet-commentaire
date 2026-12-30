@@ -1,6 +1,7 @@
 import json,os,re,sys
 from lib import *
-from fixes import F, FN, TITLE
+import importlib
+X=importlib.import_module('fixes_'+VOL); F,FN,TITLE=X.F,X.FN,X.TITLE
 def typo(s):  # footnotes: as printed, long s and ampersand only (Latin is never run through the French rules)
     return s.replace('ſ','s').replace('ċ','c').replace('&c.','etc.').replace('&c;','etc.').replace('&','et')
 bad=0
@@ -8,7 +9,7 @@ for n in sorted(F):
     d=load(n); out={}
     for k,v in d.items():
         if k=='body_text':
-            t=mod(v)
+            t=getattr(X,'tidy',str)(mod(v))
             for old,new in F[n]:
                 c=t.count(old)
                 if c!=1: print(n,'BODY count',c,repr(old)); bad+=1
