@@ -13,9 +13,8 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
   Genesis 716. Linked the Hebrew word for drum to the comment on the tympanum.
 - [x] Genesis p589 now reads `cheval`. The start of p882 reads `laad`, joining
   `Ga-` on p881 to make `Galaad`. Both readings checked against both scans.
-- [ ] Genesis 219 gives Hebrews 12:244. The scan reads « Heb. xii. 2. » and the
-  Vulgate passage about Abel's blood is Hebrews 12:24. Keep the discrepancy visible
-  until the reading is settled.
+- [x] Genesis 219 cites Hebrews 12:24 on Abel's blood. The erratum records the
+  print’s « Heb. xii. 2. » alongside the corrected reference.
 
 ## Genesis
 - [x] Compare the Latin footnotes with the print (78 fixes; `scripts/close_book/latin.py`, `fix_latin*.py`).
