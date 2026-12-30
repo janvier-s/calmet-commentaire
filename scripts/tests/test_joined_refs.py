@@ -40,3 +40,32 @@ def test_many_places():
 def test_leave_uncertain(text):
     refs, left = Reader(text, "exodus", 1).read()
     assert not refs and left
+
+
+@pytest.mark.parametrize("text, key, chapter, verse", [
+    ("seconde Épître à Timothée, Chapitre 3:8", "2-timothy", 3, 8),
+    ("première aux Corinthiens, Chapitre x. 10", "1-corinthians", 10, 10),
+    ("seconde Épître de saint Pierre chapitre 3 versets 5-6", "2-peter", 3, 5),
+    ("I, Paral. 4:24", "1-paralipomenon", 4, 24),
+    ("Chapitre 9 de la Genèse, verset 4", "genesis", 9, 4),
+    ("Chapitre 20 du Livre des Nombres", "numbers", 20, None),
+    ("Chapitre 3 de ces Lamentations", "lamentations", 3, None),
+])
+def test_explicit_book_and_verse_order(text, key, chapter, verse):
+    refs, left = Reader(text, "exodus", 25).read()
+    assert not left
+    ref, = refs
+    assert (ref["book"], ref["chapter"], ref.get("verse")) == (key, chapter, verse)
+    assert text[ref["at"]:ref["end"]] == text
+
+
+def test_chapter_outline_has_limits():
+    from joined_refs import outlines
+    notes = [{"id": str(n), "body": {"text": f"Chapitre {n}."}} for n in range(1, 6)]
+    calls = [{"note": str(n), "at": n * 100} for n in range(1, 6)]
+    part = {"id": "intro", "folder": "01_preface", "body": {"calls": calls}}
+    book = {"notes": notes, "intro": [part], "chapters": list(range(5))}
+    limits = outlines(book)
+    assert len(limits) == 6 and limits["intro"] == range(100, 500)
+    calls.reverse()
+    assert not outlines(book)

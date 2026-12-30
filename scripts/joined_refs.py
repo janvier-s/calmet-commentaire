@@ -13,10 +13,12 @@ Each FIELD gets
               which_book      Rois, Esdras, Machabées... without a number, or one there is not
               no_book         a chapter with no book, where another book or work is spoken of just before, or none is
               no_chapter      the same for a verse alone
-              other_work      a chapter alone after the title of another work ("Questions sur la Genèse 43")
+              other_work      likely another work, e.g. Tertullian's Apologeticum
+              count           a count of titles, not a chapter number
 
 Nothing is guessed: a place is given only when the Vulgate has it, and "context" only when no other book of the Bible
-and no other chapter comes before in the paragraph (for a note, also just before its call).
+and no other chapter comes before in the paragraph (for a note, also just before its call), or there
+is a direct indication such as "ici", a named chapter or a preface's chapter-by-chapter outline.
 The parser is stricter than bible_refs.find_refs, which has to read the old print as well; the names, their
 abbreviations and the Vulgate are bible_refs'.
 """
@@ -28,7 +30,7 @@ ALIAS = dict(ABBR, esaie="Isaïe", sapient="Sagesse", hebraer="Hébreux")
 ORDINAL = {"premier": 1, "second": 2, "deuxieme": 2, "troisieme": 3, "quatrieme": 4}
 W = r"[A-Za-zÀ-ÿſæœÆŒ]"
 _B = r"(?:Cantique_?\s+des\s+[Cc]antiques|[A-ZÀ-ÝÆŒ]" + W + r"{0,14}|psaumes?)"
-NAME = (r"(?:(?P<n>[1-4]|I{1,3}|IV|[Pp]remier|[Ss]econd|[Dd]euxième|[Tt]roisième|[Qq]uatrième)\s*\.?\s*(?:[Ll]ivre\s+)?(?:des?\s+)?)?"
+NAME = (r"(?:(?P<n>[1-4]|I{1,3}|IV|[Pp]remier|[Ss]econd|[Dd]euxième|[Tt]roisième|[Qq]uatrième)\s*[.,]?\s*(?:[Ll]ivre\s+)?(?:des?\s+)?)?"
         r"(?P<b>" + _B + r")(?!" + W + r")")
 CHAP = r"(?:[Cc]hapitres?|[Cc]hap\.|[Cc]h\.)"
 VERS = r"(?:[Vv]ersets?|[Vv]ers\.|℣\.?)"
@@ -45,7 +47,7 @@ MORE_CV = re.compile(r"\s*[.,;]?\s*(?:(?:et|&)\s+)?(?:(?:au|aux)\s+)?(?:" + CHAP
 RANGE = re.compile(r"\s*[-–]\s*(?:(?P<c>" + N + r")\s*:\s*)?(?P<v>" + N + r")" + STOP)
 MORE_V = re.compile(r"\s*(?:,\s*(?:et\s+)?|\.\s*(?:et\s+)?|et\s+|&\s+)(?:" + VERS + r"\s*)?(?P<v>" + N + r")" + STOP + END)
 FOLLOWING = re.compile(r"\s*,?\s*(?:et|&)\s+suiv(?:ante?s?\b|\.)")
-OF_BOOK = re.compile(r"\s*[.,]?\s*(?:du\s+livre\s+)?(?:de\s+la\s+|de\s+l['’]\s*|du\s+|des\s+|de\s+|d['’]\s*)(?:livre\s+(?:de\s+(?:la\s+|l['’])?|des\s+|d['’]))?" + NAME)
+OF_BOOK = re.compile(r"\s*[.,]?\s*(?:du\s+[Ll]ivre\s+)?(?:de\s+ces\s+|de\s+la\s+|de\s+l['’]\s*|du\s+|des\s+|de\s+|d['’]\s*)(?:[Ll]ivre\s+(?:de\s+(?:la\s+|l['’])?|des\s+|d['’]))?" + NAME)
 NAMED = re.compile(r"(?<!" + W + r")(?<!\d)(?<!\d[.:])" + NAME)
 BARE_CV = re.compile(r"(?<!" + W + r")" + CHAP + r"\s*(?P<c>" + N + r")(?:\s*:\s*|\s*[.,]?\s*(?:et\s+)?" + VERS + r"\s*)(?P<v>" + N + r")" + STOP)
 BARE_C = re.compile(r"(?<!" + W + r")" + CHAP + r"\s*(?P<c>" + N + r")" + STOP + r"(?!\s*" + W + r"*\s*:\s*\d)")
@@ -55,6 +57,10 @@ THIS_BOOK = re.compile(r"(?:[Cc]i-(?:dessus|devant|après|dessous)|[Pp]lus\s+(?:
 THIS_BOOK_AFTER = re.compile(r"[\s.,]*(?:de\s+ce\s+(?:même\s+)?[Ll]ivre|ci-(?:dessus|devant|après|dessous))")
 OTHER_WORK = re.compile(r"\b(?:[Ll]ivres?|[Qq]uestions?|[Hh]omélies?|[Ss]ermons?|[Tt]raités?|[Dd]iscours|[Ll]ettres?|[Éé]pîtres?|[Cc]ité|"
                         r"[Hh]istoires?|[Tt]omes?|[Pp]ages?|[Pp]artie|[Cc]anons?|[Tt]itres?|[Cc]ommentaires?)\b")
+EPISTLE = re.compile(r"\b(première|seconde|deuxième|troisième)\s+(?:épître\s+)?(?:à|aux|de)\s+(?:saint\s+)?$", re.I)
+LOCAL_VERSE = re.compile(r"\b(?:ici|ce chapitre|voyez(?: aussi)?(?: ci-après)?)\s*[,.:]?\s*(?:(?:au|le|les|aux)\s+)?$", re.I)
+CHAPTER_NOTE = re.compile(r"Chapitres? \d+(?:(?:, | et )\d+)*\.")
+OTHER_TAGS = {"classical", "commentators", "rabbis", "fathers", "title"}
 PEOPLE = {"judith", "esther", "job", "daniel", "ruth", "josue", "tobie", "samuel", "marc", "luc", "jean", "pierre", "jacques"}
 
 
@@ -82,8 +88,9 @@ def there(book, chapter, verse=None):
 class Reader:
     """The references of one text."""
 
-    def __init__(self, text, book=None, chapter=None, lead=""):
-        """`book`, `chapter`: what the comment is on; `lead`: for a note, the words before its call."""
+    def __init__(self, text, book=None, chapter=None, lead="", outline=None):
+        """For a note, lead is the text before its call. The outline range covers a preface's chapter list."""
+        self.outline = outline or range(0)
         self.t, self.book, self.chapter, self.lead = text, book, chapter, lead
         self.refs, self.unresolved, self.taken = [], [], []
 
@@ -170,6 +177,14 @@ class Reader:
             if not known or not self.free(m.start("b"), m.end()):
                 continue
             at = m.start() if m.group("n") and ALIAS.get(plain(m.group("b"))) in NUMBERED else m.start("b")
+            if book is None and not m.group("n"):
+                epistle = EPISTLE.search(self.t[:at])
+                name = ALIAS.get(plain(m.group("b")))
+                if epistle and name in {"Pierre", "Corinthiens", "Timothée", "Thessaloniciens"}:
+                    n = {"première": 1, "seconde": 2, "deuxième": 2, "troisième": 3}[epistle[1].lower()]
+                    title = resolve(name, n)
+                    if title:
+                        at, book = epistle.start(), BOOK[title][0]
             k = FIRST.match(self.t, m.end()) or FIRST_ROMAN.match(self.t, m.end())
             if k:
                 if book is None:
@@ -179,8 +194,12 @@ class Reader:
                 continue
             k = ALONE.match(self.t, m.end())
             if k and not (plain(m.group("b")) in PEOPLE and "," in self.t[m.end():k.start("c")] and not k.group("w")):
-                if book is None:
+                if re.match(r"\.\s+titres\b", self.t[k.end():]):
+                    self.leave(at, k.end(), "count")
+                elif book is None:
                     self.leave(at, k.end(), "which_book")
+                elif re.search(r"\blivre des $", self.t[:at], re.I) and not m.group("n"):
+                    self.chapters(at, k.end(), book, int(k.group("c")), "name")
                 elif OTHER_WORK.search(re.split(r"[;\n]|(?<=\d)\. ", self.t[:at])[-1][-90:]) and not k.group("w"):
                     self.leave(at, k.end(), "other_work")
                 else:
@@ -214,6 +233,16 @@ class Reader:
                 self.verses(m.start(), m.end(), self.book, c, v, "context")
             else:
                 self.leave(m.start(), m.end(), "no_book")
+        # "Chapitre 9 de la Genèse, verset 4" names a single place.
+        for m in BARE_C.finditer(self.t):
+            if not self.free(m.start(), m.end()):
+                continue
+            by = self.of_book(m.end())
+            if not by or not by[0]:
+                continue
+            v = re.match(r"[\s.,]*" + VERS + r"\s*(" + N + r")", self.t[by[1]:])
+            if v and self.free(m.start(), by[1] + v.end()):
+                self.verses(m.start(), by[1] + v.end(), by[0], int(m.group("c")), int(v[1]), "name")
         for m in BARE_V.finditer(self.t):
             if not self.free(m.start(), m.end()):
                 continue
@@ -240,7 +269,7 @@ class Reader:
                 self.leave(m.start(), by[1], "which_book")
             elif by and self.free(m.start(), by[1]):
                 self.put(m.start(), by[1], by[0], int(m.group("c")), None, "name")
-            elif self.says_this_book(m.start(), m.end()):
+            elif (self.book and m.start() in self.outline) or self.says_this_book(m.start(), m.end()):
                 self.chapters(m.start(), m.end(), self.book, int(m.group("c")), "context")
             elif not OTHER_WORK.search(self.sentence_before(m.start())[-60:]):
                 self.leave(m.start(), m.end(), "no_book")
@@ -251,7 +280,7 @@ class Reader:
                     and not OTHER_WORK.search(before[-30:]) and not self.others_named(before[-60:], self.book))
 
     def own_book(self, at, end):
-        if not self.book:
+        if not self.book or (self.outline and at not in self.outline):
             return False
         if self.says_this_book(at, end):
             return True
@@ -264,6 +293,9 @@ class Reader:
         if not self.book or not self.chapter:
             return False
         before = self.lead + " " + self.sentence_before(at)
+        local = LOCAL_VERSE.search(self.sentence_before(at))
+        if local and not self.others_named(before[-len(local[0]) - 40:], self.book):
+            return True
         if re.match(r"[\s.,]*(?:de\s+ce\s+(?:même\s+)?[Cc]hapitre)", self.t[end:]):
             return True
         return not self.others_named(before) and not re.search(CHAP + r"|\d:\d", before) and not OTHER_WORK.search(before[-60:])
@@ -278,10 +310,38 @@ class Reader:
         return sorted(self.refs, key=key), sorted(self.unresolved, key=key)
 
 
+def outlines(book):
+    """Recognize the sequence of chapter summaries in a book's preface.
+
+    Only notes giving chapter numbers alone, ascending from 1 to the book's
+    last chapter. Restrict prose references to the span between those calls.
+    """
+    notes = {n["id"]: n["body"]["text"] for n in book["notes"]}
+    limits = {}
+    for part in book["intro"]:
+        if "preface" not in part["folder"]:
+            continue
+        sequence = []
+        for call in (part.get("body") or {}).get("calls", []):
+            text = notes.get(call["note"], "")
+            if CHAPTER_NOTE.fullmatch(text):
+                sequence.append((call, [int(n) for n in re.findall(r"\d+", text)]))
+        chapters = [n for _, nums in sequence for n in nums]
+        if (len(sequence) < 5 or chapters != sorted(set(chapters)) or chapters[0] != 1
+                or chapters[-1] != len(book["chapters"])):
+            continue
+        for call, _ in sequence:
+            limits[call["note"]] = range(len(notes[call["note"]]))
+        limits[part["id"]] = range(sequence[0][0]["at"], sequence[-1][0]["at"])
+    return limits
+
+
 def references(book, key):
     """Fill in the refs and unresolved of every FIELD of a joined book."""
     from join_book import fields
     calls, place = {}, {}
+    limits = outlines(book)
+    tags = {n["id"]: set(n.get("tags", [])) for n in book["notes"]}
     for c in book["chapters"]:
         for x in [c] + c["verses"] + c["comments"]:
             place[x["id"]] = c["chapter"]
@@ -295,7 +355,19 @@ def references(book, key):
         if holder in calls:                         # a note: on what its call is on
             by, before = calls[holder]
             chapter, lead = place.get(by), re.split(r"\n", before)[-1][-200:]
-        refs, left = Reader(f["text"], key if chapter else None, chapter, lead).read()
+        limit = limits.get(holder)
+        refs, left = Reader(f["text"], key if chapter or limit else None, chapter, lead, limit).read()
+        # A note about a named work can contain chapter and line numbers too.
+        # Keep these candidates available to a reader, separate from doubtful Bible links.
+        kinds = tags.get(holder, set())
+        if kinds & OTHER_TAGS and "verse" not in kinds:
+            for r in left:
+                wording = f["text"][r["at"]:r["end"]]
+                if (r["why"] in ("no_book", "no_chapter", "no_such_verse")
+                        and re.match(CHAP + "|" + VERS, wording)
+                        and not re.search(r"(?i)\b(?:voyez|suivant|précédent|même endroit|psaume|épître)\b",
+                                          f["text"][max(0, r["at"]-25):r["end"]+20])):
+                    r["why"] = "other_work"
         if refs:
             f["refs"] = refs
         if left:

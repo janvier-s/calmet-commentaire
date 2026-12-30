@@ -208,3 +208,14 @@ def test_website_ampersand_after_z():
     made("exodus")
     result = calmet.notes("exodus", 12, 1, 999)
     assert any(n["key"] == "page_0186-amp" for n in result["footnotes"])
+
+
+def test_review_shows_the_page_after_a_turn(tmp_path):
+    import csv
+    field = {"page_id": "x.p1", "text": "Sur le chapitre 7", "turns": [{"page_id": "x.p2", "at": 7}],
+             "unresolved": [{"at": 7, "end": 17, "why": "no_book"}]}
+    path = tmp_path / "refs.csv"
+    jb.review_refs({"intro": [], "chapters": [], "notes": [{"id": "x", "body": field}]}, path)
+    with path.open(encoding="utf-8") as f:
+        row, = csv.DictReader(f)
+    assert (row["page_id"], row["wording"], row["reason"]) == ("x.p2", "chapitre 7", "no_book")

@@ -1,6 +1,7 @@
 """One file per book, made from its page files: comments, verses and introduction joined over the page turns.
 
   python3 join_book.py <volume|book> ...        -> exports/<volume>.json
+  python3 join_book.py <volume|book> --review-refs   also write a CSV of unresolved candidates
   python3 join_book.py <volume|book> --turns     lists every page turn joined other than by a space
 
 Never edit the result: correct the page (data/<volume>/normalized) and run this again.
@@ -32,6 +33,7 @@ Ids stay the same from one run to the next, and through any correction that does
 number, a page or a marker: leviticus.1.2 (verse), leviticus.1.2.c1 (first comment on it), leviticus.p33.a (note (a)
 of page 33), leviticus.i3.a (of page 3 of the introduction).
 """
+import csv
 import json
 import re
 import sys
@@ -310,6 +312,19 @@ def keys_of(args):
     return list(dict.fromkeys(BY_VOLUME[v] for v in volumes_of(args)))
 
 
+def review_refs(book, path):
+    """List each uncertain passage at its actual page, even in a long joined field."""
+    with path.open("w", encoding="utf-8", newline="") as out:
+        rows = csv.writer(out)
+        rows.writerow(["page_id", "holder", "field", "at", "end", "reason", "before", "wording", "after"])
+        for holder, name, f in fields(book):
+            t = f["text"]
+            for r in f.get("unresolved", []):
+                a, b = r["at"], r["end"]
+                pid = next((turn["page_id"] for turn in reversed(f.get("turns", [])) if turn["at"] <= a), f["page_id"])
+                rows.writerow([pid, holder, name, a, b, r["why"], t[max(0, a-100):a], t[a:b], t[b:b+65]])
+
+
 def main(argv):
     keys = keys_of([a for a in argv if not a.startswith("--")])
     if not keys:
@@ -327,6 +342,8 @@ def main(argv):
             OUT.mkdir(exist_ok=True)
             p = OUT / f"{file_name(key)}.json"
             p.write_text(json.dumps(book, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+            if "--review-refs" in argv:
+                review_refs(book, p.with_suffix(".refs.csv"))
             print(f"{p.relative_to(STUDIUM)}: {p.stat().st_size / 1e6:.1f} MB")
         print(f"  {len(book['chapters'])} chapters, {sum(len(c['verses']) for c in book['chapters'])} verses, "
               f"{sum(len(c['comments']) for c in book['chapters'])} comments, {len(book['notes'])} notes; "
