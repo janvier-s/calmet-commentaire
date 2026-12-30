@@ -2,6 +2,7 @@
 """Training and test lines for Kraken, labelled with the corrected (modernized) text.
 
     python3 kraken_set.py lines                  every line of the Old Testament the text can label (a minute); a report
+    python3 kraken_set.py audit BOOK             compare stored training labels with current text, without writing
     python3 kraken_set.py pick                   choose the pages of each set -> cache/kraken_train/pages.json
     python3 kraken_set.py segment [--limit N]    Kraken's line shapes for those pages (about 7 s a page); resumes
     python3 kraken_set.py vienna FOLDER BOOK [--limit N]
@@ -17,6 +18,9 @@ as are lines the text has rewritten (most footnotes: "Genes. XLVIII. 19" is "Gen
     python3 kraken_set.py score MODEL            read the lines of test.lst and vienna.lst with a model: words misread
                                                  (spelling left aside), and letters that differ from the label
 
+CALMET_KRAKEN_SET selects a separate output directory. For a fresh Vienna comparison, copy words.json and
+pages.json from the original training run into it. Use the same labelled lines to score both models.
+
 The labels are modernized and without italics. They follow the present model's signs: ’ for the apostrophe, ¬ for a word
 cut at the line's end. The test pages are whole pages drawn at random and are never trained on, nor are the books of HELD.
 The present model chose the lines, so those it reads worst are missing from the test as well: compare models on it, do
@@ -25,6 +29,7 @@ not take its score for the error rate of a page.
 import argparse
 import functools
 import json
+import os
 import random
 import re
 import subprocess
@@ -36,10 +41,10 @@ from difflib import SequenceMatcher
 from multiprocessing import Pool
 from pathlib import Path
 
-from paths import DATA, SCRIPTS
+from paths import DATA, SCRIPTS, vienna_number
 from scan_ocr import KRAKEN, OCR_CACHE, _key, modern_key, scan_path
 
-OUT = SCRIPTS / "cache" / "kraken_train"
+OUT = Path(os.environ.get("CALMET_KRAKEN_SET") or SCRIPTS / "cache" / "kraken_train")
 SKIP = ("21",)                          # the Psalms: not corrected as the rest was
 HELD = ("19_esther", "35_amos")         # whole books kept for the test
 TEST, VAL, TRAIN = 60, 40, 400          # pages
@@ -253,6 +258,34 @@ def lines(sample=None):
     print("left out:", ", ".join(f"{k} {n}" for k, n in why.most_common()))
 
 
+def audit(vol):
+    """Report changed and lost labels on this book's training pages. Keep the original split and vocabulary."""
+    train = json.loads((OUT / "pages.json").read_text(encoding="utf-8"))["train"]
+    selected = [p for p in train if p.split("/")[0] == vol]
+    if not selected:
+        raise SystemExit(f"No training pages for {vol}")
+    saved = json.loads((OUT / "lines.json").read_text(encoding="utf-8"))
+    count = changed = lost = 0
+    for p in selected:
+        name = f"page_{p.split('/')[1]}.json"
+        for source in (DATA / vol / "normalized", DATA / vol / "raw_json" / "commentaire", OCR_CACHE / vol):
+            if not (source / name).is_file():
+                raise SystemExit(f"Missing input for the label audit: {source / name}")
+        current, why = label_page(vol, name)
+        if not current and not why:
+            raise SystemExit(f"No readable lines for {p}")
+        by_box = {tuple(line["box"]): line["label"] for line in current}
+        for old in saved[p]:
+            count += 1
+            new = by_box.get(tuple(old["box"]))
+            if new == old["label"]:
+                continue
+            lost += new is None
+            changed += new is not None
+            print(p, old["box"], old["label"], new if new is not None else "[no matching label]", sep="\t")
+    print(f"{vol}: {len(selected)} training pages, {count} saved labels, {changed} changed, {lost} unmatched")
+
+
 def choose(kept, held=HELD, sizes=(TEST, VAL, TRAIN), held_pages=HELD_PAGES, seed=1):
     """{"test", "val", "train"}: pages. Test and val at random; train by book, the pages with most misread words first
     drawn more often, no book over its share."""
@@ -345,6 +378,28 @@ def nearest(read, pages):
     return best, len(got & pages[best]) / max(1, len(got)) if best else 0
 
 
+def vienna_sample(folder, vol, images, pages, used, limit):
+    """For a mapped volume, sample only its pages, excluding training and validation before the draw."""
+    mapping = json.loads((SCRIPTS / "close_book" / "volumes.json").read_text()).get(vol, {})
+    if mapping and mapping["onb"] != folder:
+        raise ValueError(f"{vol} is in {mapping['onb']}, not {folder}")
+    if mapping.get("offset") is None and mapping.get("ranges") is None:
+        candidates = sorted(images)[30:-30]
+    else:
+        ours = {vienna_number(mapping, int(p[5:9])): f"{vol}/{p[5:9]}" for p in pages}
+        candidates = [image for image in sorted(images) if ours.get(int(image.stem[5:]), None) not in used | {None}]
+    if len(candidates) <= limit:
+        return candidates
+    return [candidates[(2 * i + 1) * len(candidates) // (2 * limit)] for i in range(limit)]
+
+
+def keep_other_books(previous, out, files):
+    """Replace this book. Legacy lists used one directory for all books in the volume."""
+    replaced = {Path(f).name for f in files}
+    return [ln for ln in previous if Path(ln).parent != out
+            and not (Path(ln).parent == out.parent and Path(ln).name in replaced)]
+
+
 def vienna(folder, vol, limit=None, chunk=6):
     """Pages spread over the volume, cleaned, read with the present model and labelled from the page of `vol` they match;
     a page of the training or validation set is left out."""
@@ -357,10 +412,11 @@ def vienna(folder, vol, limit=None, chunk=6):
     for f in (DATA / vol / "normalized").glob("page_*.json"):
         t = fields(json.loads(f.read_text(encoding="utf-8")))
         pages[f.name] = {letters(w) for x in t for w in WORD.findall(x) if len(w) > 4}
-    scans = sorted((SCANS / folder).glob("page_*.jpg"))[30:-30]
-    limit = limit or 24
-    scans = scans[::max(1, len(scans) // limit)][:limit]
-    out = OUT / "vienna" / folder
+    root = Path(os.environ.get("CALMET_ONB") or SCANS)
+    scans = vienna_sample(folder, vol, (root / folder).glob("page_*.jpg"), pages, used, limit or 24)
+    if not scans:
+        raise SystemExit(f"No eligible Vienna scans for {vol} in {root / folder}")
+    out = OUT / "vienna" / folder / vol
     out.mkdir(parents=True, exist_ok=True)
     todo = [f for f in scans if not (out / f"{f.stem}.read.xml").exists()]
     for i in range(0, len(todo), chunk):
@@ -372,7 +428,7 @@ def vienna(folder, vol, limit=None, chunk=6):
         pairs = [a for f in part for a in ("-i", str(out / f"{f.stem}.png"), str(out / f"{f.stem}.part"))]
         if pairs:
             subprocess.run(["nice", str(KRAKEN), "-a", "-d", "mps", *pairs, "segment", "-bl", "ocr", "-B", "64",
-                            "-m", str(MODEL)], capture_output=True)
+                            "-m", str(MODEL)], check=True, stdout=subprocess.DEVNULL)
         for f in part:
             if (out / f"{f.stem}.part").exists():
                 (out / f"{f.stem}.part").rename(out / f"{f.stem}.read.xml")
@@ -395,7 +451,9 @@ def vienna(folder, vol, limit=None, chunk=6):
             files.append(str(out / f"{f.stem}.xml"))
             n += k
     lst = OUT / "vienna.lst"
-    keep = [ln for ln in (lst.read_text().splitlines() if lst.exists() else []) if f"/{folder}/" not in ln]
+    if not files:
+        raise SystemExit(f"No labelled pages for {vol}. Existing sets are unchanged.")
+    keep = keep_other_books(lst.read_text().splitlines() if lst.exists() else [], out, files)
     lst.write_text("".join(f + "\n" for f in keep + files))
     print(f"{folder}: {len(files)} pages, {n} of {total} lines labelled")
 
@@ -425,26 +483,34 @@ def alto_lines(xml):
     return out
 
 
+def score_lines(want, got):
+    """Keep missing lines in the denominator even if Kraken has changed all line IDs."""
+    if want.keys() & got.keys():
+        return [(text, got.get(k, "")) for k, text in want.items()]
+    reads = iter(got.values())
+    return [(text, next(reads, "")) for text in want.values()]
+
+
 def score(model, sets=("test", "vienna"), chunk=12):
     """Words the model misreads on each set. The lines are read on the shapes of the labels."""
     from tempfile import TemporaryDirectory
     result = {}
     for s in sets:
         lst = OUT / f"{s}.lst"
-        files = lst.read_text().split("\n")[:-1] if lst.exists() else []
+        files = lst.read_text().splitlines() if lst.exists() else []
         total, done, bad = [0, 0, 0, 0], 0, []
         for i in range(0, len(files), chunk):
             with TemporaryDirectory() as tmp:
                 part = [(f, Path(tmp) / f"{j}.xml") for j, f in enumerate(files[i:i + chunk])]
                 subprocess.run([str(KRAKEN), "-a", "-f", "alto", "-d", "mps", *(a for f, o in part for a in ("-i", f, str(o))),
-                                "ocr", "-B", "32", "-m", str(model)], capture_output=True)
+                                "ocr", "-B", "32", "-m", str(model)], check=True, stdout=subprocess.DEVNULL)
                 for f, o in part:
                     if not o.exists():
-                        continue
+                        raise RuntimeError(f"No OCR for {f}. Refusing to score an incomplete set.")
                     want, got = alto_lines(Path(f).read_text(encoding="utf-8")), alto_lines(o.read_text(encoding="utf-8"))
                     if len(got) != len(want):
                         print(f"  {Path(f).stem}: {len(got)} lines read of {len(want)}")
-                    ids = zip(want.values(), (got.get(k, "") for k in want)) if set(got) & set(want) else zip(want.values(), got.values())
+                    ids = score_lines(want, got)
                     for text, read in ids:
                         c = compare(read, text)
                         total = [x + y for x, y in zip(total, c)]
@@ -486,12 +552,12 @@ def write():
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("command", choices=("lines", "pick", "segment", "vienna", "score", "write"))
-    ap.add_argument("folder", nargs="?", help="the Vienna folder, or the model to score")
+    ap.add_argument("command", choices=("lines", "audit", "pick", "segment", "vienna", "score", "write"))
+    ap.add_argument("folder", nargs="?", help="the Vienna folder, model to score or book to audit")
     ap.add_argument("book", nargs="?")
     ap.add_argument("--limit", type=int)
     a = ap.parse_args()
-    {"lines": lambda: lines(a.limit), "pick": pick, "segment": lambda: segment(a.limit), "write": write,
+    {"lines": lambda: lines(a.limit), "audit": lambda: audit(a.folder), "pick": pick, "segment": lambda: segment(a.limit), "write": write,
      "vienna": lambda: vienna(a.folder, a.book, a.limit), "score": lambda: score(a.folder)}[a.command]()
 
 

@@ -29,15 +29,15 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "2",
+      "verse_ref": 2,
       "chapter": 23,
       "latin_quote": null,
       "french_translation": null,
-      "french_commentary": "bre en condamnant ; c'est-à-dire, qu'on peut déclarer absous, quand on ne surpasserait le nombre de ceux qui condamnent que d'une seule voix. Mais ces subtilités sont trop minces pour s'y arrêter. La Loi ne parle point ici de Juges, ni de jugement, quoique les anciens et les nouveaux Interprètes l'entendent assez communément de cette manière ; avec cette diversité néanmoins, que les uns croient que Dieu défend de suivre la foule, en jugeant contre les Lois de la Justice ; et que d'autres au contraire enseignent qu'il faut suivre le plus grand nombre des Juges, et se rendre à leur jugement. C'est dans ce dernier sens qu'Onkelos, Jonathan, le Paraphraste Jerosolimitain et Saadias Gaon l'ont entendu. Mais les Septante, la Vulgate et la plupart des nouveaux l'entendent des sentiments et de la conduite des particuliers, suivant l'Hébreu, qui porte :^{(a)} _Vous ne suivrez point le grand nombre pour le mal : et vous ne parlerez point avec le grand nombre, pour vous détourner à suivre la multitude pour pécher_ ;^{(b)} c'est-à-dire, pour juger contre la justice.^{(c)}"
+      "french_commentary": "bre en condamnant ; c'est-à-dire, qu'on le peut suivre, en déclarant absous ; qu'on peut déclarer absous, quand même le nombre des Juges qui absolvent ne surpasserait le nombre de ceux qui condamnent que d'une seule voix. Mais ces subtilités sont trop minces pour s'y arrêter. La Loi ne parle point ici de Juges, ni de jugement, quoique les anciens et les nouveaux Interprètes l'entendent assez communément de cette manière ; avec cette diversité néanmoins, que les uns croient que Dieu défend de suivre la foule, en jugeant contre les Lois de la Justice ; et que d'autres au contraire enseignent qu'il faut suivre le plus grand nombre des Juges, et se rendre à leur jugement. C'est dans ce dernier sens qu'Onkelos, Jonathan, le Paraphraste Jérosolimitain et Saadias Gaon l'ont entendu. Mais les Septante, la Vulgate et la plupart des nouveaux l'entendent des sentiments et de la conduite des particuliers, suivant l'Hébreu, qui porte :^{(a)} _Vous ne suivrez point le grand nombre pour le mal, et vous ne parlerez point avec le grand nombre, pour vous détourner à suivre la multitude pour pécher_ ;^{(b)} c'est-à-dire, pour juger contre la justice.^{(c)}"
     },
     {
       "commentary_id": 2,
-      "verse_ref": "3",
+      "verse_ref": 3,
       "chapter": 23,
       "latin_quote": "PAUPERIS NON MISEREBERIS IN JUDICIO.",
       "french_translation": "Vous n'aurez point de pitié du pauvre en jugement.",
@@ -45,7 +45,7 @@
     },
     {
       "commentary_id": 3,
-      "verse_ref": "5",
+      "verse_ref": 5,
       "chapter": 23,
       "latin_quote": "SI VIDERIS ASINUM ODIENTIS TE JACERE SUB ONERE.",
       "french_translation": null,
@@ -55,47 +55,25 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "לא תהיה אחרי רבים לרעת ולא תענה על רב לנטת אחרי רבים להטת Voyez aussi le Scholiaste Risetus, sur les Grenouilles d'Aristophane, acte 2 scène 6",
+      "text": "לא תהיה אחרי רבים לרעות ולא תענה על רב לנטות אחרי רבים להטות",
       "tags": [
-        "hebrew",
-        "verse",
-        "classical"
+        "hebrew"
       ]
     },
     {
       "marker": "(b)",
-      "text": "Voyez Selden, Des Sanhédrins. Les Athéniens tenaient pour absous les accusés, lorsque les suffrages des Juges étaient égaux.",
+      "text": "Voyez Selden, Des Sanhédrins. Les Athéniens tenaient pour absous les accusés, lorsque les suffrages des Juges étaient égaux. Euripide, Électre. Ἴσαι δέ σ' ἐκσώζουσι μὴ θανεῖν δίκῃ Ψῆφοι τεθεῖσαι. Voyez aussi le Scholiaste Bisetus, sur les Grenouilles d'Aristophane, acte 2, scène 6. Grotius, Du droit de la guerre et de la paix, livre 2, chapitre 5, article 18.",
       "tags": [
+        "greek",
+        "classical",
         "commentators",
-        "title",
-        "explanation"
+        "title"
       ],
       "titles": [
         {
           "fr": "Des Sanhédrins",
           "original": "De synedriis et praefecturis iuridicis veterum Ebraeorum"
-        }
-      ]
-    },
-    {
-      "marker": "(c)",
-      "text": "Euripides in Electra. Τὸν δ᾽ ἀφανῆ κρίνω μὴ ὁρῶν δίκην.",
-      "tags": [
-        "greek",
-        "classical"
-      ]
-    },
-    {
-      "marker": "(d)",
-      "text": "ודל לא תהדר בריבו Grotius, Du droit de la guerre et de la paix, livre 2, chapitre 5, article 18. Les Septante : Εἰς ἐπάνοδον κρίσιν. Alius : Εἰς ἐπ-αὔξησιν κρίσιν.",
-      "tags": [
-        "hebrew",
-        "greek",
-        "versions",
-        "commentators",
-        "title"
-      ],
-      "titles": [
+        },
         {
           "fr": "Du droit de la guerre et de la paix",
           "original": "De iure belli ac pacis"
@@ -103,12 +81,26 @@
       ]
     },
     {
-      "marker": "(e)",
-      "text": "על רב לנטות De timore. De même Pagnin ; Junius ; et Tremellius ; Oleaster ; etc.",
+      "marker": "(c)",
+      "text": "Les Septante : Ὥστε ἐκκλεῖσαι κρίσιν. Un autre : Ὥστε ἐκκλῖναι κρίσιν.",
       "tags": [
-        "hebrew",
-        "commentators",
-        "latin"
+        "greek",
+        "versions"
+      ]
+    },
+    {
+      "marker": "(d)",
+      "text": "דל לא תהדר בריבו",
+      "tags": [
+        "hebrew"
+      ]
+    },
+    {
+      "marker": "(e)",
+      "text": "Οὐ τιμήσεις. De même Pagnin ; Junius ; et Tremellius ; Oleaster ; etc.",
+      "tags": [
+        "greek",
+        "commentators"
       ]
     }
   ],

@@ -1,33 +1,46 @@
 # Closing a book
 
-For an agent that closes one volume on its own. Genesis was the first (December 2026). Follow the steps
-in order; each has a command, a "done when" and the decisions that are yours. Seeding and modernizing
-a new volume comes before this (`NEXT_VOLUMES.md` §4, steps 1 to 13, and §10 for writing out
-footnotes). Add what a book teaches to "Lessons" at the end.
+For an agent that closes one volume on its own from start to finish. Genesis and Judith were the
+first two (December 2026). Follow the steps in order; each has a command, a "done when" and the
+decisions that are yours. Seeding and modernizing a new volume comes before this (`NEXT_VOLUMES.md`
+§4, steps 1 to 13, and §10 for writing out footnotes). Add what a book teaches to "Lessons" at the
+end.
 
 ## How to work
 
 **Decide yourself** whatever the scans, the Vulgate or the rules below settle. **Stop and ask** when:
 - the two scans disagree, or neither can be read, and the choice changes the meaning;
 - following the print would break a rule below, or the print looks wrong and nothing settles it;
-- a step would spend money or a large share of a usage limit (the agent review, any script that
-  calls a model), delete something that is not in git, push, publish or post.
+- a step would spend money beyond the review's first batch (step 8), delete something that is not in
+  git, merge into `main`, close a GitHub issue, publish or post.
 
-Ask once, with all the open questions together, and go on with whatever does not depend on the answer.
+**No need to ask** (settled by the user, December 2026): correcting a plain slip of the print, words
+included (`Héros` for `Hérauts`), as long as it is listed; the introduction; the review's first batch and
+its `--write`; pushing the book's own branch.
+
+Ask in plain chat text, never in a pop-up question box: the user may not see it in a terminal tab. Ask
+once, with all the open questions together, and go on with whatever does not depend on the answer.
+One agent does the whole book, review cards included. Do not hand over to another agent or chat unless
+the user asks.
 
 **Rules for the text**
 - Content as close to the printed page as possible; modern spelling and Calmet's updated wording stay
   (`README.md` conventions). Never reorder or renumber notes or verses.
-- A plain mistake of the print is corrected: a wrong Bible reference, a letter wrong on both scans.
-  List each one.
-- Greek and Hebrew are copied from the print, not from a modern or Septuagint edition. No vowel points
-  in Hebrew.
+- A plain mistake of the print is corrected: a wrong Bible reference, a letter wrong on both scans, a word
+  the sentence itself shows to be wrong. List each one in `docs/changes/<vol>.md`.
+- Greek and Hebrew are copied from the print, not from a modern or Septuagint edition. A plain printer's
+  slip in Greek (accent, breathing, letter) gets the correct form, in every note of the book, and is
+  listed. Put a space before Greek semicolons (` ;`), matching French style. No vowel points in Hebrew.
 - Footnotes are written out in French; Latin quotations stay Latin.
 - No em dashes outside quoted source text.
 - Change only what you have seen on a scan or checked in the Vulgate. List the rest in `TODO.md`.
+- When a later decision changes an earlier one, update `data/<vol>/errata.json`, `scripts/TODO.md`
+  and `docs/changes/<vol>_refs.md` in the same step so they never disagree.
 
-**Git.** Work on a branch `close-<volume>`. Commit after each step, naming only your own paths (the
-tree may hold someone else's uncommitted work). No pull request per step: merge into `main` once, when
+**Git.** Work in the project folder, on a branch `close-<volume>`. No worktree or second copy unless the
+user asks; if the folder is busy, ask. Commit after each step, naming only your own paths (the
+tree may hold someone else's uncommitted work). Push the branch after each step, as the backup; never
+force-push. No pull request per step: merge into `main` once, when
 the book is done. `raw_json` and `cache/` are not in git: copy a folder to `~/Data/31.01-calmet/`
 before editing it.
 
@@ -36,9 +49,9 @@ what stays open, what was not checked.
 
 ## Setup
 
-Run from `scripts/`, with `export CALMET_BOOK=<volume>` (e.g. `18_judith`). Use a `python3` whose Pillow
-has libraqm (the system one does; `uv run --with pillow` does not), or Hebrew cannot be drawn.
-Work files go in an empty scratch directory `W`, never in the repository.
+Run all commands from `scripts/`, with `export CALMET_BOOK=<volume>` (e.g. `18_judith`). Use a
+`python3` whose Pillow has libraqm (the system one does; `uv run --with pillow` does not), or Hebrew
+cannot be drawn. Work files go in an empty scratch directory `W`, never in the repository.
 
 **Which edition.** Our scans (`data/`, JesusMarie) are a mixed set: the first edition only for Genesis,
 Numbers to Deuteronomy, and Ezra to Esther. For another book a difference from the Vienna scan may be
@@ -48,8 +61,9 @@ a real difference between editions: ask before applying it. See `docs/editions/R
 
 1. Images: `$CALMET_ONB` or `/Volumes/muzik4djay/commentary/archive/calmet_onb/<folder>/` (the SD card
    must be in; `python3 fetch_onb.py <folder>=<id>` fetches a missing folder).
-2. `python3 onb_ocr.py <folder>` -> `cache/onb_ocr/<folder>/`. Hours; run it in the background; it
-   resumes. A folder can hold several books.
+2. `python3 onb_ocr.py <folder> [first-last]` -> `cache/onb_ocr/<folder>/`. Hours; run it in the
+   background; it resumes. A folder can hold several books (e.g. Esdras, Tobie, Judith and Esther
+   share `15_esdras_tobie_judith_esther_1712`).
 3. Add the volume to `close_book/volumes.json` (`onb` folder), then
    `python3 close_book/book.py offset` and write the number in as `offset`.
 4. `python3 close_book/book.py check`.
@@ -59,9 +73,11 @@ ask if it shifts for a whole run of pages).
 
 ## 2. The print's errata
 
-Errata pages: `raw_json/fin/` and the last page images of the Vienna volume (a shared volume has one
-set for all its books). Read the images: a transcribed summary missed entries in Genesis. Apply them
-**before** comparing. The errata wins over the print's reading.
+Look in `raw_json/fin/`, `source_images/fin/` and the last page images of the Vienna volume. A shared
+volume may keep the errata under its last book, with no JSON transcription. Read the images: a
+transcribed summary missed entries in Genesis. Apply them **before** comparing. The errata wins over
+the print's reading. Record accepted corrections in `data/<vol>/errata.json`,
+each with `"by": "hand"`: the review rebuilds the file from its log and keeps only those.
 
 **Done when** every entry for this book is applied or already right.
 
@@ -82,12 +98,13 @@ they show the whole footnote area. Then:
 - check that each sheet's note really is that marker's: a note can hold its neighbour's text;
 - a changed number in a classical or patristic reference is likely an error; in a Bible reference it is
   usually a deliberate correction (step 6);
+- check Greek accents, breathings and ` ;` spacing against the print;
 - clear the `old-ref`, `abbrev` and `bad-ref` tags (`footnote_tags.py`), writing abbreviations out. In
   Genesis most of these tags were stale, not errors.
 
 **Done when** every such note has been read against the print and no tag above is left unexplained.
 
-## 4. Compare the text
+## 4. Compare the text, punctuation and names
 
 In `W`, with `C=<repo>/scripts/close_book`:
 
@@ -96,20 +113,35 @@ python3 $C/compare.py     # align our words with the Vienna reading (align.pkl);
 python3 $C/report.py      # numbers.md, words.md, missing_from_text.md, only_in_text.md
 python3 $C/rest.py && python3 $C/filt.py && python3 $C/list.py     # list.txt, likely ones first (A, N, then B)
 python3 $C/sheet2.py "0-99"                                        # r01.png...: each candidate on the image
-python3 $C/absent.py      # passages missing on one side
+python3 $C/absent.py      # passages missing on one side; skipped.md: short skips, page by page
 ```
 
-Look at every A and N candidate and every passage in the two "absent" files; sample the B ones and go
+Look at every A and N candidate and every passage in the two "absent" files and `skipped.md`; sample the B ones and go
 through them all if the sample holds real errors. Check each change on **both** scans (ours:
 `data/<vol>/source_images/commentaire/page_NNNN.png`, our page number).
 
-**Done when** every A and N candidate is applied, rejected or listed. (Genesis: 133 candidates, 112 fixed.)
+`compare.py` looks at words only, so run the punctuation and name checks from `scripts/` too:
+
+```sh
+python3 close_book/punct.py --json $W/punct.json   # commentary, verses and footnotes vs OCR + house rules
+python3 close_book/names.py                        # proper-noun spelling variants across French text
+```
+
+Check flagged punctuation marks on the Vienna scan before changing them, and unify clear proper-noun
+variants to match the print (leave Latin ablatives and intentional quotes alone).
+
+**Done when** every A and N candidate is applied, rejected or listed, and `punct.py` and `names.py`
+have been reviewed. (Genesis: 133 candidates, 112 fixed.)
 
 ## 5. Italics
 
 `python3 ocr_gaps.py <volume>` flags italics from the slant of the print on our scan (needs step 13b of
 `NEXT_VOLUMES.md`). Look at each flag on the image. It skips footnotes, `latin_quote` and
 `french_translation`.
+
+It also misses short supplied words in the verses (`_ceci_`, `_d'or_`: seven in Leviticus). Run
+`CALMET_BOOK=<volume> uv run --no-project --with pillow --with numpy python
+close_book/verse_italics.py <first-last page>` and look at each word it lists, and at the pages on its last line.
 
 ## 6. Bible references against the Vulgate
 
@@ -122,32 +154,138 @@ reference. Read the print on both scans for each doubtful one.
 - `Vide ad Matth. v. 20` points at the commentators on that verse, not at the verse with the words.
 - A quotation can run over two verses: keep the print's if it holds the words quoted.
 - Check the neighbouring marker too.
+- Correct only a wrong number. Ask before turning a reference into other words or widening its range.
 
 **Done when** each row is confirmed, corrected or listed.
 
 ## 7. Intro, preface, dissertations
 
-Only if asked for this volume. `raw_json/intro` is not a faithful transcription: it drops clauses, swaps
+Part of every book that has one. `raw_json/intro` is not a faithful transcription: it drops clauses, swaps
 words and rewrites Greek, so each page is read against its image, not only its word diff. Output:
-`data/<vol>/intro/<part>/page_NNNN.json` (tracked). The scripts in `close_book/intro/` are still Genesis
-only (`lib.py` has the paths): make them take the volume before using them. Order: rule pass (`lib.py`),
-`review.py PAGES` for the differences, hand edits in `fixes.py`, `apply.py`, `verify.py`, then the
-footnotes written out in French (rerunning `apply.py` undoes that). Check every page turn: the text can
+`data/<vol>/intro/<part>/page_NNNN.json` (tracked). The scripts in `close_book/intro/` take
+the volume from `CALMET_BOOK`; `"intro"` in `volumes.json` gives the Vienna image of a page (one offset or
+page ranges). Order: rule pass (`lib.py`), `review.py PAGES` for the differences, hand edits and the footnotes written
+out in French in `fixes_<vol>.py`, `apply.py`, `verify.py`. (Genesis: the notes are in
+`expand_notes_01_genese.py`, run after `apply.py`.) Check every page turn: the text can
 stop mid-word with the rest missing. The preface errata are the last errata block of the volume; Genesis:
 errata page p is intro page p + 8, Vienna image p + 14.
 
-## 8. Verify, log, hand over
+## 8. Verify and run the agent review
 
-- Tests: `uv run --no-project --with pytest --with pillow --with numpy python -m pytest tests -q`.
+First verify, from `scripts/`:
+- `python3 close_book/book.py check`
+- `uv run --no-project --with pytest --with pillow --with numpy python -m pytest tests -q`
+- `node --test $(find .. -name "*.test.js" -not -path "*/node_modules/*" -not -path "*/.kraken-venv/*")`
 - Unbalanced underscores: the same count or fewer than before.
-- Ten random passages against the scans.
-- `change_log.py` as in step 6 -> `docs/changes/`.
+- Ten whole pages, drawn at random, read against the scan: words, punctuation, italics, names, notes.
+  An error on more than one page means the step that missed it is run again on the whole book.
+
+### Trial and first batch
+
+Choose two file numbers, including a page with small type. Set `trial_a` and `trial_b` to those numbers.
+The trial writes a report and caches replies. It leaves the text and review log alone.
+
+```sh
+export FORCE_PROMPT_CACHING_5M=1
+review_book() {
+  python3 -u agent_review.py read "$CALMET_BOOK" "$@" --sonnet sonnet --gemini opus --opus opus
+}
+review_book "${trial_a:?}" "${trial_b:?}" --jobs 2
+```
+
+`--gemini opus` puts Opus in the place of the second reader. Keep that pair: on 12 pages with 58 known
+corrections Sonnet and Opus found 39, two Sonnets 36 (missing the ones that change the meaning), Haiku 3. On Exodus 50 pages took two minutes
+and cost $8.70.
+
+Read the trial report before continuing. Save each new report under a unique name in `$W`.
+Only copy it when the command prints a new `Report:` path. A run with zero completed pages
+leaves the previous report in place. Commit your earlier changes so the batch has a clean diff.
+
+```sh
+review_book --write --limit 50 --jobs 6
+python3 agent_review.py status "$CALMET_BOOK"
+```
+
+Read the whole diff and check the cards below. Report confirmed errors per page, wrong changes
+undone and estimated remaining cost. Ask once before continuing unless the user already approved the rest.
+
+### Resume and verify coverage
+
+After approval run `review_book --write --jobs 6`. Repeat it after a quota reset in the same checkout.
+In a new shell restore the setup and function above. Keep the same readers and judge unless the user
+requests a switch. The command skips applied pages and fills gaps. Avoid `--again` for retries.
+Exodus reached p. 437 with pp. 432, 435 and 436 still missing.
+
+Check the summary for failures and stops even on a successful shell exit. Check coverage from
+the local log. Add recorded costs before rounding. This includes repeated applied reads.
+Trials, failed calls and missing prices can leave costs unrecorded.
+
+```sh
+python3 - <<'PY'
+import os
+import agent_review as a
+v = os.environ["CALMET_BOOK"]
+pages = set(a.rs.Store(a.DATA, a.DOCS).pages(v))
+log = a.load_log(a.DOCS / "agent_review", v)
+missing = pages - a.done_pages(log, ("applied",))
+print("Pages left", len(missing), sorted(missing))
+usage = [u for r in log["runs"] if r["status"] == "applied" for u in r["usage"].values()]
+costs = [u["cost_usd"] for u in usage if u.get("cost_usd") is not None]
+print(f"Recorded ${sum(costs):.2f} across {len(costs)} of {len(usage)} reader calls")
+PY
+```
+
+If coverage falls after changing checkout, locate the original `docs/agent_review/<volume>.json`
+before starting more paid calls. Record the branch, checkout, scratch path, last verified commit,
+models and remaining pages at handoff.
+
+### Check the edits and record doubts
+
+- Read both the cards and the separate problem flags. Group repeated flags for the same passage.
+  Count pages applied, changes verified and unresolved readings separately.
+- For each doubt, give the file and printed page numbers, field or note, exact words, proposed change,
+  evidence and decision. Link a crop or source. Distinguish unreadable type from a clear reading
+  whose meaning is uncertain. Keep a clear reading when the proposed correction lacks evidence.
+- Check the edition and numbering. Read both the passage cited and the proposed replacement.
+  Compare the actual words of quotations. Check each occurrence of a repeated name separately.
+- Check both sides of page turns for missing or doubled lines. Keep the footnote call on its page
+  even if the quotation begins on the next one (Exodus 553-554). Check italics where translation
+  gives way to commentary and match every changed note marker to its call.
+- Check every proposed change to an erratum, a citation, a call or a verse at a chapter break against
+  your earlier decisions and the pages before and after.
+- For Greek or Hebrew, enlarge the print beside the same letter elsewhere before you accept a change or
+  make a card. On Judith 55 (e) the readers took `ȣ` for υ, and a right reading was replaced by a wrong one.
+- Settle a card yourself when the print, or the plain sense of the sentence, settles it, and list it.
+- Go through the cards that are left with the user in this chat, one at a time: a crop, the text now, the text proposed.
+  Save each answer before the next card. Leave skipped cards open.
+- When an answer changes a reading, update `data/<vol>/errata.json`, `scripts/TODO.md` and
+  `docs/changes/<vol>_refs.md` too.
+
+After settling cards, run `python3 agent_review.py errata "$CALMET_BOOK"`. Check that manual
+corrections marked `"by": "hand"` survived and that rejected proposals are absent. A full page count
+can still leave editorial doubts. List each one in the report and link it from `TODO.md`.
+
+## 9. Log, close out and hand over
+
+- Run `python3 close_book/change_log.py <volume> <first-last page> <git range>` after the last text
+  change. It preserves anything written above `## Field changes by commit` in `docs/changes/<vol>.md`,
+  and writes `<vol>_refs.auto.md` if `<vol>_refs.md` already exists (pass `--overwrite-refs` only to
+  replace it). Add your editorial decisions above that heading.
+- Diff the generated reference table against the existing one. Check changed markers by matching the
+  actual note text. On Exodus 536 a shifted marker paired Ezekiel with an unrelated note. Correct
+  false matches and the row count before replacing the table.
 - Clear the page to-dos in `data/<vol>/review.json` (`review_store.Progress.delete_todo`), each only
   once its note is read on the scan.
+- Run `python3 kraken_set.py audit "$CALMET_BOOK"` (read-only) and list any changed training labels
+  for the next training run. Comparing models is not part of closing a book: see
+  [the README](README.md#training-kraken-kraken_setpy).
 - What stays open goes in `TODO.md`. Never drop an open item without saying why.
+- Re-run the Python and JS tests if any text changed after step 8.
 
-Then **ask**: the agent review (`NEXT_VOLUMES.md` §4 step 14, `--write` only with the user's OK), their
-pass in the editor, the merge's push, and publishing (§8).
+Then **ask** before:
+- merging `close-<volume>` into `main`;
+- closing the book's GitHub issue (`gh issue close <n> --comment ...` linking `docs/changes/<vol>.md`);
+- publishing (`NEXT_VOLUMES.md` §8).
 
 ## Once for all books (done)
 
@@ -169,3 +307,26 @@ pass in the editor, the merge's push, and publishing (§8).
   Read each held one on the scan; `--no-hold` only after that.
 - Not yet done, would help: compare with both readings (our model and the stock one) and look only where
   they agree against our text.
+- Several books can share a Vienna folder: give `onb_ocr.py` the page range and check both ends of the book.
+- A note can cross the column divider, or sit above the middle of a short last page. Check both columns.
+- The reference log compares against OCR, which can shift every note by one marker (Judith 62).
+- Read the gaps and differing words in the italics report too: on Judith 103 a short omission reversed the
+  sense. It also misses roman words inside an italic passage (Judith 156).
+- Check the next page before restoring a verse, or a comment, that runs across a page turn.
+- Keep `punct.py` and `names.py` read-only and verify every hit on the scan before editing.
+- A copy can jump from one phrase to the same phrase lower down (Exodus 402 lost six lines). Only `skipped.md`
+  shows it when the lost words also occur elsewhere in the book.
+- The word comparison does not see small slips (`il` for `ils`, `que l'il` for `qu'il`, a lost `y`): the review
+  found about one a page on Exodus 63-112 after every other step was done.
+- Before changing a cross-reference to Calmet's own notes, read the note it points to (Exodus 72: the print's
+  12:37 was right, and we had "corrected" it).
+- A long s read as f gives real words (`font` for `sont`, `fera` for `sera`): over twenty in Leviticus. Look at every
+  pair that differs only by f and s on the scan, never dismiss them as OCR noise.
+- A leaf can be photographed twice in place of another (Leviticus in Vienna: about 60 pages have no image). Match the pages
+  to the images by their words, not by a fixed offset, and use the local scan for the rest.
+- When a quotation runs over a page turn, its end may sit in `latin_quote` or `french_translation` of the next
+  page's first comment. Look there before you say that words are missing (Leviticus 58, 135, 233).
+- The same sentence stands in the verse and in the lemma with different punctuation. Check which one a mark
+  belongs to before changing it (Leviticus 266, 267, 300).
+- After the agent review, read the numbers in the notes once more on enlarged strips: neither reader saw `l. 2` typed as
+  `livre 1`, `§ 2` as `§ 1`, or chapters printed in Greek numerals (`κέ` is 25, `κζ` 27) on Leviticus 174, 184, 273, 357.

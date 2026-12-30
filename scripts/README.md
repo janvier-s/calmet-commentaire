@@ -197,9 +197,37 @@ type and this spelling. `lines`, `pick`, `segment`, `write`, and `vienna FOLDER 
 scans; the rules are at the top of the script. `score MODEL` counts the words a model misreads, old
 spellings left aside. Train with `-u NFD`: the present model's accents are separate signs, and without it every é is
 learned anew. `cache/kraken_train/queue.sh` does it all in order, after the Vienna OCR; run it again to resume. Everything goes to `cache/kraken_train/`; nothing in `data/` is touched.
-Keep the present model as a second reading: one trained on modernized text can smooth over what the page has.
+Keep the original CATMuS model as a second reading. The model trained on modern spelling can smooth over
+what the page has. The default in `scan_ocr.py` is already the trained model. Check which model a local
+training queue uses as its starting point before running it.
+
+After a book changes, `python3 kraken_set.py audit "$CALMET_BOOK"` compares the training
+labels in `lines.json` with that book’s current text. It reads the saved vocabulary, original
+OCR and raw transcription. It writes nothing. A missing match needs a look at the scan
+before that line is reused. The check covers previously saved lines, not newly eligible lines.
+
+For a separate Vienna comparison, set `STOCK` to the original CATMuS model path and `FOLDER` to the
+book's Vienna folder. From `scripts/`, use a fresh directory in the main checkout's cache.
+
+```sh
+export CALMET_KRAKEN_SET="$(mktemp -d "$PWD/cache/kraken-check.XXXXXXXX")"
+cp cache/kraken_train/pages.json cache/kraken_train/words.json "$CALMET_KRAKEN_SET/"
+CALMET_KRAKEN_MODEL="$STOCK" python3 kraken_set.py vienna "$FOLDER" "$CALMET_BOOK" --limit 12
+python3 kraken_set.py score "$STOCK"
+python3 kraken_set.py score "$HOME/Data/31.01-calmet/models/calmet-round12.safetensors"
+```
+
+The sample uses the offset in `close_book/volumes.json` to stay inside the book and omit training
+and validation pages. In a shared folder each book has its own output directory. Both models
+read the same labelled lines. To refresh labels after editing the text, rerun the last three
+commands in the same directory. To change the model used to select lines, start a new directory.
+Labels are modernized, so report word errors separately from differences in spelling and accents.
 
 ## Agent review
+
+**Rule for every script that sends scans to Claude (`claude -p`):** set `FORCE_PROMPT_CACHING_5M=1`, as
+`agent_readers.py` does. Two pages with Opus cost $0.205 with the default one-hour cache, $0.182 with no cache and
+$0.142 with the five-minute one.
 
 `python3 agent_review.py read <volume> <pages>`: Claude Sonnet and Gemini (`agy`) each read the page
 against its scan, unseen by the other; `agent_gate.py` compares their corrections and Opus breaks ties. Two of three

@@ -3,7 +3,7 @@
     CALMET_BOOK=<vol> python3 close_book/notes.py greek|hebrew|latin|all OUTDIR [page ...]
 
 Writes OUTDIR/<kind>NN.png and <kind>.json. A note whose place on the page is not found gets the page's whole
-footnote area, so every note asked for is on a sheet. Needs Pillow (uv run --no-project --with pillow).
+footnote area, so every note asked for is on a sheet. Needs Pillow with libraqm.
 """
 import collections
 import json
@@ -43,8 +43,8 @@ def latin(t):
     return False
 
 
-WANT = {"greek": lambda t: re.search("[\u0370-\u03ff\u1f00-\u1fff]{2}", t),
-        "hebrew": lambda t: re.search("[\u0590-\u05ff]", t), "latin": latin, "all": lambda t: True}[kind]
+WANT = {"greek": lambda t: re.search(r"[\u0370-\u03ff\u1f00-\u1fff]|\[(?:UNCERTAIN )?GREEK\]", t),
+        "hebrew": lambda t: re.search(r"[\u0590-\u05ff]|\[(?:UNCERTAIN )?HEBREW\]", t), "latin": latin, "all": lambda t: True}[kind]
 
 
 def crop(scan, scale, boxes, column):
@@ -60,20 +60,22 @@ tiles, index, unfound = [], [], []
 for p in book.PAGES:
     if only and p not in only:
         continue
-    notes = [x for x in book.page(p).get("footnotes", []) if WANT(x["text"])]
+    notes = [x for x in book.page(p).get("footnotes", []) if kind in x.get("tags", []) or WANT(x["text"])]
     if not notes:
         continue
-    f = book.ocr_file(p + book.OFFSET)
-    if not f.exists():
+    n = book.vienna(p)
+    if n is None or not (f := book.ocr_file(n)).exists():
         unfound += [(p, x["marker"]) for x in notes]
         continue
     d = json.loads(f.read_text())
     W, H = d["size"]
     lines = [(l["box"], " ".join(w["t"] for w in l["words"])) for l in d["lines"]]
     firsts = [b for b, t in lines if b[1] > H * .4 and (m := MARK.match(t)) and m[1] == "a"]
-    scan = Image.open(book.image(p + book.OFFSET)).convert("L")
+    scan = Image.open(book.image(n)).convert("L")
     scale = scan.width / W
-    top = max(b[1] for b in firsts) - 12 if firsts else H * .65
+    # A short final page can put every note above the midpoint (Judith 60).
+    # If the first marker is missing, never restrict the search to the bottom third.
+    top = max(b[1] for b in firsts) - 12 if firsts else 0
     area = [(b, t) for b, t in lines if b[1] >= top and b[2] > 40]
     mid = (min(b[0] for b, t in area) if area else 0) + W * .30
     order = [(col, b, t) for col in (0, 1) for b, t in sorted(area, key=lambda x: x[0][1]) if (b[0] > mid) == col]
@@ -87,8 +89,9 @@ for p in book.PAGES:
                     break
                 seg.append((c, b))
         parts = [crop(scan, scale, bs, W * .31) for col in (0, 1) if (bs := [b for c, b in seg[:30] if c == col])]
-        if not parts and area:
-            parts = [crop(scan, scale, [b for b, t in area], W * .31)]
+        if not parts:
+            parts = [crop(scan, scale, [b for b, t in area], W * .31)] if firsts and area else [
+                scan.resize((690, round(scan.height * 690 / scan.width)))]
             unfound.append((p, x["marker"]))
         text = [s for ln in x["text"].split("\n") for s in (textwrap.wrap(ln, 66) or [""])]
         height = 26 + sum(q.height for q in parts) + len(text) * 27 + 10

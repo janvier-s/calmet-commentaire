@@ -192,6 +192,16 @@ def test_references_the_print_has_wrong_become_errata(st):
     assert [(x["page"], x["printed"], x["text"]) for x in got] == [(186, "32:15.", "31:15."), (187, "32:15.", "31:15.")]
 
 
+def test_errata_added_by_hand_outlive_a_batch(st, monkeypatch):
+    monkeypatch.setattr(A, "DATA", st.data)
+    monkeypatch.setattr(A, "DOCS", st.docs)
+    f = st.data / VOL / "errata.json"
+    row = {"page": 5, "field": "footnotes[0].text", "printed": "x", "text": "y", "why": "z"}
+    f.write_text(json.dumps([dict(row, by="hand"), dict(row, page=6)]))
+    assert [e["page"] for e in A.write_errata(VOL, Progress(st.data))] == [5]
+    assert [e["page"] for e in json.loads(f.read_text())] == [5]
+
+
 def test_opus_is_given_the_verses_in_question(st):
     d, v = st.read(VOL, 186)
     d["commentary"][0]["french_commentary"] = "Voyez Jérémie 31:15. Rachel pleure."
@@ -303,7 +313,62 @@ def test_bad_answers_are_errors_and_not_cached(tmp_path):
     scan = tmp_path / "s.png"
     scan.write_bytes(b"x")
     for out, exc in (("garbage", R.ReaderError), (json.dumps({"response": "{\"edits\": []}"}), R.ReaderError),
+                     (json.dumps({"result": "You've hit your 5-hour limit · resets 7:30am (Europe/Paris)"}), R.LimitReached),
                      (json.dumps({"result": "You've hit your session limit"}), R.LimitReached)):
         with pytest.raises(exc):
             R.ask("sonnet", "p {scan}", scan, cache=tmp_path / "c", run=fake(out)[0])
     assert not (tmp_path / "c").exists()
+
+
+def test_page_turn_has_separate_verse_context_even_with_commentary(st):
+    prev, version = st.read(VOL, 185)
+    prev["verses"] = [{"chapter": 13, "verse_number": n, "latin": f"Versus {n}", "french": "texte"}
+                      for n in range(28, 32)]
+    st.save(VOL, 185, prev, version)
+    prompts = []
+
+    def reader(model, prompt, scan):
+        prompts.append(prompt)
+        return asker(answer(), answer())(model, prompt, scan)
+
+    go(st, reader, write=False)
+    assert len(prompts) == 2
+    for prompt in prompts:
+        assert '"chapter": 13, "verse": 29, "opening": "Versus 29"' in prompt
+        assert 'Versus 31' in prompt and 'Versus 28' not in prompt
+        assert 'Versus 31' not in prompt.split("ENTRIES:")[-1]
+
+
+def test_the_vienna_image_is_read_where_it_shows_the_same_edition(tmp_path):
+    class Store:
+        def scan(self, vol, page):
+            return "own scan"
+    table = tmp_path / "volumes.json"
+    table.write_text('{"19_esther": {"onb": "esther_1712", "offset": 550}, "20_job": {"onb": "job"},'
+                     ' "02_exode": {"onb": "esther_1712", "ranges": [[63, 70, 14], [590, 591, 10]]}}')
+    img = tmp_path / "esther_1712" / "page_0601.jpg"
+    img.parent.mkdir()
+    img.write_bytes(b"x")
+    best = lambda vol, page: A.best_scan(Store(), vol, page, table, tmp_path)
+    assert best("19_esther", 51) == img
+    assert best("19_esther", 52) == "own scan"  # image missing
+    assert best("20_job", 51) == best("47_matthieu", 51) == "own scan"  # no offset, not mapped
+    assert best("02_exode", 591) == img
+    assert best("02_exode", 580) == "own scan"  # between two ranges
+
+
+def test_custom_judge_model_is_used_and_recorded(st):
+    seen = []
+
+    def ask(model, prompt, scan, schema=R.SCHEMA):
+        seen.append(model)
+        if schema == R.SUGGEST:
+            return {"answer": {"suggestions": [{"n": 0, "choice": "A", "text": "", "reason": "print"}]},
+                    "usage": {"output_tokens": 5, "cost_usd": None}, "seconds": 1.0, "cached": False}
+        ans = answer([e("répodier", "répudier")]) if model == "a" else answer()
+        return {"answer": ans, "usage": {"output_tokens": 5, "cost_usd": None}, "seconds": 1.0, "cached": False}
+
+    run = A.read_page(st, VOL, 186, [], ("a", "b"), ask=ask, judge="agy:judge")
+    assert seen == ["a", "b", "agy:judge"]
+    assert run["models"]["opus"] == "agy:judge"
+    assert run["entries"][0]["state"] == "settled"

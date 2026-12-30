@@ -19,12 +19,13 @@ A batch ends at an account's limit: the same command goes on from there. A page 
 without --again. A page edited since it was read is left alone.
 A volume where the owner undid more than 1% of the changes judged is not written to without --force.
 
-Options: --write --log --sample N --again --force --no-suggest (no Opus) --jobs N (6) --limit N
-         --sonnet MODEL --gemini MODEL
+Options: --write --log --sample N --again --force --no-suggest (no tie-breaker) --jobs N (6) --limit N
+         --sonnet MODEL --gemini MODEL --opus MODEL
 """
 import argparse
 import hashlib
 import json
+import os
 import random
 import re
 import sys
@@ -37,10 +38,12 @@ from pathlib import Path
 import agent_gate as G
 import agent_readers as R
 import review_store as rs
-from paths import DATA, DOCS, SCRIPTS, STUDIUM
+from paths import DATA, DOCS, SCRIPTS, STUDIUM, vienna_number
 
 REPORTS = STUDIUM / "reports" / "agent_review"
 PROMPT = SCRIPTS / "agent_prompt.txt"
+VIENNA = SCRIPTS / "close_book" / "volumes.json"
+ONB = Path(os.environ.get("CALMET_ONB") or "/Volumes/muzik4djay/commentary/archive/calmet_onb")
 WRONG_MAX = 0.01     # agreed changes the owner undid, of those judged: above it the volume is held
 FAIL_MAX = 0.10      # pages a reader failed on: above it the run stops...
 FAIL_AFTER = 10      # ...once this many were tried
@@ -68,7 +71,15 @@ def first_text(page):
     return ""
 
 
-def build_prompt(page, items, before="", after="", head=None):
+def edge_verses(page, last=False):
+    """The verse column can cross the page turn independently of the commentary."""
+    verses = (page or {}).get("verses") or []
+    edge = verses[-3:] if last else verses[:3]
+    return [{"chapter": v.get("chapter"), "verse": v.get("verse_number"),
+             "opening": (v.get("latin") or v.get("french") or "")[:55]} for v in edge]
+
+
+def build_prompt(page, items, before="", after="", head=None, near=()):
     """The question for one page. `{scan}` stays in it for the reader to fill in."""
     lines = []
     for section in ("verses", "commentary", "footnotes"):
@@ -80,6 +91,11 @@ def build_prompt(page, items, before="", after="", head=None):
         (head or PROMPT.read_text(encoding="utf-8")).strip(),
         "END OF THE PAGE BEFORE (context only): " + json.dumps(before[-200:], ensure_ascii=False),
         "START OF THE NEXT PAGE (context only): " + json.dumps(after[:200], ensure_ascii=False),
+        *(["VERSE COLUMNS ON NEIGHBOURING PAGES (context only). At a chapter break the previous chapter's "
+           "last verses can be filed on the previous page but printed above the heading on this scan. "
+           "Check chapter, number and opening words. Do not add a verse already filed there.\n" +
+           json.dumps({"previous": edge_verses(near[0], last=True), "next": edge_verses(near[1])},
+                      ensure_ascii=False)] if near else []),
         "ENTRIES:\n" + ("\n".join(lines) or "(none)"),
         "FIELDS (JSON):\n" + json.dumps(body, ensure_ascii=False, indent=1),
         "ITEMS:\n" + json.dumps([{k: it.get(k) for k in ("id", "kind", "msg", "where") if it.get(k)} for it in items],
@@ -106,19 +122,30 @@ def respell(text):
 
 # ---- one page ---------------------------------------------------------------------
 
-def read_page(store, vol, page, items, models, ask=R.ask, suggest=True, respell=respell):
+def best_scan(store, vol, page, table=VIENNA, onb=ONB):
+    """The Vienna image where close_book/volumes.json gives the same edition there, else the page's own scan."""
+    v = json.loads(Path(table).read_text(encoding="utf-8")).get(vol, {})
+    n = vienna_number(v, page)
+    if n is not None:
+        img = Path(onb) / v["onb"] / f"page_{n:04d}.jpg"
+        if img.exists():
+            return img
+    return store.scan(vol, page)
+
+
+def read_page(store, vol, page, items, models, ask=R.ask, suggest=True, respell=respell, judge=R.OPUS):
     """Both readings of a page and what the gate makes of them. Nothing is written."""
     data, version = store.read(vol, page)
-    scan = store.scan(vol, page)
+    scan = best_scan(store, vol, page)
     if not scan:
         raise R.ReaderError("no scan")
     near = [store.read(vol, p)[0] if store.path(vol, p).exists() else None for p in (page - 1, page + 1)]
-    prompt = build_prompt(data, items, last_text(near[0]), first_text(near[1]))
+    prompt = build_prompt(data, items, last_text(near[0]), first_text(near[1]), near=near)
     with ThreadPoolExecutor(2) as pool:
         jobs = [pool.submit(ask, m, prompt, scan) for m in models]
         a, b = [j.result() for j in jobs]
     run = {"page": page, "version": version, "read": time.strftime("%Y-%m-%dT%H:%M:%S"),
-           "text": page_hash(data), "models": {"a": models[0], "b": models[1]},
+           "text": page_hash(data), "models": {"a": models[0], "b": models[1], **({"opus": judge} if judge != R.OPUS else {})},
            "usage": {w: dict(x["usage"], seconds=x["seconds"], cached=x["cached"]) for w, x in (("a", a), ("b", b))}}
     a, b = a["answer"], b["answer"]
     if not (a["readable"] and b["readable"]):
@@ -135,7 +162,7 @@ def read_page(store, vol, page, items, models, ask=R.ask, suggest=True, respell=
     run.update(status="read", entries=entries, added=added, errors=errors + bad,
                problems=[dict(p, reader=w) for w, x in (("a", a), ("b", b)) for p in x["problems"]])
     if suggest:
-        add_suggestions(run, scan, ask)
+        add_suggestions(run, scan, ask, judge=judge)
         for e in entries + added:
             G.settle(e)
     run.update(new=G.assemble(data, entries), items=G.verdicts(items, a["items"], b["items"], entries))
@@ -157,7 +184,7 @@ def verses_of(text):
             for r in B.find_refs(text or "") if r.verses}
 
 
-def add_suggestions(run, scan, ask=R.ask):
+def add_suggestions(run, scan, ask=R.ask, judge=R.OPUS):
     """Opus's opinion on what the two readers left open: agent_gate.settle() counts it."""
     todo = [e for e in run["entries"] + run["added"] if e["state"] != "apply"]
     if not todo:
@@ -184,7 +211,7 @@ def add_suggestions(run, scan, ask=R.ask):
               "reason: one short sentence that quotes the print. text: empty unless choice is other.\n\n"
               + json.dumps(asked, ensure_ascii=False, indent=1))
     try:
-        got = ask(R.OPUS, prompt, scan, R.SUGGEST)
+        got = ask(judge, prompt, scan, R.SUGGEST)
     except R.LimitReached:
         raise
     except R.ReaderError as e:
@@ -291,9 +318,13 @@ def errata(log, vol, progress):
 
 
 def write_errata(vol, progress):
-    """data/<volume>/errata.json, made again from the log."""
+    """data/<volume>/errata.json, made again from the log; entries marked "by": "hand" are kept."""
     found = errata(load_log(DOCS / "agent_review", vol), vol, progress)
     f = DATA / vol / "errata.json"
+    if f.exists():
+        hand = [e for e in json.loads(f.read_text(encoding="utf-8")) if e.get("by") == "hand"]
+        same = {(e["page"], e["text"]) for e in hand}
+        found = sorted(hand + [e for e in found if (e["page"], e["text"]) not in same], key=lambda e: (e["page"], e["field"]))
     if found or f.exists():
         rs._atomic_write(f, json.dumps(found, ensure_ascii=False, indent=1) + "\n")
     return found
@@ -307,12 +338,12 @@ def held(log, vol, progress):
 # ---- the commands -----------------------------------------------------------------
 
 def run_pages(store, progress, vol, pages, items, models, out, write=False, percent=5, jobs=6, ask=R.ask,
-              suggest=True, say=print, respell=respell):
+              suggest=True, say=print, respell=respell, judge=R.OPUS):
     """Read the pages side by side, log each in `out` (None: no log) as it ends. Returns (runs, {page: error}, why it stopped)."""
     stop, runs, failed, why = threading.Event(), [], {}, None
 
     def work(p):
-        return None if stop.is_set() else read_page(store, vol, p, items.get(p, []), models, ask, suggest, respell)
+        return None if stop.is_set() else read_page(store, vol, p, items.get(p, []), models, ask, suggest, respell, judge=judge)
 
     with ThreadPoolExecutor(jobs) as pool:
         futures = {pool.submit(work, p): p for p in pages}
@@ -492,7 +523,7 @@ def seed(store, vol, pages, models, count, jobs=6, ask=R.ask, say=print, plausib
     def work(p, m):
         page, _ = store.read(vol, p)
         bad, planted = plant(page, count, random.Random(f"{vol}/{p}"), plausible)
-        got = ask(m, build_prompt(bad, []), store.scan(vol, p + 10 if wrong_scan else p))
+        got = ask(m, build_prompt(bad, []), best_scan(store, vol, p + 10 if wrong_scan else p))
         right, extra = score(bad, planted, got["answer"]["edits"])
         return {"page": p, "model": m, "planted": planted, "right": right, "extra": extra,
                 "problems": got["answer"]["problems"], "readable": got["answer"]["readable"], "seconds": got["seconds"], "usage": got["usage"]}
@@ -539,6 +570,7 @@ def main(argv):
     ap.add_argument("--errors", type=int, default=10)
     ap.add_argument("--sonnet", default=R.SONNET)
     ap.add_argument("--gemini", default=R.GEMINI)
+    ap.add_argument("--opus", default=R.OPUS)
     a = ap.parse_args(argv)
     if a.write and a.log:
         sys.exit("--write or --log, not both")
@@ -584,7 +616,7 @@ def read_volume(store, progress, vol, pages, a):
     items = load_items(store, progress, DOCS / "review_queue.json", vol)
     runs, failed, why = run_pages(store, progress, vol, pages, items, (a.sonnet, a.gemini),
                                   DOCS / "agent_review" if a.write or a.log else None, a.write, a.sample, a.jobs,
-                                  suggest=not a.no_suggest)
+                                  suggest=not a.no_suggest, judge=a.opus)
     if a.write:
         write_errata(vol, progress)
     print(f"{vol}: {len(runs)} pages read, {len(failed)} failed{f'; stopped: {why}' if why else ''}.")

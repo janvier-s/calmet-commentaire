@@ -15,7 +15,6 @@ SECTIONS = {"verses": ("latin", "french"), "footnotes": ("text",),
 FRENCH = {"french", "french_translation", "french_commentary", "chapter_summary", "chapter_intro",
           "chapter_argument"}
 LONG = 5  # words: a longer addition is text missing from the page; a longer cut is the owner's
-ORIENTAL = re.compile(r"[\u0370-\u03ff\u1f00-\u1fff\u0590-\u05ff\ufb1d-\ufb4f]")
 NUMBER = re.compile(r"\d+|\b[IVXLCDM]{2,}\b")
 CALL = re.compile(r"\^\{[^}]*\}|℣")
 CONTEXT = (60, 30, 12)
@@ -146,10 +145,10 @@ def respelling(old, new):
                                     for x, y in zip(a, b))
 
 
-GREEK, CUT, SPELL = "Hebrew or Greek", f"more than {LONG} words cut or replaced", "the project's spelling rules would change it back"
+CUT, SPELL = f"more than {LONG} words cut or replaced", "the project's spelling rules would change it back"
 EMPTY, TWICE = "a whole field is emptied", "this text already stands on this page or the next one"
 VERSE = "a Bible reference changes"  # misread by us, or wrong in the print? Opus has the verses to judge by
-FINAL = {GREEK, CUT, SPELL, EMPTY, TWICE}  # the owner's even when all three models agree
+FINAL = {CUT, SPELL, EMPTY, TWICE}  # the owner's even when all three models agree
 
 
 def stands(new, around):
@@ -171,8 +170,6 @@ def guards(name, text, comp, new, printed=(), respell=None, spelling=False, arou
     ops = [op for op in difflib.SequenceMatcher(None, _words(old), _words(new), autojunk=False).get_opcodes() if op[0] != "equal"]
     added = [" ".join(_words(new)[k:l]) for op, i, j, k, l in ops if op == "insert" and l - k > LONG]
     missing = bool(added) and all(op[0] == "insert" for op in ops) or not text.strip()
-    if ORIENTAL.search(old) or ORIENTAL.search(new):
-        why.append(GREEK)
     if not missing and sorted(NUMBER.findall(old)) != sorted(NUMBER.findall(new)):
         refs = [sorted(re.findall(r"\d+:\d+", t)) for t in (old, new)]
         why.append(VERSE if refs[0] and refs[0] != refs[1] else "a number or reference changes")
@@ -377,7 +374,7 @@ def additions(page, a, b, near=()):
             text = " ".join(entry.get(k) or "" for k in SECTIONS[section])
             main = {"verses": "french", "commentary": "french_commentary", "footnotes": "text"}[section]
             twice = there(page, section, entry) or stands(entry[main], alike_text((page, *near), f"{section}[0].{main}"))
-            guard[w] = [GREEK] * bool(ORIENTAL.search(text)) + [TWICE] * twice
+            guard[w] = [TWICE] * twice
         agreed = "a" in by and by.get("a") == by.get("b")
         why = guard["a"] if agreed else []
         out.append({"section": section, "after": after, "number": number, "a": by.get("a"), "b": by.get("b"), "guard": guard,

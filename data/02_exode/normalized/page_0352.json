@@ -14,7 +14,7 @@
     {
       "verse_number": 24,
       "chapter": 21,
-      "latin": "Oculum pro oculo, dentem pro dente, manum pro manu, pedem pro pede.",
+      "latin": "Oculum pro oculo, dentem pro dente ; manum pro manu, pedem pro pede.",
       "french": "Œil pour œil, dent pour dent, main pour main, pied pour pied.",
       "annotations": null
     }
@@ -22,7 +22,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "22",
+      "verse_ref": 22,
       "chapter": 21,
       "latin_quote": null,
       "french_translation": null,
@@ -30,7 +30,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "23",
+      "verse_ref": 23,
       "chapter": 21,
       "latin_quote": "REDDET ANIMAM PRO ANIMA.",
       "french_translation": "Il rendra vie pour vie.",
@@ -38,17 +38,17 @@
     },
     {
       "commentary_id": 3,
-      "verse_ref": "24",
+      "verse_ref": 24,
       "chapter": 21,
       "latin_quote": "OCULUM PRO OCULO, DENTEM PRO DENTE, ETC.",
       "french_translation": "Œil pour œil, dent pour dent.",
-      "french_commentary": "Les Hébreux sont partagés entre eux sur le sens de cette Loi. Les Saducéens soutenaient qu'elle devait se prendre à la rigueur ; et l'Écriture dans le Deutéronome, semble exclure toutes les mitigations que l'on y pourrait apporter :^{(c)} _Auferes malum de medio tui, ut audientes cæteri, timorem habeant… Non misereberis ejus ; sed animam pro anima, oculum pro oculo, etc._ Les autres Juifs, qui donnent beaucoup à la tradition, prétendent qu'on doit prendre cette Loi dans un sens mitigé, et non pas dans la rigueur littérale, et qu'il faut l'entendre d'une amende pécuniaire, dont on pouvait racheter la peine réelle marquée dans la Loi ; par exemple, ce que l'on donnerait pour racheter un œil, si l'on se trouvait dans la nécessité de le perdre, ou de le racheter. Ce sens paraît le plus juste et le plus naturel à plusieurs habiles Écrivains ;^{(d)} et l'opinion contraire emporte des inconvénients, qui rendent cette Loi d'une exécution très difficile, et même très dommageable à la République, dans plusieurs rencontres. Le Targum de Jérusalem, et Jonathan l'ont pris dans ce dernier sens.\n- Au reste il ne faut pas s'imaginer que ces Lois du Talion rendissent la vengeance permise en conscience, non plus que quantité d'autres Lois, qui ont été accordées à la dureté du cœur des Juifs. Elles prescrivent aux Juges la manière dont ils doivent juger, dans les différends entre les particuliers ; mais elles ne permettent pas à ceux-ci de se venger, ni de rendre injure pour injure."
+      "french_commentary": "Les Hébreux sont partagés entre eux sur le sens de cette Loi. Les Sadducéens soutenaient qu'elle devait se prendre à la rigueur ; et l'Écriture dans le Deutéronome, semble exclure toutes les mitigations que l'on y pourrait apporter :^{(c)} _Auferes malum de medio tui, ut audientes ceteri, timorem habeant… Non misereberis ejus ; sed animam pro anima, oculum pro oculo, etc._ Les autres Juifs, qui donnent beaucoup à la tradition, prétendent qu'on doit prendre cette Loi dans un sens mitigé, et non pas dans sa rigueur littérale, et qu'il faut l'entendre d'une amende pécuniaire, dont on pouvait racheter la peine réelle marquée dans la Loi ; par exemple, ce que l'on donnerait pour racheter un œil, si l'on se trouvait dans la nécessité de le perdre, ou de le racheter. Ce sens paraît le plus juste et le plus naturel à plusieurs habiles Écrivains ;^{(d)} et l'opinion contraire emporte des inconvénients, qui rendent cette Loi d'une exécution très difficile, et même très dommageable à la République, dans plusieurs rencontres. Le Targum de Jérusalem, et Jonathan l'ont pris dans ce dernier sens.\nAu reste il ne faut pas s'imaginer que ces Lois du Talion rendissent la vengeance permise en conscience, non plus que quantité d'autres Lois, qui ont été accordées à la dureté du cœur des Juifs. Elles prescrivent aux Juges la manière dont ils doivent juger, dans les différends entre les particuliers ; mais elles ne permettent pas à ceux-ci de se venger, ni de rendre injure pour injure."
     }
   ],
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "Les rabbins ;\net Nicolas de Lyre ;\nRivet ;\nMasius.",
+      "text": "Les rabbins ;\net Nicolas de Lyre ;\nRivet ;\nde Muis.",
       "tags": [
         "rabbis",
         "commentators"
@@ -56,12 +56,11 @@
     },
     {
       "marker": "(b)",
-      "text": "Philon, Des lois spéciales. Λύτρα παρ' ἀνδραποδιστῶν, ἐς ὅλον σωμάτων διαγραφέντα ὁ νόμῳ μὴ ἐξεῖναι λαμβάνειν ἐπὶ ψυχῶν τῆς τιμωρίας, ἣ ἀπαλλαγὴ ψυχῆς ἐστὶ θάνατος. quod jus soli Sandro.",
+      "text": "Philon, Des lois spéciales. Λύτρα παρ' ἀνδροφόνων, οὓς δέον τεθνάναι, διαγορεύει ὁ νόμος μὴ ἐξεῖναι λαμβάνειν ἐπὶ μειώσει τῆς τιμωρίας, ἢ ἀπαλλαγῇ φυγῆς ἀντὶ θανάτου.",
       "tags": [
         "greek",
         "rabbis",
-        "title",
-        "latin"
+        "title"
       ],
       "titles": [
         {
@@ -72,14 +71,14 @@
     },
     {
       "marker": "(c)",
-      "text": "Deutéronome 19:19-20.",
+      "text": "Deutéronome 19:19-21.",
       "tags": [
         "verse"
       ]
     },
     {
       "marker": "(d)",
-      "text": "Ainsworth ; Willet ; Rivet ; Masius ; Malvenda ; Buxtorf ; etc.",
+      "text": "Ainsworth ; Willet ; Rivet ; de Muis ; Malvenda ; Buxtorf ; etc.",
       "tags": [
         "commentators"
       ]

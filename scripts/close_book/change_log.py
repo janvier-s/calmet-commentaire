@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
 """Log what a book's closing pass changed, and the footnote references that differ from the print.
 
-    python3 scripts/close_book/change_log.py 01_genese 99-952 main..genesis-text-fixes [seen.json]
+    python3 scripts/close_book/change_log.py 01_genese 99-952 main..genesis-text-fixes [seen.json] [--overwrite-refs]
 
-Writes docs/changes/<vol>.md (every changed field, before and after, per commit) and docs/changes/<vol>_refs.md
-(footnotes whose numbers differ from raw_json, the OCR of the print). Nothing in data/ is touched.
+Writes docs/changes/<vol>.md (preserving any hand-written section above "## Field changes by commit")
+and docs/changes/<vol>_refs.md (or <vol>_refs.auto.md if it already exists, unless --overwrite-refs).
+Nothing in data/ is touched.
 """
 import collections, json, re, subprocess, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-vol, span, rng = sys.argv[1:4]
+args = [a for a in sys.argv[1:] if a != "--overwrite-refs"]
+overwrite_refs = "--overwrite-refs" in sys.argv[1:]
+vol, span, rng = args[:3]
 first, last = map(int, span.split("-"))
 DATA, OUT = ROOT / "data" / vol, ROOT / "docs" / "changes"
 OUT.mkdir(parents=True, exist_ok=True)
@@ -46,18 +49,32 @@ def cut(old, new, pad=40):
     return show(old), show(new)
 
 
-out = [f"# {vol}: changes made while closing the book", ""]
+MARKER = "## Field changes by commit"
+log_path = OUT / f"{vol}.md"
+if log_path.exists() and MARKER in (prev := log_path.read_text(encoding="utf-8")):
+    head = prev.split(MARKER, 1)[0].rstrip()
+    out = [head, "", MARKER, ""]
+else:
+    out = [f"# {vol}: changes made while closing the book", ""]
 for line in git("log", "--reverse", "--format=%h %s", rng).splitlines():
     sha, subject = line.split(" ", 1)
     rows = []
     for f in git("diff", "--name-only", f"{sha}~1", sha, "--", f"data/{vol}/normalized").split():
-        old = dict(fields(json.loads(git("show", f"{sha}~1:{f}"))))
-        new = dict(fields(json.loads(git("show", f"{sha}:{f}"))))
+        try:
+            old = dict(fields(json.loads(git("show", f"{sha}~1:{f}"))))
+        except subprocess.CalledProcessError:
+            old = {}
+        try:
+            new = dict(fields(json.loads(git("show", f"{sha}:{f}"))))
+        except subprocess.CalledProcessError:
+            new = {}
         for k in sorted(old.keys() | new.keys()):
             if old.get(k) != new.get(k):
                 rows.append(f"| {f[-9:-5]} | {re.sub(r'#[0-9]+', '', k)} | " + " | ".join(cut(old.get(k, ""), new.get(k, ""))) + " |")
+    if not rows:
+        continue
     out += [f"## {sha} {subject}", "", f"{len(rows)} fields.", "", "| page | field | before | after |", "|---|---|---|---|", *rows, ""]
-(OUT / f"{vol}.md").write_text("\n".join(out))
+log_path.write_text("\n".join(out))
 
 VAL = dict(i=1, v=5, x=10, l=50, c=100)
 
@@ -73,7 +90,7 @@ def nums(s):
     return collections.Counter(found)
 
 
-seen = set(json.loads(Path(sys.argv[4]).read_text())) if len(sys.argv) > 4 else set()
+seen = set(json.loads(Path(args[3]).read_text())) if len(args) > 3 else set()
 rows = []
 for p in range(first, last + 1):
     try:
@@ -95,11 +112,13 @@ for p in range(first, last + 1):
         if +lost and +new:
             one = lambda s: s.replace("\n", " ").replace("|", "\\|")
             rows.append(f"| {p} | {x['marker']} | {one(x['text'])} | {one(t)} |")
-(OUT / f"{vol}_refs.md").write_text("\n".join(
-    [f"# {vol}: footnote references that differ from the print", "",
-     f"{len(rows)} notes. Kept on purpose (a wrong reference in the print is corrected in our text), "
-     "but **not yet checked against the Vulgate**.",
-     "The print column is raw_json, an OCR of the page: confirm on the scan before reverting anything.",
-     "Only notes where a number was replaced are listed; commentary text is not covered.", "",
-     "| page | note | print (OCR) | our text |", "|---|---|---|---|", *rows, ""]))
+refs_path = OUT / f"{vol}_refs.md"
+if refs_path.exists() and not overwrite_refs:
+    refs_path = OUT / f"{vol}_refs.auto.md"
+    print(f"kept existing {vol}_refs.md; wrote {refs_path.name} (pass --overwrite-refs to replace)")
+refs_path.write_text("\n".join(
+    [f"# {vol} footnote references that differ from raw_json", "",
+     f"{len(rows)} notes have a number replaced. Check each difference against the scans.",
+     "The OCR can put a number in the wrong note. This list excludes the commentary.", "",
+     "| page | note | raw_json (OCR) | our text |", "|---|---|---|---|", *rows, ""]))
 print(len(rows), "reference rows")

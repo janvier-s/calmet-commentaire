@@ -34,3 +34,45 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
 - [ ] Greek footnotes: the same rewriting is likely. Check every book against its print.
 - [ ] Latin and Hebrew footnotes (other books).
 - [ ] Each book's errata.
+
+## Judith
+- [x] Applied the three corrections on Vienna image 757. Printed p350, line 22, is dissertation
+  p20 in raw_json (untracked). The backup is in ~/Data/31.01-calmet/judith_raw_json_before_errata_2026-12-29_hLRcq6w1.
+  Printed pp423 and 424 are commentary pp93 and 94. The errata change only the commentary there.
+- [x] Read p47 (f) again on a closer crop. Both the Greek and the Latin version comment
+  are present. Cleared its rescan request.
+- [x] Kept Josué 15:3 on p63 (i) in light of 15:25. On p80 (d) restored the printed wording as `Judith 3:13.`,
+  matching the comment on p58 that names both towns. See the [reference checks](../docs/changes/18_judith_refs.md).
+- [x] On p74 corrected only the two calls as requested. On p131 (a) retained the printed
+  position after Esther. Both scans agree, even though Bugæus fits the end of p130 better.
+- [x] Read enlarged pairs again for Ἄγγη (52), Κατεστρατοπέδευσεν (60), πόνῳ (71),
+  αἱ οἰκίαι (74), Χλιδόσπουν (115), Ι (132) and ἐοῦσα (155). Kept the readings.
+  The type on p74 looks like οἱ before a feminine plural. Kept the agreement correction.
+  Ι on p132 is book 9. On p150 the print appears to have Olea. Pliny supports Oleæ.
+- [x] Completed both review batches with no failed pages. Checked selected classical
+  citations independently. The whole introduction and a full collation of every source
+  remain outside this pass. The local quotation check left 226 references without an
+  automatic verdict. The separate paid reference check was not run.
+- [x] Closed all 29 cards in chat review. On p154 (b) the local Septuagint confirms
+  2 Rois 5:22 for the Greek quotation.
+- [x] Checked the seven remaining scan alerts against Vienna and JesusMarie. All seven
+  were false positives. The [report](../docs/changes/18_judith.md#final-review) records the readings.
+
+## Esther (19_esther)
+
+- [x] Settled the 141 open cards, mostly Greek and Hebrew, on enlarged Vienna images.
+- [ ] The JesusMarie images in `source_images/commentaire/` are 4 pages behind the text from p53 on.
+- [ ] Italics check (`ocr_gaps.py`) not run. See the [report](../docs/changes/19_esther.md).
+
+## Exodus (02_exode)
+
+- [x] Agent review complete for pp. 63-619 (557 pages). The editor corrected p. 584 and kept pp. 546, 559 and 599 as printed. See the [report](../docs/changes/02_exode.md).
+- [x] Introduction: preface, three dissertations, chronological table (56 pages).
+- [ ] 48 pages have no Vienna image and were checked on our own scans only.
+- [ ] Doubtful readings kept as printed are listed in the report.
+- [x] The historian is "Josèphe" everywhere in Genesis, Exodus, Judith and Esther (the patriarch stays "Joseph").
+
+## Leviticus (03_levitique)
+- [ ] File 284 (b): both the print and our text say Nombres 15:5 (libations). The sentence is about eating holy things with contempt, punished by death. Nombres 15:30 (`per superbiam`) fits but is not proven. Kept as printed.
+- [ ] File 230 (b): the first Greek words are unreadable on the local scan and Vienna has no image of the page. Files 139 (c) and (d): the Hebrew names of the birds are not certain.
+- [ ] 93 pages have no Vienna image (leaves photographed twice, and files 331 to 358 are not in that volume). They were checked on the local scans only.

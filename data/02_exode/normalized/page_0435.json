@@ -15,7 +15,7 @@
       "verse_number": 28,
       "chapter": 25,
       "latin": "Ipsos quoque vectes facies de lignis setim, et circumdabis auro ad subvehendam mensam.",
-      "french": "Ces bâtons seront de bois de setim, et couverts _de lames_ d'or.",
+      "french": "Ces bâtons seront de bois de sétim, et couverts _de lames_ d'or.",
       "annotations": null
     },
     {
@@ -40,8 +40,8 @@
       "verse_ref": 27,
       "chapter": 25,
       "latin_quote": "SUBTER CORONAM ERUNT CIRCULI AUREI.",
-      "french_translation": "Les anneaux d'or seront au-dessous de la couraonne ;",
-      "french_commentary": "l'Hébreu,^{(a)} _vis-à-vis de la couronne._ Saint Jérôme traduit ailleurs :^{(b)} _Contra coronam : À l'opposé_, mais au-dessous de _la couronne,_ et apparemment dans le haut du pied de la table."
+      "french_translation": "Les anneaux d'or seront au-dessous de la couronne ;",
+      "french_commentary": "l'Hébreu,^{(a)} _vis-à-vis de la couronne._ Saint Jérôme traduit ailleurs :^{(b)} _Contra coronam : À l'opposite_, mais au-dessous de _la couronne,_ et apparemment dans le haut du pied de la table."
     },
     {
       "commentary_id": 3,
@@ -69,9 +69,16 @@
     },
     {
       "marker": "(c)",
-      "text": "Pline, livre 21, 34.",
+      "text": "Pline, Histoire naturelle, livre 21, chapitre 34.",
       "tags": [
-        "classical"
+        "classical",
+        "title"
+      ],
+      "titles": [
+        {
+          "fr": "Histoire naturelle",
+          "original": "Naturalis historia"
+        }
       ]
     },
     {
@@ -92,7 +99,7 @@
     },
     {
       "marker": "(f)",
-      "text": "Homère, Iliade, ψ. Ἀμφίθετον φιάλην ἀπύρωτον ἴσθμι.",
+      "text": "Homère, Iliade, livre 23. Ἀμφίθετον φιάλην ἀπύρωτον ἔθηκε.",
       "tags": [
         "greek",
         "classical"

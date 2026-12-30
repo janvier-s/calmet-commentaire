@@ -1,11 +1,17 @@
-"""Genesis preface: rule pass on raw_json/intro (mod), and word diffs against the Vienna OCR (diffs). RUNBOOK 6c."""
+"""A volume's intro (CALMET_BOOK, 01_genese if unset): rule pass on raw_json/intro (mod), and word diffs against the Vienna OCR (diffs). RUNBOOK 6c."""
 import json,glob,sys,re,os,unicodedata,difflib,subprocess
 R=os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 sys.path.insert(0,R+'/scripts')
 import clean_mechanical as cm, modernize_inplace as mi
 sys.path.insert(0,os.path.dirname(__file__)); import gfix
-RAW=R+'/data/01_genese/raw_json/intro'; OUT=R+'/data/01_genese/intro'
-OCR=R+'/scripts/cache/onb_ocr/01_genese_1707'
+VOL=os.environ.get('CALMET_BOOK') or '01_genese'
+RAW=f'{R}/data/{VOL}/raw_json/intro'; OUT=f'{R}/data/{VOL}/intro'
+ROW=json.load(open(R+'/scripts/close_book/volumes.json'))[VOL]
+OCR=f"{R}/scripts/cache/onb_ocr/{ROW['onb']}"
+SCANS=(os.environ.get('CALMET_ONB') or '/Volumes/muzik4djay/commentary/archive/calmet_onb')+'/'+ROW['onb']
+def image(n): # Vienna image number of intro page n: "intro" in volumes.json, one offset or page ranges
+    o=ROW['intro']
+    return n+o if isinstance(o,int) else next((n+x for a,b,x in o if a<=n<=b),None)
 def mt(s):
     r=mi.modernize_text(s); return r[0] if isinstance(r,tuple) else r
 def mod(s):
@@ -21,7 +27,7 @@ def key(w):
     w=''.join(c for c in w if c.isalnum())
     return w.replace('f','s').replace('oi','ai').replace('y','i').replace('z','s')
 def ocr_text(n):
-    d=json.load(open(f'{OCR}/page_{n+6:04d}.json'))
+    d=json.load(open(f'{OCR}/page_{image(n):04d}.json'))
     t=''
     for l in d['lines']:
         s=' '.join(w['t'] for w in l['words'])

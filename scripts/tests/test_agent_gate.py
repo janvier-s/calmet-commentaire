@@ -83,7 +83,6 @@ def held(text, old, new, **k):
 
 
 def test_guards():
-    assert held("dit λόγος ici", "λόγος", "λόγον") == ["Hebrew or Greek"]
     assert held("Genèse 12:3", "12:3", "13:3") == [G.VERSE]
     assert held("Psaume XII dit", "XII", "XIII") == ["a number or reference changes"]
     assert held("les Hébreux. ^{(a)} Ou", "^{(a)}", "^{(b)}") == ["a footnote call or verse sign changes"]
@@ -158,9 +157,10 @@ def test_the_print_is_corrected_only_when_all_three_agree():
         assert one(text, e, e)[0][0]["state"] == "held"
 
 
-def test_hebrew_and_greek_stay_the_owners():
+def test_hebrew_and_greek_apply_like_any_word():
     g = [ed("λόγος", "λόγον")]
-    assert opus(one("dit λόγος ici", g, g)[0][0], "A")[0] == "held"
+    assert one("dit λόγος ici", g, g)[0][0]["state"] == "apply"
+    assert opus(one("dit λόγος ici", g, [])[0][0], "A") == ("settled", "λόγον")
 
 
 def add(section="footnotes", after=0, number="b", **k):
