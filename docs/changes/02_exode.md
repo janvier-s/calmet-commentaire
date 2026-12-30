@@ -57,6 +57,13 @@ On p. 49 the calls (c) to (f) are one letter behind their notes in the print (Pl
   p548 (h) and p550 (f) Hérodote chapters; p611 (d) Odyssée 17 (the line is Iliade 17:52).
 - p356: the calls (a) and (b) are printed the wrong way round (note (b) is Plato's). Kept.
 
+## Other slips of the print, corrected
+
+| page | where | printed | our text |
+|---|---|---|---|
+| 268 | commentary | elle ne se démentirent | elles ne se démentirent |
+| 422 | commentary | que portent nos Héros dans les cérémonies | que portent nos Hérauts |
+
 ## Bible references the print has wrong
 
 Also in `data/02_exode/errata.json` (not in git).
