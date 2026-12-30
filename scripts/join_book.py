@@ -22,7 +22,7 @@ FIELD: {page, page_id, text, turns, calls, refs, unresolved, errata} (empty list
              join: space; sentence (a sentence ends the page: whether a paragraph does too, the pages do not say);
              paragraph (a numbered point: 2°.); word (a word cut in two); hyphen (the same, at a hyphen of its own);
              repeat (the page file has a piece of the word twice)
-  calls      [{at, note}]: the footnote call ^{(a)} at that place is that note's
+  calls      [{at, end, marker, note}]: the footnote call ^{(a)} at that place is that note's
   refs       the Bible references of the text (joined_refs.py)
   errata     the pairs in errata.json with their offsets. Unplaced pairs go in the book’s unplaced list.
 Places count characters (Unicode code points) from 0. The text keeps the pages' marks: _italics_, ^{(a)}, a line break
@@ -132,7 +132,7 @@ class Joiner:
         for m in CALL.finditer(out["text"]):
             pid = [p for at, p in spans if at <= m.start()][-1]
             note = self.notes.get((pid, m.group(1)))
-            out["calls"].append({"at": m.start(), "note": note})
+            out["calls"].append({"at": m.start(), "end": m.end(), "marker": m.group(1), "note": note})
             self.used.add(note)
         result = {k: v for k, v in out.items() if v != []}
         ends = [t["at"] - len(t["glue"]) for t in out["turns"]] + [len(out["text"])]
@@ -251,6 +251,7 @@ def build(key, book_pages=None):
         if d["book_end_marker"]:
             out["end"].append({"page": page, "page_id": pid, "text": d["book_end_marker"]})
 
+    comment_ids = {}
     for blocks in comments:
         b = blocks[0][2]
         c = chapter(b["chapter"])
@@ -258,6 +259,8 @@ def build(key, book_pages=None):
         c["comments"].append({"id": f"{c['id']}.{b['verse_ref']}.c{n}", "verse_ref": b["verse_ref"], "pages": [p for _, p, _, _ in blocks],
                               **{k: joiner.field([(pid, p, x[f], f"commentary[{i}].{f}") for pid, p, x, i in blocks]) for k, f in
                                  (("latin", "latin_quote"), ("translation", "french_translation"), ("commentary", "french_commentary"))}})
+        for pid, _, block, _ in blocks:
+            comment_ids[pid, block["commentary_id"]] = c["comments"][-1]["id"]
     for x in parts.values():
         x["body"] = joiner.field(x["body"])
         out["intro"].append({k: v for k, v in x.items() if v != []})
@@ -269,6 +272,10 @@ def build(key, book_pages=None):
     for nid, pid, page, f, i in notes:
         out["notes"].append({"id": nid, "page": page, "marker": f["marker"], **{k: f[k] for k in ("tags", "titles") if k in f},
                              "called": nid in joiner.used, "body": joiner.field([(pid, page, f["text"], f"footnotes[{i}].text")])})
+        if "editorial_commentary_id" in f:
+            if nid in joiner.used:
+                raise ValueError(f"{nid} has both a printed call and an editorial link")
+            out["notes"][-1]["editorial_target"] = comment_ids[pid, f["editorial_commentary_id"]]
     corrections(out, joiner.sources)
     references(out, key)
     return out
@@ -329,9 +336,9 @@ def main(argv):
         print(f"  references: {sum(counts.values())} resolved ({counts['context']} by context), "
               f"{sum(left.values())} unresolved {dict(left)}")
         lost = [c for _, _, f in fields(book) for c in f.get("calls", []) if not c["note"]]
-        idle = [n["id"] for n in book["notes"] if not n["called"]]
+        idle = [n["id"] for n in book["notes"] if not n["called"] and "editorial_target" not in n]
         if lost or idle:
-            print(f"  calls without a note: {len(lost)}; notes without a call: {', '.join(idle) or 0}")
+            print(f"  calls without a note: {len(lost)}; unlinked notes: {', '.join(idle) or 0}")
 
 
 if __name__ == "__main__":

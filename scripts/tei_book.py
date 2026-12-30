@@ -76,7 +76,7 @@ def inline(parent, field, page_break=None):
         spans.append((a, b, "ref", r))
     for call in field.get("calls", []):
         a = call["at"]
-        spans.append((a, CALL.match(t, a).end(), "call", call))
+        spans.append((a, call["end"], "call", call))
     for turn in field.get("turns", []):
         spans.append((turn["at"], turn["at"], "pb", turn))
 
@@ -203,6 +203,9 @@ def make(book):
         for n in book["notes"]:
             note = sub(sub(div, "p"), "note", {ID: n["id"]}, place="foot", n=n["marker"],
                        corresp="#" + n["body"]["page_id"])
+            if "editorial_target" in n:
+                note.set("target", "#" + n["editorial_target"])
+                note.set("anchored", "false")
             inline(note, n["body"])
     if pages.keys() != seen:
         raise ValueError(f"pages outside the commentary and introduction: {sorted(pages.keys() - seen)}")

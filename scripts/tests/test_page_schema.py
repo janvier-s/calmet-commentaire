@@ -126,3 +126,12 @@ def test_migrate_puts_the_end_of_a_quotation_back_in_the_comment():
         == "_de richesses._ L'Hébreu."
     for before in ("Une phrase finie.", None):                  # a translation in its right place
         assert migrated(d, dict(prev, french_commentary=before)) == (d, [])
+
+
+def test_editorial_note_link_must_point_to_a_comment_on_the_page():
+    d = good()
+    d["commentary"][0]["french_commentary"] = "Il dit."
+    d["footnotes"][0]["editorial_commentary_id"] = 1
+    assert cp.problems(d) == []
+    d["footnotes"][0]["editorial_commentary_id"] = 2
+    assert cp.problems(d)

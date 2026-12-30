@@ -83,6 +83,8 @@ def problems(page, kind="page"):
         if f["marker"] in seen:
             out.append((f"footnotes[{i}].marker", f"twice on the page: {f['marker']}"))
         seen.add(f["marker"])
+        if "editorial_commentary_id" in f and f["editorial_commentary_id"] not in ids:
+            out.append((f"footnotes[{i}].editorial_commentary_id", "no such comment on this page"))
     return out
 
 

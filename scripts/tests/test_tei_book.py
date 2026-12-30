@@ -29,6 +29,10 @@ def test_complete_tei(key):
     expected = [x["id"] for c in book["chapters"] for x in c["verses"] + c["comments"]]
     assert [x.get(XML_ID) for x in root.iter(T + "ab") if x.get(XML_ID)] == expected
     assert [n.get(XML_ID) for n in root.iter(T + "note")] == [n["id"] for n in book["notes"]]
+    for source_note, node in zip(book["notes"], root.iter(T + "note")):
+        if "editorial_target" in source_note:
+            assert node.get("anchored") == "false"
+            assert node.get("target") == "#" + source_note["editorial_target"]
     for e in root.iter():
         for attr in ("target", "corresp"):
             if attr in e.attrib:

@@ -221,7 +221,7 @@ def apparatus(book):
     available = {}
     for stem, before, after, page in pages(book)[0]:
         for f in page.get("footnotes") or []:
-            marker = re.sub(r"[^a-z]", "", str(f.get("marker") or "").lower())
+            marker = re.sub(r"[^a-z]", "", str(f.get("marker") or "").lower().replace("&", "amp"))
             available.setdefault(
                 f"{stem}-{marker}",
                 _balance(CHAPTER_VERSE.sub(
@@ -239,8 +239,8 @@ def notes(book, chapter, first, last, joins=None):
         # something together with the page it was printed on.
         # A few markers lose their closing paren in transcription (`^{(b}`),
         # so the paren is optional; otherwise they survive into the page.
-        return re.sub(r"\^\{\((\w)\)?\}",
-                      lambda m: f"^{{fn:{pg}-{m.group(1)}}}", s or "")
+        return re.sub(r"\^\{\(([\w&])\)?\}",
+                      lambda m: f"^{{fn:{pg}-{m.group(1).replace('&', 'amp')}}}", s or "")
 
     # Every commentary block of this chapter, in reading order.
     blocks = []

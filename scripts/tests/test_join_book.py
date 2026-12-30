@@ -179,3 +179,32 @@ def test_a_lost_word_is_seen():
     book = jb.build("leviticus", pages2)
     got = [x for ch in book["chapters"] for c in ch["comments"] for x in pieces(c["commentary"])]
     assert got != said(book_pages, of("commentary", "french_commentary"))
+
+
+@pytest.mark.parametrize("key", FINISHED)
+def test_italics_balance_after_page_turns_and_notes_have_links(key):
+    _, book = made(key)
+    called = set()
+    for holder, name, f in jb.fields(book):
+        assert f["text"].count("_") % 2 == 0, (holder, name)
+        for call in f.get("calls", []):
+            assert f["text"][call["at"]:call["end"]] == "^{" + call["marker"] + "}"
+            called.add(call["note"])
+    for note in book["notes"]:
+        assert (note["id"] in called) == note["called"]
+        assert note["called"] != ("editorial_target" in note), note["id"]
+
+
+def test_printed_and_editorial_links():
+    _, book = made("genesis")
+    notes = {n["id"]: n for n in book["notes"]}
+    assert notes["genesis.p481.f"]["called"]
+    assert notes["genesis.p716.c"]["editorial_target"] == "genesis.31.27.c1"
+    assert not notes["genesis.p716.c"]["called"]
+
+
+def test_website_ampersand_after_z():
+    import calmet
+    made("exodus")
+    result = calmet.notes("exodus", 12, 1, 999)
+    assert any(n["key"] == "page_0186-amp" for n in result["footnotes"])

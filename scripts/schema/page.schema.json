@@ -63,6 +63,7 @@
       "properties": {
         "marker": { "description": "As printed; (&) follows (z).", "type": "string", "pattern": "^\\(([a-z]|&)\\)$" },
         "text": { "$ref": "#/$defs/text" },
+        "editorial_commentary_id": { "description": "Where the print has no call, the comment on this page to which the editor links the note.", "type": "integer", "minimum": 1 },
         "tags": { "type": "array", "items": { "enum": ["hebrew", "greek", "verse", "fathers", "rabbis", "versions", "classical", "commentators", "title", "latin", "explanation", "abbrev", "old-ref", "bad-ref", "ibid", "uncertain"] } },
         "titles": {
           "type": "array",
