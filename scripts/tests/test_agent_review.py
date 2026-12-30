@@ -333,7 +333,8 @@ def test_the_vienna_image_is_read_where_it_shows_the_same_edition(tmp_path):
         def scan(self, vol, page):
             return "own scan"
     table = tmp_path / "volumes.json"
-    table.write_text('{"19_esther": {"onb": "esther_1712", "offset": 550}, "20_job": {"onb": "job"}}')
+    table.write_text('{"19_esther": {"onb": "esther_1712", "offset": 550}, "20_job": {"onb": "job"},'
+                     ' "02_exode": {"onb": "esther_1712", "ranges": [[63, 70, 14], [590, 591, 10]]}}')
     img = tmp_path / "esther_1712" / "page_0601.jpg"
     img.parent.mkdir()
     img.write_bytes(b"x")
@@ -341,3 +342,5 @@ def test_the_vienna_image_is_read_where_it_shows_the_same_edition(tmp_path):
     assert best("19_esther", 51) == img
     assert best("19_esther", 52) == "own scan"  # image missing
     assert best("20_job", 51) == best("47_matthieu", 51) == "own scan"  # no offset, not mapped
+    assert best("02_exode", 591) == img
+    assert best("02_exode", 580) == "own scan"  # between two ranges

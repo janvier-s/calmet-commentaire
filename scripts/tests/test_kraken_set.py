@@ -87,6 +87,13 @@ def test_vienna_shared_volume_excludes_siblings_and_training_before_sampling(tmp
     assert sample[0] < images[440] and sample[-1] > images[542]
 
 
+def test_vienna_sample_follows_the_page_ranges(tmp_path):
+    images = [tmp_path / f"page_{n:04d}.jpg" for n in range(280, 312)]
+    pages = {f"page_{n:04d}.json" for n in range(268, 280)}
+    got = K.vienna_sample("02_exode_levitique_1717_2e_ed", "02_exode", images, pages, {"02_exode/0269"}, 99)
+    assert [int(i.stem[5:]) for i in got] == [292, 294, 295, 298, 308, 309]  # 272, 273 and 275-277 have no image
+
+
 def test_score_missing_line_is_counted_even_if_ids_change():
     want = {"one": "la ville", "two": "de Juda"}
     assert K.score_lines(want, {"two": "de Juda"}) == [("la ville", ""), ("de Juda", "de Juda")]

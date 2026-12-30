@@ -38,7 +38,7 @@ from pathlib import Path
 import agent_gate as G
 import agent_readers as R
 import review_store as rs
-from paths import DATA, DOCS, SCRIPTS, STUDIUM
+from paths import DATA, DOCS, SCRIPTS, STUDIUM, vienna_number
 
 REPORTS = STUDIUM / "reports" / "agent_review"
 PROMPT = SCRIPTS / "agent_prompt.txt"
@@ -125,8 +125,9 @@ def respell(text):
 def best_scan(store, vol, page, table=VIENNA, onb=ONB):
     """The Vienna image where close_book/volumes.json gives the same edition there, else the page's own scan."""
     v = json.loads(Path(table).read_text(encoding="utf-8")).get(vol, {})
-    if v.get("offset") is not None:
-        img = Path(onb) / v["onb"] / f"page_{page + v['offset']:04d}.jpg"
+    n = vienna_number(v, page)
+    if n is not None:
+        img = Path(onb) / v["onb"] / f"page_{n:04d}.jpg"
         if img.exists():
             return img
     return store.scan(vol, page)

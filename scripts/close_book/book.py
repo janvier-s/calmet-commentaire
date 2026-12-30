@@ -16,7 +16,7 @@ import unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from paths import DATA, SCRIPTS, pages  # noqa: E402
+from paths import DATA, SCRIPTS, pages, vienna_number  # noqa: E402
 
 ONB = Path(os.environ.get("CALMET_ONB") or "/Volumes/muzik4djay/commentary/archive/calmet_onb")
 TABLE = Path(__file__).with_name("volumes.json")
@@ -34,11 +34,9 @@ def page(p):
 
 def vienna(p):
     """The Vienna image number of our page, or None where the folder lacks it."""
-    if RANGES is not None:
-        return next((p + o for a, b, o in RANGES if a <= p <= b), None)
-    if OFFSET is None:
+    if RANGES is None and OFFSET is None:
         sys.exit("no offset yet: run book.py offset and put it in volumes.json")
-    return p + OFFSET
+    return vienna_number(ENTRY, p)
 
 
 def image(n):

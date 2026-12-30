@@ -41,7 +41,7 @@ from difflib import SequenceMatcher
 from multiprocessing import Pool
 from pathlib import Path
 
-from paths import DATA, SCRIPTS
+from paths import DATA, SCRIPTS, vienna_number
 from scan_ocr import KRAKEN, OCR_CACHE, _key, modern_key, scan_path
 
 OUT = Path(os.environ.get("CALMET_KRAKEN_SET") or SCRIPTS / "cache" / "kraken_train")
@@ -383,15 +383,11 @@ def vienna_sample(folder, vol, images, pages, used, limit):
     mapping = json.loads((SCRIPTS / "close_book" / "volumes.json").read_text()).get(vol, {})
     if mapping and mapping["onb"] != folder:
         raise ValueError(f"{vol} is in {mapping['onb']}, not {folder}")
-    offset = mapping.get("offset")
-    if offset is None:
+    if mapping.get("offset") is None and mapping.get("ranges") is None:
         candidates = sorted(images)[30:-30]
     else:
-        candidates = []
-        for image in sorted(images):
-            p = int(image.stem[5:]) - offset
-            if f"page_{p:04d}.json" in pages and f"{vol}/{p:04d}" not in used:
-                candidates.append(image)
+        ours = {vienna_number(mapping, int(p[5:9])): f"{vol}/{p[5:9]}" for p in pages}
+        candidates = [image for image in sorted(images) if ours.get(int(image.stem[5:]), None) not in used | {None}]
     if len(candidates) <= limit:
         return candidates
     return [candidates[(2 * i + 1) * len(candidates) // (2 * limit)] for i in range(limit)]

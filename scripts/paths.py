@@ -46,3 +46,11 @@ def volumes_of(args):
         else:
             sys.exit(f"Unknown volume or book: {a}")
     return vols
+
+
+def vienna_number(entry, page):
+    """The Vienna image number of our page, from a volume's row in close_book/volumes.json: one "offset", or
+    "ranges" [first page, last page, offset] where the folder repeats or skips leaves. None: no such image."""
+    if entry.get("ranges") is not None:
+        return next((page + o for a, b, o in entry["ranges"] if a <= page <= b), None)
+    return None if entry.get("offset") is None else page + entry["offset"]
