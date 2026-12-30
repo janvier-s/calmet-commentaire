@@ -22,6 +22,32 @@ Agreement with the Vienna OCR on the 509 pages: median 98.56%, quartiles 97.66 a
   one paragraph break inside a sentence (190) and one broken italic mark (422). Both faults were then searched for in
   the whole book: one more, p. 156.
 
+## Introduction (`data/02_exode/intro/`)
+
+Preface (pp. 7-19), three dissertations (miracles 20-34, Red Sea 35-49, Hebrew poetry 50-60) and the chronological
+table (61-62): 56 pages, each read against its image, then compared by words with the Vienna OCR. Vienna has no image of p. 52.
+Page 60 had no transcription and was typed out. The title page and the privilege (pp. 1-4) are left out, as for Genesis.
+
+- Clauses the transcription had dropped or rewritten were put back on pp. 8-13, 17, 21, 26, 31, 37, 39, 40, 46-49, 53, 55.
+- The notes are written out in French; Greek and Hebrew were read on the Vienna scan.
+
+| page | where | printed | our text |
+|---|---|---|---|
+| 10 | note (b) | 1. Reg. XV. 16 | 1 Rois 8:16 |
+| 10 | note (f) | Genes. XXXII. 46 | Genèse 31:46 |
+| 22 | note (b) | Exod. V. & seq. | Exode 7 et suivants |
+| 35 | text | Ichtyopages | Ichtyophages |
+| 36 | note (e) | 1. ad Corinth. c. 1 | 1 Corinthiens 10 |
+| 40 | text | un outre | une outre |
+| 40 | note (i) | Psal. LXXVI. 15 | Psaumes 76:20 |
+| 43 | text | décrépites | décrépits |
+| 47 | note (a) | Jerem. XLIV. 2. & 14 | Jérémie 44:1, 14 |
+| 50 | text | Pseaume LXXVI. 15. 16. 17 | Psaume 76:17, 18, 19 |
+| 59 | text | changer un poëme d'épitétes | charger un poème d'épithètes |
+| 62 | table | Exod. XXXVI. 18 | Exode 33:7 |
+
+On p. 49 the calls (c) to (f) are one letter behind their notes in the print (Pline is called (d), his note is (e)). Kept.
+
 ## Left as printed, doubtful
 
 - Bible: p111 (b) Job 9:25; p212 (c) Deutéronome 23:17; p267 (f) Isaïe 42:22 (perhaps 49:22); p423 (a) 1 Rois 24:18 (perhaps 14:18).

@@ -67,6 +67,7 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
 ## Exodus (02_exode)
 
 - [ ] Agent review not run (ask first). See the [report](../docs/changes/02_exode.md).
+- [x] Introduction: preface, three dissertations, chronological table (56 pages).
 - [ ] 48 pages have no Vienna image and were checked on our own scans only.
 - [ ] Doubtful readings kept as printed are listed in the report.
 - [x] The historian is "Josèphe" everywhere in Genesis, Exodus, Judith and Esther (the patriarch stays "Joseph").

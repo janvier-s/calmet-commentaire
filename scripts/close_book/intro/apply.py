@@ -22,4 +22,7 @@ for n in sorted(F):
     dst=path(n).replace('/raw_json/intro/','/intro/')
     os.makedirs(os.path.dirname(dst),exist_ok=True)
     json.dump(out,open(dst,'w',encoding='utf-8'),ensure_ascii=False,indent=2)
-print('pages',len(F),'bad',bad)
+for n,page in getattr(X,'PAGES',{}).items():  # written out whole in the fixes file
+    dst=path(n).replace('/raw_json/intro/','/intro/'); os.makedirs(os.path.dirname(dst),exist_ok=True)
+    json.dump(page,open(dst,'w',encoding='utf-8'),ensure_ascii=False,indent=2)
+print('pages',len(F)+len(getattr(X,'PAGES',{})),'bad',bad)
