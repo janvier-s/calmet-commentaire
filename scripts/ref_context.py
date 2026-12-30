@@ -244,7 +244,9 @@ def settled(v):
 def write_review(log, vols):
     open_ = {(v["where"], v["field"], v["written"]): v for v in log.values() if v["verdict"] != "ok"
              and not v.get("applied") and v["where"].split("/")[0] in vols}  # one per reference
-    review = sorted(open_.values(), key=lambda v: (v["where"], v["field"]))
+    others = json.loads(REVIEW.read_text(encoding="utf-8")) if REVIEW.exists() else []
+    others = [v for v in others if v["where"].split("/")[0] not in vols]  # a run on one volume keeps the rest
+    review = sorted([*others, *open_.values()], key=lambda v: (v["where"], v["field"]))
     REVIEW.write_text(json.dumps(review, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return review
 

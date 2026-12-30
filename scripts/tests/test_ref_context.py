@@ -41,3 +41,13 @@ def test_a_reference_written_twice_reuses_its_old_verdict_once(tmp_path, monkeyp
     rc.main(["02_exode", "--local"])
     out = json.loads((tmp_path / "log.json").read_text(encoding="utf-8"))
     assert "n1" in out and "n2" not in out and "old" not in out
+
+
+def test_a_run_on_one_volume_keeps_the_other_volumes_review(tmp_path, monkeypatch):
+    import json
+    old = [dict(where="02_exode/page_0100", field="footnotes[0].text"), dict(where="47_matthieu/page_0002", field="footnotes[1].text")]
+    monkeypatch.setattr(R, "REVIEW", tmp_path / "review.json")
+    R.REVIEW.write_text(json.dumps(old), encoding="utf-8")
+    R.write_review({"k": dict(where="02_exode/page_0200", field="footnotes[0].text", written="Exode 3:4", verdict="unsure")}, ["02_exode"])
+    out = json.loads(R.REVIEW.read_text(encoding="utf-8"))
+    assert [v["where"] for v in out] == ["02_exode/page_0200", "47_matthieu/page_0002"]
