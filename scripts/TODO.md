@@ -69,4 +69,4 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
 - [ ] Agent review not run (ask first). See the [report](../docs/changes/02_exode.md).
 - [ ] 48 pages have no Vienna image and were checked on our own scans only.
 - [ ] Doubtful readings kept as printed are listed in the report.
-- [ ] The historian is mostly "Joseph" in the commentary and "Josèphe" in the notes, as in Genesis: one spelling for all books?
+- [x] The historian is "Josèphe" everywhere in Genesis, Exodus, Judith and Esther (the patriarch stays "Joseph").
