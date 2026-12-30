@@ -110,3 +110,19 @@ def test_migrate_keeps_every_word_of_a_real_page():
         texts = lambda d: re.findall(r"\w+", " ".join(str(e.get(k) or "") for s in ("verses", "commentary", "footnotes") for e in d[s]
                                                      for k in ("latin", "french", "annotations", *mp.TEXTS, "marker", "text")))
         assert texts(migrated(old)[0]) == texts(old)
+
+
+def test_migrate_puts_the_end_of_a_quotation_back_in_the_comment():
+    """Exodus 198, Judith 80: the comment's quotation goes on overleaf, typed as a translation."""
+    d = good()
+    c = d["commentary"][0]
+    c.update(verse_ref=38, latin_quote=None, french_translation="de richesses.", french_commentary="L'Hébreu.")
+    prev = {"chapter": 3, "verse_ref": 38, "french_commentary": "_Un grand mélange, et beaucoup"}
+    new, log = migrated(d, prev)
+    assert log == ["comment_field"]
+    assert new["commentary"][0]["french_commentary"] == "de richesses._ L'Hébreu."
+    assert new["commentary"][0]["french_translation"] is None
+    assert migrated(d, dict(prev, french_commentary="_Mes serviteurs vont te_"))[0]["commentary"][0]["french_commentary"] \
+        == "_de richesses._ L'Hébreu."
+    for before in ("Une phrase finie.", None):                  # a translation in its right place
+        assert migrated(d, dict(prev, french_commentary=before)) == (d, [])

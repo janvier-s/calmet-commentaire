@@ -12,6 +12,8 @@
   verse_ref_key   a verse_ref on a verse that only repeats its book, chapter and number: taken out
   preface_copy    a chapter_preface whose words are those of a comment of the same page: taken out
   invisible       a tab for a space; zero-width signs taken out
+  comment_field   the end of a quotation in the comment, cut by the page turn and typed in french_translation overleaf
+                  (the comment before had not ended its sentence): moved to the start of that french_commentary, in italics
   superscript     a numbered point set as a footnote call: ^{1°} -> 1°
 
 What needs a reader is left alone; check_pages.py lists it. Run it again: it changes nothing more.
@@ -23,7 +25,7 @@ from collections import defaultdict
 
 from bible_refs import find_refs
 from check_pages import intro_pages
-from continuations import continues
+from continuations import continues, sentence_ended
 from paths import BOOKS, BY_VOLUME, DATA, load, pages, volumes_of
 from seam_join import write
 
@@ -107,6 +109,14 @@ def migrate(page, prev, book, note):
                 and before.get("chapter") == c.get("chapter") and continues(before.get("french_commentary") or "", c):
             c["verse_ref"] = before["verse_ref"]
             note("ref_missing", f"{c.get('chapter')}:{c['verse_ref']}")
+    first, said = (page["commentary"] or [{}])[0], (prev or {}).get("french_commentary") or ""
+    if first.get("french_translation") and not first["latin_quote"] and said and not sentence_ended(said) \
+            and [first.get(k) for k in ("chapter", "verse_ref")] == [prev.get(k) for k in ("chapter", "verse_ref")]:
+        end = first["french_translation"]
+        note("comment_field", f"{first['chapter']}:{first['verse_ref']} {end[:40]!r}")
+        end = end + "_" if said.count("_") % 2 else f"_{end}_"
+        first["french_commentary"] = " ".join(filter(None, [end, first["french_commentary"]]))
+        first["french_translation"] = None
     ids = [c.get("commentary_id") for c in page["commentary"]]
     if ids != list(range(1, len(ids) + 1)):
         for n, c in enumerate(page["commentary"], 1):
