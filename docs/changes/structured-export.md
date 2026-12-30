@@ -6,12 +6,12 @@ scripts using them.
 
 | Book | Pages incl. intro | Comments after joining | References linked | Set aside | Paragraph breaks | Latin passages | Errata placed | Words in both outputs |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Genesis | 874 | 1,257 | 1,777 | 103 | 864 | 1,202 | 1 | 409,983 |
+| Genesis | 874 | 1,257 | 1,777 | 103 | 864 | 1,202 | 6 | 409,983 |
 | Exodus | 613 | 925 | 1,780 | 74 | 832 | 943 | 0 | 311,531 |
-| Leviticus | 357 | 659 | 771 | 26 | 355 | 484 | 60 | 170,322 |
+| Leviticus | 357 | 659 | 771 | 26 | 355 | 484 | 61 | 170,323 |
 | Judith | 131 | 210 | 348 | 6 | 50 | 102 | 11 | 61,053 |
 | Esther | 130 | 198 | 283 | 9 | 70 | 91 | 0 | 61,464 |
-| Total | 2,105 | 3,249 | 4,959 | 218 | 2,171 | 2,822 | 72 | 1,014,353 |
+| Total | 2,105 | 3,249 | 4,959 | 218 | 2,171 | 2,822 | 78 | 1,014,354 |
 
 ## What changed on the pages
 
@@ -38,6 +38,8 @@ optional titles. Introduction notes need only a marker and text.
 | Printed call restored | 1 | Genesis 481, (f) after ISMÆL |
 | Editorial link without a printed call | 1 | Genesis 716, (c) תוף belongs to the comment on the tympanum. Neither scan shows the call. |
 | Approved transcription corrections | 2 | Genesis 589, `wheval` to `cheval`. Genesis 882, `Iaad` to `laad`, completing `Galaad` from p881. |
+| Approved corrections of our own slips | 2 | Genesis 437, `21:16` to `16:16`. Genesis 726, `Iaoneus` to `Idoneus`. |
+| Approved corrections of printed numbers | 7 | Genesis 219, 348, 672, 771, 877, 945 and Leviticus 272. The printed reading is in `errata.json`. |
 
 The scan shows one paragraph in Exodus 523. The retained comment reads « Livre, comme ».
 The discarded duplicate had this punctuation, transcribed here in full for comparison.
@@ -54,9 +56,9 @@ was read in context against the Vulgate. The answers are in the pages as
 
 Of the 218 set aside, 208 cite other works, five use the verses of the Greek, three are
 counts, one is Calmet's sample of a citation and one is doubtful (Genesis 887, note d).
-Fifteen links carry a note because the place meant is not the number given. Eight are
-psalms cited in another numbering in the Exodus dissertation. The other seven are numbers
-that look wrong, listed in [TODO](../../scripts/TODO.md). Their text is unchanged.
+Eight links carry a note because the place meant is not the number given: psalms cited in
+another numbering in the Exodus dissertation. Seven other numbers were wrong and have been
+corrected after a look at the scans.
 
 ## Verse ranges, paragraphs and languages
 
@@ -72,8 +74,8 @@ that look wrong, listed in [TODO](../../scripts/TODO.md). Their text is unchange
 ## Checks and limits
 
 - The before-snapshot outside the repository matched all pages after accounting for the
-  listed metadata, duplicate, spacing and markup changes. The two Genesis readings
-  above were corrected separately after the migration, with approval. A second
+  listed metadata, duplicate, spacing and markup changes. The approved
+  corrections above were made separately after the migration. A second
   migration had nothing to do. Both the local checker and a Draft 2020-12 validator passed.
 - All 1,744 joins undo to the page texts in order. Six remove repeated fragments, for
   example « cérémonies » followed by « nies ». The 20 random joins and 50 random resolved

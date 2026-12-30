@@ -17,12 +17,13 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
   print’s « Heb. xii. 2. » alongside the corrected reference.
 
 - [x] Open references and doubtful Latin settled in the five books (RUNBOOK step 9).
-- [ ] Numbers that look wrong. The links go to the place meant; the text is unchanged. Correct them?
-  Genesis p437 « 21:16 » (the print has xvi. 16: our slip); in the print itself: Genesis p348 « 10:23 »
-  (10:22), p672 « 31:25 » (31:15), p771 (c) « 21:25 » (21:24), p877 « verset 25 » (23), p945 (a) « 42:17 »
-  (41:14), Leviticus p272 « chapitre 6 » (10:6).
+- [x] Wrong numbers corrected against the scans. The printer's are in `errata.json`: Genesis p348
+  (10:22), p672 (31:15), p771 (c) (21:24), p877 (verse 23), p945 (a) (41:14; the print has XLI. 17),
+  Leviticus p272 (10:6). Our own slip: Genesis p437 (16:16).
 - [ ] Genesis p887 (d) cites 43:9, which does not fit. The verse meant is not known.
-- [ ] Genesis p726 « Iaoneus es » is probably « Idoneus es », as Augustine is quoted there. Check the scans.
+- [x] Genesis p726 now reads « Idoneus es », as the scan does (the d is worn).
+- [ ] Genesis p726 « _justitia,_ est misericiæ pour la miséricorde »: the print has « est mise ici
+  pour ». Our slip; correct it?
 
 ## Genesis
 - [x] Compare the Latin footnotes with the print (78 fixes; `scripts/close_book/latin.py`, `fix_latin*.py`).
