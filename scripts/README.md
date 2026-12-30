@@ -225,6 +225,10 @@ Labels are modernized, so report word errors separately from differences in spel
 
 ## Agent review
 
+**Rule for every script that sends scans to Claude (`claude -p`):** set `FORCE_PROMPT_CACHING_5M=1`, as
+`agent_readers.py` does. Two pages with Opus cost $0.205 with the default one-hour cache, $0.182 with no cache and
+$0.142 with the five-minute one.
+
 `python3 agent_review.py read <volume> <pages>`: Claude Sonnet and Gemini (`agy`) each read the page
 against its scan, unseen by the other; `agent_gate.py` compares their corrections and Opus breaks ties. Two of three
 settle a change; three of three for numbers, footnote calls and italics; Hebrew, Greek and long cuts
