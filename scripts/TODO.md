@@ -73,5 +73,6 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
 - [x] The historian is "Josèphe" everywhere in Genesis, Exodus, Judith and Esther (the patriarch stays "Joseph").
 
 ## Leviticus (03_levitique)
+- [ ] File 284 (b): both the print and our text say Nombres 15:5 (libations). The sentence is about eating holy things with contempt, punished by death. Nombres 15:30 (`per superbiam`) fits but is not proven. Kept as printed.
 - [ ] After Vienna OCR finishes, rerun `close_book/book.py offset` and `check`. The 1717 scans match at both ends (intro 1 and 31 = images 685 and 715, commentary 33 and 330 = 717 and 1014). Check the intervening pages for displaced leaves. Intro 32 is blank.
 - [ ] Check files 331 to 358 against the local 1717 scans. The Vienna 1717 volume stops at the start of chapter 26 (image 1014). The Vienna 1708 volume includes the ending (image 956) in a different edition.
