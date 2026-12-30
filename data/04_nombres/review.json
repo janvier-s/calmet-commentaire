@@ -1,10 +1,46 @@
 {
  "false_positives": {
+  "04_nombres/0039/ocr_gap/153dbef1": {
+   "book_dir": "04_nombres",
+   "kind": "ocr_gap",
+   "msg": "A whole note missing? The scan has, after “…AIRE LITTÉRAL SUR LES NOMBRES.”: “CHAPITRE PREMIER.”",
+   "page": 39
+  },
   "04_nombres/0043/ocr_italic/958ba334": {
    "book_dir": "04_nombres",
    "kind": "ocr_italic",
    "msg": "The scan prints “Pharés, son” in italics; the text has it in roman",
    "page": 43
+  },
+  "04_nombres/0047/first_no_lemma/6113e4f0": {
+   "book_dir": "04_nombres",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Si quelqu'un des autres Tribus, et à plus forte ra…”) has no latin_quote or french_translation, but the page before ends a sentence (…ustres_, fameux, connus parmi le Peuple.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 47
+  },
+  "04_nombres/0048/ocr_both/bd2c2d8a": {
+   "book_dir": "04_nombres",
+   "kind": "ocr_both",
+   "msg": "The scan has “tales” where the text has “les”",
+   "page": 48
+  },
+  "04_nombres/0050/ocr_word/b13f4a00": {
+   "book_dir": "04_nombres",
+   "kind": "ocr_word",
+   "msg": "The scan has “Basilique” where the text has “Basilic”",
+   "page": 50
+  },
+  "04_nombres/0052/lemma_unknown_word/d8306282": {
+   "book_dir": "04_nombres",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: LEVABITUR in “LEVABITUR AUTEM TABERNACULUM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 52
+  },
+  "04_nombres/0052/ocr_gap/9f1d49d9": {
+   "book_dir": "04_nombres",
+   "kind": "ocr_gap",
+   "msg": "The scan has “camps; du Seigneur, des Lévites, & des Israëlites.” after “…rente-cinq mille quatre cents.”",
+   "page": 52
   },
   "04_nombres/0053/ocr_italic/027a817d": {
    "book_dir": "04_nombres",
@@ -12,10 +48,34 @@
    "msg": "The scan prints “Moïse” in italics; the text has it in roman",
    "page": 53
   },
+  "04_nombres/0054/lemma_unknown_word/490459c3": {
+   "book_dir": "04_nombres",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: FUNCTI in “FUNCTI SUNT SACERDOTIO. ELEAZAR ET ITHAMAR CORAM AARON PATRE”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 54
+  },
+  "04_nombres/0054/ocr_gap/a1135505": {
+   "book_dir": "04_nombres",
+   "kind": "ocr_gap",
+   "msg": "The scan has “COMMENTAIRE.. V.I.TLÆ” after “…n présence de leur père Aaron.”",
+   "page": 54
+  },
+  "04_nombres/0055/lemma_unknown_word/fb65949e": {
+   "book_dir": "04_nombres",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: APPLICA in “APPLICA TRIBUM LEVI.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 55
+  },
   "04_nombres/0055/ocr_italic/8694427b": {
    "book_dir": "04_nombres",
    "kind": "ocr_italic",
    "msg": "The scan prints “ils étaient sous” in italics; the text has it in roman",
+   "page": 55
+  },
+  "04_nombres/0055/ocr_word/952cff53": {
+   "book_dir": "04_nombres",
+   "kind": "ocr_word",
+   "msg": "The scan has “recarde” where the text has “regarde”",
    "page": 55
   },
   "04_nombres/0056/verse_no_punct/25303107": {
@@ -42,11 +102,29 @@
    "msg": "The scan prints “au-dessus” in italics; the text has it in roman",
    "page": 59
   },
+  "04_nombres/0062/ocr_gap/f03d58d9": {
+   "book_dir": "04_nombres",
+   "kind": "ocr_gap",
+   "msg": "The scan has “Iv. verset” after “…voit en effet, par le chapitre”",
+   "page": 62
+  },
+  "04_nombres/0065/ocr_gap/c541f139": {
+   "book_dir": "04_nombres",
+   "kind": "ocr_gap",
+   "msg": "The scan has “CO'MMENTAIRES” after “…'il en avait reçu du Seigneur.”",
+   "page": 65
+  },
   "04_nombres/0065/ocr_italic/7b9c5403": {
    "book_dir": "04_nombres",
    "kind": "ocr_italic",
    "msg": "The scan prints “est à craindre” in italics; the text has it in roman",
    "page": 65
+  },
+  "04_nombres/0079/ocr_gap/b263b1ec": {
+   "book_dir": "04_nombres",
+   "kind": "ocr_gap",
+   "msg": "The scan has “vi. verset a.” after “… point ce cas dans le chapitre”",
+   "page": 79
   },
   "04_nombres/0081/ocr_italic/92a783f7": {
    "book_dir": "04_nombres",
@@ -715,6 +793,7 @@
   "verses": []
  },
  "status": {
+  "04_nombres/0039/ocr_gap/153dbef1": "false_positive",
   "04_nombres/0039/ocr_italic/183725b6": "resolved",
   "04_nombres/0039/ocr_italic/2d07feb3": "resolved",
   "04_nombres/0039/ocr_italic/8025dfdd": "resolved",
@@ -734,6 +813,7 @@
   "04_nombres/0044/ocr_italic/b7e99c9a": "resolved",
   "04_nombres/0044/ocr_italic/ebf8fcea": "resolved",
   "04_nombres/0046/ocr_italic/c8d2f720": "resolved",
+  "04_nombres/0047/first_no_lemma/6113e4f0": "false_positive",
   "04_nombres/0047/ocr_italic/0425e6e7": "resolved",
   "04_nombres/0047/ocr_italic/07a1c0bc": "resolved",
   "04_nombres/0047/ocr_italic/0c696dc7": "resolved",
@@ -741,17 +821,25 @@
   "04_nombres/0047/ocr_italic/6899696f": "resolved",
   "04_nombres/0047/ocr_italic/6cbcf1ab": "resolved",
   "04_nombres/0047/ocr_italic/6d3da914": "resolved",
+  "04_nombres/0048/ocr_both/bd2c2d8a": "false_positive",
   "04_nombres/0049/ocr_italic/c50baf89": "resolved",
   "04_nombres/0050/footnote_no_period/7c59092f": "resolved",
+  "04_nombres/0050/ocr_word/b13f4a00": "false_positive",
   "04_nombres/0051/ocr_gap/64e23818": "resolved",
   "04_nombres/0051/ocr_italic/6a70ffea": "resolved",
   "04_nombres/0051/ocr_italic/969a462e": "resolved",
+  "04_nombres/0052/lemma_unknown_word/d8306282": "false_positive",
+  "04_nombres/0052/ocr_gap/9f1d49d9": "false_positive",
   "04_nombres/0052/ocr_unscanned/1149d175": "resolved",
   "04_nombres/0053/ocr_italic/027a817d": "false_positive",
+  "04_nombres/0054/lemma_unknown_word/490459c3": "false_positive",
+  "04_nombres/0054/ocr_gap/a1135505": "false_positive",
+  "04_nombres/0055/lemma_unknown_word/fb65949e": "false_positive",
   "04_nombres/0055/ocr_both/40652274": "resolved",
   "04_nombres/0055/ocr_gap/e54ea0d5": "resolved",
   "04_nombres/0055/ocr_italic/4a1aa419": "resolved",
   "04_nombres/0055/ocr_italic/8694427b": "false_positive",
+  "04_nombres/0055/ocr_word/952cff53": "false_positive",
   "04_nombres/0056/ocr_italic/8c32bf13": "resolved",
   "04_nombres/0056/ocr_italic/a1633b96": "resolved",
   "04_nombres/0056/verse_no_punct/25303107": "false_positive",
@@ -764,9 +852,11 @@
   "04_nombres/0059/ocr_italic/132de273": "resolved",
   "04_nombres/0059/ocr_italic/98213d86": "false_positive",
   "04_nombres/0061/ocr_italic/7d293c73": "resolved",
+  "04_nombres/0062/ocr_gap/f03d58d9": "false_positive",
   "04_nombres/0064/ocr_italic/725414a7": "resolved",
   "04_nombres/0064/ocr_italic/8057b443": "resolved",
   "04_nombres/0064/ocr_italic/e103a336": "resolved",
+  "04_nombres/0065/ocr_gap/c541f139": "false_positive",
   "04_nombres/0065/ocr_italic/7b9c5403": "false_positive",
   "04_nombres/0068/footnote_no_period/9cf2fd63": "resolved",
   "04_nombres/0068/ocr_italic/0f146406": "resolved",
@@ -781,6 +871,7 @@
   "04_nombres/0075/ocr_italic/1887b4cb": "resolved",
   "04_nombres/0075/ocr_italic/b68e9919": "resolved",
   "04_nombres/0078/ocr_italic/2f554023": "resolved",
+  "04_nombres/0079/ocr_gap/b263b1ec": "false_positive",
   "04_nombres/0079/ocr_italic/8c1c77cd": "resolved",
   "04_nombres/0080/ocr_italic/e1dee2d4": "resolved",
   "04_nombres/0081/ocr_italic/273cebae": "resolved",
@@ -790,6 +881,7 @@
   "04_nombres/0084/etc_for_et/43e7dbcf": "resolved",
   "04_nombres/0085/no_translation/4e0b96c9": "false_positive",
   "04_nombres/0085/ocr_italic/ea4d2a68": "false_positive",
+  "04_nombres/0086/lemma_unknown_word/b9575962": "resolved",
   "04_nombres/0086/ocr_italic/6b37bd87": "resolved",
   "04_nombres/0086/ref_order/52067bb7": "resolved",
   "04_nombres/0086/ref_order/9242e137": "resolved",
