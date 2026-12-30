@@ -1,6 +1,6 @@
 # 02_exode footnote references that differ from raw_json
 
-151 notes have a number replaced. Check each difference against the scans.
+155 notes have a number replaced. Check each difference against the scans.
 The OCR can put a number in the wrong note. This list excludes the commentary.
 
 | page | note | raw_json (OCR) | our text |
@@ -140,10 +140,13 @@ The OCR can put a number in the wrong note. This list excludes the commentary.
 | 497 | (a) | Eccli XLV. 13. | Ecclésiastique 45:14. |
 | 504 | (g) | Aug. l. 14. de Civit. Dei, c. 27. _Campeſtria, id eſt, ſuccinctoria genitalium... Porrò campeſtria, latinum quidem verbum eſt, ſed ex eo dictum, quòd juvenes qui nudi exercebantur in campo, pudenda operiebant._ | Saint Augustin, La Cité de Dieu, livre 14, chapitre 17. Campestria, id est, succinctoria genitalium… Porrò campestria, latinum quidem verbum est, sed ex eo dictum, quòd juvenes qui nudi exercebantur in campo, pudenda operiebant. |
 | 514 | (b) | Hebr. פיגול 70. Βεβηλον. Alii : Τὸ μιάσμα. | Aristophane, La Paix ; et Les Acharniens, acte 3, scène 5. |
+| 516 | (d) | Cato, de re ruſtica, c. 34. _Jano fruem commoveto ſic : Jane Pater, te hac frue commovenda, bonas preces precor, uti ſis volens propitius mihi, liberíſque meis, domo, familiaque mea. Ferctum Jovi mactato & moveto ſic : Jupiter, te hoc ferto obmovendo bonas preces precor._ Dans ce paſſage, _frues_ marque une eſpéce de gâteaux, auſſi-bien que _fertum_. L'un s'offroit à Jupiter, & l'autre à Janus ; & cela avec quelque mouvement & agitation de ces offrandes. Feſtus _Feretrum, genus libi, dictum, quòd crebrius ad ſacra ferebatur, nec ſine ferto, altero genere libi._ | Caton, De re rustica, chapitre 134. Jano struem commoveto sic : Jane Pater, te hac strue commovendâ, bonas preces precor, uti sies volens propitius mihi, liberísque meis, domo, familiæque meæ. Fertum Jovi mactato et moveto sic : Jupiter, te hoc ferto obmovendo bonas preces precor. Dans ce passage, strues marque une espèce de gâteaux, aussi bien que fertum. L'un s'offrait à Jupiter, et l'autre à Janus ; et cela avec quelque mouvement et agitation de ces offrandes. Festus : Fertum, genus libi, dictum, quòd crebriùs ad sacra ferebatur, nec sine strue, altero genere libi. |
 | 520 | (g) | Theophraſt. apud Porphyr. de abſtin. lib. 24 Κατήξιωτο γὰρ ὅτι πρῶτοι τᾶντι λοιπῶν ζώων, κὶ σφᾶς ἀυτὸς, ἀνάγκη, κὶ ἐκ ἐπιθυμία, τῶλε πο[ILLEGIBLE]τες. | Théophraste, dans Porphyre, De l'abstinence, livre 2. Κατήρξαντο γὰρ οὗτοι πρῶτοι τῶν τε λοιπῶν ζῴων, καὶ σφῶν αὐτῶν ; ἀνάγκῃ, καὶ οὐκ ἐπιθυμίᾳ, τοῦτο πράξαντες. |
 | 525 | (a) | Origen. homil. 19. in Exod. & Aug. qu. 133. & 336 & 37. in Exod. Greg. in 1. Reg. c. XIV. | Origène, Homélie 19 sur l'Exode ; et saint Augustin, Questions 133, 136 et 137 sur l'Exode ; saint Grégoire le Grand, sur 1 Rois 14. |
-| 536 | (g) | Cène, projet d'une nouvelle traduct. Françoise de la Bible, ch. 9. | Ézéchiel 27:19. Stacte et calamus in negotiatione tua. |
+| 545 | (a) | vide Exod. xx. 8 & Genes. xi. 3. | Voyez Exode 20:8 ; Genèse 2:3. |
+| 548 | (h) | Herod. l. 3. c. 38. Ομός τε ἀγαλμάτων. | Hérodote, livre 3, chapitre 28. Ὁ μόσχος Ἆπις καλεόμενος. |
 | 549 | (a) | Euſeb Præpar. l. 5. c. 12. | Eusèbe, Préparation évangélique, livre 3, chapitre 12. |
+| 550 | (f) | Herod. l. 2. c. 31. Ἰσίδος ἄγαλμα ἐὸν γυναικήϊον, βύκερων ἴσι καὶ διάςις Ἑλλήνες τλὸ Ἰὸν γράφουσιν. | Hérodote, livre 2, chapitre 41. Ἴσιος ἄγαλμα ἐὸν γυναικήιον, βούκερών ἐστι καθάπερ Ἕλληνες τὴν Ἰοῦν γράφουσι. |
 | 553 | (b) | ℣. 21. 24. | Exode 32:23-24. |
 | 561 | (i) | Raban. in Exod. l. 2. c. 18 | Raban, sur l'Exode, livre 4, chapitre 18. |
 | 569 | (a) | Dan. x. 7. 8. 9. Ego autem relictus ſolus, vidi viſionem hanc, & non remanſit in me fortitudo, ſed & ſpecies mea immutata eſt, &c. | Daniel 10:7-9. Ego autem relictus solus, vidi visionem hanc, et non remansit in me fortitudo, sed et species mea immutata est, etc. |
@@ -154,5 +157,6 @@ The OCR can put a number in the wrong note. This list excludes the commentary.
 | 575 | (c) | Orig. hom. 11. in Exod. | Origène, Homélie 12 sur l'Exode. |
 | 607 | (b) | Le talent d'or vaut 69531. livres 5. ſols : Le ſicle d'or valoit 11. livres 11. ſols 9. deniers & 1/2. | Le talent d'or vaut 69531 livres 5 sols : Le sicle d'or valait 11 livres 11 sols 9 deniers et 1/4. |
 | 607 | (c) | Le talent d'argent vaut 4887. livres 3. ſols 9. deniers. Le ſicle d'argent vaut 32. ſols 6. deniers, & 1/2 de denier. | Le talent d'argent vaut 4867 livres 3 sols 9 deniers. Le sicle d'argent vaut 32 sols 6 deniers, et 3/8 de denier. |
+| 611 | (c) | Æneid. 10. | Énéide, livre 9. |
 | 613 | (c) | Vide Levit. VI. 19. & XVI. 4. | Voyez Lévitique 6:10 ; 16:4. |
 | 615 | (b) | Vide 1. Reg. XX. 5. 2. Par. II. 4. & XXXI. 5. 1. Eſdr. III. 5. Iſai. 1. 13. Judith. VIII. 6. | Voyez 1 Rois 20:5 ; 2 Paralipomènes 2:4 ; 31:3 ; 1 Esdras 3:5 ; Isaïe 1:13 ; Judith 8:6. |

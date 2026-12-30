@@ -168,6 +168,38 @@ and the 17 open cards, checking doubtful readings on the scans. Four flags cover
 - Three references remain as printed pending identification. They are Strabon 21 on p. 482, Braun 1.77 on p. 494
   and Théodoret question 160 on p. 501.
 
+## Agent review, pp. 512-619
+
+Sonnet and Opus read 108 pages. Opus checked disagreements on 70 pages. All pages succeeded.
+The individual usage records total $13.74. The two readers agreed on 179 edits and Opus settled 145.
+I reviewed those changes, accepted 13 of the 14 open cards and kept the printed reference on p. 599.
+All 557 pages now have a completed review.
+
+- P. 516 (d) cites [Cato 134](https://classics.andrewgadsden.com/library/cato-the-elder/de-agri-cultura/134).
+  The sacrificial cake is [fertum](https://latinitium.com/wp-content/uploads/2021/05/1838Doederlein%E2%80%93LateinischeSynonymeundEtymologieenVol6.pdf#page=134).
+- P. 520 ends the italic translation at « de l'année, ». The following words belong to the commentary.
+- P. 532 names Joas because the cited account in 2 Paralipomènes 24:4-6 explicitly concerns the levy of Moses.
+- P. 536 restores the sentence about Indian sweet cane and aligns the last two notes with calls (f) and (g).
+- P. 545 points to the discussion of the tables of testimony at Exodus 25:16 on p. 427.
+- Pp. 548 and 550 cite [Herodotus 3.28](https://cts.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/3.28.1-3.28.3)
+  and [2.41](https://holtz.org/Library/Mobile/History%20by%20Herodotus/HERODOT2.HTM).
+- Pp. 553-554 had the same Virgil verses twice. The call stays on p. 553 and the quotation on p. 554.
+- P. 560 keeps verse 28 in sequence. The wording echoes verse 26, but the discussion continues on p. 561
+  with the actions of the Levites in verse 28.
+- P. 599 now opens the notes on chapter 37, using verse 0 as on p. 523. P. 603 points to the discussion
+  of the hearth at Exodus 27:4 on p. 459.
+- P. 611 quotes [Aeneid 9](https://aeneid.co/text/book-9/621-629) and
+  [Iliad 17](https://raventracks.org/Iliad/elucidated/Iliad_elucidated-book17.html).
+  P. 618 uses [Bassarus](https://journals.pan.pl/Content/112970/PDF/ROrient%2072%20z.%201-19%205TAK%C3%81CS.pdf?handler=pdf#page=4).
+- P. 619 ends with the printer's line « FIN DE L'EXODE. » outside the commentary and footnotes.
+
+Four readings remain as printed pending further evidence.
+
+- P. 546 cites Xenophon's Cyropaedia, book 14, chapter 8. The intended passage is unclear.
+- P. 559 prints « Aaron voyant » three times. The Greek in note (e) names Moses. The repetition may be Calmet's own.
+- P. 584 cites Deuteronomy 9:1, 18. Verse 18 mentions the fast. The first number is unclear.
+- P. 599 cites Exodus 25:34 after the anointing oil. Exodus 30:34 concerns incense, so a change remains uncertain.
+
 ## Introduction (`data/02_exode/intro/`)
 
 Preface (pp. 7-19), three dissertations (miracles 20-34, Red Sea 35-49, Hebrew poetry 50-60) and the chronological
@@ -3947,3 +3979,349 @@ Also in `data/02_exode/errata.json` (not in git).
 | 0509 | verses[9].latin | Aaron scilicet et liberos ejus, et imposes eis mitras : eruntque Sacerdotes mihi religione perpetuâ. Postquam initiaveris manibus eorum, | Aaron scilicet et liberos ejus, et impones eis mitras : erúntque Sacerdotes mihi religione perpetuâ. Postquàm initiaveris manus eorum, |
 | 0510 | commentary[1].french_commentary | tété particulière à l'hostie. Il fallait l… | teté particulière à l'hostie. Il fallait l… |
 | 0511 | commentary[2].french_commentary | …nt, aussi bien que la Vulgate, l'envelope qui couvre le foie. Mais Bochart^{(d)} soutient que c'est le gros lobe du foie, contre lequel est appuyée la vessie du fiel. On pourrait traduire l'Hébreu à la lettre :^{(e)} _Ce qui abonde par-dessus le foie._ Le Syriaque et l'Arabe l'ont entendu du diaphragme. D'autres croient que c'est ce que les Latins nommaient _fibra_. Saint Isidore^{(f)} dit que _fibra_ marque en Latin les extrémités du foie, de même que les extrémités des feuilles des vignes. Les Païens employaient les fibres dans leurs sacrifices, et les devins en tiraient des conjectures de l'avenir, après les avoir brûlées sur les Autels. On voit dans Athénée, que les Anciens mangeaient le foie, envelopé de l'_omentum_ ;^{(g)} on ne le serva… | …nt, aussi bien que la Vulgate, l'enveloppe qui couvre le foie. Mais Bochart^{(d)} soutient que c'est le gros lobe du foie, contre lequel est appuyée la vessie du fiel. On pourrait traduire l'Hébreu à la lettre :^{(e)} _Ce qui abonde par-dessus le foie._ Le Syriaque et l'Arabe l'ont entendu du diaphragme. D'autres croient que c'est ce que les Latins nommaient _fibra_. Saint Isidore^{(f)} dit que _fibra_ marque en Latin les extrémités du foie, de même que les extrémités des feuilles des vignes. Les Païens employaient les fibres dans leurs sacrifices, et les devins en tiraient des conjectures de l'avenir, après les avoir brûlées sur les Autels. On voit dans Athénée, que les Anciens mangeaient le foie, enveloppé de l'_omentum_ ;^{(g)} on ne le serva… |
+
+## b99fa34fa Exode: finish Claude review of pp. 512-619 and remove duplicate Virgil passage
+
+339 fields.
+
+| page | field | before | after |
+|---|---|---|---|
+| 0512 | verses[17].latin | …um autem arietem secabis in frusta : lotisque intestina ejus, ac pedes pones super… | …um autem arietem secabis in frusta : lotaque intestina ejus, ac pedes pones super… |
+| 0513 | verses[20].latin | … filiorum ejus, et super pollices manûs corum ac pedis dextri ; fundesque sanguin… | … filiorum ejus, et super pollices manûs eorum ac pedis dextri ; fundesque sanguin… |
+| 0513 | verses[21].french | …t vous en arroserez Aaron et ses vêtemens, ses fils et leurs vêtements ; et après les avoir ainsi consacrés avec leurs habits. | …t vous en arroserez Aaron et ses vêtements, ses fils et leurs vêtements ; et après les avoir ainsi consacrés avec leurs habits, |
+| 0513 | verses[21].latin | … filios et vestimenta eorum. Consecratisfique ipsis, et vestibus. | … filios et vestimenta eorum. Consecratisque ipsis, et vestibus, |
+| 0514 | verses[22].latin | Tolles adipem de ariete, et caudam et aruinam, quæ operit vitalia, ac reticulum j… | Tolles adipem de ariete, et caudam et arvinam, quæ operit vitalia, ac reticulum j… |
+| 0515 | commentary[2].french_commentary | …orceau d'or ou d'argent, dont on se servit dans le commerce. _Ciccar_ marque, sel… | …orceau d'or ou d'argent, dont on se servît dans le commerce. _Ciccar_ marque, sel… |
+| 0515 | commentary[4].latin_quote | PONESQUE OMNIA SUPER MANUM AARON ET FILIORUM EJUS, ETC. | PONESQUE OMNIA SUPER MANUS AARON ET FILIORUM EJUS, ETC. |
+| 0515 | verses[23].french | Vous prendrez, aussi une partie d'un pain, un gâteau f… | Vous prendrez aussi une partie d'un pain, un gâteau f… |
+| 0515 | verses[24].latin | Ponesque omnia super manus Aaron et filiorum… | Ponésque omnia super manus Aaron et filiorum… |
+| 0516 | footnotes[(d)].text | Caton, De re rustica, chapitre 34. Jano struem commoveto sic : Jane Pater, te hac strue commovendâ, bonas preces precor, uti sies volens propitius mihi, liberísque meis, domo, familiæque meæ. Fertum Jovi mactato et moveto sic : Jupiter, te hoc ferto obmovendo bonas preces precor. Dans ce passage, strues marque une espèce de gâteaux, aussi bien que fertum. L'un s'offrait à Jupiter, et l'autre à Janus ; et cela avec quelque mouvement et agitation de ces offrandes. Festus : Feretrum, genus libi, dictum, quòd crebriùs ad… | Caton, De re rustica, chapitre 134. Jano struem commoveto sic : Jane Pater, te hac strue commovendâ, bonas preces precor, uti sies volens propitius mihi, liberísque meis, domo, familiæque meæ. Fertum Jovi mactato et moveto sic : Jupiter, te hoc ferto obmovendo bonas preces precor. Dans ce passage, strues marque une espèce de gâteaux, aussi bien que fertum. L'un s'offrait à Jupiter, et l'autre à Janus ; et cela avec quelque mouvement et agitation de ces offrandes. Festus : Fertum, genus libi, dictum, quòd crebriùs ad… |
+| 0516 | verses[25].latin | Suscipiesqʹue universa de manibus eorum : et incend… | Suscipiésque universa de manibus eorum : et incend… |
+| 0516 | verses[26].latin | …te, quo initiatus est Aaron, sanctificabisque illud elevatum coram Domino, et cedet partem tuam. | …te, quo initiatus est Aaron, sanctificabísque illud elevatum coram Domino, et cedet in partem tuam. |
+| 0517 | commentary[1].french_commentary | …l'épaule droite avec tout le reste, quoi qu'ordinairement cette partie dût appart… | …l'épaule droite avec tout le reste, quoiqu'ordinairement cette partie dût appart… |
+| 0517 | commentary[1].verse_ref | 25 | 25 |
+| 0517 | commentary[2].verse_ref | 27 | 27 |
+| 0517 | commentary[3].verse_ref | 28 | 28 |
+| 0517 | verses[27].latin | Sanctificabisque et pectusculum consecratum, et armu… | Sanctificabísque et pectusculum consecratum, et armu… |
+| 0518 | commentary[5].latin_quote | QUOD SI REMANSERIT DE CARNIBUS. ETC. | QUOD SI REMANSERIT DE CARNIBUS. |
+| 0518 | verses[32].latin | Quibus vescentur Aaron et filii ejus. Panes quoque, q… | Quibus vescetur Aaron et filii ejus. Panes quoque, q… |
+| 0520 | commentary[2].french_commentary | …s qu'on y fera, seront sanctifiées. Toute ce qui en approchera sera sacré et invi… | …s qu'on y fera, seront sanctifiées. Tout ce qui en approchera sera sacré et invi… |
+| 0520 | commentary[3].french_commentary | Le sacrifice du soir s'offrait _inter du… | pour le sacrifice perpétuel de tous les jours. Le sacrifice du soir s'offrait _inter du… |
+| 0520 | commentary[3].french_translation | …rez chaque jour deux agneaux de l'année, pour le sacrifice perpétuel de tous les jours. | …rez chaque jour deux agneaux de l'année, |
+| 0521 | verses[39].latin | Unum agnum manè, et alterum vesperi. | Unum agnum manè, et alterum vesperè. |
+| 0523 | commentary[1].french_commentary | …ne se lisent pas ici dans le Samaritain mais on les y trouve à la fin du Chapitr… | …ne se lisent pas ici dans le Samaritain ; mais on les y trouve à la fin du Chapitr… |
+| 0523 | commentary[2].french_commentary | … deux coudées, et large d'une coudée en quarré. Il avait aux quatre coins des boul… | … deux coudées, et large d'une coudée en carré. Il avait aux quatre coins des boul… |
+| 0523 | verses[2].french | …udée de long, et une coudée de large en quarré. Et il aura deux coudées de haut. Q… | …udée de long, et une coudée de large en carré. Et il aura deux coudées de haut. Q… |
+| 0523 | verses[3].latin | Vestiesque illud auro purissimo, tam craticulam ejus, quàm parietes per circuitum, et cornua. Faciesque ei coronam aureolam per gyrum, | Vestiésque illud auro purissimo, tam craticulam ejus, quàm parietes per circuitum, et cornua. Faciésque ei coronam aureolam per gyrum, |
+| 0524 | commentary[1].french_commentary | …t par-dessus cet Autel, un brasier adhérant, d'or très pur, dans lequel on mettait des charbons pour y brûler le parfum. L'Auteur de la Vulgate a cru que cet Autel était orné d'une grille, par-dessus laquelle on mettait les charbons et le parfum, dont la cendre tombait au travers de la grille, dans la cavité de la table : mais le terme Hébreu gag, ^{(c)} signifie simplement un toit ; et il paraît assez par toute la suite, que le Prêtre prenait du feu de l'Autel dans un encensoir précieux, et qu'il mettait cet encensoir, avec le feu, sur l'Autel, pour y faire brûler le parfum. A quoi aurait servi ce nombre d'encensoirs et de cuillers pour mettre l'encens, dont parle l'Écriture, si l'encensoir eût été attaché et adhérant à l'Autel ? Lorsqu'on y mettait un no… | …t par-dessus cet Autel, un brasier adhérent, d'or très pur, dans lequel on mettait des charbons pour y brûler le parfum. L'Auteur de la Vulgate a cru que cet Autel était orné d'une grille, par-dessus laquelle on mettait les charbons et le parfum, dont la cendre tombait au travers de la grille, dans la cavité de la table : mais le terme Hébreu gag, ^{(c)} signifie simplement un toit ; et il paraît assez par toute la suite, que le Prêtre prenait du feu de l'Autel dans un encensoir précieux, et qu'il mettait cet encensoir, avec le feu, sur l'Autel, pour y faire brûler le parfum. A quoi aurait servi ce nombre d'encensoirs et de cuillers pour mettre l'encens, dont parle l'Écriture, si l'encensoir eût été attaché et adhérent à l'Autel ? Lorsqu'on y mettait un no… |
+| 0524 | commentary[2].french_translation | Et nous lui ferez une petite couronne d'or, … | Et vous lui ferez une petite couronne d'or, … |
+| 0524 | verses[4].french | Et deux anneaux d'or au dessous de cette couronne, aux deux côté… | Et deux anneaux d'or au-dessous de cette couronne, aux deux côté… |
+| 0525 | commentary[1].verse_ref | 6 | 6 |
+| 0525 | commentary[2].french_commentary | …essaire que ce fût le grand-Prêtre qui fit la fonction d'offrir l'encens. Zachari… | …essaire que ce fût le grand-Prêtre qui fît la fonction d'offrir l'encens. Zachari… |
+| 0525 | commentary[2].verse_ref | 7 | 7 |
+| 0527 | commentary[1].french_commentary | C'est le sens de l'Hébreu. ^{(a)} Les Se… | _etc._ C'est le sens de l'Hébreu. ^{(a)} Les Se… |
+| 0527 | commentary[1].verse_ref | 10 | 10 |
+| 0527 | commentary[2].verse_ref | 10 | 10 |
+| 0527 | commentary[3].verse_ref | 12 | 12 |
+| 0527 | footnotes[(e)].text | 2 Rois 24:1 ; 1 Paralipomènes 21. | 2 Rois 24 ; 1 Paralipomènes 21. |
+| 0527 | verses[11].latin | Locutusque est Dominus ad Moysen, dicens : | Locutûsque est Dominus ad Moysen, dicens : |
+| 0529 | commentary[2].french_commentary | …)} au lieu de sicles, mettent, _un didragme, qui vaut vingt oboles._ Quelques Interprètes ont prétendu que parmi les Hébreux, il y avait deux sortes de sicles, l'un sacré, appelé ici et ailleurs, sicle du Sanctuaire, et l'autre profane, ou commun, nommé sicle du Roi, ^{(c)} ou sicle public. La plupart font le sicle du Sanctuaire plus fort que celui du commerce ordinaire. D'autres au contraire donnent plus de valeur au sicle commun qu'à celui du Sanctuaire. Le Rabbin Salomon, suivi de Lyran, donne vingt-quatre oboles au sicle commun, et seulement vingt au sicle sacré. Pagnin et quelques autres font monter la valeur du sicle sacré à quarante oboles, et celle du sicle commun seulement à vingt. Vasérus donne au sicle sacré vingt-neuf oboles Attiques, ou une demie-once d'argent ; et au sicle commun, la moitié de cette valeur. Les Rabbins Jéchonias et Gédalias distinguent aussi le sicle sacré d'avec le commun, par la valeur du sicle sacré, qui est double de celle du sicle ordinaire. Le premier pesait, selon Jéchonias, trois cens vingt grains d'orge, et l'autre la moitié moins. Gédalias donne au sicle sacré une demie-once, et un quart au sicle commun. Vata… | …)} au lieu de sicles, mettent, _un didrachme, qui vaut vingt oboles._ Quelques Interprètes ont prétendu que parmi les Hébreux, il y avait deux sortes de sicles, l'un sacré, appelé ici et ailleurs, sicle du Sanctuaire, et l'autre profane, ou commun, nommé sicle du Roi, ^{(c)} ou sicle public. La plupart font le sicle du Sanctuaire plus fort que celui du commerce ordinaire. D'autres au contraire donnent plus de valeur au sicle commun qu'à celui du Sanctuaire. Le Rabbin Salomon, suivi de Lyran, donne vingt-quatre oboles au sicle commun, et seulement vingt au sicle sacré. Pagnin et quelques autres font monter la valeur du sicle sacré à quarante oboles, et celle du sicle commun seulement à vingt. Vasérus donne au sicle sacré vingt-neuf oboles Attiques, ou une demi-once d'argent ; et au sicle commun, la moitié de cette valeur. Les Rabbins Jéchonias et Gédalias distinguent aussi le sicle sacré d'avec le commun, par la valeur du sicle sacré, qui est double de celle du sicle ordinaire. Le premier pesait, selon Jéchonias, trois cent vingt grains d'orge, et l'autre la moitié moins. Gédalias donne au sicle sacré une demi-once, et un quart au sicle commun. Vata… |
+| 0529 | verses[13].french | …ur du sicle du Temple. Le sicle vaut vint oboles. Ce demi sicle par tête, sera o… | …ur du sicle du Temple. Le sicle vaut vingt oboles. Ce demi sicle par tête, sera o… |
+| 0530 | commentary[1].french_commentary | … violare liceret_, _Sacravêre Jovi Tarpeïo in monte Quirites_. L'Empereur^{(e)} J… | … violare liceret_, _Sacravêre Jovi Tarpeio in monte Quirites_. L'Empereur^{(e)} J… |
+| 0530 | commentary[1].verse_ref | 13 | 13 |
+| 0531 | commentary[1].french_commentary | …nctuaire ne valait pas davantage. Dira-t'on que le Prophète ordonne aux Princes d… | …nctuaire ne valait pas davantage. Dira-t-on que le Prophète ordonne aux Princes d… |
+| 0531 | verses[14].french | Tous ceux qui ont vingt ans, et au dessus, entreront dans le dénombrement, et payeront le demi sicle. | Tous ceux qui ont vingt ans, et au-dessus, entreront dans le dénombrement, et payeront le demi-sicle. |
+| 0531 | verses[17].latin | Locutusque est Dominus ad Moysen, dicens : | Locutúsque est Dominus ad Moysen, dicens : |
+| 0532 | commentary[1].french_commentary | …toujours payé exactement. Du temps de Josias, ^{(a)} on en fit une levée pour le r… | …toujours payé exactement. Du temps de Joas, ^{(a)} on en fit une levée pour le r… |
+| 0532 | commentary[2].french_commentary | …entraient dans le Saint pour y offrir l' encens et lorsqu'ils en sortaient. Ce bassin é… | …entraient dans le Saint pour y offrir l'encens, et lorsqu'ils en sortaient. Ce bassin é… |
+| 0532 | verses[18].latin | …rum æneum cum basi sua ad lavandum : ponesque illud inter Tabernaculum testimonii… | …rum æneum cum basi sua ad lavandum : ponésque illud inter Tabernaculum testimonii… |
+| 0533 | commentary[1].french_commentary | …ent sujets à plusieurs incommodités, sur tout à des coliques ; ce qui les obligeait, dit-on, d'avoir toujours un médecin d'entre eux dans le Temple. ^{(c)} Silius Italicus ^{(d)} décrivant les Prêtres d'Hercule de Gadés, les représente pieds nus, et gardant la continence : _Pes nudus, tonsæque comæ, castúmque cubile_. Nous avons déjà remarqué ^{(e)} qu'on n'entrait pas chaussé dans le Temple de Diane de Crète. Les Dames Romaines allaient pieds nus dans le Temple de Vesta. Ovid. ^{(f)} _Huc pede matronam nudo descendere vidi._ Le bassin dont parle ici l'Écriture, ne servait pas seulement à laver les pieds et les mains des Prêtres, mais encore à laver les victimes, les intestins, et les pieds de ces hosties. L'on veut que ces cuvettes aient eu la forme de mamelles, avec deux sistules ou robinets, qui déchargeaient l… | …ent sujets à plusieurs incommodités, surtout à des coliques ; ce qui les obligeait, dit-on, d'avoir toujours un médecin d'entre eux dans le Temple. ^{(c)} Silius Italicus ^{(d)} décrivant les Prêtres d'Hercule de Gadés, les représente pieds nus, et gardant la continence : _Pes nudus, tonsæque comæ, castumque cubile_. Nous avons déjà remarqué ^{(e)} qu'on n'entrait pas chaussé dans le Temple de Diane de Crète. Les Dames Romaines allaient pieds nus dans le Temple de Vesta. Ovid. ^{(f)} _Huc pede matronam nudo descendere vidi._ Le bassin dont parle ici l'Écriture, ne servait pas seulement à laver les pieds et les mains des Prêtres, mais encore à laver les victimes, les intestins, et les pieds de ces hosties. L'on veut que ces cuvettes aient eu la forme de mamelles, avec deux fistules ou robinets, qui déchargeaient l… |
+| 0533 | commentary[1].verse_ref | 18 | 18 |
+| 0533 | commentary[2].french_commentary | …arfums, dit Pline ; ^{(g)} mais il est seur qu'on ne les | …arfums, dit Pline ; ^{(g)} mais il est sûr qu'on ne les |
+| 0533 | commentary[2].verse_ref | 23 | 23 |
+| 0533 | verses[21].latin | Ne fortè moriantur. Legittimum sempiternum erit ipsi, et semini ej… | Ne fortè moriantur. Legitimum sempiternum erit ipsi, et semini ej… |
+| 0533 | verses[22].latin | Locutusque est Dominus ad Moysen, | Locutúsque est Dominus ad Moysen, |
+| 0533 | verses[23].french | …es aromates, savoir le poids de cinq cens sicles de la myrrhe la première et la plus excellente, du cinnamome, la moitié de cette quantité ; c'est-à-dire, deux cens cinquante sicles, et autant de canne a… | …es aromates, savoir le poids de cinq cents sicles de la myrrhe la première et la plus excellente, du cinnamome, la moitié de cette quantité ; c'est-à-dire, deux cents cinquante sicles, et autant de canne a… |
+| 0534 | commentary[1].french_commentary | …reperta focis._ _Te memorant, Gange, totoque Oriente subacto_, _Primitias magno seposuisse Jovi._ _Cinnama tu primus, captivaque thura dedisti_, _Atque triumphato viscera tosta bove._ Arnobe^{(b)} soutient que dans les temps héroïques, l'on ne connaissait point l'encens, parce qu'on n'en trouve aucune mention dans les Livres des Anciens. L'on n'en voit rien dans les coutumes des Etruriens, quoiqu'ils passent pour les Auteurs de la fausse Religion dans l'Italie. On n'en usa pas durant les quatre cens ans du règne des Rois d'Albe ; ni Romu… | …reperta focis._ _Te memorant, Gange, totóque Oriente subacto_, _Primitias magno seposuisse Jovi._ _Cinnama tu primus, captiváque thura dedisti_, _Atque triumphato viscera tosta bove._ Arnobe^{(b)} soutient que dans les temps héroïques, l'on ne connaissait point l'encens, parce qu'on n'en trouve aucune mention dans les Livres des Anciens. L'on n'en voit rien dans les coutumes des Étruriens, quoiqu'ils passent pour les Auteurs de la fausse Religion dans l'Italie. On n'en usa pas durant les quatre cents ans du règne des Rois d'Albe ; ni Romu… |
+| 0534 | commentary[1].verse_ref | 23 | 23 |
+| 0535 | commentary[1].verse_ref | 23 | 23 |
+| 0535 | commentary[2].french_commentary | …à la lettre : ^{(b)} _Prenez des parfums savoir, de la tête de myrrhe de liberté… | …à la lettre : ^{(b)} _Prenez des parfums, savoir, de la tête de myrrhe de liberté… |
+| 0535 | commentary[2].verse_ref | 23 | 23 |
+| 0535 | commentary[3].french_commentary | L'Hébreu met simplement cinq cens ; mais ordinairement l'on supplée le s… | L'Hébreu met simplement cinq cents ; mais ordinairement l'on supplée le s… |
+| 0535 | commentary[3].french_translation | Cinq cens sicles. | Cinq cents sicles. |
+| 0535 | commentary[3].verse_ref | 23 | 23 |
+| 0535 | commentary[4].french_commentary | …tique, ou de bonne odeur._ Le cinnamome (NDLR : la cannelle) est un arbrisseau dont l'écorce a une od… | …tique, ou de bonne odeur._ Le cinnamome est un arbrisseau dont l'écorce a une od… |
+| 0535 | commentary[4].verse_ref | 23 | 23 |
+| 0536 | commentary[1].french_commentary | Celle que les Droguistes vendent sous ce… | La canne odorante vient dans les Indes. Celle que les Droguistes vendent sous ce… |
+| 0536 | footnotes[(f)].marker |  | (f) |
+| 0536 | footnotes[(f)].tags[0] |  | verse |
+| 0536 | footnotes[(f)].tags[1] |  | latin |
+| 0536 | footnotes[(f)].text |  | Ézéchiel 27:19. Stacte et calamus in negotiatione tua. |
+| 0536 | footnotes[(g)].marker | (g) |  |
+| 0536 | footnotes[(g)].tags[0] | verse |  |
+| 0536 | footnotes[(g)].tags[1] | latin |  |
+| 0536 | footnotes[(g)].text | Ézéchiel 27:19. Stacte et calamus in negotiatione tua. |  |
+| 0536 | footnotes[(g)].marker |  | (g) |
+| 0536 | footnotes[(g)].tags[0] |  | commentators |
+| 0536 | footnotes[(g)].text |  | Cène, projet d'une nouvelle traduction française de la Bible, chapitre 9. |
+| 0536 | footnotes[(h)].marker | (h) |  |
+| 0536 | footnotes[(h)].tags[0] | commentators |  |
+| 0536 | footnotes[(h)].text | Cène, projet d'une nouvelle traduction française de la Bible, chapitre 9. |  |
+| 0536 | verses[24].french | Cinq cens sicles de casse aromatique, au poids d… | Cinq cents sicles de casse aromatique, au poids d… |
+| 0536 | verses[25].latin | Faciesque unctionis oleum sanctum unguentum c… | Faciésque unctionis oleum sanctum unguentum c… |
+| 0537 | verses[27].latin | …, et utensilia ejus, altaria thymiámatis. | …, et utensilia ejus, altaria thymiámatis, |
+| 0538 | commentary[3].french_commentary | …ptante et la Vulgate, qui traduisent _onix_, l'ongle odorant, qui est la coquille d'un poisson, qui ressemble à celle dont la pourpre (autre poisson à coquille) est couverte. On la pêche aux marais des Indes, où croît le _spica nardi_, dont ce poisson se nourrit. C'est ce qui rend son écaille si odorante. On va recueillir ces poissons, quand la chaleur a desséché ces marais. Les meilleurs s'apportent de la mer rouge, et sont blancs et gros. Le Babylonien est noir, et moindre. Voilà ce qu'en dit Dioscoride. Matthiole est de son sentiment, sur ce qu'il dit du lieu où on le trouve, quoi qu'il n'y ait ni Ancien, ni Moderne qui … | …ptante et la Vulgate, qui traduisent _onyx_, l'ongle odorant, qui est la coquille d'un poisson, qui ressemble à celle dont la pourpre (autre poisson à coquille) est couverte. On la pêche aux marais des Indes, où croît le _spica nardi_, dont ce poisson se nourrit. C'est ce qui rend son écaille si odorante. On va recueillir ces poissons, quand la chaleur a desséché ces marais. Les meilleurs s'apportent de la mer rouge, et sont blancs et gros. Le Babylonien est noir, et moindre. Voilà ce qu'en dit Dioscoride. Matthiole est de son sentiment, sur ce qu'il dit du lieu où on le trouve, quoiqu'il n'y ait ni Ancien, ni Moderne qui … |
+| 0539 | commentary[1].french_commentary | … L'odeur n'en est pas fort agréable, sur tout lorsqu'elle est seule. Il est d'un … | … L'odeur n'en est pas fort agréable, surtout lorsqu'elle est seule. Il est d'un … |
+| 0539 | verses[35].latin | Faciesque thymiama compositum opere unguentar… | Faciésque thymiama compositum opere unguentar… |
+| 0542 | commentary[1].french_commentary | …nsita nobis omnium artium semina, magisterque ex occulto Deus producit ingenia._ … | …nsita nobis omnium artium semina, magistérque ex occulto Deus producit ingenia._ … |
+| 0542 | commentary[4].french_commentary | … métier. C'est ainsi qu'on disait que Phydias était un _sage sculpteur._ Origènes ^{(f)} semble restreindre le nom de sag… | … métier. C'est ainsi qu'on disait que Phidias était un _sage sculpteur._ Origène ^{(f)} semble restreindre le nom de sag… |
+| 0543 | verses[10].latin | … ministerio Aaron sacerdoti, et filiis eius, ut fungantur officio suo in sacris ; | … ministerio Aaron sacerdoti, et filiis ejus, ut fungantur officio suo in sacris ; |
+| 0543 | verses[7].french | … témoignage, le propitiatoire qui est au dessus, et tout ce qui doit servir au Ta… | … témoignage, le propitiatoire qui est au-dessus, et tout ce qui doit servir au Ta… |
+| 0543 | verses[8].latin | Mensámque et vasa eius, candelabrum purissimum, cum vasis su… | Mensámque et vasa ejus, candelabrum purissimum, cum vasis su… |
+| 0545 | commentary[2].french_commentary | On a marqué sur le Chapitre 25:12 pourquoi ces tables sont nommées, _tabl… | On a marqué sur le Chapitre 25:16 pourquoi ces tables sont nommées, _tabl… |
+| 0545 | footnotes[(a)].text | Voyez Exode 20:8 ; Genèse 11:3. | Voyez Exode 20:8 ; Genèse 2:3. |
+| 0546 | commentary[1].latin_quote | FAC NOBIS DEOS, QUI PRÆCEDANT. | FAC NOBIS DEOS, QUI NOS PRÆCEDANT. |
+| 0546 | commentary[2].french_commentary | …n Oriente quidem et viris aurum portare è loci decus existimatur._ ^{(d)} Les Sep… | …n Oriente quidem et viris aurum portare eò loci decus existimatur._ ^{(d)} Les Sep… |
+| 0546 | verses[2].latin | … Aaron : Tollite inaures aureas, de uxorùm filiorúmque et filiarum vestrarum auri… | … Aaron : Tollite inaures aureas, de uxorum filiorúmque et filiarum vestrarum auri… |
+| 0546 | verses[4].latin | …erúntque : Hi sunt Dii tui, Israël, qui eduxerunt de terra Ægypti. | …erúntque : Hi sunt Dii tui, Israël, qui te eduxerunt de terra Ægypti. |
+| 0548 | commentary[1].french_commentary | …i dans Isaïe.^{(a)} 3°. Le verbe Hébreu צור,^{(b)} signifie, _il lia, il serra, il … | …i dans Isaïe.^{(a)} 3°. Le verbe Hébreu _zur_,^{(b)} signifie, _il lia, il serra, il … |
+| 0548 | commentary[1].verse_ref | 4 | 4 |
+| 0548 | footnotes[(h)].text | Hérodote, livre 3, chapitre 38. Ὁ μόσχος Ἆπις καλεόμενος. | Hérodote, livre 3, chapitre 28. Ὁ μόσχος Ἆπις καλεόμενος. |
+| 0549 | commentary[1].french_commentary | …n ^{(e)} s'exprime de même : _Cùm præcesisset eis bibulum caput_. Saint Jérôme, ^{(f)} Saint Augustin, ^{(g)} Saint Ambroise, ^{(h)} Optat, ^{(i)} Saint Isidore ^{(k)} parlent aussi du veau d'or sous le nom de tête de bœuf. Ils disent que les Israélites firent et adorèrent une tête de veau ; que Moïse la brisa ; que cette tête marquait le corps des impies ; qu'ils firent une image de la tête d'Apis. Je sais que la plupart des Commentateurs expliquent ces expressions des Pères d'un veau entier ; et il est vrai que dans les Langues Grecque et Latine on emploie souvent cette manière de parler, _une tête de bœuf_, pour marquer un bœuf ; _deux têtes de veau_, pour deux veaux. Homère ^{(l)} par exemple, dit qu'Achille fit amener devant lui des chevaux, des mulets, _et de fortes têtes de bœufs_, pour en récompenser les victorieux, dans les jeux qu'il fit aux obsèques de Patrocle. Virgile dit de même qu'Ac'este donna à chaque vaisseau de la flotte d'Énée _deux fortes têtes de bœufs_ : ^{(m)} _Bina boum vobis Trojâ generatus Ac'estes, Dat numero capita in naves._ Mais… | …n ^{(e)} s'exprime de même : _Cùm præcessisset eis bibulum caput_. Saint Jérôme, ^{(f)} Saint Augustin, ^{(g)} Saint Ambroise, ^{(h)} Optat, ^{(i)} Saint Isidore ^{(k)} parlent aussi du veau d'or sous le nom de tête de bœuf. Ils disent que les Israélites firent et adorèrent une tête de veau ; que Moïse la brisa ; que cette tête marquait le corps des impies ; qu'ils firent une image de la tête d'Apis. Je sais que la plupart des Commentateurs expliquent ces expressions des Pères d'un veau entier ; et il est vrai que dans les Langues Grecque et Latine on emploie souvent cette manière de parler, _une tête de bœuf_, pour marquer un bœuf ; _deux têtes de veau_, pour deux veaux. Homère ^{(l)} par exemple, dit qu'Achille fit amener devant lui des chevaux, des mulets, _et de fortes têtes de bœufs_, pour en récompenser les victorieux, dans les jeux qu'il fit aux obsèques de Patrocle. Virgile dit de même qu'Aceste donna à chaque vaisseau de la flotte d'Énée _deux fortes têtes de bœufs_ : ^{(m)} _Bina boum vobis Trojâ generatus Acestes, Dat numero capita in naves._ Mais… |
+| 0550 | commentary[1].french_commentary | …es sont fort rares dans la prose, et sur tout dans les écrits des Auteurs Ecclésiastiques, dont le style est plus simple, et plus modeste, que celui des Auteurs profanes : et de plus cette manière de parler revient si souvent, et d'une manière si suivie, qu'il y a beaucoup d'apparence qu'il faut la prendre à la lettre, ou qu'il faut lui donner une explication qui soit plus conforme à l'expression des Pères. Saint Ambroise,^{(a)} par exemple, répète jusqu'à trois fois dans une même Lettre cette expression, _d'une tête de veau_, sans dire jamais, comme il aurait été si naturel, _un veau d'or. Annulos et inaures in ignem misit, et conflatum est vituli caput_ ; et un peu après : _Cur autem vituli caput exierit, sequentia docent_. Et ensuite : _Cujus rei indignitate perterritus… comminuit vituli caput_. Je croirais donc que sous le nom de tête de veau, il faut entendre une figure humaine, mais avec une tête de bœuf, ou de taureau. Les Égyptiens, dont les Hébreux imitèrent les superstitions dans cette rencontre, comme nous l'avons déjà dit, ne dépeignaient guères autrement leurs divinités. Jupiter Ammon était représenté avec une tête de bélier, et des cornes, qui était la marque de sa Royauté. _Umbilico tenus arietis similis est_, dit Quinte-Curce.^{(b)} Et Lucain :^{(c)} _Stat tortis cornibus Ammon_. Et Ovide :^{(d)} _Duxque gregis fit Jupiter : inde recurvis Nunc quoque formatus Lybis est cum cornibus Ammon._ Osiris et Bacchus étaient dépeints avec des cornes et une tête de bœuf. Mercure et Anubis avec une tête de chien : _Latrator Anubis_ :^{(e)} L'aboyeur Anubis, dit Virgile ; sur quoi Servius remarque, qu'on lui donnait une tête de chien, parce qu'il n'y a aucun animal qui ait plus de sagacité que le chien. Les Déesses Isis et Io,^{(f)} étaient représentées avec une tête et des cornes de vaches. Astarte^{(g)} Déesse des Phéniciens, portait de même une tête de bœuf avec des cornes. On voit des figures de Sérapis avec une tête de bœuf, et une sphère à la main. Elûrus paraît avec une tête de chat ; Apollon avec une tête d'éprevier ; Hécate avec une tête de chien, et Minerve avec celle d'un chat. Enfin on ne représentait guères autrement les Déités Égyptiennes, comme… | …es sont fort rares dans la prose, et surtout dans les écrits des Auteurs Ecclésiastiques, dont le style est plus simple, et plus modeste, que celui des Auteurs profanes : et de plus cette manière de parler revient si souvent, et d'une manière si suivie, qu'il y a beaucoup d'apparence qu'il faut la prendre à la lettre, ou qu'il faut lui donner une explication qui soit plus conforme à l'expression des Pères. Saint Ambroise,^{(a)} par exemple, répète jusqu'à trois fois dans une même Lettre cette expression, _d'une tête de veau_, sans dire jamais, comme il aurait été si naturel, _un veau d'or. Annulos et inaures in ignem misit, et conflatum est vituli caput_ ; et un peu après : _Cur autem vituli caput exierit, sequentia docent_. Et ensuite : _Cujus rei indignitate perterritus… comminuit vituli caput_. Je croirais donc que sous le nom de tête de veau, il faut entendre une figure humaine, mais avec une tête de bœuf, ou de taureau. Les Égyptiens, dont les Hébreux imitèrent les superstitions dans cette rencontre, comme nous l'avons déjà dit, ne dépeignaient guère autrement leurs divinités. Jupiter Ammon était représenté avec une tête de bélier, et des cornes, qui était la marque de sa Royauté. _Umbilico tenus arieti similis est_, dit Quinte-Curce.^{(b)} Et Lucain :^{(c)} _Stat tortis cornibus Ammon_. Et Ovide :^{(d)} _Duxque gregis fit Jupiter : inde recurvis Nunc quoque formatus Lybis est cum cornibus Ammon._ Osiris et Bacchus étaient dépeints avec des cornes et une tête de bœuf. Mercure et Anubis avec une tête de chien : _Latrator Anubis_ :^{(e)} L'aboyeur Anubis, dit Virgile ; sur quoi Servius remarque, qu'on lui donnait une tête de chien, parce qu'il n'y a aucun animal qui ait plus de sagacité que le chien. Les Déesses Isis et Io,^{(f)} étaient représentées avec une tête et des cornes de vaches. Astarte^{(g)} Déesse des Phéniciens, portait de même une tête de bœuf avec des cornes. On voit des figures de Sérapis avec une tête de bœuf, et une sphère à la main. Elûrus paraît avec une tête de chat ; Apollon avec une tête d'épervier ; Hécate avec une tête de chien, et Minerve avec celle d'un chat. Enfin on ne représentait guère autrement les Déités Égyptiennes, comme… |
+| 0550 | footnotes[(f)].text | Hérodote, livre 2, chapitre 31. Ἴσιος ἄγαλμα ἐὸν γυναικήιον, βούκερών… | Hérodote, livre 2, chapitre 41. Ἴσιος ἄγαλμα ἐὸν γυναικήιον, βούκερών… |
+| 0552 | commentary[2].french_commentary | …eptante qui portent qu'Aaron fit le dessein, qu'il jeta le veau en moule, qu'il p… | …eptante qui portent qu'Aaron fit le dessin, qu'il jeta le veau en moule, qu'il p… |
+| 0552 | verses[5].latin | Quod cùm vidísset Aaron, ædificavit altare coram eo, … | Quod cùm vidisset Aaron, ædificavit altare coram eo, … |
+| 0553 | commentary[1].verse_ref | 5 | 5 |
+| 0553 | commentary[2].verse_ref | 6 | 6 |
+| 0553 | commentary[3].french_commentary | …fie quelquefois danser. Virgile : ^{(f)} _Tum verò in numerum ; silvásque ferásque videres Ludere._ Et quelquefois jouer des instruments : ^{(a)} _Ludere quæ vellem, calamo permisit agresti._ | …fie quelquefois danser. Virgile : ^{(f)} |
+| 0553 | commentary[3].verse_ref | 6 | 6 |
+| 0553 | verses[6].latin | Surgentesque mane, obtulerunt holocausta, et hos… | Surgentésque mane, obtulerunt holocausta, et hos… |
+| 0553 | verses[8].latin | Recesserant citò de via, quam ostendisti eis : fe… | Recesserunt citò de via, quam ostendisti eis : fe… |
+| 0554 | verses[11].french | …r, pourquoi votre indignation s'allume-t'elle contre votre peuple, que vous avez … | …r, pourquoi votre indignation s'allume-t-elle contre votre peuple, que vous avez … |
+| 0555 | commentary[1].verse_ref | 10 | 10 |
+| 0555 | commentary[2].verse_ref | 11 | 11 |
+| 0555 | commentary[3].verse_ref | 12 | 12 |
+| 0555 | commentary[4].verse_ref | 15 | 15 |
+| 0555 | verses[13].latin | …: Multiplicabo semen vestrum sicut stellàs Cæli : et universam terram hanc, de qua lo… | …: Multiplicabo semen vestrum sicut stellas Cœli : et universam terram hanc, de qua lo… |
+| 0555 | verses[14].latin | Placatús que est Dominus ne faceret malum quod lo… | Placatúsque est Dominus ne faceret malum quod lo… |
+| 0557 | commentary[1].verse_ref | 18 | 18 |
+| 0557 | commentary[2].verse_ref | 19 | 19 |
+| 0557 | commentary[3].french_commentary | …n, et ne peut jamais retourner en or. Emanuel Sa, dit qu'il a vu un Alchymiste qui avait le secret de réduire l'o… | …n, et ne peut jamais retourner en or. Emmanuel Sa, dit qu'il a vu un Alchimiste qui avait le secret de réduire l'o… |
+| 0557 | commentary[3].verse_ref | 20 | 20 |
+| 0558 | commentary[1].verse_ref | 20 | 20 |
+| 0558 | commentary[2].verse_ref | 21 | 21 |
+| 0558 | commentary[3].verse_ref | 22 | 22 |
+| 0558 | verses[21].latin | Dixitque ad Aaron : Quid tibi fecit hic popu… | Dixítque ad Aaron : Quid tibi fecit hic popu… |
+| 0559 | commentary[2].french_commentary | …nommé _ignominia sordis_, ou _ignominia fordi- | …nommé _ignominia sordis_, ou _ignominia sordi- |
+| 0560 | commentary[1].french_commentary | …il est dit que Juda sous le règne d'Achab, _se trouva nu, confus, et sans secours… | …il est dit que Juda sous le règne d'Achaz, _se trouva nu, confus, et sans secours… |
+| 0560 | commentary[1].verse_ref | 25 | 25 |
+| 0560 | commentary[2].verse_ref | 26 | 26 |
+| 0560 | commentary[3].verse_ref | 27 | 27 |
+| 0560 | commentary[4].verse_ref | 28 | 28 |
+| 0562 | verses[30].latin | …m : ascendam ad Dominum, si quo modo qui vero eum deprecari pro scelere vestro. | …m : ascendam ad Dominum, si quo modo quivero eum deprecari pro scelere vestro. |
+| 0565 | commentary[1].verse_ref | 1 | 1 |
+| 0565 | commentary[2].french_commentary | …es de le mettre en possession du pays de. Canaan ; mais il déclare qu'il ne veut … | …es de le mettre en possession du pays de Canaan ; mais il déclare qu'il ne veut … |
+| 0565 | commentary[2].verse_ref | 2 | 2 |
+| 0565 | commentary[3].verse_ref | 3 | 3 |
+| 0566 | verses[4].french | Et le peuple ayant oui ce discours si fâcheux, pleura ; et nul… | Et le peuple ayant ouï ce discours si fâcheux, pleura ; et nul… |
+| 0567 | commentary[1].verse_ref | 6 | 6 |
+| 0567 | commentary[2].latin_quote | MOYSES QUOQUE TOLLENS TABERNACULUM, TENDIT EXTRA CASTRA PROCUL. | MOYSES QUOQUE TOLLENS TABERNACULUM, TETENDIT EXTRA CASTRA PROCUL. |
+| 0567 | commentary[2].verse_ref | 7 | 7 |
+| 0567 | commentary[3].verse_ref | 7 | 7 |
+| 0567 | footnotes[(d)].text | אהל מועד | אוהל מועד |
+| 0567 | verses[7].french | …out le peuple qui avait quelque différent, allait au Tabernacle de l'Alliance, ho… | …out le peuple qui avait quelque différend, allait au Tabernacle de l'Alliance, ho… |
+| 0567 | verses[7].latin | Moyses quoque tollens Tabernaculum, tendit extra castra procul, vocavitque nom… | Moyses quoque tollens Tabernaculum, tetendit extra castra procul, vocavitque nom… |
+| 0568 | commentary[1].french_commentary | …tes, à deux mille coudées du camp. C'est-là où Moïse rendait la justice. | …tes, à deux mille coudées du camp. C'est là où Moïse rendait la justice. |
+| 0568 | commentary[3].french_commentary | …ce de Dieu ? ^{(c)} Et Dieu ne déclare-t'il pas lui-même à Moïse qu'aucun homme v… | …ce de Dieu ? ^{(c)} Et Dieu ne déclare-t-il pas lui-même à Moïse qu'aucun homme v… |
+| 0568 | verses[11].latin | …sicut solet loqui homo ad amicum suum. Cùmque ille reuerteretur in castra, minister ejus Josue filius Nun, puer non recedebat de Tabernaculo. | …sicut solet loqui homo ad amicum suum. Cúmque ille reverteretur in castra, minister ejus Josue filius Nun, puer, non recedebat de Tabernaculo. |
+| 0568 | verses[9].latin | …mna nubis, et stabat ad ostium, loquebaturque cum Moïse. | …mna nubis, et stabat ad ostium, loquebatúrque cum Moyse, |
+| 0569 | commentary[1].verse_ref | 11 | 11 |
+| 0569 | commentary[2].verse_ref | 11 | 11 |
+| 0569 | verses[12].french | …nt qui vous devez envoyer avec moi ; sur tout après que vous m'avez dit : Je vous… | …nt qui vous devez envoyer avec moi ; surtout après que vous m'avez dit : Je vous… |
+| 0570 | commentary[1].latin_quote | PRÆCIPIS UT EDUCUM POPULUM ISTUM, ET NON INDICAS MIHI QUE… | PRÆCIPIS UT EDUCAM POPULUM ISTUM, ET NON INDICAS MIHI QUE… |
+| 0570 | commentary[3].french_commentary | Moïse demande ici deux choses. Il dit : Puisque vous m'avez dit que j'ai l'honn… | Moïse demande ici deux choses. Il dit 1°. Puisque vous m'avez dit que j'ai l'honn… |
+| 0571 | verses[15].french | …it : Si vous ne marchez vous-même devant-nous, ne nous faites point sortir de ce … | …it : Si vous ne marchez vous-même devant nous, ne nous faites point sortir de ce … |
+| 0572 | commentary[2].french_translation | Faites-moi voir votre gloire/ ; | Faites-moi voir votre gloire ; |
+| 0572 | verses[17].latin | …: invenisti enim gratiam coram me, et te ipsum novi ex nomine. | …: invenisti enim gratiam coram me, et teipsum novi ex nomine. |
+| 0572 | verses[18].french | Moïse répartit : Faites-moi voir votre gloire. | Moïse repartit : Faites-moi voir votre gloire. |
+| 0574 | commentary[1].french_commentary | …vivre, après avoir vu Dieu : _Non videbis me homo, et vives._ ^{(c)} | …vivre, après avoir vu Dieu : _Non videbit me homo, et vivet._ ^{(c)} |
+| 0574 | commentary[1].verse_ref | 20 | 20 |
+| 0574 | commentary[2].verse_ref | 21 | 21 |
+| 0574 | commentary[3].verse_ref | 22 | 22 |
+| 0574 | commentary[4].verse_ref | 23 | 23 |
+| 0574 | verses[22].french | …ce rocher, et je vous cacherai de ma mai, jusqu'à ce que je sois passé. | …ce rocher, et je vous cacherai de ma main, jusqu'à ce que je sois passé. |
+| 0575 | commentary[1].french_commentary | …Abscessu plerumque Numina demonstrantur suisse, cùm subitò apparere desierunt_ : … | …Abscessu plerumque Numina demonstrantur fuisse, cùm subitò apparere desierunt_ : … |
+| 0576 | commentary[1].french_commentary | …c Israël._ Et un peu après, au verset 28. Moïse raconte _qu'il écrivit les parole… | …c Israël._ Et un peu après, au verset 28, Moïse raconte _qu'il écrivit les parole… |
+| 0576 | footnotes[(c)].text | Deutéronome 10:4. Scripsitque in tabulis, juxta id quod priùs scr… | Deutéronome 10:4. Scripsítque in tabulis, juxta id quod priùs scr… |
+| 0576 | verses[2].latin | …ut ascendas statim in montem Sinaï, stabisque mecum super verticem montis. | …ut ascendas statim in montem Sinaï, stabísque mecum super verticem montis. |
+| 0577 | commentary[2].latin_quote | STETIT MOYSES CUM EO, INVOGANS NOMEN DOMINI. | STETIT MOYSES CUM EO, INVOCANS NOMEN DOMINI. |
+| 0577 | commentary[3].french_commentary | C'est une prière que Moïse^{(e)} fait à Dieu, dans le moment que Dieu passe devant la caverne. Mais l'Hébreu fait un sens qui paraît contraire à cel… | C'est une prière que Moïse fait à Dieu, dans le moment que Dieu passe devant la caverne. Mais l'Hébreu^{(e)} fait un sens qui paraît contraire à cel… |
+| 0578 | verses[7].latin | …quitatem, et scelera, atque peccata nullusque apud te per se innocens est : Qui r… | …quitatem, et scelera, atque peccata nullúsque apud te per se innocens est : Qui r… |
+| 0579 | commentary[1].french_commentary | …ieu : _Omnes peccaverunt, et egent gloria Dei._^{(a)} On peut aussi l'entendre se… | …ieu : _Omnes peccaverunt, et egent gloriâ Dei._^{(a)} On peut aussi l'entendre se… |
+| 0579 | verses[8].latin | Festinansque Moyses, curvatus est pronus in terr… | Festinusque Moyses, curvatus est pronus in terr… |
+| 0580 | commentary[3].french_commentary | Les Septante mettent _Gergeseum_, qui n'est pas dans la Vulgate. Cett… | Les Septante mettent _Gergesæum_, qui n'est pas dans la Vulgate. Cett… |
+| 0580 | verses[13].latin | …as eorum destrue, confringe statuas, lucosque succide. | …as eorum destrue, confringe statuas, lucósque succide. |
+| 0580 | verses[15].latin | …neas pactum cum hominibus illarum regionem : ne, cum fornicati fuerint cum Diis suis, et ad… | …neas pactum cum hominibus illarum regionum : ne, cùm fornicati fuerint cum Diis suis, et ad… |
+| 0581 | verses[18].latin | …m Azymorum custodies. Septem diebus vesceris azymis, sicut præcepi tibi, in tempore mensis novorum : mense enim veris temporis egressus es de Ægypto. | …m Azymorum custodies. Septem diebus vescêris azymis, sicut præcepi tibi, in tempore mensis novorum : mense enim verni temporis egressus es de Ægypto. |
+| 0582 | verses[19].latin | …de cunctis animantibus, tam de bobus, quam de ovibus meum erit. | …de cunctis animantibus, tam de bobus, quàm de ovibus meum erit. |
+| 0583 | verses[23].latin | …n conspectu omnipotentis Domini Dei Israel. | …n conspectu omnipotentis Domini Dei Israël. |
+| 0583 | verses[24].latin | Cum enim tulero gentes a facie tua, et dilatavero terminos tuos,… | Cùm enim tulero gentes à facie tua, et dilatavero terminos tuos,… |
+| 0583 | verses[25].latin | …nguinem hostiæ meæ : neque residebit mane de victima solemnitatis Phase. | …nguinem hostiæ meæ : neque residebit manè de victima solemnitatis Phase. |
+| 0583 | verses[26].latin | …res in domo Domini Dei tui. Non coques hædum in lacte matris suæ. | …res in domo Domini Dei tui. Non coques hœdum in lacte matris suæ. |
+| 0583 | verses[27].latin | Dixitque Dominus ad Moysen : Scribe tibi verba hæc, quibus et tecum et cum Israel pepigi fœdus. | Dixítque Dominus ad Moysen : Scribe tibi verba hæc, quibus et tecum et cum Israël pepigi fœdus. |
+| 0584 | verses[29].latin | Cumque descenderet Moyses de monte Sinaï, tenebat duas tabulas testimonii, et ignorabat quod cornuta esset facies sua ex consortio … | Cúmque descenderet Moyses de monte Sinaï, tenebat duas tabulas testimonii, et ignorabat quòd cornuta esset facies sua ex consortio … |
+| 0585 | verses[30].latin | Videntes autem Aaron et filii Israel cornutam Moysi faciem, timuerunt prope accedere. | Videntes autem Aaron et filii Israël cornutam Moysi faciem, timuerunt propè accedere. |
+| 0585 | verses[31].latin | Vocatique ab eo reversi sunt, tam Aaron, quam principes synagogæ. Et postquam locutu… | Vocatíque ab eo reversi sunt, tam Aaron, quàm principes synagogæ. Et postquam locutu… |
+| 0586 | commentary[1].french_commentary | …e Législateur des Hébreux, et d'autres Divinités Païennes ; comme Hercule, Mercure e… | …e Législateur des Hébreux, et d'autres Déités Païennes ; comme Hercule, Mercure e… |
+| 0586 | commentary[1].verse_ref | 29 | 29 |
+| 0588 | verses[1].latin | Igitur congregata omni turba filiorum Israel, dixit ad eos : Hæc sunt quæ jussit Do… | Igitur congregatâ omni turbâ filiorum Israël, dixit ad eos : Hæc sunt quæ jussit Do… |
+| 0588 | verses[4].latin | Et ait Moyses ad omnem cœtum filiorum Israel : Iste est sermo quem præcepit Dominus… | Et ait Moyses ad omnem catervam filiorum Israël : Iste est sermo quem præcepit Dominus… |
+| 0589 | verses[10].latin | Quisquis vestrum sapiens est, veniat, et faciat quod Do… | Quisquis vestrûm sapiens est, veniat, et faciat quod Do… |
+| 0589 | verses[6].latin | Hyacinthum et purpuram, coccumque bis tinctum, et byssum : pilos capr… | Hyacinthum et purpuram, coccúmque bis tinctum, et byssum : pilos capr… |
+| 0589 | verses[7].latin | Pellesque arietum rubricatas, et janthinas, l… | Pellésque arietum rubricatas, et janthinas, l… |
+| 0589 | verses[9].latin | Lapides onychinos, et gemmas ad ornandum superhumerale et rationale. | Lapides onychinos, et gemmas ad ornatum superhumeralis et rationalis. |
+| 0590 | verses[20].latin | Egressaque omnis multitudo filiorum Israël de c… | Egressáque omnis multitudo filiorum Israël de c… |
+| 0590 | verses[21].latin | Obtulerunt mente promptissima atque devota primitias Domino, ad faciendum opus Tab… | Obtulerunt mente promptissimâ atque devotâ primitias Domino, ad faciendum opus Tab… |
+| 0591 | verses[23].latin | …is habebat hyacinthum, et purpuram, coccumque bis tinctum, byssum, et pilos capra… | …is habebat hyacinthum, et purpuram, coccúmque bis tinctum, byssum, et pilos capra… |
+| 0591 | verses[24].french | …ffrirent au Seigneur, avec des bois de setim, pour les divers usages _auxquels on… | …ffrirent au Seigneur, avec des bois de sétim, pour les divers usages _auxquels on… |
+| 0591 | verses[24].latin | …ærisque metalla obtulerunt Domino ; lignaque setim in varios usus. | …ærisque metalla obtulerunt Domino ; lignáque setim in varios usus. |
+| 0592 | verses[26].latin | Et pilos caprarum : sponte propria cuncta tribuentes. | Et pilos caprarum : sponte propriâ cuncta tribuentes. |
+| 0592 | verses[27].latin | Principes vero obtulerunt lapides onychinos, et gemmas… | Principes verò obtulerunt lapides onychinos, et gemmas… |
+| 0593 | commentary[2].french_commentary | …dent de l'esprit, (_ou de l'invention_) Et pour instruire les autres._ | …dent de l'esprit, (_ou de l'invention_) (℣. 34.) Et pour instruire les autres._ |
+| 0593 | commentary[2].latin_quote | …IDQUID FABRE ADINVENIRI POTEST, (℣. 34.) | …IDQUID FABRE ADINVENIRI POTEST, (℣. 34.) DEDIT IN CORDE EJUS. |
+| 0593 | verses[29].latin | Omnes viri et mulieres mente devota obtulerunt donaria, ut fierent opera qu… | Omnes viri et mulieres mente devotâ obtulerunt donaria, ut fierent opera qu… |
+| 0593 | verses[30].latin | Dixitque Moyses ad filios Israel : Ecce vocavit Dominus ex nomine Besel… | Dixítque Moyses ad filios Israël : Ecce vocavit Dominus ex nomine Besel… |
+| 0593 | verses[31].latin | Implevitque eum Spiritu Dei, sapientiâ et intel… | Implevítque eum Spiritu Dei, sapientiâ et intel… |
+| 0593 | verses[33].latin | …bus, et opere carpentario, quidquid fabre adinveniri potest. | …bus, et opere carpentario, quidquid fabrè adinveniri potest, |
+| 0593 | verses[35].latin | …ii, ac plumarii, de hyacintho, ac purpura, coccoque bis tincto, et bysso, et texant omni… | …ii, ac plumarii, de hyacintho, ac purpurâ, coccóque bis tincto, et bysso, et texant omni… |
+| 0594 | commentary[1].verse_ref | 35 | 35 |
+| 0594 | commentary[2].verse_ref | 3 | 3 |
+| 0594 | commentary[3].verse_ref | 4 | 4 |
+| 0594 | verses[1].latin | …pientiam et intellectum, ut scirent fabre operari quæ in usus Sanctuarii necessar… | …pientiam et intellectum, ut scirent fabrè operari quæ in usus Sanctuarii necessar… |
+| 0594 | verses[2].latin | Cumque vocasset eos Moyses, et omnem erudi… | Cúmque vocasset eos Moyses, et omnem erudi… |
+| 0594 | verses[3].latin | …didit eis universa donaria filiorum Israel. Qui cum instarent operi, quotidie mane vota populus offerebat. | …didit eis universa donaria filiorum Israël. Qui cùm instarent operi, quotidie manè vota populus offerebat. |
+| 0595 | commentary[1].french_commentary | …ue tout ce qui est dans les Chapitres 36 et 37 et une partie du 38 et tout le 39 ne… | …ue tout ce qui est dans les Chapitres 36, 37 et une partie du 38 et tout le 39 ne… |
+| 0595 | commentary[1].verse_ref | 4 | 4 |
+| 0595 | verses[10].latin | Conjunxitque cortinas quinque, alteram alteri, e… | Conjunxítque cortinas quinque, alteram alteri, e… |
+| 0595 | verses[5].latin | Dixerunt Moysi : Plus offert populus quam necessarium est. | Dixerunt Moysi : Plus offert populus quàm necessarium est. |
+| 0595 | verses[6].latin | …Nec vir nec mulier quidquam offerat ultra in opere Sanctuarii. Sicque cessatum est a muneribus offerendis, | …Nec vir nec mulier quidquam offerat ultrà in opere Sanctuarii. Sicque cessatum est à muneribus offerendis, |
+| 0595 | verses[7].latin | Eo quod oblata sufficerent et superabundarent. | Eò quòd oblata sufficerent et superabundarent. |
+| 0595 | verses[8].latin | Feceruntque omnes corde sapientes ad explendum opus Tabernaculi, cortinas decem, de bysso retorta, et hyacintho, et purpura, coccoque bis tincto, opere vario et arte polymita : | Fecerúntque omnes corde sapientes ad explendum opus Tabernaculi, cortinas decem, de bysso retortâ, et hyacintho, et purpurâ, coccóque bis tincto, opere vario et arte polymitâ : |
+| 0596 | verses[16].latin | Quorum quinque junxit seorsum, et sex alia separatim. | Quorum quinque junxit seorsùm, et sex alia separatim. |
+| 0596 | verses[19].latin | …uli de pellibus arietum rubricatis : aliudque desuper velamentum de pellibus jant… | …uli de pellibus arietum rubricatis : aliúdque desuper velamentum de pellibus jant… |
+| 0596 | verses[20].french | On fit aussi des ais de bois de setim, qui étaient dressés autour du Taber… | On fit aussi des ais de bois de sétim, qui étaient dressés autour du Taber… |
+| 0597 | verses[23].latin | E quibus vigint ad plagam meridianam erant contra austr… | E quibus viginti ad plagam meridianam erant contra austr… |
+| 0597 | verses[25].latin | …m quoque Tabernaculi quæ respicit ad aqu'ilonem, fecit viginti tabulas, | …m quoque Tabernaculi quæ respicit ad aquilonem, fecit viginti tabulas, |
+| 0597 | verses[27].latin | Contra occidentem vero, id est, ad eam partem Tabernaculi, quæ… | Contra occidentem verò, id est, ad eam partem Tabernaculi, quæ… |
+| 0597 | verses[28].latin | …as per singulos angulos Tabernaculi retro, | …as per singulos angulos Tabernaculi retrò, |
+| 0597 | verses[29].latin | Quæ junctæ erant a deorsum usque rursum, et in unam compaginem pariter fereban… | Quæ junctæ erant à deorsùm usque sursùm, et in unam compaginem pariter fereban… |
+| 0597 | verses[30].latin | …l tabulæ, et haberent bases argenteas sedecim, binas scilicet bases sub singulis… | …l tabulæ, et haberent bases argenteas sexdecim, binas scilicet bases sub singulis… |
+| 0597 | verses[31].french | On fit de plus cinq barres de bois de setim, pour tenir ensemble les ais d'un cô… | On fit de plus cinq barres de bois de sétim, pour tenir ensemble les ais d'un cô… |
+| 0597 | verses[34].latin | …arum argenteis. Et circulos eorum fecit æreos, per quos vectes induci possent : q… | …arum argenteis. Et circulos eorum fecit aureos, per quos vectes induci possent : q… |
+| 0598 | commentary[1].french_commentary | On ne voit rien de cette barre dans la Vu… | L'on ne voit rien de cette barre dans la Vu… |
+| 0598 | commentary[3].latin_quote | BASES EARUM FUSIT ÆNEAS. | BASES EARUM FUDIT ÆNEAS. |
+| 0598 | verses[35].latin | Fecit et velum de hyacintho, et purpura, vermiculo, ac bysso retorta, opere polymitario, varium atque distin… | Fecit et velum de hyacintho, et purpurâ, vermiculo, ac bysso retortâ, opere polymitario, varium atque distin… |
+| 0598 | verses[36].french | …fit de plus quatre colonnes de bois de setim, qu'on couvrit de lames d'or, avec l… | …fit de plus quatre colonnes de bois de sétim, qu'on couvrit de lames d'or, avec l… |
+| 0598 | verses[37].latin | Fecit et tentorium in introitu Tabernaculi ex hyacintho, purpura, vermiculo, byssoque retorta, opere plumarii. | Fecit et tentorium in introïtu Tabernaculi ex hyacintho, purpurâ, vermiculo, byssóque retortâ, opere plumarii. |
+| 0598 | verses[38].latin | …m capitibus suis, quas operuit auro, basesque earum fudit æneas. | …m capitibus suis, quas operuit auro, basésque earum fudit æneas. |
+| 0599 | commentary[1].chapter | 36 | 37 |
+| 0599 | commentary[1].french_commentary | Poru la description de l'Arche, et du propit… | Pour la description de l'Arche, et du propit… |
+| 0599 | commentary[1].verse_ref | 38 | 0 |
+| 0600 | verses[10].latin | …biti, quæ habebat in altitudine cubitum et semisse. | …biti, quæ habebat in altitudine cubitum ac semissem. |
+| 0600 | verses[11].latin | Circumdeditque eam auro mundissimo, et fecit illi … | Circumdedítque eam auro mundissimo, et fecit illi … |
+| 0600 | verses[12].latin | Ipsique labio coronam auream interrasilem qu… | Ipsíque labio coronam auream interrasilem qu… |
+| 0600 | verses[13].french | Il fit jeter en fonte deux anneaux d'or, qu'il plaça aux quatre co… | Il fit jeter en fonte quatre anneaux d'or, qu'il plaça aux quatre co… |
+| 0600 | verses[14].latin | Contra coronam ; misitque in eos vectes, ut possit mensa port… | Contra coronam ; misítque in eos vectes, ut possit mensa port… |
+| 0600 | verses[17].latin | … ductile de auro mundissimo. De cujus veste calami, scyphi, sphærulæque, ac lilia… | … ductile de auro mundissimo. De cujus vecte calami, scyphi, sphærulæque, ac lilia… |
+| 0601 | commentary[1].verse_ref | 16 | 16 |
+| 0601 | commentary[2].verse_ref | 25 | 25 |
+| 0601 | verses[20].french | … forme de noix, accompagnées chacune de la pomme, et de son lys ; | … forme de noix, accompagnées chacune de sa pomme, et de son lys ; |
+| 0601 | verses[20].latin | In ipso autem veste erant quatuor scyphi in nucis modum, … | In ipso autem vecte erant quatuor scyphi in nucis modum, … |
+| 0601 | verses[21].latin | …simul sex fiunt calami procedentes de veste una. | …simul sex fiunt calami procedentes de vecte uno. |
+| 0601 | verses[22].latin | … et calami ex ipso erant, universa ductionis ex auro purissimo. | … et calami ex ipso erant, universa ductilia ex auro purissimo. |
+| 0601 | verses[25].latin | Fecit et Altare thymiāmatis de lignis setim, per quadrum singulos habens cubitos, et in altitudine duos : e cujus angulis procedebant cornua. | Fecit et Altare thymiamatis de lignis setim, per quadrum singulos habens cubitos, et in altitudine duos : è cujus angulis procedebant cornua. |
+| 0602 | chapter_summary | … holocaustes. Voyez plus haut, Chapitre 38:1. Du vaisseau d'airain pour se laver. Voyez Chapitre 30:18. Et du Parvis. Voyez Chapitre 27:4 et suivants. | … holocaustes. Voyez plus haut, Chapitre 27:1. Du vaisseau d'airain pour se laver. Voyez Chapitre 30:18. Et du Parvis. Voyez Chapitre 27:9 et suivants. |
+| 0602 | verses[4].latin | …ticulamque ejus in modum retis fecit æneum, et subter eam in Altaris medio arulam… | …ticulamque ejus in modum retis fecit æneam, et subter eam in Altaris medio arulam… |
+| 0603 | commentary[1].french_commentary | …u marquait un foyer, sur le Chapitre 27:14. Les Septante ont ici quelques différe… | …u marquait un foyer, sur le Chapitre 27:4. Les Septante ont ici quelques différe… |
+| 0603 | verses[6].french | Ces bâtons étaient aussi de bois de setim, et couverts de lames d'airain. | Ces bâtons étaient aussi de bois de sétim, et couverts de lames d'airain. |
+| 0603 | verses[7].latin | …at solidum, sed cavum ex tabulis, et intus vacuum. | …at solidum, sed cavum ex tabulis, et intùs vacuum. |
+| 0604 | commentary[1].verse_ref | 8 | 8 |
+| 0604 | verses[9].latin | …ali plaga erant tentoria de bysso retorta, cubitorum centum. | …ali plaga erant tentoria de bysso retortâ, cubitorum centum. |
+| 0605 | commentary[1].french_commentary | … temperabantur ; donec argenteis uti cœpère et ancillæ._ En Orient encore aujourd… | … temperabantur ; donec argenteis uti cœpere et ancillæ._ En Orient encore aujourd… |
+| 0605 | verses[10].latin | …uis, capita columnarum, et tota operis cœlatura, argentea. | …uis, capita columnarum, et tota operis cælatura, argentea. |
+| 0605 | verses[11].latin | Equè ad septentrionalem plagam, tentoria, columnæ, basessque, et capita columnarum, ejusdem mens… | Æquè ad septentrionalem plagam, tentoria, columnæ, basésque, et capita columnarum, ejusdem mens… |
+| 0605 | verses[12].latin | In ea vero plaga quæ ad occidentem respicit, fuerunt tentoria cubitorum quinquaginta, columnæ decem cum basibus suis æneis, et capita columnarum, et tota operis cœlatura, argentea. | In ea verò plaga quæ ad occidentem respicit, fuerunt tentoria cubitorum quinquaginta, columnæ decem cum basibus suis æneæ, et capita columnarum, et tota operis cælatura, argentea. |
+| 0605 | verses[15].latin | …im æquè cubitorum erant tentoria, columneque tres, et bases totidem. | …im æquè cubitorum erant tentoria, columnæque tres, et bases totidem. |
+| 0605 | verses[16].latin | Cuncta atrii tentoria byssus retorta tegebat. | Cuncta atrii tentoria byssus retorta texuerat. |
+| 0606 | commentary[2].french_commentary | Voyez les Chapitres 26:32, 27:11-12 et 37:38. | Voyez les Chapitres 26:32, 27:11-12 et 36:38. |
+| 0606 | verses[17].latin | Bases columnarum fuere æneæ, capita autem earum cum cunctis … | Bases columnarum fuêre æneæ, capita autem earum cum cunctis … |
+| 0606 | verses[18].latin | Et in introitu ejus opere plumario fecit tentorium ex hyacintho, purpura, vermiculo ac bysso retorta, quod habebat viginti cubitos in longitudine, altitudo vero quinque cubitorum erat, juxta mensuram,… | Et in introïtu ejus opere plumario fecit tentorium ex hyacintho, purpurâ, vermiculo ac bysso retortâ, quod habebat viginti cubitos in longitudine, altitudo verò quinque cubitorum erat, juxta mensuram,… |
+| 0606 | verses[19].latin | Columnæ autem in ingressu fuere quatuor cum basibus æneis, capitáque … | Columnæ autem in ingressu fuêre quatuor cum basibus æneis, capitáque … |
+| 0606 | verses[20].french | …e, et au parvis tout autour, étaient d'argent. | …e, et au parvis tout autour, étaient d'airain. |
+| 0606 | verses[23].latin | …us, atque plumarius ex hyacintho, purpura, vermiculo et bysso. | …us, atque plumarius ex hyacintho, purpurâ, vermiculo et bysso. |
+| 0607 | commentary[2].french_commentary | …l y en eut vingt-neuf talents, sept cents trente sicles. Les Septante de Rome mettent vingt-neuf talents, et sept cents vingt sicles d'or.^{(b)} On voit au ver… | …l y en eut vingt-neuf talents, sept cent trente sicles. Les Septante de Rome mettent vingt-neuf talents, et sept cent vingt sicles d'or.^{(b)} On voit au ver… |
+| 0607 | commentary[2].french_translation | Vingt-neuf talents, et sept cents trente sicles. | Vingt-neuf talents, et sept cent trente sicles. |
+| 0607 | commentary[3].french_commentary | …mme de cent talents,^{(c)} dix-sept cents soixante et quinze sicles d'argent, qui furent employés comme il est marqué aux versets 27 et 28. La Vulgate a abrégé ici le récit de Moïse ; ce qui le rend plus obscur qu'il ne l'est dans le Texte original. Voici ce qu'il porte à la lettre : _Et l'argent qui fut donné par ceux dont on fit le dénombrement, fut de cent talents, dix-sept cents soixante et quinze sicles, du poids du … | …mme de cent talents,^{(c)} dix-sept cent soixante et quinze sicles d'argent, qui furent employés comme il est marqué aux versets 27 et 28. La Vulgate a abrégé ici le récit de Moïse ; ce qui le rend plus obscur qu'il ne l'est dans le Texte original. Voici ce qu'il porte à la lettre : _Et l'argent qui fut donné par ceux dont on fit le dénombrement, fut de cent talents, dix-sept cent soixante et quinze sicles, du poids du … |
+| 0607 | verses[24].french | …, était de vingt-neuf talents, sept cents trente sicles, selon la mesure du Sanct… | …, était de vingt-neuf talents, sept cent trente sicles, selon la mesure du Sanct… |
+| 0607 | verses[25].french | …montait à six cent trois mille cinq cents cinquante hommes en âge de porter les armes. | …montait à six cent trois mille cinq cent cinquante hommes en âge de porter les armes ; |
+| 0607 | verses[25].latin | …utem ab his qui transierunt ad numerum, a viginti annis et supra, de sexcentis tribus millibus et quinge… | …utem ab his qui transierunt ad numerum, à viginti annis et suprà, de sexcentis tribus millibus et quinge… |
+| 0607 | verses[26].latin | Fuerunt præterea centum talenta argenti, è quibus confla… | Fuerunt prætereà centum talenta argenti, è quibus confla… |
+| 0608 | commentary[3].french_commentary | …aient l'entrée du Saint, Chapitres 26:32-37 et 36:36-38. Les chapiteaux de toutes les autres … | …aient l'entrée du Saint, Chapitres 26:32, 37 et 36:36, 38. Les chapiteaux de toutes les autres … |
+| 0608 | verses[28].french | Et des mille sept cents soixante et quinze _sicles d'argent_, i… | Et des mille sept cent soixante et quinze _sicles d'argent_, i… |
+| 0608 | verses[29].latin | …ginta : duo millia, et quadringenti supra sicli, | …ginta : duo millia, et quadringenti suprà sicli, |
+| 0609 | commentary[1].french_commentary | …ts sicles_. D'autres mettent, trois cents soixante et dix talents, et deux mille quatre cents sicles. Les autres Interprètes Grecs, quatre cents soixante et dix talents, et deux mille … | …ts sicles_. D'autres mettent, trois cent soixante et dix talents, et deux mille quatre cents sicles. Les autres Interprètes Grecs, quatre cent soixante et dix talents, et deux mille … |
+| 0609 | verses[1].latin | De hyacintho vero et purpura, vermiculo ac bysso, fecit vestes, quib… | De hyacintho verò et purpurâ, vermiculo ac bysso, fecit vestes, quib… |
+| 0609 | verses[2].latin | …erhumerale de auro, hyacintho, et purpura, coccoque bis tincto, et bysso retorta, | …erhumerale de auro, hyacintho, et purpurâ, coccóque bis tincto, et bysso retortâ, |
+| 0609 | verses[30].french | … on en fit aussi l'Autel de cuivre avec la grille, et tous les vases qui devaient… | … on en fit aussi l'Autel de cuivre avec sa grille, et tous les vases qui devaient… |
+| 0609 | verses[30].latin | … et Altare æneum cum craticula sua, omniaque vasa quæ ad usum ejus pertinent, | … et Altare æneum cum craticula sua, omniáque vasa quæ ad usum ejus pertinent, |
+| 0609 | verses[31].latin | Et bases atrii, tam in circuitu, quam in ingressu ejus, et paxilli Tabernacu… | Et bases atrii, tam in circuitu, quàm in ingressu ejus, et paxilli Tabernacu… |
+| 0610 | commentary[1].french_commentary | …au Tabernacle. Voyez Exode Chapitre 28:4, 29 et suiv. | …au Tabernacle. Voyez Exode Chapitre 28:4 ; 29:29, etc. |
+| 0610 | verses[3].latin | Opere polymito ; inciditque bracteas aureas, et extenuavit in fila, ut possent torqueri cum priorum colorum subtegmine. | Opere polymitario ; incidítque bracteas aureas, et extenuavit in fila, ut possent torqueri cum priorum colorum subtegmine, |
+| 0610 | verses[6].latin | … inclusos auro, et sculptos arte gemmaria, nominibus filiorum Israel : | … inclusos auro, et sculptos arte gemmariâ, nominibus filiorum Israël : |
+| 0610 | verses[7].latin | Posuitque eos in lateribus superhumeralis, in monimentum filiorum Israel, sicut præceperat Dominus Moysi. | Posuítque eos in lateribus superhumeralis, in monimentum filiorum Israël, sicut præceperat Dominus Moysi. |
+| 0610 | verses[8].latin | …perhumeralis, ex auro, hyacintho, purpura, coccoque bis tincto, et bysso retorta. | …perhumeralis, ex auro, hyacintho, purpurâ, coccóque bis tincto, et bysso retortâ. |
+| 0611 | commentary[1].french_commentary | …même pratique : _Statuam ante Aras aurata fronte juvencum._ On remarque dans les … | …même pratique : _Statuam ante Aras auratâ fronte juvencum._ On remarque dans les … |
+| 0611 | footnotes[(c)].text | Énéide, livre 10. | Énéide, livre 9. |
+| 0611 | footnotes[(d)].text | Odyssée, livre 17. Πλοχμοί θ' οἳ χρυσῷ τε καὶ … | Iliade, livre 17. Πλοχμοί θ' οἳ χρυσῷ τε καὶ … |
+| 0611 | verses[12].latin | In tertio, ligurius, achates, et amethystus. | In tertio, ligurius, achates, et amethistus. |
+| 0611 | verses[14].latin | Ipsique lapides duodecim sculpti erant nominibus duodecim Tribuum Israel, singuli per nomina singulorum. | Ipsíque lapides duodecim sculpti erant nominibus duodecim Tribuum Israël, singuli per nomina singulorum. |
+| 0611 | verses[16].latin | Et duos uncinos, totidemque annulos aureos. Porro annulos posuerunt in utroque latere rat… | Et duos uncinos, totidémque annulos aureos. Porrò annulos posuerunt in utroque latere rat… |
+| 0611 | verses[18].latin | Hæc et ante et retro ita conveniebant sibi, ut superhumerale… | Hæc et ante et retrò ita conveniebant sibi, ut superhumerale… |
+| 0612 | commentary[1].verse_ref | 18 | 18 |
+| 0612 | commentary[2].verse_ref | 26 | 26 |
+| 0612 | verses[19].french | Et serrés auprès de la ceinture, et si fortement liés par le ruban d'hyacinthe … | Et serrés auprès de la ceinture, et fortement liés par le ruban d'hyacinthe … |
+| 0612 | verses[19].latin | Stricta ad balteum, et annulis fortius copulata, quos jungebat vitta hyacinthina, ne laxa fluerent, et a se invicem moverentur, sicut præcepit D… | Stricta ad balteum, et annulis fortiùs copulata, quos jungebat vitta hyacinthina, ne laxa fluerent, et à se invicem moverentur, sicut præcepit D… |
+| 0612 | verses[22].latin | Deorsum autem ad pedes mala punica ex hyacintho, purpura, vermiculo, ac bysso retorta : | Deorsùm autem ad pedes mala punica ex hyacintho, purpurâ, vermiculo, ac bysso retortâ : |
+| 0612 | verses[23].latin | Et tintinnabula de aere purissimo, quæ posuerunt inter malogran… | Et tintinnabula de auro purissimo, quæ posuerunt inter malogran… |
+| 0613 | verses[27].french | Et des caleçons de lin, et de byssus. | Et des caleçons de lin, et de byssus, |
+| 0613 | verses[28].french | …e, d'écarlate teinte deux fois, travaillez selon l'art du brodeur ; comme il avait… | …e, d'écarlate teinte deux fois, travaillés selon l'art du brodeur ; comme il avait… |
+| 0613 | verses[28].latin | Cingulum vero de bysso retorta, hyacintho, purpura, ac vermiculo bis tincto, arte plumaria, sicut præceperat Dominus Moysi. | Cingulum verò de bysso retortâ, hyacintho, purpurâ, ac vermiculo bis tincto, arte plumariâ, sicut præceperat Dominus Moysi. |
+| 0613 | verses[29].latin | …venerationis de auro purissimo, scripseruntque in ea opere gemmario : SANCTUM DOM… | …venerationis de auro purissimo, scripserúntque in ea opere gemmario : SANCTUM DOM… |
+| 0613 | verses[30].latin | Et strinxerunt eam cum mitra vitta hyacinthina, sicut præceperat Dominus Moysi. | Et strinxerunt eam cum mitra vittâ hyacinthinâ, sicut præceperat Dominus Moysi. |
+| 0613 | verses[31].latin | … Tabernaculi et tecti testimonii : feceruntque filii Israel cuncta quæ præceperat Dominus Moysi. | … Tabernaculi et tecti testimonii : fecerúntque filii Israël cuncta quæ præceperat Dominus Moysi. |
+| 0614 | verses[38].latin | Et tentorium in introitu Tabernaculi : | Et tentorium in introïtu Tabernaculi : |
+| 0614 | verses[40].latin | Tentorium in introitu atrii, funiculumque illius et paxillos. Nihil ex vasis d… | Tentorium in introïtu atrii, funiculósque illius et paxillos. Nihil ex vasis d… |
+| 0614 | verses[42].latin | Obtulerunt filii Israel, sicut præceperat Dominus. | Obtulerunt filii Israël, sicut præceperat Dominus. |
+| 0615 | commentary[1].verse_ref | 43 | 43 |
+| 0615 | commentary[2].verse_ref | 2 | 2 |
+| 0615 | commentary[3].verse_ref | 4 | 4 |
+| 0615 | verses[1].latin | Locutusque est Dominus ad Moysen, dicens : | Locutúsque est Dominus ad Moysen, dicens : |
+| 0615 | verses[2].latin | Mense primo, prima die mensis, eriges Tabernaculum testimo… | Mense primo, primâ die mensis, eriges Tabernaculum testimo… |
+| 0615 | verses[3].latin | Et pones in eo Arcam, dimittesque ante illam velum. | Et pones in eo Arcam, dimittésque ante illam velum. |
+| 0615 | verses[4].latin | Et illata mensa, pones super eam quæ rite præcepta sunt. Candelabrum stabit cum l… | Et illatâ mensâ, pones super eam quæ ritè præcepta sunt. Candelabrum stabit cum l… |
+| 0616 | verses[12].latin | …res Tabernaculi testimonii, et lotos aqua, | …res Tabernaculi testimonii, et lotos aquâ, |
+| 0616 | verses[7].latin | …ltare et Tabernaculum, quod implebis aqua. | …ltare et Tabernaculum, quod implebis aquâ. |
+| 0617 | verses[14].latin | Fecitque Moyses omnia quæ præceperat Dominus… | Fecítque Moyses omnia quæ præceperat Dominus… |
+| 0617 | verses[15].latin | Igitur mense primo anni secundi, prima die mensis, collocatum est Tabernaculum… | Igitur mense primo anni secundi, primâ die mensis, collocatum est Tabernaculum… |
+| 0617 | verses[16].latin | Erexitque Moyses illud, et posuit tabulas, ac bases, et vectes, statuitque columnas, | Erexítque Moyses illud, et posuit tabulas, ac bases, et vectes, statuítque columnas, |
+| 0617 | verses[17].latin | …andit tectum super Tabernaculum, impositoque desuper operimento, sicut Dominus im… | …andit tectum super Tabernaculum, impositóque desuper operimento, sicut Dominus im… |
+| 0617 | verses[18].latin | Posuit et testimonium in Arca, subdiitis infra vectibus, et oraculum desuper. | Posuit et testimonium in Arca, subditis infrà vectibus, et oraculum desuper. |
+| 0617 | verses[19].latin | Cumque intulisset Arcam in Tabernaculum, a… | Cúmque intulisset Arcam in Tabernaculum, a… |
+| 0618 | commentary[1].french_commentary | …et un dragon des orgies de Bacchus Bassacus ; et de plus, des grenades, une corde… | …et un dragon des orgies de Bacchus Bassarus ; et de plus, des grenades, une corde… |
+| 0618 | verses[22].latin | … candelabrum in Tabernaculo testimonii, e regione mensæ, in parte australi, | … candelabrum in Tabernaculo testimonii, è regione mensæ, in parte australi, |
+| 0618 | verses[28].french | …ge, et l'Autel ; et l'ayant rempli d'eau. | …ge, et l'Autel ; et l'ayant rempli d'eau, |
+| 0618 | verses[28].latin | …testimonii, et Altare, implens illud aqua. | …testimonii, et Altare, implens illud aquâ. |
+| 0618 | verses[30].latin | Cum ingrederentur Tectum foederis, et acce… | Cùm ingrederentur Tectum foederis, et acce… |
+| 0619 | verses[34].latin | …m deserebat, proficiscebantur filii Israel per turmas suas. | …m deserebat, proficiscebantur filii Israël per turmas suas. |
+| 0619 | verses[36].latin | Nubes quippe Domini incubabat per diem Tabernaculo, et ignis in nocte, videntibus cunctis populis Israel, per cunctas mansiones suas. | Nubes quippè Domini incubabat per diem Tabernaculo, et ignis in nocte, videntibus cunctis populis Israël, per cunctas mansiones suas. |
