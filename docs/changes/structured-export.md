@@ -6,12 +6,12 @@ scripts using them.
 
 | Book | Pages incl. intro | Changed | Comments after joining | References resolved | Unlinked candidates | Errata placed | Words in both outputs |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Genesis | 874 | 389 | 1,257 | 1,649 | 223 | 0 | 409,984 |
+| Genesis | 874 | 391 | 1,257 | 1,649 | 223 | 0 | 409,983 |
 | Exodus | 613 | 57 | 925 | 1,649 | 186 | 0 | 311,531 |
 | Leviticus | 357 | 136 | 659 | 708 | 79 | 60 | 170,322 |
 | Judith | 131 | 22 | 210 | 327 | 25 | 11 | 61,053 |
 | Esther | 130 | 17 | 198 | 246 | 45 | 0 | 61,464 |
-| Total | 2,105 | 621 | 3,249 | 4,579 | 558 | 71 | 1,014,354 |
+| Total | 2,105 | 623 | 3,249 | 4,579 | 558 | 71 | 1,014,353 |
 
 ## What changed on the pages
 
@@ -37,6 +37,7 @@ optional titles. Introduction notes need only a marker and text.
 | Italics repaired in joined comments | 4 | Genesis 380, 483, 548 to 549 and Exodus 199 to 200. Restored the page split in « Dominus ». |
 | Printed call restored | 1 | Genesis 481, (f) after ISMÆL |
 | Editorial link without a printed call | 1 | Genesis 716, (c) תוף belongs to the comment on the tympanum. Neither scan shows the call. |
+| Approved transcription corrections | 2 | Genesis 589, `wheval` to `cheval`. Genesis 882, `Iaad` to `laad`, completing `Galaad` from p881. |
 
 The scan shows one paragraph in Exodus 523. The retained comment reads « Livre, comme ».
 The discarded duplicate had this punctuation, transcribed here in full for comparison.
@@ -55,7 +56,8 @@ other works. Use `join_book.py --review-refs` for the context and wording of eve
 ## Checks and limits
 
 - The before-snapshot outside the repository matched all pages after accounting for the
-  listed metadata, duplicate, spacing and markup changes. No wording changed. A second
+  listed metadata, duplicate, spacing and markup changes. The two Genesis readings
+  above were corrected separately after the migration, with approval. A second
   migration had nothing to do. Both the local checker and a Draft 2020-12 validator passed.
 - All 1,744 joins undo to the page texts in order. Six remove repeated fragments, for
   example « cérémonies » followed by « nies ». The 20 random joins and 50 random resolved

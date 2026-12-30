@@ -11,8 +11,8 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
 - [x] Italics checked on the scans in Genesis 10:9, 16:13, 20:16 and Exodus 12:41.
   Restored (f) after ISMÆL on Genesis 481. Both scans omit the call for note (c) on
   Genesis 716. Linked the Hebrew word for drum to the comment on the tympanum.
-- [ ] Genesis p589 has `wheval` for the print's `cheval`. Both scans show `Ga-` and
-  `laad` at pp881 to 882, transcribed as `Ga-` and `Iaad`. Wording changes on hold.
+- [x] Genesis p589 now reads `cheval`. The start of p882 reads `laad`, joining
+  `Ga-` on p881 to make `Galaad`. Both readings checked against both scans.
 - [ ] Genesis 219 gives Hebrews 12:244. The scan reads « Heb. xii. 2. » and the
   Vulgate passage about Abel's blood is Hebrews 12:24. Keep the discrepancy visible
   until the reading is settled.
