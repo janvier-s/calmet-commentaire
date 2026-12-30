@@ -7,7 +7,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "19",
+      "verse_ref": 19,
       "chapter": 28,
       "latin_quote": null,
       "french_translation": null,
@@ -15,7 +15,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "19",
+      "verse_ref": 19,
       "chapter": 28,
       "latin_quote": "APPELLAVIT NOMEN URBIS BETHEL, QUÆ PRIUS LUZA VOCABATUR.",
       "french_translation": "Il donna le nom de Béthel à la ville, qui auparavant s'appelait Luza.",
@@ -72,5 +72,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "Jud. 1:22",
+      "book": "judges",
+      "chapter": 1,
+      "verse": 22
+    }
+  ]
 }

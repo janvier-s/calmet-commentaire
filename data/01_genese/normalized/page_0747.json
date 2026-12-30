@@ -29,7 +29,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "20",
+      "verse_ref": 20,
       "chapter": 33,
       "latin_quote": null,
       "french_translation": null,
@@ -37,7 +37,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "1",
+      "verse_ref": 1,
       "chapter": 34,
       "latin_quote": "EGRESSA EST AUTEM DINA… UT VIDERET MULIERES REGIONIS ILLIUS.",
       "french_translation": "Dina sortit pour voir les femmes de ce pays-là.",
@@ -45,7 +45,7 @@
     },
     {
       "commentary_id": 3,
-      "verse_ref": "2",
+      "verse_ref": 2,
       "chapter": 34,
       "latin_quote": "QUAM CUM VIDISSET SICHEM FILIUS HEMOR HEVÆI, PRINCEPS TERRÆ ILLIUS.",
       "french_translation": "Sichem fils d'Hemor Hevéen, Prince du pays, l'ayant vu.",
@@ -69,5 +69,12 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[2].french_commentary",
+      "text": "Sichem filius Hemor, Principis terræ, etc",
+      "lang": "la"
+    }
+  ]
 }

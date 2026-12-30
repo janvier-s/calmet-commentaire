@@ -8,7 +8,8 @@
       "verse_number": 2,
       "chapter": 26,
       "latin": "Custodite sabbata mea, et pavete ad Sanctuarium meum : ego Dominus.",
-      "french": "Gardez mes jours de Sabbat, et tremblez devant mon Sanctuaire ; je suis le Seigneur."
+      "french": "Gardez mes jours de Sabbat, et tremblez devant mon Sanctuaire ; je suis le Seigneur.",
+      "annotations": null
     }
   ],
   "commentary": [
@@ -69,5 +70,12 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Insignes lapides",
+      "lang": "la"
+    }
+  ]
 }

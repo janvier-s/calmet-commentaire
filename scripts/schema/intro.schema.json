@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Calmet: a page before the commentary, data/<volume>/intro/<part>/page_NNNN.json",
+  "description": "A preface or dissertation page, or a page of a chronological table. Checked by scripts/check_pages.py.",
+  "anyOf": [{ "$ref": "#/$defs/prose" }, { "$ref": "#/$defs/table" }],
+  "$defs": {
+    "language_decision": {
+      "description": "What a reader settled about words the script could not place: Latin, or (null) no other language. Read by join_book.py.",
+      "type": "object", "additionalProperties": false, "required": ["field", "text", "lang"],
+      "properties": {
+        "field": { "$ref": "#/$defs/text" }, "text": { "$ref": "#/$defs/text" }, "nth": { "type": "integer", "minimum": 1 },
+        "lang": { "enum": ["la", null] }
+      }
+    },
+    "reference_decision": {
+      "description": "What a reader settled about words in this page's text: the Bible place meant (book: a key of books.json, Vulgate numbering), or why there is none. Lists and ranges that follow are read from there. Read by join_book.py.",
+      "anyOf": [
+        {
+          "type": "object", "additionalProperties": false, "required": ["field", "text", "book", "chapter"],
+          "properties": {
+            "field": { "$ref": "#/$defs/text" }, "text": { "$ref": "#/$defs/text" }, "nth": { "type": "integer", "minimum": 1 },
+            "book": { "type": "string", "pattern": "^([1-4]-)?[a-z-]+$" }, "chapter": { "type": "integer", "minimum": 1 }, "verse": { "type": "integer", "minimum": 1 },
+            "why": { "description": "Needed where the place is not the one the words give.", "$ref": "#/$defs/text" }
+          }
+        },
+        {
+          "type": "object", "additionalProperties": false, "required": ["field", "text", "aside", "why"],
+          "properties": {
+            "field": { "$ref": "#/$defs/text" }, "text": { "$ref": "#/$defs/text" }, "nth": { "type": "integer", "minimum": 1 },
+            "aside": { "enum": ["other_work", "count", "no_place", "other_edition", "doubtful"] }, "why": { "$ref": "#/$defs/text" }
+          }
+        }
+      ]
+    },
+    "text": { "description": "Not empty, no tab, no invisible sign.", "type": "string", "pattern": "^(?=[\\s\\S]*\\S)[^\\t\\r\\u00ad\\u200b-\\u200f\\u2060\\ufeff]*$" },
+    "text_or_null": { "anyOf": [{ "type": "null" }, { "$ref": "#/$defs/text" }] },
+    "prose": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["section_title", "body_text", "footnotes"],
+      "properties": {
+        "language_decisions": { "type": "array", "items": { "$ref": "#/$defs/language_decision" } },
+        "reference_decisions": { "type": "array", "items": { "$ref": "#/$defs/reference_decision" } },
+        "section_title": { "$ref": "#/$defs/text" },
+        "body_text": { "$ref": "#/$defs/text" },
+        "footnotes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["marker", "text"],
+            "properties": {
+              "marker": { "type": "string", "pattern": "^\\(([a-z]|&)\\)$" },
+              "text": { "$ref": "#/$defs/text" }
+            }
+          }
+        }
+      }
+    },
+    "table": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "subtitle", "entries"],
+      "properties": {
+        "title": { "$ref": "#/$defs/text" },
+        "subtitle": { "$ref": "#/$defs/text_or_null" },
+        "entries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["year", "text"],
+            "properties": {
+              "year": { "anyOf": [{ "type": "null" }, { "type": "string", "pattern": "^[0-9]+$" }] },
+              "text": { "$ref": "#/$defs/text" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

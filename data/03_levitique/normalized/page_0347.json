@@ -8,31 +8,36 @@
       "verse_number": 11,
       "chapter": 27,
       "latin": "Animal immundum, quod immolari Domino non potest, si quis voverit, adducetur ante Sacerdotem :",
-      "french": "Si quelqu'un voue au Seigneur une bête impure, qui ne puisse lui être immolée, elle sera amenée devant le Prêtre."
+      "french": "Si quelqu'un voue au Seigneur une bête impure, qui ne puisse lui être immolée, elle sera amenée devant le Prêtre.",
+      "annotations": null
     },
     {
       "verse_number": 12,
       "chapter": 27,
       "latin": "Qui judicans utrum bonum, an malum sit, statuet pretium.",
-      "french": "Qui jugera si elle est bonne ou mauvaise ; et y mettra le prix."
+      "french": "Qui jugera si elle est bonne ou mauvaise ; et y mettra le prix.",
+      "annotations": null
     },
     {
       "verse_number": 13,
       "chapter": 27,
       "latin": "Quod si dare voluerit is qui offert, addet supra æstimationem quintam partem.",
-      "french": "Que si celui qui offre la bête, en veut payer le prix, il ajoutera encore un cinquième à l'estimation qui en sera faite."
+      "french": "Que si celui qui offre la bête, en veut payer le prix, il ajoutera encore un cinquième à l'estimation qui en sera faite.",
+      "annotations": null
     },
     {
       "verse_number": 14,
       "chapter": 27,
       "latin": "Homo si voverit domum suam, et sanctificaverit Domino, considerabit eam Sacerdos utrùm bona an mala sit, et juxta pretium, quod ab eo fuerit constitutum, venundabitur.",
-      "french": "Si un homme voue sa maison, et la consacre au Seigneur, le Prêtre considérera si elle est bonne ou mauvaise ; et elle sera vendue selon le prix qu'il y aura mis."
+      "french": "Si un homme voue sa maison, et la consacre au Seigneur, le Prêtre considérera si elle est bonne ou mauvaise ; et elle sera vendue selon le prix qu'il y aura mis.",
+      "annotations": null
     },
     {
       "verse_number": 15,
       "chapter": 27,
       "latin": "Sin autem ille qui voverat, voluerit redimere eam, dabit quintam partem æstimationis suprà, et habebit domum.",
-      "french": "Si celui qui a fait le vœu, la veut racheter, il ajoutera un cinquième à l'estimation qui en aura été faite ; et il aura la maison."
+      "french": "Si celui qui a fait le vœu, la veut racheter, il ajoutera un cinquième à l'estimation qui en aura été faite ; et il aura la maison.",
+      "annotations": null
     }
   ],
   "commentary": [
@@ -70,5 +75,12 @@
     }
   ],
   "footnotes": [],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[2].french_commentary",
+      "text": "Is qui offert",
+      "lang": "la"
+    }
+  ]
 }

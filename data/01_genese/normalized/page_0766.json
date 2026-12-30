@@ -36,13 +36,14 @@
       "verse_number": 26,
       "chapter": 35,
       "latin": "Filii Zelphæ ancillæ Liæ : Gad et Aser : Hi sunt filii Jacob, qui nati sunt ei in Mesopotamia Syriæ.",
-      "french": "Les fils de Zelpha, servante de Lia, sont Gad et Aser. Voilà les fils de Jacob, qui lui naquirent en Mésopotamie de Syrie."
+      "french": "Les fils de Zelpha, servante de Lia, sont Gad et Aser. Voilà les fils de Jacob, qui lui naquirent en Mésopotamie de Syrie.",
+      "annotations": null
     }
   ],
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "21",
+      "verse_ref": 21,
       "chapter": 35,
       "latin_quote": null,
       "french_translation": null,
@@ -50,7 +51,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "22",
+      "verse_ref": 22,
       "chapter": 35,
       "latin_quote": "DORMIVIT CUM BALA CONCUBINA PATRIS SUI :",
       "french_translation": "Il coucha avec Bala concubine de son père.",
@@ -58,7 +59,7 @@
     },
     {
       "commentary_id": 3,
-      "verse_ref": "26",
+      "verse_ref": 26,
       "chapter": 35,
       "latin_quote": "QUI NATI SUNT EI IN MESOPOTAMIA,",
       "french_translation": "Qui lui naquirent dans la Mésopotamie.",
@@ -110,5 +111,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "chapitre 49:4",
+      "book": "genesis",
+      "chapter": 49,
+      "verse": 4
+    }
+  ]
 }

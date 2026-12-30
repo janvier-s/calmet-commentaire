@@ -15,7 +15,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "31",
+      "verse_ref": 31,
       "chapter": 25,
       "latin_quote": null,
       "french_translation": null,
@@ -38,5 +38,21 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "chapitre 27:15",
+      "book": "genesis",
+      "chapter": 27,
+      "verse": 15
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Volenti non fit injuria",
+      "lang": "la"
+    }
+  ]
 }

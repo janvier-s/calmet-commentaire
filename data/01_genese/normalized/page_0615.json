@@ -22,7 +22,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "8",
+      "verse_ref": 8,
       "chapter": 25,
       "latin_quote": null,
       "french_translation": null,
@@ -74,5 +74,13 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[1].text",
+      "text": "chapitre 1",
+      "aside": "other_work",
+      "why": "Même endroit que la note précédente"
+    }
+  ]
 }

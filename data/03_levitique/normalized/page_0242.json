@@ -15,7 +15,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "17",
+      "verse_ref": 17,
       "chapter": 19,
       "latin_quote": null,
       "french_translation": null,
@@ -23,7 +23,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "18",
+      "verse_ref": 18,
       "chapter": 19,
       "latin_quote": "NON QUÆRAS ULTIONEM, NEC MEMOR ERIS INJURIÆ CIVIUM TUORUM.",
       "french_translation": "Ne cherchez point à vous venger, et ne conservez point le souvenir des injures de vos citoyens.",
@@ -75,5 +75,12 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Ne arguendo vindicare te velis",
+      "lang": "la"
+    }
+  ]
 }

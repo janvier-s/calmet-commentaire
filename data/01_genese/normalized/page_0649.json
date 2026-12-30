@@ -82,5 +82,20 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "verset 990",
+      "aside": "other_work",
+      "why": "Tzetzès, Chiliades"
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "footnotes[2].text",
+      "text": "In Bactris, Africa, Cyrene",
+      "lang": "la"
+    }
+  ]
 }

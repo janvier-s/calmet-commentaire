@@ -18,7 +18,7 @@
       "verse_ref": 4,
       "chapter": 10,
       "latin_quote": "CETTHIM,",
-      "french_translation": "",
+      "french_translation": null,
       "french_commentary": "ou _Kittim_. ^{(g)} Les 70. ^{(h)} traduisent : _Citios_, _Citieis_, ou _Citieos_. Et Josèphe entend l'Île de Chypre, où est la ville de _Citium_, si célèbre dans les Anciens : Il ajoute que les Hébreux nomment Chetim, les Îles, et tous les lieux maritimes. Josèphe est suivi"
     }
   ],
@@ -91,5 +91,12 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Naves Tharsis",
+      "lang": "la"
+    }
+  ]
 }

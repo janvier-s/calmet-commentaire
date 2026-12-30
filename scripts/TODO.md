@@ -2,6 +2,28 @@
 
 Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
 
+## Page checks and exports
+
+- [x] Five books checked and exported. See [the report](../docs/changes/structured-export.md)
+  for reference counts, the page changes and validation.
+- [ ] Numbers next. Check the 165 pages flagged by `check_pages.py 04_nombres` and
+  review the migration preview before applying it (RUNBOOK step 0).
+- [x] Italics checked on the scans in Genesis 10:9, 16:13, 20:16 and Exodus 12:41.
+  Restored (f) after ISMÆL on Genesis 481. Both scans omit the call for note (c) on
+  Genesis 716. Linked the Hebrew word for drum to the comment on the tympanum.
+- [x] Genesis p589 now reads `cheval`. The start of p882 reads `laad`, joining
+  `Ga-` on p881 to make `Galaad`. Both readings checked against both scans.
+- [x] Genesis 219 cites Hebrews 12:24 on Abel's blood. The erratum records the
+  print’s « Heb. xii. 2. » alongside the corrected reference.
+
+- [x] Open references and doubtful Latin settled in the five books (RUNBOOK step 9).
+- [x] Wrong numbers corrected against the scans. The printer's are in `errata.json`: Genesis p348
+  (10:22), p672 (31:15), p771 (c) (21:24), p877 (verse 23), p945 (a) (41:14; the print has XLI. 17),
+  Leviticus p272 (10:6). Our own slip: Genesis p437 (16:16).
+- [ ] Genesis p887 (d) cites 43:9, which does not fit. The verse meant is not known.
+- [x] Genesis p726 now reads « Idoneus es », as the scan does (the d is worn).
+- [x] Genesis p726 now reads « est mise ici pour la miséricorde », as the scan does.
+
 ## Genesis
 - [x] Compare the Latin footnotes with the print (78 fixes; `scripts/close_book/latin.py`, `fix_latin*.py`).
 - [x] p382 (b): settled on the Vienna scan enlarged: one rho, the second is the ρα ligature; now ἀρακτήνη (agrees with « l'Aracene » in the commentary). (p139 (a) and p275 (a): both scans have "aliquam lucernem" and "universa"; ours keeps the correct forms.)
@@ -21,7 +43,7 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
 - [ ] Choices listed under "For you to decide" in `~/Work/00-09-system/02-scratch/calmet-compare/verification.md`.
 - [x] Preface errata (Vienna image 986) applied to `data/01_genese/raw_json/intro` (old spelling, not in git): p11, p39, p40 (two), p59, p68, p71, and p6 (« en rebutent » → « rebutent », missed the first time).
 - [x] Preface (intro pages 9-28) modernized, read page by page against the print: `data/01_genese/intro/03_preface/` (copy of the first version in `~/Data/31.01-calmet/genese_modern_preface_2026-12-29/`). Edits: `scripts/close_book/intro/fixes.py`.
-- [ ] Where should modernized preface and dissertations live in the repo? `normalized/page_0001-0098` numbers are free, but export and the audit would read them as commentary pages. User to decide.
+- [x] The modernized preface and dissertations stay in `intro/<part>/page_NNNN.json`. The joined book reads them there.
 - [ ] Dissertations (intro pages 29-93): not modernized. The first transcription drops and rewrites text there often (see RUNBOOK 6c); the word diffs list the places. Footnotes not checked.
 - [ ] Front matter (pages 1-8) and chronological table (94-98): not modernized.
 - [x] `page_0054.json` repaired (the end of note (c) typed from the Vienna page), dissertation running heads now DISSERTATIONS (raw_json, pages 30-93).

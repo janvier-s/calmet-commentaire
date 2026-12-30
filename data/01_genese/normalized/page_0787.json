@@ -22,7 +22,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "3",
+      "verse_ref": 3,
       "chapter": 37,
       "latin_quote": null,
       "french_translation": null,
@@ -30,7 +30,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "4",
+      "verse_ref": 4,
       "chapter": 37,
       "latin_quote": "ODERANT EUM.",
       "french_translation": "Ses frères le haïssaient.",
@@ -38,7 +38,7 @@
     },
     {
       "commentary_id": 3,
-      "verse_ref": "4",
+      "verse_ref": 4,
       "chapter": 37,
       "latin_quote": "NEC POTERANT EI QUIDQUAM PACIFICE LOQUI.",
       "french_translation": "Ils ne pouvaient lui parler avec douceur.",
@@ -116,5 +116,17 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Talari et de Polymita",
+      "lang": null
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Virgatis lucent sagulis",
+      "lang": "la"
+    }
+  ]
 }

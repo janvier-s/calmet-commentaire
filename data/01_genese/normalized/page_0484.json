@@ -22,7 +22,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "13",
+      "verse_ref": 13,
       "chapter": 16,
       "latin_quote": null,
       "french_translation": null,
@@ -30,7 +30,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "14",
+      "verse_ref": 14,
       "chapter": 16,
       "latin_quote": "PUTEUM VIVENTIS, ET VIDENTIS ME.",
       "french_translation": "Le puits de ce-",
@@ -109,5 +109,12 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Lenis incedas, abeasque parvis",
+      "lang": "la"
+    }
+  ]
 }

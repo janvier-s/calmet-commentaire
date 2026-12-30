@@ -115,5 +115,47 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "verset 6",
+      "book": "leviticus",
+      "chapter": 2,
+      "verse": 6
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "verset 16",
+      "book": "leviticus",
+      "chapter": 2,
+      "verse": 16
+    },
+    {
+      "field": "footnotes[0].text",
+      "text": "℣. 1",
+      "book": "leviticus",
+      "chapter": 2,
+      "verse": 1
+    },
+    {
+      "field": "footnotes[1].text",
+      "text": "℣. 4",
+      "book": "leviticus",
+      "chapter": 2,
+      "verse": 4
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Farra tamen veteres jaciebant, farra metebant",
+      "lang": "la"
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Numa instituit fruge Deos colere, et mola salsa supplicare ; atque, ut author est Hemina, far torrere",
+      "lang": "la"
+    }
+  ]
 }

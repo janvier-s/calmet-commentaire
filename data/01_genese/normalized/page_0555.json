@@ -22,7 +22,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "14",
+      "verse_ref": 14,
       "chapter": 21,
       "latin_quote": null,
       "french_translation": null,
@@ -30,7 +30,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "14",
+      "verse_ref": 14,
       "chapter": 21,
       "latin_quote": "QUÆ CUM ABIISSET ERRABAT IN SOLITUDINE BERSABEE.",
       "french_translation": "Elle, étant sortie, errait dans la solitude de Bersabée.",
@@ -38,7 +38,7 @@
     },
     {
       "commentary_id": 3,
-      "verse_ref": "15",
+      "verse_ref": 15,
       "chapter": 21,
       "latin_quote": "ABJECIT PUERUM SUBTER UNAM ARBORUM.",
       "french_translation": "Elle mit son fils sous un des arbres qui étaient là.",
@@ -46,7 +46,7 @@
     },
     {
       "commentary_id": 4,
-      "verse_ref": "16",
+      "verse_ref": 16,
       "chapter": 21,
       "latin_quote": "ET ABIIT, SEDITQUE E REGIONE PROCUL, QUANTUM POTEST ARCUS JACERE.",
       "french_translation": "Elle s'éloigna de lui à la distance d'un trait d'arc, et s'assit vis-à-vis.",
@@ -69,5 +69,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "verset 31",
+      "book": "genesis",
+      "chapter": 21,
+      "verse": 31
+    }
+  ]
 }

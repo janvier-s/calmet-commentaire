@@ -8,19 +8,22 @@
       "verse_number": 18,
       "chapter": 26,
       "latin": "Sin autem nec sic obedieritis mihi, addam correptiones vestras septuplum propter peccata vestra ;",
-      "french": "Que si après cela même vous ne m'obéissez point, je vous châtierai encore sept fois davantage, à cause de vos péchés :"
+      "french": "Que si après cela même vous ne m'obéissez point, je vous châtierai encore sept fois davantage, à cause de vos péchés :",
+      "annotations": null
     },
     {
       "verse_number": 19,
       "chapter": 26,
       "latin": "Et conteram superbiam duritiæ vestræ : daboque vobis Coelum desuper sicut ferrum, et terram æneam.",
-      "french": "Et je briserai la dureté de votre orgueil ; le Ciel pour vous sera de fer, et la terre, d'airain."
+      "french": "Et je briserai la dureté de votre orgueil ; le Ciel pour vous sera de fer, et la terre, d'airain.",
+      "annotations": null
     },
     {
       "verse_number": 20,
       "chapter": 26,
       "latin": "Consumetur incassum labor vester, non proferet terra germen, nec arbores poma præbebunt.",
-      "french": "Tous vos travaux seront rendus inutiles ; la terre ne produira point de grains, ni les arbres ne produiront point de fruits."
+      "french": "Tous vos travaux seront rendus inutiles ; la terre ne produira point de grains, ni les arbres ne produiront point de fruits.",
+      "annotations": null
     }
   ],
   "commentary": [
@@ -94,5 +97,12 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "velociter",
+      "lang": "la"
+    }
+  ]
 }

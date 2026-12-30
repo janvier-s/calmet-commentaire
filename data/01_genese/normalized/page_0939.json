@@ -7,7 +7,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "3",
+      "verse_ref": 3,
       "chapter": 50,
       "latin_quote": null,
       "french_translation": null,
@@ -51,5 +51,21 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[4].text",
+      "text": "41:5",
+      "book": "jeremie",
+      "chapter": 41,
+      "verse": 5
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Non se incident",
+      "lang": "la"
+    }
+  ]
 }

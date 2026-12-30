@@ -7,7 +7,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "28",
+      "verse_ref": 28,
       "chapter": 32,
       "latin_quote": null,
       "french_translation": null,
@@ -15,7 +15,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "28",
+      "verse_ref": 28,
       "chapter": 32,
       "latin_quote": "VIGINTI TRIA MILLIA HOMINUM.",
       "french_translation": "Vingt-trois mille hommes.",
@@ -173,5 +173,21 @@
       "tags": []
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "verset 7",
+      "book": "1-corinthians",
+      "chapter": 10,
+      "verse": 7
+    },
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "verset 8",
+      "book": "1-corinthians",
+      "chapter": 10,
+      "verse": 8
+    }
+  ]
 }

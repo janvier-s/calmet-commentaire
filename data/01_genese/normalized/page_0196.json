@@ -15,7 +15,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "14",
+      "verse_ref": 14,
       "chapter": 3,
       "latin_quote": null,
       "french_translation": null,
@@ -23,7 +23,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "15",
+      "verse_ref": 15,
       "chapter": 3,
       "latin_quote": "INIMICITIAS PONAM INTER TE ET MULIEREM, INTER SEMEN TUUM ET SEMEN MULIERIS.",
       "french_translation": "Je mettrai une inimitié entre vous et la femme, entre sa postérité et la vôtre.",
@@ -31,7 +31,7 @@
     },
     {
       "commentary_id": 3,
-      "verse_ref": "15",
+      "verse_ref": 15,
       "chapter": 3,
       "latin_quote": "IPSA CONTERET CAPUT TUUM, ET TU INSIDIABERIS CALCANEO EJUS.",
       "french_translation": "Elle vous brisera la tête, et vous tâcherez de la mordre par le talon.",
@@ -47,5 +47,13 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[2].french_commentary",
+      "text": "semen",
+      "nth": 1,
+      "lang": "la"
+    }
+  ]
 }

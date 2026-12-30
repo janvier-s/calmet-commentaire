@@ -29,7 +29,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "2",
+      "verse_ref": 2,
       "chapter": 47,
       "latin_quote": null,
       "french_translation": null,
@@ -37,7 +37,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "6",
+      "verse_ref": 6,
       "chapter": 47,
       "latin_quote": "TERRA ÆGYPTI IN CONSPECTU TUO EST.",
       "french_translation": "Tout le pays est devant vous.",
@@ -76,5 +76,20 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[3].text",
+      "text": "43:9",
+      "aside": "doubtful",
+      "why": "Imprimé xliii. 9, qui ne parle pas de la terre de Gessen ; le verset visé n'est pas sûr."
+    },
+    {
+      "field": "footnotes[3].text",
+      "text": "20:15",
+      "book": "genesis",
+      "chapter": 20,
+      "verse": 15
+    }
+  ]
 }

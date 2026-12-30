@@ -15,7 +15,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "9",
+      "verse_ref": 9,
       "chapter": 9,
       "latin_quote": null,
       "french_translation": null,
@@ -54,5 +54,13 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[0].text",
+      "text": "chapitre 7",
+      "aside": "other_work",
+      "why": "Homère, Iliade"
+    }
+  ]
 }

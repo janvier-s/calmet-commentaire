@@ -1,5 +1,14 @@
 # 01_genese: changes made while closing the book
 
+## Two transcription corrections checked against both scans
+
+| Page | Field | Before | After |
+|---|---|---|---|
+| 0589 | commentary[0].french_commentary | son maître à wheval | son maître à cheval |
+| 0882 | commentary[0].french_commentary | `_Iaad,` | `_laad,` |
+
+Page 881 ends in `Ga-_`. The lowercase l on page 882 gives `Galaad` across the page turn.
+
 ## 9535160c4 genese: fix transcription errors against both scans and apply Calmet's errata
 
 175 fields.

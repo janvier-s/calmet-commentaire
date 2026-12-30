@@ -34,7 +34,7 @@
       "chapter": 46,
       "latin_quote": "FILIÆ.",
       "french_translation": "Ses filles.",
-      "french_commentary": "Le pluriel est mis ici au lieu du singulier ; Jacob n'avait qu'une fille. On voit de même au verset 25. _Filii_, au pluriel, pour _filius_. D'autres l'entendent des filles et des petites-filles de Jacob. C'est le sens des 70. _Filiæ, et filiæ filiarum_. Sara petite-fille de Jacob, est marquée au verset 17. Enfin on peut l'expliquer des brus de Jacob, qu'on a pu justement appeler ses filles. ^{(a)}"
+      "french_commentary": "Le pluriel est mis ici au lieu du singulier ; Jacob n'avait qu'une fille. On voit de même au verset 23. _Filii_, au pluriel, pour _filius_. D'autres l'entendent des filles et des petites-filles de Jacob. C'est le sens des 70. _Filiæ, et filiæ filiarum_. Sara petite-fille de Jacob, est marquée au verset 17. Enfin on peut l'expliquer des brus de Jacob, qu'on a pu justement appeler ses filles. ^{(a)}"
     },
     {
       "commentary_id": 3,
@@ -83,5 +83,21 @@
     }
   ],
   "book_end_marker": null,
-  "chapter_title": null
+  "chapter_title": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "verset 23",
+      "book": "genesis",
+      "chapter": 46,
+      "verse": 23
+    },
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "verset 17",
+      "book": "genesis",
+      "chapter": 46,
+      "verse": 17
+    }
+  ]
 }

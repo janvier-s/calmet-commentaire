@@ -15,7 +15,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "12",
+      "verse_ref": 12,
       "chapter": 6,
       "latin_quote": null,
       "french_translation": "avait corrompu sa voie, etc.",
@@ -23,7 +23,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "13",
+      "verse_ref": 13,
       "chapter": 6,
       "latin_quote": "FINIS UNIVERSÆ CARNIS VENIT CORAM ME.",
       "french_translation": "La fin de tous les hommes, est venue en ma présence ;",
@@ -95,5 +95,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "verset 9 chapitre 38",
+      "book": "genesis",
+      "chapter": 38,
+      "verse": 9
+    }
+  ]
 }

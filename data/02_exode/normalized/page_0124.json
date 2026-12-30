@@ -97,5 +97,21 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[1].text",
+      "text": "Chapitre 4:26",
+      "book": "genesis",
+      "chapter": 4,
+      "verse": 26
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "footnotes[1].text",
+      "text": "Tunc incœptum invocari in nomine Jehovah",
+      "lang": "la"
+    }
+  ]
 }

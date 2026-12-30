@@ -8,31 +8,36 @@
       "verse_number": 6,
       "chapter": 23,
       "latin": "Et quintâ decimâ die mensis hujus, solemnitas azymorum Domini est. Septem diebus azyma comedetis.",
-      "french": "Et le quinzième jour du même mois, c'est la solennité des Azymes du Seigneur. Vous mangerez des pains sans levain pendant sept jours."
+      "french": "Et le quinzième jour du même mois, c'est la solennité des Azymes du Seigneur. Vous mangerez des pains sans levain pendant sept jours.",
+      "annotations": null
     },
     {
       "verse_number": 7,
       "chapter": 23,
       "latin": "Dies primus erit vobis celeberrimus, sanctusque : omne opus servile non facietis in eo :",
-      "french": "Vous célébrerez le premier jour comme le plus solennel et le plus saint. Vous ne ferez en ce jour-là aucune œuvre servile,"
+      "french": "Vous célébrerez le premier jour comme le plus solennel et le plus saint. Vous ne ferez en ce jour-là aucune œuvre servile,",
+      "annotations": null
     },
     {
       "verse_number": 8,
       "chapter": 23,
       "latin": "Sed offeretis sacrificium in igne Domino, septem diebus : dies autem septimus erit celebrior et sanctior ; nullúmque servile opus facietis in eo :",
-      "french": "Mais vous offrirez au Seigneur pendant sept jours, un sacrifice qui se consommera par le feu. Le septième jour sera plus célèbre, et plus saint que les autres. Vous ne ferez en ce jour-là aucune œuvre servile."
+      "french": "Mais vous offrirez au Seigneur pendant sept jours, un sacrifice qui se consommera par le feu. Le septième jour sera plus célèbre, et plus saint que les autres. Vous ne ferez en ce jour-là aucune œuvre servile.",
+      "annotations": null
     },
     {
       "verse_number": 9,
       "chapter": 23,
       "latin": "Locutúsque est Dominus ad Moysen, dicens :",
-      "french": "Le Seigneur parla encore à Moïse, et lui dit :"
+      "french": "Le Seigneur parla encore à Moïse, et lui dit :",
+      "annotations": null
     },
     {
       "verse_number": 10,
       "chapter": 23,
       "latin": "Loquere filiis Israel, et dices ad eos : Cùm ingressi fueritis terram, quam ego dabo vobis, et messueritis segetem, feretis manipulos spicarum, primitias messis vestræ, ad Sacerdotem.",
-      "french": "Parlez aux enfants d'Israël, et dites-leur : Lorsque vous serez entrés dans la terre que je vous donnerai, et que vous aurez coupé votre moisson, vous présenterez au Prêtre des gerbes d'épis, comme les prémices de votre moisson."
+      "french": "Parlez aux enfants d'Israël, et dites-leur : Lorsque vous serez entrés dans la terre que je vous donnerai, et que vous aurez coupé votre moisson, vous présenterez au Prêtre des gerbes d'épis, comme les prémices de votre moisson.",
+      "annotations": null
     }
   ],
   "commentary": [
@@ -78,5 +83,20 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Chapitre 12",
+      "book": "exodus",
+      "chapter": 12
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "commentary[2].french_commentary",
+      "text": "Celeberrimus sanctúsque, etc",
+      "lang": "la"
+    }
+  ]
 }

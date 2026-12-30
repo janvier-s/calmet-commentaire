@@ -22,7 +22,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "17",
+      "verse_ref": 17,
       "chapter": 17,
       "latin_quote": null,
       "french_translation": null,
@@ -30,7 +30,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "18",
+      "verse_ref": 18,
       "chapter": 17,
       "latin_quote": "UTINAM ISMÆL VIVAT CORAM TE.",
       "french_translation": "Ayez pour agréable qu'Ismaël vive en votre présence.",
@@ -92,5 +92,12 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Exultatio gratulantis, non irrisio diffidentis",
+      "lang": "la"
+    }
+  ]
 }

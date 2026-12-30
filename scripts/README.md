@@ -29,6 +29,46 @@ The full spec, with the conventions and the reasons behind each step: `NEXT_VOLU
    (export reads it; edit it in the editor). Writes `docs/chapter_check.json` with the places
    it had to decide; they go into the review queue.
 
+## Page checks and book files
+
+Edit the JSON pages in `normalized/` and `intro/<part>/`. The [runbook](RUNBOOK.md)
+gives the commands at the start and end of a book.
+
+- `python3 check_pages.py 04_nombres` checks both [page](schema/page.schema.json)
+  and [introduction](schema/intro.schema.json) files. `migrate_pages.py 04_nombres`
+  previews the changes. Only `--apply` writes them.
+- `python3 join_book.py 03_levitique` builds `../exports/03_levitique.json`.
+  The file keeps the introduction, verses, comments and notes in separate reading order.
+  Each turn records the page, offset and any cut or inserted text. Note IDs include the
+  page. The script's opening comment describes the fields and IDs.
+- `joined_refs.py` uses the book keys in `books.json` and the Vulgate numbering in
+  `bible_refs.py`. For a reference or an unresolved candidate, `text[at:end]` is the
+  original wording, counted in Unicode characters. `joined_errata.py` looks for the
+  corrected reading within the named page and field. Ambiguous pairs go in `unplaced`.
+- Add `--review-refs` to `join_book.py` to get a `.refs.csv` alongside the JSON.
+  Each row gives the source page, field, wording, context, the reason for leaving the
+  passage unlinked, and `reader` under `decided` once someone has settled it. The answers
+  go in the page as `reference_decisions`: see
+  [the runbook](RUNBOOK.md#settle-the-open-references-and-the-doubtful-latin).
+- `joined_marks.py` adds the layout and languages to each field. `paragraphs` and `lines`
+  give the breaks (a line is verse, or the next work in a note). `languages` marks Greek,
+  Hebrew and the Latin inside French text. `--review-latin` lists what it cannot tell;
+  the answers go in the page as `language_decisions`. Latin of three words or fewer in a
+  note is not marked. A comment's `verse_range` gives its verses as numbers.
+- Keep calls as `^{(a)}` in page text. The joined field's `calls` gives the start,
+  exclusive end, marker and note ID. A note printed without a call can carry an
+  `editorial_commentary_id` pointing to its comment on the page. The joined note then
+  has an `editorial_target` and `called: false`. TEI links the note to the comment
+  without adding a marker to the printed text.
+- `python3 tei_book.py 03_levitique --schema /path/to/tei_all.rng` reads that JSON,
+  checks the corrected text field by field and writes the XML beside it. The optional
+  schema check needs `xmllint`. Page breaks follow the commentary and introduction.
+  Verses and notes point to their page by `corresp`. Page numbers are the file numbers.
+  A comment is a `div` with its paragraphs as `p`; `lb` is a line of verse, `foreign`
+  another language. Bible references use `cRef`, for example `2-paralipomenon.31.5`.
+
+The files in `../exports/` are disposable. The website still uses `export.py`.
+
 ## Checks and review
 
 - `footnotes.py run <volume|book|all> … [99-140] [--apply]` (with Pillow: `uv run --no-project --with pillow python …`):

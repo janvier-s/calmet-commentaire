@@ -50,7 +50,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "1",
+      "verse_ref": 1,
       "chapter": 18,
       "latin_quote": null,
       "french_translation": null,
@@ -58,7 +58,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "2",
+      "verse_ref": 2,
       "chapter": 18,
       "latin_quote": "TULIT SEPHORAM UXOREM MOYSI, QUAM REMISERAT.",
       "french_translation": "Il prit Séphora épouse de Moïse, que Moïse lui avait renvoyée. ^{(a)}",
@@ -66,7 +66,7 @@
     },
     {
       "commentary_id": 3,
-      "verse_ref": "7",
+      "verse_ref": 7,
       "chapter": 18,
       "latin_quote": "CUMQUE INTRASSET TABERNACULUM.",
       "french_translation": "Jéthro étant entré dans la tente.",
@@ -101,5 +101,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Chapitre 10 des Nombres, entre les versets 10",
+      "book": "numbers",
+      "chapter": 10,
+      "verse": 10
+    }
+  ]
 }

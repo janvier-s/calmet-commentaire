@@ -76,5 +76,29 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "verset 4",
+      "book": "leviticus",
+      "chapter": 13,
+      "verse": 4
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "versets 22",
+      "book": "leviticus",
+      "chapter": 13,
+      "verse": 22
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "versets 2",
+      "nth": 2,
+      "book": "leviticus",
+      "chapter": 13,
+      "verse": 2
+    }
+  ]
 }

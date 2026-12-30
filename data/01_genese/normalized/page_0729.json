@@ -120,5 +120,28 @@
     }
   ],
   "book_end_marker": null,
-  "chapter_title": null
+  "chapter_title": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[3].french_commentary",
+      "text": "verset 30",
+      "book": "genesis",
+      "chapter": 32,
+      "verse": 30
+    },
+    {
+      "field": "commentary[3].french_commentary",
+      "text": "verset 28",
+      "book": "genesis",
+      "chapter": 32,
+      "verse": 28
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "commentary[3].french_commentary",
+      "text": "Pulverifatus est",
+      "lang": "la"
+    }
+  ]
 }

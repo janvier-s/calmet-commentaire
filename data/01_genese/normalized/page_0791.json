@@ -22,7 +22,8 @@
       "verse_number": 23,
       "chapter": 37,
       "latin": "Confestim igitur ut pervenit ad fratres suos, nudaverunt eum tunica talari et polymita :",
-      "french": "Joseph ne fut pas plutôt arrivé auprès de ses frères, qu'ils le dépouillèrent de sa robe de diverses couleurs, et qui descendait jusqu'aux talons,"
+      "french": "Joseph ne fut pas plutôt arrivé auprès de ses frères, qu'ils le dépouillèrent de sa robe de diverses couleurs, et qui descendait jusqu'aux talons,",
+      "annotations": null
     }
   ],
   "commentary": [
@@ -61,5 +62,21 @@
   ],
   "footnotes": [],
   "book_end_marker": null,
-  "chapter_title": null
+  "chapter_title": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "chapitre 42:21",
+      "book": "genesis",
+      "chapter": 42,
+      "verse": 21
+    },
+    {
+      "field": "commentary[3].french_commentary",
+      "text": "verset 28",
+      "book": "genesis",
+      "chapter": 37,
+      "verse": 28
+    }
+  ]
 }

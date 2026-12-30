@@ -7,7 +7,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "19",
+      "verse_ref": 19,
       "chapter": 33,
       "latin_quote": null,
       "french_translation": null,
@@ -15,7 +15,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "19",
+      "verse_ref": 19,
       "chapter": 33,
       "latin_quote": "EMIT PARTEM AGRI IN QUA FIXERAT TABERNACULA… CENTUM AGNIS.",
       "french_translation": "Il acheta la partie du champ, où il avait dressé ses tentes… cent agneaux.",
@@ -50,5 +50,27 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "Hecaton mnon",
+      "lang": null
+    },
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "Hecaton amnon",
+      "lang": null
+    },
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "Hecaton amnadon",
+      "lang": null
+    },
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "Amnada mian",
+      "lang": null
+    }
+  ]
 }

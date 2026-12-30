@@ -7,7 +7,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "26",
+      "verse_ref": 26,
       "chapter": 1,
       "latin_quote": null,
       "french_translation": null,
@@ -15,7 +15,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "27",
+      "verse_ref": 27,
       "chapter": 1,
       "latin_quote": "MASCULUM ET FEMINAM CREAVIT EOS.",
       "french_translation": "Il les créa mâle et femelle.",
@@ -80,5 +80,12 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "footnotes[4].text",
+      "text": "Rabbi Samuel, Manasse Ben-Israël",
+      "lang": null
+    }
+  ]
 }

@@ -22,7 +22,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "14",
+      "verse_ref": 14,
       "chapter": 48,
       "latin_quote": null,
       "french_translation": null,
@@ -30,7 +30,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "15",
+      "verse_ref": 15,
       "chapter": 48,
       "latin_quote": "BENEDIXIT JACOB FILIIS JOSEPH.",
       "french_translation": "Il bénit les fils de Joseph.",
@@ -38,7 +38,7 @@
     },
     {
       "commentary_id": 3,
-      "verse_ref": "16",
+      "verse_ref": 16,
       "chapter": 48,
       "latin_quote": "ANGELUS QUI ERUIT ME.",
       "french_translation": "L'Ange qui m'a délivré.",
@@ -123,5 +123,19 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[5].text",
+      "text": "chapitre 8",
+      "aside": "other_work",
+      "why": "Tertullien, Du baptême"
+    },
+    {
+      "field": "footnotes[5].text",
+      "text": "chapitre 1",
+      "aside": "other_work",
+      "why": "Ambroise"
+    }
+  ]
 }

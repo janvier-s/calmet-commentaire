@@ -8,19 +8,22 @@
       "verse_number": 19,
       "chapter": 22,
       "latin": "Ut offeratur per vos ; masculus immaculatus erit ex bobus, et ovibus, et ex capris.",
-      "french": "Si son hostie est prise du troupeau de bœufs, de brebis, ou de chèvres, il faut que ce soit un mâle sans défaut."
+      "french": "Si son hostie est prise du troupeau de bœufs, de brebis, ou de chèvres, il faut que ce soit un mâle sans défaut.",
+      "annotations": null
     },
     {
       "verse_number": 20,
       "chapter": 22,
       "latin": "Si maculam habuerit, non offeretis, neque erit acceptabile.",
-      "french": "S'il a quelque défaut, vous ne l'offrirez point ; et il ne sera pas agréable au Seigneur."
+      "french": "S'il a quelque défaut, vous ne l'offrirez point ; et il ne sera pas agréable au Seigneur.",
+      "annotations": null
     },
     {
       "verse_number": 21,
       "chapter": 22,
       "latin": "Homo qui obtulerit victimam pacificorum Domino, vel vota solvens, vel sponte offerens : tam de bobus, quàm de ovibus, immaculatum offeret, ut acceptabile sit : omnis macula non erit in eo.",
-      "french": "Si un homme offre au Seigneur une victime pacifique, ou en rendant ses vœux, ou en faisant une offrande volontaire, soit de bœufs, ou de brebis ; ce qu'il offrira sera sans défaut, afin qu'il soit agréable au Seigneur : tout ce qu'il offrira sera sans défaut."
+      "french": "Si un homme offre au Seigneur une victime pacifique, ou en rendant ses vœux, ou en faisant une offrande volontaire, soit de bœufs, ou de brebis ; ce qu'il offrira sera sans défaut, afin qu'il soit agréable au Seigneur : tout ce qu'il offrira sera sans défaut.",
+      "annotations": null
     }
   ],
   "commentary": [
@@ -71,5 +74,12 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Lectas de more bidentes",
+      "lang": "la"
+    }
+  ]
 }

@@ -41,7 +41,7 @@
       "chapter": 42,
       "latin_quote": "FECERUNT UT DIXERAT.",
       "french_translation": "Ils firent ce qu'il leur avait or-",
-      "french_commentary": ""
+      "french_commentary": null
     }
   ],
   "footnotes": [
@@ -67,5 +67,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[2].text",
+      "text": "25:26",
+      "book": "1-kings",
+      "chapter": 25,
+      "verse": 26
+    }
+  ]
 }

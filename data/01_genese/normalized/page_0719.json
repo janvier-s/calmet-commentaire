@@ -29,7 +29,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "33",
+      "verse_ref": 33,
       "chapter": 31,
       "latin_quote": null,
       "french_translation": null,
@@ -37,7 +37,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "39",
+      "verse_ref": 39,
       "chapter": 31,
       "latin_quote": "QUIDQUID FURTO PERIBAT A ME EXIGEBAS.",
       "french_translation": "Et vous exigiez de moi tout ce qui avait été dérobé.",
@@ -45,7 +45,7 @@
     },
     {
       "commentary_id": 3,
-      "verse_ref": "40",
+      "verse_ref": 40,
       "chapter": 31,
       "latin_quote": "DIE NOCTUQUE ÆSTU UREBAR ET GELU.",
       "french_translation": "J'étais brûlé du froid et du chaud la nuit et le jour.",
@@ -53,7 +53,7 @@
     },
     {
       "commentary_id": 4,
-      "verse_ref": "42",
+      "verse_ref": 42,
       "chapter": 31,
       "latin_quote": "NISI DEUS PATRIS MEI ABRAHAM, ET TIMOR ISAAC AFFUISSET MIHI.",
       "french_translation": "Si le Dieu de mon père Abraham et la frayeur d'Isaac ne m'eût assisté.",
@@ -78,5 +78,17 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[2].french_commentary",
+      "text": "Borea penetrabile frigus adurat",
+      "lang": "la"
+    },
+    {
+      "field": "commentary[2].french_commentary",
+      "text": "Urebant montana nives, etc",
+      "lang": "la"
+    }
+  ]
 }

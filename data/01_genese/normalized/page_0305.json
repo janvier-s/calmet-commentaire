@@ -7,7 +7,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "4",
+      "verse_ref": 4,
       "chapter": 9,
       "latin_quote": null,
       "french_translation": null,
@@ -62,5 +62,12 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "a sanguine et suffocatis",
+      "lang": "la"
+    }
+  ]
 }

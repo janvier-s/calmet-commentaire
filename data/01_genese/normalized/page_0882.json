@@ -40,7 +40,7 @@
       "chapter": 46,
       "latin_quote": null,
       "french_translation": null,
-      "french_commentary": "_Iaad, Sutalam, Taam et Edom_. L'autorité de saint Étienne, qui adopte ce nombre de soixante-quinze, ne fait rien contre celle du texte Hébreu et de la Vulgate ; et il est vrai dans les Actes que ces soixante-quinze personnes sont descendues en Égypte, dans le même sens qu'il est vrai dans les 70. Interprètes. ^{(a)}"
+      "french_commentary": "_laad, Sutalam, Taam et Edom_. L'autorité de saint Étienne, qui adopte ce nombre de soixante-quinze, ne fait rien contre celle du texte Hébreu et de la Vulgate ; et il est vrai dans les Actes que ces soixante-quinze personnes sont descendues en Égypte, dans le même sens qu'il est vrai dans les 70. Interprètes. ^{(a)}"
     },
     {
       "commentary_id": 2,
@@ -82,5 +82,12 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "laad, Sutalam, Taam et Edom",
+      "lang": null
+    }
+  ]
 }

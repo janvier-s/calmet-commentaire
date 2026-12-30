@@ -7,7 +7,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "16",
+      "verse_ref": 16,
       "chapter": 1,
       "latin_quote": "DUO LUMINARIA MAGNA.",
       "french_translation": "Deux grands corps de lumière.",
@@ -15,7 +15,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "17",
+      "verse_ref": 17,
       "chapter": 1,
       "latin_quote": "ET POSUIT EAS IN FIRMAMENTO COELI.",
       "french_translation": "Et il les mit dans le firmament.",
@@ -23,7 +23,7 @@
     },
     {
       "commentary_id": 3,
-      "verse_ref": "18",
+      "verse_ref": 18,
       "chapter": 1,
       "latin_quote": "UT PRÆESSENT DIEI AC NOCTI.",
       "french_translation": "Pour présider au jour et à la nuit.",
@@ -140,5 +140,21 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[2].french_commentary",
+      "text": "verset 26",
+      "book": "genesis",
+      "chapter": 1,
+      "verse": 26
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "posuit eas, etc",
+      "lang": "la"
+    }
+  ]
 }
