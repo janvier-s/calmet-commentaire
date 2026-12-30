@@ -19,8 +19,8 @@ A batch ends at an account's limit: the same command goes on from there. A page 
 without --again. A page edited since it was read is left alone.
 A volume where the owner undid more than 1% of the changes judged is not written to without --force.
 
-Options: --write --log --sample N --again --force --no-suggest (no Opus) --jobs N (6) --limit N
-         --sonnet MODEL --gemini MODEL
+Options: --write --log --sample N --again --force --no-suggest (no tie-breaker) --jobs N (6) --limit N
+         --sonnet MODEL --gemini MODEL --opus MODEL
 """
 import argparse
 import hashlib
@@ -133,7 +133,7 @@ def best_scan(store, vol, page, table=VIENNA, onb=ONB):
     return store.scan(vol, page)
 
 
-def read_page(store, vol, page, items, models, ask=R.ask, suggest=True, respell=respell):
+def read_page(store, vol, page, items, models, ask=R.ask, suggest=True, respell=respell, judge=R.OPUS):
     """Both readings of a page and what the gate makes of them. Nothing is written."""
     data, version = store.read(vol, page)
     scan = best_scan(store, vol, page)
@@ -145,7 +145,7 @@ def read_page(store, vol, page, items, models, ask=R.ask, suggest=True, respell=
         jobs = [pool.submit(ask, m, prompt, scan) for m in models]
         a, b = [j.result() for j in jobs]
     run = {"page": page, "version": version, "read": time.strftime("%Y-%m-%dT%H:%M:%S"),
-           "text": page_hash(data), "models": {"a": models[0], "b": models[1]},
+           "text": page_hash(data), "models": {"a": models[0], "b": models[1], **({"opus": judge} if judge != R.OPUS else {})},
            "usage": {w: dict(x["usage"], seconds=x["seconds"], cached=x["cached"]) for w, x in (("a", a), ("b", b))}}
     a, b = a["answer"], b["answer"]
     if not (a["readable"] and b["readable"]):
@@ -162,7 +162,7 @@ def read_page(store, vol, page, items, models, ask=R.ask, suggest=True, respell=
     run.update(status="read", entries=entries, added=added, errors=errors + bad,
                problems=[dict(p, reader=w) for w, x in (("a", a), ("b", b)) for p in x["problems"]])
     if suggest:
-        add_suggestions(run, scan, ask)
+        add_suggestions(run, scan, ask, judge=judge)
         for e in entries + added:
             G.settle(e)
     run.update(new=G.assemble(data, entries), items=G.verdicts(items, a["items"], b["items"], entries))
@@ -184,7 +184,7 @@ def verses_of(text):
             for r in B.find_refs(text or "") if r.verses}
 
 
-def add_suggestions(run, scan, ask=R.ask):
+def add_suggestions(run, scan, ask=R.ask, judge=R.OPUS):
     """Opus's opinion on what the two readers left open: agent_gate.settle() counts it."""
     todo = [e for e in run["entries"] + run["added"] if e["state"] != "apply"]
     if not todo:
@@ -211,7 +211,7 @@ def add_suggestions(run, scan, ask=R.ask):
               "reason: one short sentence that quotes the print. text: empty unless choice is other.\n\n"
               + json.dumps(asked, ensure_ascii=False, indent=1))
     try:
-        got = ask(R.OPUS, prompt, scan, R.SUGGEST)
+        got = ask(judge, prompt, scan, R.SUGGEST)
     except R.LimitReached:
         raise
     except R.ReaderError as e:
@@ -338,12 +338,12 @@ def held(log, vol, progress):
 # ---- the commands -----------------------------------------------------------------
 
 def run_pages(store, progress, vol, pages, items, models, out, write=False, percent=5, jobs=6, ask=R.ask,
-              suggest=True, say=print, respell=respell):
+              suggest=True, say=print, respell=respell, judge=R.OPUS):
     """Read the pages side by side, log each in `out` (None: no log) as it ends. Returns (runs, {page: error}, why it stopped)."""
     stop, runs, failed, why = threading.Event(), [], {}, None
 
     def work(p):
-        return None if stop.is_set() else read_page(store, vol, p, items.get(p, []), models, ask, suggest, respell)
+        return None if stop.is_set() else read_page(store, vol, p, items.get(p, []), models, ask, suggest, respell, judge=judge)
 
     with ThreadPoolExecutor(jobs) as pool:
         futures = {pool.submit(work, p): p for p in pages}
@@ -570,6 +570,7 @@ def main(argv):
     ap.add_argument("--errors", type=int, default=10)
     ap.add_argument("--sonnet", default=R.SONNET)
     ap.add_argument("--gemini", default=R.GEMINI)
+    ap.add_argument("--opus", default=R.OPUS)
     a = ap.parse_args(argv)
     if a.write and a.log:
         sys.exit("--write or --log, not both")
@@ -615,7 +616,7 @@ def read_volume(store, progress, vol, pages, a):
     items = load_items(store, progress, DOCS / "review_queue.json", vol)
     runs, failed, why = run_pages(store, progress, vol, pages, items, (a.sonnet, a.gemini),
                                   DOCS / "agent_review" if a.write or a.log else None, a.write, a.sample, a.jobs,
-                                  suggest=not a.no_suggest)
+                                  suggest=not a.no_suggest, judge=a.opus)
     if a.write:
         write_errata(vol, progress)
     print(f"{vol}: {len(runs)} pages read, {len(failed)} failed{f'; stopped: {why}' if why else ''}.")

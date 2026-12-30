@@ -355,3 +355,20 @@ def test_the_vienna_image_is_read_where_it_shows_the_same_edition(tmp_path):
     assert best("20_job", 51) == best("47_matthieu", 51) == "own scan"  # no offset, not mapped
     assert best("02_exode", 591) == img
     assert best("02_exode", 580) == "own scan"  # between two ranges
+
+
+def test_custom_judge_model_is_used_and_recorded(st):
+    seen = []
+
+    def ask(model, prompt, scan, schema=R.SCHEMA):
+        seen.append(model)
+        if schema == R.SUGGEST:
+            return {"answer": {"suggestions": [{"n": 0, "choice": "A", "text": "", "reason": "print"}]},
+                    "usage": {"output_tokens": 5, "cost_usd": None}, "seconds": 1.0, "cached": False}
+        ans = answer([e("répodier", "répudier")]) if model == "a" else answer()
+        return {"answer": ans, "usage": {"output_tokens": 5, "cost_usd": None}, "seconds": 1.0, "cached": False}
+
+    run = A.read_page(st, VOL, 186, [], ("a", "b"), ask=ask, judge="agy:judge")
+    assert seen == ["a", "b", "agy:judge"]
+    assert run["models"]["opus"] == "agy:judge"
+    assert run["entries"][0]["state"] == "settled"
