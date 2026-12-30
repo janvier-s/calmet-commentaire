@@ -29,6 +29,30 @@ The full spec, with the conventions and the reasons behind each step: `NEXT_VOLU
    (export reads it; edit it in the editor). Writes `docs/chapter_check.json` with the places
    it had to decide; they go into the review queue.
 
+## Page checks and book files
+
+Edit the JSON pages in `normalized/` and `intro/<part>/`. The [runbook](RUNBOOK.md)
+gives the commands at the start and end of a book.
+
+- `python3 check_pages.py 04_nombres` checks both [page](schema/page.schema.json)
+  and [introduction](schema/intro.schema.json) files. `migrate_pages.py 04_nombres`
+  previews the changes. Only `--apply` writes them.
+- `python3 join_book.py 03_levitique` builds `../exports/03_levitique.json`.
+  The file keeps the introduction, verses, comments and notes in separate reading order.
+  Each turn records the page, offset and any cut or inserted text. Note IDs include the
+  page. The script's opening comment describes the fields and IDs.
+- `joined_refs.py` uses the book keys in `books.json` and the Vulgate numbering in
+  `bible_refs.py`. For a reference or an unresolved candidate, `text[at:end]` is the
+  original wording, counted in Unicode characters. `joined_errata.py` looks for the
+  corrected reading within the named page and field. Ambiguous pairs go in `unplaced`.
+- `python3 tei_book.py 03_levitique --schema /path/to/tei_all.rng` reads that JSON,
+  checks the corrected text field by field and writes the XML beside it. The optional
+  schema check needs `xmllint`. Page breaks follow the commentary and introduction.
+  Verses and notes point to their page by `corresp`. Page numbers are the file numbers.
+  Bible references use `cRef`, for example `2-paralipomenon.31.5`.
+
+The files in `../exports/` are disposable. The website still uses `export.py`.
+
 ## Checks and review
 
 - `footnotes.py run <volume|book|all> … [99-140] [--apply]` (with Pillow: `uv run --no-project --with pillow python …`):

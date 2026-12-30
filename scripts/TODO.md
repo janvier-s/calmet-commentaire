@@ -2,6 +2,17 @@
 
 Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
 
+## Page checks and exports
+
+- [x] Five books checked and exported. See [the report](../docs/changes/structured-export.md)
+  for reference counts, the page changes and validation.
+- [ ] Numbers next. Check the 165 pages flagged by `check_pages.py 04_nombres` and
+  review the migration preview before applying it (RUNBOOK step 0).
+- [ ] Check the unmatched italics in Genesis 10:9, 16:13, 20:16 and Exodus 12:41.
+  Two Genesis notes have no call, p481 (f) and p716 (c).
+- [ ] Genesis p589 has `wheval` for the print's `cheval`. Check `Ga-` and `Iaad` at
+  pp881 to 882 against the print's `Ga-` and `laad`. Both readings were left alone.
+
 ## Genesis
 - [x] Compare the Latin footnotes with the print (78 fixes; `scripts/close_book/latin.py`, `fix_latin*.py`).
 - [x] p382 (b): settled on the Vienna scan enlarged: one rho, the second is the ρα ligature; now ἀρακτήνη (agrees with « l'Aracene » in the commentary). (p139 (a) and p275 (a): both scans have "aliquam lucernem" and "universa"; ours keeps the correct forms.)
@@ -21,7 +32,7 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
 - [ ] Choices listed under "For you to decide" in `~/Work/00-09-system/02-scratch/calmet-compare/verification.md`.
 - [x] Preface errata (Vienna image 986) applied to `data/01_genese/raw_json/intro` (old spelling, not in git): p11, p39, p40 (two), p59, p68, p71, and p6 (« en rebutent » → « rebutent », missed the first time).
 - [x] Preface (intro pages 9-28) modernized, read page by page against the print: `data/01_genese/intro/03_preface/` (copy of the first version in `~/Data/31.01-calmet/genese_modern_preface_2026-12-29/`). Edits: `scripts/close_book/intro/fixes.py`.
-- [ ] Where should modernized preface and dissertations live in the repo? `normalized/page_0001-0098` numbers are free, but export and the audit would read them as commentary pages. User to decide.
+- [x] The modernized preface and dissertations stay in `intro/<part>/page_NNNN.json`. The joined book reads them there.
 - [ ] Dissertations (intro pages 29-93): not modernized. The first transcription drops and rewrites text there often (see RUNBOOK 6c); the word diffs list the places. Footnotes not checked.
 - [ ] Front matter (pages 1-8) and chronological table (94-98): not modernized.
 - [x] `page_0054.json` repaired (the end of note (c) typed from the Vienna page), dissertation running heads now DISSERTATIONS (raw_json, pages 30-93).

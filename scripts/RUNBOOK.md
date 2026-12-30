@@ -57,6 +57,22 @@ cannot be drawn. Work files go in an empty scratch directory `W`, never in the r
 Numbers to Deuteronomy, and Ezra to Esther. For another book a difference from the Vienna scan may be
 a real difference between editions: ask before applying it. See `docs/editions/README.md`.
 
+## 0. Check the page files
+
+```sh
+python3 check_pages.py "$CALMET_BOOK"
+python3 migrate_pages.py "$CALMET_BOOK"
+```
+
+The second command lists what it would do. Read the examples, especially a quotation that
+continues overleaf or a preface copied from a comment. Compare those with the scan. If the
+changes are right, run it again with `--apply`. Review the diff. Check any renumbered comments
+against the review log and errata. Use `python3 check_pages.py "$CALMET_BOOK" --all` for what
+still needs a reader. The two schemas in `schema/` cover the commentary and introduction.
+
+**Done when** every page passes, another dry run finds nothing to change and the wording
+is intact. Keep editing the page files throughout the book.
+
 ## 1. Vienna reading
 
 1. Images: `$CALMET_ONB` or `/Volumes/muzik4djay/commentary/archive/calmet_onb/<folder>/` (the SD card
@@ -175,7 +191,7 @@ errata page p is intro page p + 8, Vienna image p + 14.
 First verify, from `scripts/`:
 - `python3 close_book/book.py check`
 - `uv run --no-project --with pytest --with pillow --with numpy python -m pytest tests -q`
-- `node --test $(find .. -name "*.test.js" -not -path "*/node_modules/*" -not -path "*/.kraken-venv/*")`
+- `node --test tests/js/*.test.mjs`
 - Unbalanced underscores: the same count or fewer than before.
 - Ten whole pages, drawn at random, read against the scan: words, punctuation, italics, names, notes.
   An error on more than one page means the step that missed it is run again on the whole book.
@@ -281,6 +297,28 @@ can still leave editorial doubts. List each one in the report and link it from `
   [the README](README.md#training-kraken-kraken_setpy).
 - What stays open goes in `TODO.md`. Never drop an open item without saying why.
 - Re-run the Python and JS tests if any text changed after step 8.
+
+### Build the joined book and TEI
+
+After the last correction, run the following from `scripts/`. Use the work directory from
+Setup for the public [TEI P5 schema](https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng).
+
+```sh
+python3 check_pages.py "$CALMET_BOOK"
+python3 join_book.py "$CALMET_BOOK"
+curl -fsSL https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng -o "$W/tei_all.rng"
+python3 tei_book.py "$CALMET_BOOK" --schema "$W/tei_all.rng"
+```
+
+Read doubtful joins with `python3 join_book.py "$CALMET_BOOK" --turns`. Check unplaced
+errata against their page, field and scan. Leave doubtful references as text. Record open
+items in `TODO.md`. Add the volume to `FINISHED` in `tests/test_page_schema.py` and the
+book key to `FINISHED` in `tests/test_join_book.py`. Run the tests from step 8 again.
+
+**Done when** the pages pass, the joins can be undone in order, the IDs stay the same on
+another run, the TEI text matches the joined book and `xmllint` reports that it validates.
+Account for every erratum and report both reference counts. Keep the two outputs in
+`../exports/` out of git. Rebuild both after any change to the pages or errata.
 
 Then **ask** before:
 - merging `close-<volume>` into `main`;
