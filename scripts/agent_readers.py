@@ -19,7 +19,7 @@ CACHE = SCRIPTS / "cache" / "agent_review"
 ENV = {"FORCE_PROMPT_CACHING_5M": "1"}
 SONNET, GEMINI, OPUS = "sonnet", "agy:gemini-4-neon-low", "opus"
 TIMEOUT = 600
-LIMIT = re.compile(r"hit your (?:session |usage |weekly )?limit|quota|exhausted|\b429\b|rate limit", re.I)
+LIMIT = re.compile(r"hit your (?:session |usage |weekly |\d+-hour )?limit|quota|exhausted|\b429\b|rate limit", re.I)
 
 
 class ReaderError(Exception):

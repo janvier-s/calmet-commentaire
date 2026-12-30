@@ -313,6 +313,7 @@ def test_bad_answers_are_errors_and_not_cached(tmp_path):
     scan = tmp_path / "s.png"
     scan.write_bytes(b"x")
     for out, exc in (("garbage", R.ReaderError), (json.dumps({"response": "{\"edits\": []}"}), R.ReaderError),
+                     (json.dumps({"result": "You've hit your 5-hour limit · resets 7:30am (Europe/Paris)"}), R.LimitReached),
                      (json.dumps({"result": "You've hit your session limit"}), R.LimitReached)):
         with pytest.raises(exc):
             R.ask("sonnet", "p {scan}", scan, cache=tmp_path / "c", run=fake(out)[0])
