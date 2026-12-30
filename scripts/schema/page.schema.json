@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Calmet: a commentary page, data/<volume>/normalized/page_NNNN.json",
+  "description": "What each field means: scripts/NEXT_VOLUMES.md, section 3. Checked by scripts/check_pages.py, which also checks what a schema cannot say (numbering, markers used twice).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["book_title", "chapter_summary", "chapter_intro", "verses", "commentary", "footnotes", "book_end_marker"],
+  "anyOf": [{ "required": ["chapter_number"] }, { "required": ["chapter_title"] }],
+  "properties": {
+    "book_title": { "$ref": "#/$defs/text_or_null" },
+    "chapter_number": { "description": "The chapter that opens on this page.", "type": ["integer", "null"], "minimum": 1 },
+    "chapter_title": { "description": "The heading as printed. A page has chapter_number, chapter_title or both.", "$ref": "#/$defs/text_or_null" },
+    "chapter_summary": { "$ref": "#/$defs/text_or_null" },
+    "chapter_intro": { "$ref": "#/$defs/text_or_null" },
+    "chapter_argument": { "description": "Psalms only.", "$ref": "#/$defs/text_or_null" },
+    "verses": { "type": "array", "items": { "$ref": "#/$defs/verse" } },
+    "commentary": { "type": "array", "items": { "$ref": "#/$defs/comment" } },
+    "footnotes": { "type": "array", "items": { "$ref": "#/$defs/footnote" } },
+    "book_end_marker": { "$ref": "#/$defs/text_or_null" }
+  },
+  "$defs": {
+    "text": { "description": "Not empty, no tab, no invisible sign.", "type": "string", "pattern": "^(?=[\\s\\S]*\\S)[^\\t\\r\\u00ad\\u200b-\\u200f\\u2060\\ufeff]*$" },
+    "text_or_null": { "anyOf": [{ "type": "null" }, { "$ref": "#/$defs/text" }] },
+    "verse_or_range": {
+      "description": "A whole number for one verse, a text for several: 14, \"13-15\". 0 is the chapter as a whole, or a psalm's title.",
+      "anyOf": [{ "type": "integer", "minimum": 0 }, { "type": "string", "pattern": "^[0-9]+-[0-9]+$" }]
+    },
+    "chapter": { "type": "integer", "minimum": 1 },
+    "verse": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["verse_number", "chapter", "latin", "french", "annotations"],
+      "properties": {
+        "verse_number": { "$ref": "#/$defs/verse_or_range" },
+        "chapter": { "$ref": "#/$defs/chapter" },
+        "latin": { "$ref": "#/$defs/text" },
+        "french": { "$ref": "#/$defs/text" },
+        "annotations": { "$ref": "#/$defs/text_or_null" }
+      }
+    },
+    "comment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["commentary_id", "verse_ref", "chapter", "latin_quote", "french_translation", "french_commentary"],
+      "anyOf": [
+        { "properties": { "latin_quote": { "type": "string" } } },
+        { "properties": { "french_translation": { "type": "string" } } },
+        { "properties": { "french_commentary": { "type": "string" } } }
+      ],
+      "properties": {
+        "commentary_id": { "type": "integer", "minimum": 1 },
+        "verse_ref": { "$ref": "#/$defs/verse_or_range" },
+        "chapter": { "$ref": "#/$defs/chapter" },
+        "latin_quote": { "$ref": "#/$defs/text_or_null" },
+        "french_translation": { "$ref": "#/$defs/text_or_null" },
+        "french_commentary": { "$ref": "#/$defs/text_or_null" }
+      }
+    },
+    "footnote": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["marker", "text", "tags"],
+      "properties": {
+        "marker": { "description": "As printed; (&) follows (z).", "type": "string", "pattern": "^\\(([a-z]|&)\\)$" },
+        "text": { "$ref": "#/$defs/text" },
+        "tags": { "type": "array", "items": { "enum": ["hebrew", "greek", "verse", "fathers", "rabbis", "versions", "classical", "commentators", "title", "latin", "explanation", "abbrev", "old-ref", "bad-ref", "ibid", "uncertain"] } },
+        "titles": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["fr", "original"],
+            "properties": { "fr": { "$ref": "#/$defs/text" }, "original": { "$ref": "#/$defs/text" } }
+          }
+        }
+      }
+    }
+  }
+}

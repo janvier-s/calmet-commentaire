@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Calmet: a page before the commentary, data/<volume>/intro/<part>/page_NNNN.json",
+  "description": "A preface or dissertation page, or a page of a chronological table. Checked by scripts/check_pages.py.",
+  "anyOf": [{ "$ref": "#/$defs/prose" }, { "$ref": "#/$defs/table" }],
+  "$defs": {
+    "text": { "description": "Not empty, no tab, no invisible sign.", "type": "string", "pattern": "^(?=[\\s\\S]*\\S)[^\\t\\r\\u00ad\\u200b-\\u200f\\u2060\\ufeff]*$" },
+    "text_or_null": { "anyOf": [{ "type": "null" }, { "$ref": "#/$defs/text" }] },
+    "prose": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["section_title", "body_text", "footnotes"],
+      "properties": {
+        "section_title": { "$ref": "#/$defs/text" },
+        "body_text": { "$ref": "#/$defs/text" },
+        "footnotes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["marker", "text"],
+            "properties": {
+              "marker": { "type": "string", "pattern": "^\\(([a-z]|&)\\)$" },
+              "text": { "$ref": "#/$defs/text" }
+            }
+          }
+        }
+      }
+    },
+    "table": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "subtitle", "entries"],
+      "properties": {
+        "title": { "$ref": "#/$defs/text" },
+        "subtitle": { "$ref": "#/$defs/text_or_null" },
+        "entries": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["year", "text"],
+            "properties": {
+              "year": { "anyOf": [{ "type": "null" }, { "type": "string", "pattern": "^[0-9]+$" }] },
+              "text": { "$ref": "#/$defs/text" }
+            }
+          }
+        }
+      }
+    }
+  }
+}
