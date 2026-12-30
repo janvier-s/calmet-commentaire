@@ -1,7 +1,8 @@
 """Numbers' introduction: corrections against the print, page by page (RUNBOOK 6c). Read by apply.py.
 
 F: (old, new) in the rule-corrected body, each old exactly once, in order. FN: the notes written out.
-PAGES: pages written whole: the lower half of page 22 (missing in the transcription) and the table."""
+PAGES: pages written whole: the lower half of page 22 (missing in the transcription) and the table.
+Names were made uniform in the page files afterwards (Béelphégor, Phégor, Chaldéens, Josèphe): do not run apply.py again."""
 import re
 
 
