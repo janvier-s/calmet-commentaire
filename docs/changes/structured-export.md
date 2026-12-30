@@ -6,12 +6,12 @@ scripts using them.
 
 | Book | Pages incl. intro | Comments after joining | References linked | Set aside | Paragraph breaks | Latin passages | Errata placed | Words in both outputs |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Genesis | 874 | 1,257 | 1,777 | 103 | 864 | 1,202 | 6 | 409,983 |
+| Genesis | 874 | 1,257 | 1,777 | 103 | 864 | 1,202 | 6 | 409,984 |
 | Exodus | 613 | 925 | 1,780 | 74 | 832 | 943 | 0 | 311,531 |
 | Leviticus | 357 | 659 | 771 | 26 | 355 | 484 | 61 | 170,323 |
 | Judith | 131 | 210 | 348 | 6 | 50 | 102 | 11 | 61,053 |
 | Esther | 130 | 198 | 283 | 9 | 70 | 91 | 0 | 61,464 |
-| Total | 2,105 | 3,249 | 4,959 | 218 | 2,171 | 2,822 | 78 | 1,014,354 |
+| Total | 2,105 | 3,249 | 4,959 | 218 | 2,171 | 2,822 | 78 | 1,014,355 |
 
 ## What changed on the pages
 
@@ -38,7 +38,7 @@ optional titles. Introduction notes need only a marker and text.
 | Printed call restored | 1 | Genesis 481, (f) after ISMÆL |
 | Editorial link without a printed call | 1 | Genesis 716, (c) תוף belongs to the comment on the tympanum. Neither scan shows the call. |
 | Approved transcription corrections | 2 | Genesis 589, `wheval` to `cheval`. Genesis 882, `Iaad` to `laad`, completing `Galaad` from p881. |
-| Approved corrections of our own slips | 2 | Genesis 437, `21:16` to `16:16`. Genesis 726, `Iaoneus` to `Idoneus`. |
+| Approved corrections of our own slips | 3 | Genesis 437, `21:16` to `16:16`. Genesis 726, `Iaoneus` to `Idoneus` and `misericiæ` to `mise ici`. |
 | Approved corrections of printed numbers | 7 | Genesis 219, 348, 672, 771, 877, 945 and Leviticus 272. The printed reading is in `errata.json`. |
 
 The scan shows one paragraph in Exodus 523. The retained comment reads « Livre, comme ».

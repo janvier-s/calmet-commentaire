@@ -22,8 +22,7 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
   Leviticus p272 (10:6). Our own slip: Genesis p437 (16:16).
 - [ ] Genesis p887 (d) cites 43:9, which does not fit. The verse meant is not known.
 - [x] Genesis p726 now reads « Idoneus es », as the scan does (the d is worn).
-- [ ] Genesis p726 « _justitia,_ est misericiæ pour la miséricorde »: the print has « est mise ici
-  pour ». Our slip; correct it?
+- [x] Genesis p726 now reads « est mise ici pour la miséricorde », as the scan does.
 
 ## Genesis
 - [x] Compare the Latin footnotes with the print (78 fixes; `scripts/close_book/latin.py`, `fix_latin*.py`).
