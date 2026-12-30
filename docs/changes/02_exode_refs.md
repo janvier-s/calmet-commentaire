@@ -1,6 +1,6 @@
 # 02_exode footnote references that differ from raw_json
 
-144 notes have a number replaced. Check each difference against the scans.
+147 notes have a number replaced. Check each difference against the scans.
 The OCR can put a number in the wrong note. This list excludes the commentary.
 
 | page | note | raw_json (OCR) | our text |
@@ -111,10 +111,13 @@ The OCR can put a number in the wrong note. This list excludes the commentary.
 | 397 | (g) | Deut. VII. 21. 22. | Deutéronome 7:20. |
 | 409 | (b) | Vide 1. Reg. x. 27. & ſuprà Exod. XXIII. 35. | Voyez 1 Rois 10:27 ; et ci-dessus, Exode 23:15. |
 | 416 | (g) | Iliad. 1. Η' δὴ μέγαν ἱςὸν ὕφαινε Δίπλακα παμφαίνωσαν. | Iliade, livre 3. Ἣ δὴ μέγαν ἱστὸν ὕφαινε Δίπλακα μαρμαρέην. |
-| 417 | (f) | _Homer. Odyſſ. 1._ Κριοὺς δις ἴους, ἰοείδεας δασύμαλλοι Καλοὺς, μεγαλοὺς ἰοδνεφὲς ἔχον ἐιρος. | Homère, Odyssée, livre 9. Ἄρσενες ὄϊες ἦσαν, ἐϋτρεφέες, δασύμαλλοι, Καλοί τε, μεγάλοι τε, ἰοδνεφὲς εἶρος ἔχοντες. |
+| 417 | (f) | _Homer. Odyſſ. 1._ Κριοὺς δις ἴους, ἰοείδεας δασύμαλλοι Καλοὺς, μεγαλοὺς ἰοδνεφὲς ἔχον ἐιρος. | Homère, Odyssée, livre 9. Ἄρσενες ὄϊες ἦσαν, ἐϋτρεφέες, δασύμαλλοι, Καλοί τε, μεγάλοί τε, ἰοδνεφὲς εἶρος ἔχοντες. |
 | 420 | (a) | Thévenot, voyage de Levant, partie 2. c. 16. p. 38. | Thévenot, Voyage du Levant, partie 2, chapitre 26, page 318. |
 | 421 | (c) | 1 Reg. XII. 18. | 1 Rois 2:18. |
+| 421 | (l) | Joſeph. Antiq. l. 2. c. 8. | Josèphe, Antiquités judaïques, livre 3, chapitre 8. |
+| 423 | (a) | Vidê Kimchi, & Rab. Ben-gerſon ad 1. Reg. XXIV. 18. velut tunicas pictas. | Voyez Kimchi, et Rabbi Ben-Gerson, sur 1 Rois 14:18. |
 | 426 | (d) | Sup. XVII. 33. _Sume vas unum, & mitte ibi man, & repone coram Domino._ | Ci-dessus, Exode 16:33. Sume vas unum, et mitte ibi man, et repone coram Domino. |
+| 428 | (h) | _Geneſ._ III. 23. | Genèse 3:24. |
 | 437 | (b) | 1. Par. XXIII. 29. Ex. 1. Sacerdotes autem ſuper panes propoſitionis, & ſimila ſacrificium. &c. | 1 Paralipomènes 23:29 ; 9:32. Sacerdotes autem super panes propositionis, et similæ sacrificium, etc. |
 | 445 | (a) | Vide ℣. 5. | Voyez verset 2. |
 | 459 | (c) | Lévit. 1. 7. 11. 17. & III. 5. & paſſim. | Lévitique 1:7, 12, 17 ; 3:5 ; et ailleurs. |

@@ -139,6 +139,15 @@ Print corrections in this batch:
 | 413 | `ſcheſ h` | `_schesch_` |
 | 416 | `Amosis` | `Amasis` |
 
+## Agent review, p. 417 and pp. 420-431, 433-434, 437
+
+Helium returned 28 edits and four open cards. I checked the edits against Vienna and settled the four cards.
+On p. 433 I separated the note on Exodus 25:23 from verse 18 and restored its Latin heading and French translation.
+On p. 427 I restored the verse sign. On p. 428 (h) the discussion of cherubim is at Genesis 3:24 in Calmet and the Vulgate.
+On p. 423 (a) Saul asks for the ark in 1 Kings 14:18. On p. 421 (l) the ephod is in
+[Josephus, Antiquities, book 3](https://penelope.uchicago.edu/josephus/ant-3.html). I kept the printed chapter number.
+On p. 430 (f) I left Daniel 10:5 as printed because the intended reference is uncertain.
+
 ## Introduction (`data/02_exode/intro/`)
 
 Preface (pp. 7-19), three dissertations (miracles 20-34, Red Sea 35-49, Hebrew poetry 50-60) and the chronological
@@ -3701,3 +3710,52 @@ Also in `data/02_exode/errata.json` (not in git).
 | 0419 | commentary[1].french_commentary | …l'Arabe _set_, qui est long ; ou _sitta_ ; une ligne ; ou _schoset_, un bâton, sel… | …l'Arabe _set_, qui est long ; ou _sitta_, une ligne ; ou _schoset_, un bâton, sel… |
 | 0419 | commentary[1].verse_ref | 5 | 5 |
 | 0419 | verses[6].latin | …anda : aromata in unguentum, et thymiama boni odoris : | …anda : aromata in unguentum, et thymiamata boni odoris : |
+
+## 995d156a9 Exode: verify 16 more Helium pages and restore the commentary heading for Exodus 25:23
+
+42 fields.
+
+| page | field | before | after |
+|---|---|---|---|
+| 0417 | commentary[1].french_commentary | …s aux matelots. Virgile :^{(a)} _Nec minus interea, barbas incanaque menta_ _Ciny… | …s aux matelots. Virgile :^{(a)} _Nec minùs interea, barbas incanaque menta_ _Ciny… |
+| 0417 | footnotes[(d)].text | עורות אילים מאדמים Aquila ; Symmaque ; Théodotio… | ערות אלים מאדמים Aquila ; Symmaque ; Théodotio… |
+| 0417 | footnotes[(f)].text | … ἐϋτρεφέες, δασύμαλλοι, Καλοί τε, μεγάλοι τε, ἰοδνεφὲς εἶρος ἔχοντες. | … ἐϋτρεφέες, δασύμαλλοι, Καλοί τε, μεγάλοί τε, ἰοδνεφὲς εἶρος ἔχοντες. |
+| 0417 | verses[5].french | …peaux teintes en violet, et du bois de setim. | …peaux teintes en violet, et du bois de sétim. |
+| 0420 | commentary[1].french_commentary | …des épines. On en tire une gomme nommée akakia par les Arabes. Aétius^{(b)} dit que l'… | …des épines. On en tire une gomme nommée ακακία par les Arabes. Aétius^{(b)} dit que l'… |
+| 0421 | commentary[1].french_commentary | …r attende_, dit Saint Jérôme,^{(f)} _ quod nunquam nisi in Sacerdotio nominetur ephod_. On était si pénétré de cette idée, que l'on ne croyait pas même que le culte superstitieux des Idoles pût subsister sans éphod. Peut-être même que les Prêtres des faux Dieux donnaient cet ornement à leurs Idoles : car c'était leur coutume d'habiller les Dieux, comme ils étaient vêtus eux-mêmes. Isaïe décrit les fausses Divinités, comme revêtues de l'éphod.^{(g)} _Vous souillerez les lames d'argent qui couvrent vos idoles, et l'éphod de vos Dieux couverts de lames d'or_. Gédéon^{(h)} fit un éphod, peut-être fort innocemment, et seulement pour honorer le vrai Dieu, quoique hors du Tabernacle ; et cet éphod fut dans la suite un sujet de chute à tout Israël. Micha^{(i)} ayant fait une Idole, et l'ayant mise dans sa maison, ne manqua pas de lui faire un éphod. Dieu prédit aux Israélites par le Prophète Osée,^{(k)} qu'ils seront réduits à un état si malheureux, _qu'ils n'auront ni Rois, ni Princes, ni sacrifices, ni Autel, ni éphod, ni séraphim_, c'est-à-dire, aucun exercice de vraie ni fausse Religion. Moïse n'ordonne rien en particulier pour l'éphod des Prêtres, et beaucoup moins des Lévites ; il ne paraît pas même par ses Livres, qu'ils aient porté cet ornement : il ne nous décrit que celui du grand-Prêtre ; et encore n'en marque-t'il que les usages et la matière ; en sor… | …r attende_, dit Saint Jérôme,^{(f)} _ quòd nunquam nisi in Sacerdotio nominetur ephod_. On était si pénétré de cette idée, que l'on ne croyait pas même que le culte superstitieux des Idoles pût subsister sans éphod. Peut-être même que les Prêtres des faux Dieux donnaient cet ornement à leurs Idoles : car c'était leur coutume d'habiller les Dieux, comme ils étaient vêtus eux-mêmes. Isaïe décrit les fausses Divinités, comme revêtues de l'éphod.^{(g)} _Vous souillerez les lames d'argent qui couvrent vos idoles, et l'éphod de vos Dieux couverts de lames d'or_. Gédéon^{(h)} fit un éphod, peut-être fort innocemment, et seulement pour honorer le vrai Dieu, quoique hors du Tabernacle ; et cet éphod fut dans la suite un sujet de chute à tout Israël. Micha^{(i)} ayant fait une Idole, et l'ayant mise dans sa maison, ne manqua pas de lui faire un éphod. Dieu prédit aux Israélites par le Prophète Osée,^{(k)} qu'ils seront réduits à un état si malheureux, _qu'ils n'auront ni Rois, ni Princes, ni sacrifices, ni Autel, ni éphod, ni téraphim_, c'est-à-dire, aucun exercice de vraie ni fausse Religion. Moïse n'ordonne rien en particulier pour l'éphod des Prêtres, et beaucoup moins des Lévites ; il ne paraît pas même par ses Livres, qu'ils aient porté cet ornement : il ne nous décrit que celui du grand-Prêtre ; et encore n'en marque-t-il que les usages et la matière ; en sor… |
+| 0421 | footnotes[(l)].text | Josèphe, Antiquités judaïques, livre 2, chapitre 8. | Josèphe, Antiquités judaïques, livre 3, chapitre 8. |
+| 0423 | commentary[1].french_commentary | …irasse, de cotte d'armes, ou de _caracale_, comment l'Écriture dirait-elle que l… | …irasse, de cotte d'armes, ou de _caracalle_, comment l'Écriture dirait-elle que l… |
+| 0423 | footnotes[(a)].text | …Kimchi, et Rabbi Ben-Gerson, sur 1 Rois 24:18. | …Kimchi, et Rabbi Ben-Gerson, sur 1 Rois 14:18. |
+| 0424 | verses[8].latin | Facientque mihi Sanctuarium, et habitabo in m… | Faciéntque mihi Sanctuarium, et habitabo in m… |
+| 0425 | verses[10].latin | …: altitudo, cubitum similiter ac semisse. | …: altitudo, cubitum similiter ac semissem. |
+| 0426 | verses[11].latin | Et deaurabis eam auro mundissimo intus et foris : faciesque supra, coronam auream per circuitum. | Et deaurabis eam auro mundissimo intùs et foris : faciésque suprà, coronam auream per circuitum. |
+| 0427 | commentary[1].verse_ref | 11 | 11 |
+| 0427 | commentary[2].latin_quote | UT PORTETUR IN EIS. (VERSET 15.) QUI SEMPER ERUNT IN CIRCULIS. | UT PORTETUR IN EIS. (℣. 15.) QUI SEMPER ERUNT IN CIRCULIS. |
+| 0427 | commentary[2].verse_ref | 14 | 14 |
+| 0427 | commentary[3].verse_ref | 16 | 16 |
+| 0427 | footnotes[(b)].text | 4 Rois 11:12. Produxitque filium Regis, et posuit super eum d… | 4 Rois 11:12. Produxítque filium Regis, et posuit super eum d… |
+| 0427 | verses[14].latin | Inducesque per circulos qui sunt in arcæ later… | Inducésque per circulos qui sunt in arcæ later… |
+| 0427 | verses[16].latin | Ponesque in Arca testificationem quam dabo t… | Ponésque in Arca testificationem quam dabo t… |
+| 0428 | commentary[2].french_commentary | Le terme Hébreux, _Capphoreth_,^{(c)} qui est traduit pa… | Le terme Hébreu, _Capphoreth_,^{(c)} qui est traduit pa… |
+| 0428 | footnotes[(h)].text | Genèse 3:23. | Genèse 3:24. |
+| 0428 | verses[17].latin | …it longitudo ejus, et cubitum ac semisse latitudo. | …it longitudo ejus, et cubitum ac semissem latitudo. |
+| 0428 | verses[18].latin | …bim aureos et productiles facies, ex utraque parte oraculi. | …bim aureos et productiles facies, ex utrâque parte oraculi. |
+| 0429 | commentary[1].french_commentary | …aient suivi l'un et l'autre le même dessein et le même modèle. Il n'y avait sur cela rien de réglé et de fixe. C'était l'ouvrier qui en fournissait l'idée, ou celui qui faisait travailler, qui en commandait la forme. Moïse appelle ouvrage de _Chérubin_,^{(b)} les représentations symboliques ou hiéroglyphiques que l'on avait faites sur les rideaux du Tabernacle. Dira-t-on que l'on y avait peint plusieurs Chérubins tous de même forme ? C'étaient divers desseins, diverses figures, qu'on pourrait ap… | …aient suivi l'un et l'autre le même dessin et le même modèle. Il n'y avait sur cela rien de réglé et de fixe. C'était l'ouvrier qui en fournissait l'idée, ou celui qui faisait travailler, qui en commandait la forme. Moïse appelle ouvrage de _Chérubin_,^{(b)} les représentations symboliques ou hiéroglyphiques que l'on avait faites sur les rideaux du Tabernacle. Dira-t-on que l'on y avait peint plusieurs Chérubins tous de même forme ? C'étaient divers dessins, diverses figures, qu'on pourrait ap… |
+| 0433 | commentary[1].french_commentary | …es signes et des actions significatives. Quelques Exemplaires des Septante omettent ces termes, _de lignis setim_ ; mais les autres mettent, _de bois incorruptible_.^{(a)} Cette table dont on donne ici la description, était assez semblable, dit Josèphe,^{(b)} aux tables Delphiques, et ses pieds étaient semblables à ceux des lits des Doriens, et entraient de quatre doigts dans l'aire : mais il paraît par ce que dit ici Moïse, qu'elle était d'un carré oblong, et qu'elle avait quatre pieds ; ce qui est différent des tables de Delphes, qui n'avaient que trois pieds. | …es signes et des actions significatives. |
+| 0433 | commentary[1].verse_ref | 18 | 18 |
+| 0433 | commentary[2].french_commentary | Non seulement la superficie de la table était couverte d'or, mais aussi le rebord qui régnait tout autour ; et sur ce rebord, s'élevait un petit ouvrage fait à jour, haut de quatre doigts, que la Vulgate nomme _coronam interrasilem_. Ce terme _interrasilis_, signifie, selon quelques Auteurs,^{(c)} un ouvrage embelli de distance en distance, de quelques ornements en sculpture. Voici comme l'explique un ancien Vocabulaire dans Martinius : _Interrasile dicitur interpolatum cælaturâ, et plano ; planum enim inter cælaturas quasi rasum videtur ; vel, secundùm Papiam, interrasile est anaglypha sculptura : Alexander vero dicit :_ | Quelques Exemplaires des Septante omettent ces termes, _de lignis setim_ ; mais les autres mettent, _de bois incorruptible_.^{(a)} Cette table dont on donne ici la description, était assez semblable, dit Josèphe,^{(b)} aux tables Delphiques, et ses pieds étaient semblables à ceux des lits des Doriens, et entraient de quatre doigts dans l'aire : mais il paraît par ce que dit ici Moïse, qu'elle était d'un carré oblong, et qu'elle avait quatre pieds ; ce qui est différent des tables de Delphes, qui n'avaient que trois pieds. |
+| 0433 | commentary[2].french_translation | Une couronne de sculpture à jour, haute de quatre doigts. | Vous ferez aussi une table de bois de setim. |
+| 0433 | commentary[2].latin_quote | CORONAM INTERRASILEM, ALTAM QUATUOR DIGITIS. | FACIES ET MENSAM DE LIGNIS SETIM. |
+| 0433 | commentary[2].verse_ref | 25 | 23 |
+| 0433 | commentary[3].chapter |  | 25 |
+| 0433 | commentary[3].commentary_id |  | 3 |
+| 0433 | commentary[3].french_commentary |  | Non seulement la superficie de la table était couverte d'or, mais aussi le rebord qui régnait tout autour ; et sur ce rebord, s'élevait un petit ouvrage fait à jour, haut de quatre doigts, que la Vulgate nomme _coronam interrasilem_. Ce terme _interrasilis_, signifie, selon quelques Auteurs,^{(c)} un ouvrage embelli de distance en distance, de quelques ornements en sculpture. Voici comme l'explique un ancien Vocabulaire dans Martinius : _Interrasile dicitur interpolatum cælaturâ, et plano ; planum enim inter cælaturas quasi rasum videtur ; vel, secundùm Papiam, interrasile est anaglypha sculptura : Alexander verò dicit :_ |
+| 0433 | commentary[3].french_translation |  | Une couronne de sculpture à jour, haute de quatre doigts. |
+| 0433 | commentary[3].latin_quote |  | CORONAM INTERRASILEM, ALTAM QUATUOR DIGITIS. |
+| 0433 | commentary[3].verse_ref |  | 25 |
+| 0433 | verses[22].latin | …i, cuncta quæ mandabo per te filiis Israel. | …i, cuncta quæ mandabo per te filiis Israël. |
+| 0433 | verses[23].latin | …tum, et in altitudine cubitum ac semisse. | …tum, et in altitudine cubitum ac semissem. |
+| 0434 | footnotes[(a)].text | …turelle, livre 33, chapitre 11. Jam mensas repositoriis imponimus ; et ad sustine… | …turelle, livre 33, chapitre 11. Jam mensis repositoriis imponimus ; et ad sustine… |
+| 0437 | commentary[1].verse_ref | 29 | 29 |
+| 0437 | commentary[2].verse_ref | 30 | 30 |
+| 0437 | verses[30].latin | Et ponas super mensam panes propositionis in co… | Et pones super mensam panes propositionis in co… |
