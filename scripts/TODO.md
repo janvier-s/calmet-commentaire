@@ -63,3 +63,10 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
 - [x] Settled the 141 open cards, mostly Greek and Hebrew, on enlarged Vienna images.
 - [ ] The JesusMarie images in `source_images/commentaire/` are 4 pages behind the text from p53 on.
 - [ ] Italics check (`ocr_gaps.py`) not run. See the [report](../docs/changes/19_esther.md).
+
+## Exodus (02_exode)
+
+- [ ] Agent review not run (ask first). See the [report](../docs/changes/02_exode.md).
+- [ ] 48 pages have no Vienna image and were checked on our own scans only.
+- [ ] Doubtful readings kept as printed are listed in the report.
+- [ ] The historian is mostly "Joseph" in the commentary and "Josèphe" in the notes, as in Genesis: one spelling for all books?

@@ -1,4 +1,78 @@
-# 02_exode: changes made while closing the book
+# Exodus closing report
+
+Pages 63 to 619 (printed page + 62). Vienna's scan is the 1717 second edition; its folder repeats and skips
+leaves, so `close_book/volumes.json` gives page ranges. **509 of the 557 pages have a Vienna image.** The other 48
+were checked on our own scans only: 272, 273, 275-277, 340, 341, 364, 365, 368, 369, 464-467, 476, 485, 489, 508,
+509, 511, 513, 515-517, 524, 525, 536, 537, 546, 547, 550, 552-555, 559, 560, 563, 565, 574, 590-594, 596, 597.
+
+Agreement with the Vienna OCR on the 509 pages: median 98.56%, quartiles 97.66 and 99.13.
+
+## What changed
+
+- **Errata:** none printed for Exodus in either scan set. The 1708 edition has a list; the corrections we could trace
+  are already in our text.
+- **Footnotes:** the 2,788 notes compared with the print, Greek and Hebrew on enlarged crops.
+- **Skipped passages restored:** six lines on p. 402, shorter ones on pp. 63, 107, 126 (order), 153, 163, 253, 311, 313,
+  382, 385, 456, 467.
+- **Words, names, punctuation:** about 250 misread words, 127 name spellings made uniform, about 180 marks.
+  "Caldéen" is now "Chaldéen", as in Genesis.
+- **Bible references:** 1,012 references. The 332 without a verdict were read against the Vulgate, the doubtful ones
+  on the print, and earlier automatic fixes compared with the print again.
+- **Ten pages drawn at random** (161, 190, 356, 360, 422, 429, 449, 512, 526, 611) read against the scan: no wrong word;
+  one paragraph break inside a sentence (190) and one broken italic mark (422). Both faults were then searched for in
+  the whole book: one more, p. 156.
+
+## Left as printed, doubtful
+
+- Bible: p111 (b) Job 9:25; p212 (c) Deutéronome 23:17; p267 (f) Isaïe 42:22 (perhaps 49:22); p423 (a) 1 Rois 24:18 (perhaps 14:18).
+- Other books: p92 (b) Théodoret question 5 (worn digit); p118 (d) Bernard, sermon 34; p141 Diodore livre 2;
+  p393 (d) Théodoret question 36 or 56; p494 (a) Braun chapter 77; p501 (i) Théodoret question 160;
+  p533 (d) Silius book number (worn); p546 (d) Cyropédie livre 14 (it has 8 books);
+  p548 (h) and p550 (f) Hérodote chapters; p611 (d) Odyssée 17 (the line is Iliade 17:52).
+- p356: the calls (a) and (b) are printed the wrong way round (note (b) is Plato's). Kept.
+
+## Bible references the print has wrong
+
+Also in `data/02_exode/errata.json` (not in git).
+
+| page | where | printed | our text |
+|---|---|---|---|
+| 70 | note (d) | 1. Reg. I. 18 | 2 Rois 1:18 |
+| 72 | commentary | Exode XII. 37 | Exode 1:11 |
+| 86 | note (g) | Num. II. 1 | Nombres 12:1 |
+| 88 | note (d) | Num. X. 2 | Nombres 10:29 |
+| 131 | note (a) | Jerem. XXVII. 8 | Jérémie 27:9 |
+| 167 | note (b) | Exod. XII. 21 | Exode 12:29 |
+| 177 | note (a) | Levit. III. 3 | 3:8 |
+| 182 | note (g) | Rom. VIII. 2 | Romains 8:29 |
+| 182 | note (k) | Jerem. XXI. 9 | Jérémie 31:9 |
+| 183 | note (f) | Psal. LXXXVII. 27 | Psaumes 88:28 |
+| 190 | note (b) | Luc. II. 14 | Luc 2:41 |
+| 205 | commentary | verset 19 | verset 13 |
+| 209 | note (f) | Ezech. XLIX. 14 | Isaïe 49:16 |
+| 214 | note (g) | Ezech. XIV. 17. & 23 | Ézéchiel 24:17, 23 |
+| 216 | note (e) | Psal. LXIV. 4 | Psaumes 44:4 |
+| 224 | note (c) | Dan. VI. 12 | 6:2 |
+| 235 | note (e) | 2. Reg. XXII. 6 | 2 Rois 22:16 |
+| 244 | note (i) | Josue XXIV. 25 | Josué 24:15 |
+| 248 | note (b) | Num. XVI. 21 | Nombres 14:21 |
+| 302 | note (d) | Ezech. XXXIII. 3. 15. 16 | Ézéchiel 23:3, 15-16 |
+| 315 | note (d) | Num. XXIV. 1 | Nombres 24:11 |
+| 323 | note (c) | Jerem. II. 30 | Jérémie 2:31 |
+| 325 | note (h) | Amos VI. 6 | Amos 6:11 |
+| 360 | commentary | verset 23 | verset 3 |
+| 397 | note (g) | Deut. VII. 21. 22 | Deutéronome 7:20 |
+| 421 | note (c) | 1. Reg. XII. 18 | 1 Rois 2:18 |
+| 445 | note (a) | ℣. 3 | verset 2 |
+| 466 | note (d) | Levit. VIII. 6 | Lévitique 8:7 |
+| 472 | note (f) | Ezech. XXIX. 17 | Ézéchiel 24:17 |
+| 484 | note (c) | Eccl. XII. 16 | Ecclésiaste 12:6 |
+| 497 | note (a) | Eccli. XLV. 13 | Ecclésiastique 45:14 |
+| 573 | note (b) | Psal. XLIV. 23 | Psaumes 49:23 |
+| 581 | note (b) | Exod. III. 1 | Osée 3:1 |
+| 613 | note (c) | Levit. VI. 19 | Lévitique 6:10 |
+
+## Field changes by commit
 
 ## b18aaf74a exode: footnotes of pp. 63-118 read on the Vienna scans, 126 corrected; Numbers 10:29 on p. 88
 
