@@ -250,7 +250,7 @@ On p. 49 the calls (c) to (f) are one letter behind their notes in the print (Pl
 
 ## Bible references the print has wrong
 
-Also in `data/02_exode/errata.json` (not in git).
+Also in `data/02_exode/errata.json`.
 
 | page | where | printed | our text |
 |---|---|---|---|
