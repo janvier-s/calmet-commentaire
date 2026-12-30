@@ -4,14 +4,14 @@
 the commands. The [inventory](page-inventory.md) lists the original fields, types and
 scripts using them.
 
-| Book | Pages incl. intro | Changed | Comments after joining | References resolved | Unlinked candidates | Errata placed | Words in both outputs |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| Genesis | 874 | 391 | 1,257 | 1,649 | 223 | 0 | 409,983 |
-| Exodus | 613 | 57 | 925 | 1,649 | 186 | 0 | 311,531 |
-| Leviticus | 357 | 136 | 659 | 708 | 79 | 60 | 170,322 |
-| Judith | 131 | 22 | 210 | 327 | 25 | 11 | 61,053 |
-| Esther | 130 | 17 | 198 | 246 | 45 | 0 | 61,464 |
-| Total | 2,105 | 623 | 3,249 | 4,579 | 558 | 71 | 1,014,353 |
+| Book | Pages incl. intro | Comments after joining | References linked | Set aside | Paragraph breaks | Latin passages | Errata placed | Words in both outputs |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Genesis | 874 | 1,257 | 1,777 | 103 | 864 | 1,202 | 1 | 409,983 |
+| Exodus | 613 | 925 | 1,780 | 74 | 832 | 943 | 0 | 311,531 |
+| Leviticus | 357 | 659 | 771 | 26 | 355 | 484 | 60 | 170,322 |
+| Judith | 131 | 210 | 348 | 6 | 50 | 102 | 11 | 61,053 |
+| Esther | 130 | 198 | 283 | 9 | 70 | 91 | 0 | 61,464 |
+| Total | 2,105 | 3,249 | 4,959 | 218 | 2,171 | 2,822 | 72 | 1,014,353 |
 
 ## What changed on the pages
 
@@ -44,14 +44,30 @@ The discarded duplicate had this punctuation, transcribed here in full for compa
 
 > Les onze premiers versets de ce Chapitre ne se lisent pas ici dans le Samaritain ; mais on les y trouve à la fin du Chapitre 26 de ce Livre ; comme on le marque sur cet endroit.
 
-## Unlinked candidates
+## References settled
 
-The original 662 were possible citations. The parser now recognizes chapter outlines,
-numbered epistles and more references with the book named after the chapter. Lists can
-yield several links. Of 558 unlinked passages, 158 likely cite other works and two count
-titles. The other 398 comprise 195 missing chapters, 191 missing book names, nine places
-absent from the Vulgate text and three uncertain numbered books. Some may also concern
-other works. Use `join_book.py --review-refs` for the context and wording of every case.
+No candidate is left unread. Better rules linked 36 more places and corrected four wrong
+links (« versets 3 et 7 du chapitre 40 » had gone to chapter 39). A last check removed a
+fifth: a paragraph numbered « 1. » after « Hébreux » had been read as Hebrews 1. The rest
+was read in context against the Vulgate. The answers are in the pages as
+`reference_decisions` and give 354 links, lists included.
+
+Of the 218 set aside, 208 cite other works, five use the verses of the Greek, three are
+counts, one is Calmet's sample of a citation and one is doubtful (Genesis 887, note d).
+Fifteen links carry a note because the place meant is not the number given. Eight are
+psalms cited in another numbering in the Exodus dissertation. The other seven are numbers
+that look wrong, listed in [TODO](../../scripts/TODO.md). Their text is unchanged.
+
+## Verse ranges, paragraphs and languages
+
+- Every comment has `verse_range`; 36 cover more than one verse.
+- 617 texts have several paragraphs. Another 109 breaks are lines of verse, and 772
+  separate the works listed in notes. TEI has `p` and `lb` for them.
+- 2,822 Latin passages are marked in the French text and the notes. The script found 2,636.
+  A reader settled 272 doubtful ones (186 Latin, 86 names, Hebrew or French), stored as
+  `language_decisions`. In a random draw (seed 20261230), 50 of 50 marked passages were
+  Latin and 50 of 50 unmarked italics were not. Latin of three words or fewer in a note
+  is not marked.
 
 ## Checks and limits
 
@@ -66,21 +82,20 @@ other works. Use `join_book.py --review-refs` for the context and wording of eve
   105 to 106, `leviticus.8.14.c1` joins « On con- » to « tinua cette cérémonie sept jours
   de suite. » The two builds were byte-identical.
 - Counts cover detected references, one per verse, range or chapter cited. Context supplies
-  847 of the resolved readings. Other works can appear among the unresolved candidates.
+  869 of the links.
   The counts do not measure references missed altogether. The Vulgate check tests that
   the place exists. It cannot establish that the author meant that passage.
 - All five files passed [TEI P5 4.12.0](https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-choice.html)
   validation with `tei_all.rng`. The corrected reading matched field by field, including
-  headings, dates and note labels. No errata were left unplaced. Only Leviticus and Judith
-  have `errata.json`. Judith's existing file was added to git unchanged. Latin fields and
-  Greek and Hebrew script are marked. Latin phrases in French prose are not inferred.
+  headings, dates and note labels. No errata were left unplaced. Genesis, Leviticus and
+  Judith have `errata.json`. Judith's existing file was added to git unchanged.
 - The website export built all 149 chapters locally. Renumbering changed an audit ID at
   Genesis 374 and exposed a missing translation flag at 616. The scan goes directly
   from the Latin names to commentary there. The site now retains the (&) note after
   (z) on Exodus 186. See [TODO](../../scripts/TODO.md) for the open readings.
   No paid review ran.
-- 840 Python tests passed, 4 skipped, and all 54 JavaScript tests passed. Keep the 13.1 MB
-  of joined JSON and 9.7 MB of XML out of git. Both rebuild from tracked inputs.
+- 867 Python tests passed, 4 skipped, and all 54 JavaScript tests passed. Keep the 14 MB
+  of joined JSON and 9 MB of XML out of git. Both rebuild from tracked inputs.
 
 ## Remaining volumes
 

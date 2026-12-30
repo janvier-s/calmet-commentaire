@@ -89,5 +89,25 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "chapitres 37",
+      "book": "genesis",
+      "chapter": 37
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Zaphnat Panéah",
+      "lang": null
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Zaphnat Phanéah",
+      "lang": null
+    }
+  ]
 }

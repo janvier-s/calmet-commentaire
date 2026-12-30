@@ -54,5 +54,49 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "chapitre 20. 1. des nombres",
+      "book": "numbers",
+      "chapter": 20,
+      "verse": 1
+    },
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "nombres chapitre 34. 4",
+      "book": "numbers",
+      "chapter": 34,
+      "verse": 4
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "Entre Recem et Gedar",
+      "lang": null
+    },
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "Entre Recem et Jared",
+      "lang": null
+    },
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "Recem et Agara",
+      "nth": 2,
+      "lang": null
+    },
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "Gedar et Jared",
+      "lang": null
+    },
+    {
+      "field": "commentary[2].french_commentary",
+      "text": "El Sadaï",
+      "lang": null
+    }
+  ]
 }

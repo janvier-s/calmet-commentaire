@@ -84,5 +84,34 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "℣. 12",
+      "book": "judith",
+      "chapter": 2,
+      "verse": 12
+    },
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "℣. 7",
+      "book": "judith",
+      "chapter": 2,
+      "verse": 7
+    },
+    {
+      "field": "footnotes[2].text",
+      "text": "chapitre 7",
+      "aside": "other_work",
+      "why": "Tertullien, Contre Marcion"
+    },
+    {
+      "field": "footnotes[4].text",
+      "text": "Versets 13",
+      "book": "judith",
+      "chapter": 2,
+      "verse": 13
+    }
+  ]
 }

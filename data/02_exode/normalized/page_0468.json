@@ -105,5 +105,21 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "versets 31",
+      "book": "exodus",
+      "chapter": 28,
+      "verse": 31
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "in fimbriis aureis",
+      "lang": "la"
+    }
+  ]
 }

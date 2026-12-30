@@ -66,5 +66,27 @@
     }
   ],
   "book_end_marker": null,
-  "chapter_title": null
+  "chapter_title": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "chapitre 1",
+      "nth": 1,
+      "aside": "other_work",
+      "why": "Columelle, livre 5"
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "chapitre 15",
+      "aside": "other_work",
+      "why": "Isidore, Origines, livre 15"
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "aratri sulcus",
+      "lang": "la"
+    }
+  ]
 }

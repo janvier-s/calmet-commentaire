@@ -74,5 +74,42 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Chapitre 28, verset 6",
+      "book": "exodus",
+      "chapter": 28,
+      "verse": 6
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "verset 8",
+      "book": "exodus",
+      "chapter": 28,
+      "verse": 8
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "verset 9",
+      "book": "exodus",
+      "chapter": 28,
+      "verse": 9
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "versets 27",
+      "book": "exodus",
+      "chapter": 28,
+      "verse": 27
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "de Pallio",
+      "lang": "la"
+    }
+  ]
 }

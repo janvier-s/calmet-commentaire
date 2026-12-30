@@ -5,6 +5,7 @@
 Pages follow the continuous commentary and introduction. Verses, notes and
 running heads point to those pages by corresp. A reference's cRef uses the
 Vulgate book key, chapter and verse(s). The text follows corr throughout.
+A comment is a div: its Latin and translation, each an ab, then its paragraphs.
 """
 import argparse
 import re
@@ -12,13 +13,12 @@ import subprocess
 import xml.etree.ElementTree as ET
 
 from join_book import CALL, OUT, fields, file_name, keys_of
+from joined_marks import SCRIPT
 from paths import load
 
 NS = "http://www.tei-c.org/ns/1.0"
 ID, LANG = "xml:id", "xml:lang"
 sub = ET.SubElement
-SCRIPT = re.compile(r"(?P<grc>[\u0370-\u03ff\u1f00-\u1fff][\u0370-\u03ff\u1f00-\u1fff\u0300-\u036f]*)"
-                    r"|(?P<he>[\u0590-\u05ff\ufb1d-\ufb4f]+)|(?P<syr>[\u0700-\u074f]+)|(?P<ar>[\u0600-\u06ff]+)")
 
 
 def append(node, text):
@@ -55,8 +55,43 @@ def visible(text):
     return CALL.sub(r"\1", text).replace("_", "")
 
 
+def paragraphs(field):
+    """The FIELD cut into its paragraphs, each a FIELD of its own."""
+    cuts = field.get("paragraphs")
+    if not cuts:
+        return [field]
+    out = []
+    for p in cuts:
+        a, b = p["at"], p["end"]
+        piece = {"text": field["text"][a:b], "page_id": field["page_id"]}
+        for t in field.get("turns", []):
+            if t["at"] <= a:
+                piece["page_id"] = t["page_id"]
+        for k in ("errata", "refs", "calls", "languages", "turns"):
+            piece[k] = [{**x, "at": x["at"] - a, **({"end": x["end"] - a} if "end" in x else {})}
+                        for x in field.get(k, []) if a <= x["at"] < b]
+            if any(x.get("end", 0) > b - a for x in piece[k]):
+                raise ValueError(f"{k} over two paragraphs at {piece['page_id']}")
+        piece["lines"] = [n - a for n in field.get("lines", []) if a <= n < b]
+        out.append(piece)
+    return out
+
+
+def latin(field, spans):
+    """The Latin stretches, cut where a correction or a reference would cross them."""
+    for x in field.get("languages", []):
+        if x["lang"] != "la":
+            continue
+        edges = {x["at"], x["end"]}
+        for a, b, *_ in spans:
+            if a < x["at"] < b < x["end"] or x["at"] < a < x["end"] < b:
+                edges.update(n for n in (a, b) if x["at"] < n < x["end"])
+        edges = sorted(edges)
+        yield from ((a, b, "foreign", x) for a, b in zip(edges, edges[1:]))
+
+
 def inline(parent, field, page_break=None):
-    """Nest corrections and references, splitting italics at their boundaries.
+    """Nest corrections, references and Latin, splitting italics at their boundaries.
 
     Work at the original offsets. A choice can enclose several references,
     or fall inside one. A correction that includes a final stop carries it
@@ -74,9 +109,12 @@ def inline(parent, field, page_break=None):
             if e["at"] < a < e["end"] < b:
                 a = e["at"]
         spans.append((a, b, "ref", r))
+    spans += list(latin(field, spans))
     for call in field.get("calls", []):
         a = call["at"]
         spans.append((a, call["end"], "call", call))
+    spans += [(n, n, "lb", None) for n in field.get("lines", [])]
+    spans += [(p["at"], p["at"], "milestone", None) for p in field.get("paragraphs", [])[1:]]
     for turn in field.get("turns", []):
         spans.append((turn["at"], turn["at"], "pb", turn))
 
@@ -106,6 +144,12 @@ def inline(parent, field, page_break=None):
         pos = a
         if kind == "pb":
             page_break(node, item)
+        elif kind == "lb":
+            sub(node, "lb")
+        elif kind == "milestone":
+            sub(node, "milestone", unit="paragraph")
+        elif kind == "foreign":
+            stack.append((sub(node, "foreign", {LANG: "la"}), b))
         elif kind == "choice":
             choice = sub(node, "choice")
             inline(sub(choice, "sic"), {"text": CALL.sub(r"\1", item["printed"])})
@@ -160,10 +204,14 @@ def make(book):
             attrs[LANG] = "la"
         if kind == "translation":
             attrs["rend"] = "italic"
-        node = sub(parent, tag, attrs)
-        if continuous or f["page_id"] not in continuous_pages:
-            page_break(node, f)
-        inline(node, f, page_break)
+        for i, part in enumerate([f] if tag == "seg" else paragraphs(f)):       # a seg has no paragraphs: milestones
+            here = dict(attrs, corresp="#" + part["page_id"])
+            if tag == "p":
+                del here["type"]
+            node = sub(parent, tag, here)
+            if i == 0 and (continuous or f["page_id"] not in continuous_pages):
+                page_break(node, f)
+            inline(node, part, page_break)
 
     if book["intro"]:
         front = sub(text, "front")
@@ -171,7 +219,7 @@ def make(book):
             div = sub(front, "div", {ID: part["id"]}, type="introduction")
             for title in part["titles"]:
                 sub(div, "head", corresp="#" + title["page_id"]).text = title["text"]
-            put(div, "prose", part.get("body"), True, "ab")
+            put(div, "prose", part.get("body"), True, "p")
             for entry in part.get("entries", []):
                 row = sub(div, "ab", type="chronology")
                 if entry["year"]:
@@ -193,9 +241,9 @@ def make(book):
                 for key in ("latin", "french", "annotations"):
                     put(verse, key, part[key])
         for c in chapter["comments"]:
-            comment = sub(div, "ab", {ID: c["id"]}, type="comment", n=str(c["verse_ref"]))
-            for key in ("latin", "translation", "commentary"):
-                put(comment, key, c[key], True)
+            comment = sub(div, "div", {ID: c["id"]}, type="comment", n=str(c["verse_ref"]))
+            for key, tag in (("latin", "ab"), ("translation", "ab"), ("commentary", "p")):
+                put(comment, key, c[key], True, tag)
     for end in book["end"]:
         sub(body, "fw", corresp="#" + end["page_id"]).text = end["text"]
     if book["notes"]:
@@ -219,9 +267,29 @@ def verify(book, xml):
         choice.remove(choice.find(f"{{{NS}}}sic"))
 
     # fields() is in reading order. Headings, dates, end marks and note
-    # labels are carried separately in the JSON.
-    nodes = [el for el in body.iter() if el.tag in (f"{{{NS}}}seg", f"{{{NS}}}note")
-             or el.tag == f"{{{NS}}}ab" and el.get("type") in ("prose", "intro", "summary", "argument")]
+    # labels are carried separately in the JSON. Paragraphs side by side are one field.
+    actual = []
+    groups = {"summary", "intro", "argument", "latin", "translation"}
+
+    def read(el):
+        before = None
+        for x in el:
+            tag, kind = x.tag.removeprefix(f"{{{NS}}}"), x.get("type")
+            if tag in ("seg", "note"):
+                actual.append("".join(x.itertext()))
+            elif tag == "p" and el.get("type") != "notes" or tag == "ab" and kind in groups:
+                here, said = (tag, kind), "".join(x.itertext())
+                if here == before:
+                    actual[-1] += "\n" + said
+                else:
+                    actual.append(said)
+                before = here
+                continue
+            elif tag in ("front", "body", "back", "div", "ab", "p"):
+                read(x)
+            before = None
+
+    read(body)
     texts = [visible(f["text"]) for _, _, f in fields(book)]
     extra = [t["text"] for part in book["intro"] for t in part["titles"]]
     extra += [e["year"] for part in book["intro"] for e in part.get("entries", []) if e["year"]]
@@ -229,7 +297,7 @@ def verify(book, xml):
     extra += [c["title"] for c in book["chapters"] if c["title"]]
     extra += [t["text"] for t in book["end"]]
     other = [el for el in body.iter() if el.tag in (f"{{{NS}}}head", f"{{{NS}}}date", f"{{{NS}}}fw")]
-    actual = ["".join(el.itertext()) for el in nodes + other]
+    actual += ["".join(el.itertext()) for el in other]
     markers = [el.get("n") for el in body.iter(f"{{{NS}}}note")]
     if actual != texts + extra or markers != [n["marker"] for n in book["notes"]]:
         raise ValueError(f"{book['id']}: TEI text or note markers differ from the joined book")

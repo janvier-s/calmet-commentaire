@@ -46,9 +46,15 @@ gives the commands at the start and end of a book.
   original wording, counted in Unicode characters. `joined_errata.py` looks for the
   corrected reading within the named page and field. Ambiguous pairs go in `unplaced`.
 - Add `--review-refs` to `join_book.py` to get a `.refs.csv` alongside the JSON.
-  Each row gives the source page, field, wording, context and reason for leaving the
-  passage unlinked. Filter out `count` and review `other_work` separately. Those rows
-  include line numbers in poetry and chapters in books by other authors.
+  Each row gives the source page, field, wording, context, the reason for leaving the
+  passage unlinked, and `reader` under `decided` once someone has settled it. The answers
+  go in the page as `reference_decisions`: see
+  [the runbook](RUNBOOK.md#settle-the-open-references-and-the-doubtful-latin).
+- `joined_marks.py` adds the layout and languages to each field. `paragraphs` and `lines`
+  give the breaks (a line is verse, or the next work in a note). `languages` marks Greek,
+  Hebrew and the Latin inside French text. `--review-latin` lists what it cannot tell;
+  the answers go in the page as `language_decisions`. Latin of three words or fewer in a
+  note is not marked. A comment's `verse_range` gives its verses as numbers.
 - Keep calls as `^{(a)}` in page text. The joined field's `calls` gives the start,
   exclusive end, marker and note ID. A note printed without a call can carry an
   `editorial_commentary_id` pointing to its comment on the page. The joined note then
@@ -58,7 +64,8 @@ gives the commands at the start and end of a book.
   checks the corrected text field by field and writes the XML beside it. The optional
   schema check needs `xmllint`. Page breaks follow the commentary and introduction.
   Verses and notes point to their page by `corresp`. Page numbers are the file numbers.
-  Bible references use `cRef`, for example `2-paralipomenon.31.5`.
+  A comment is a `div` with its paragraphs as `p`; `lb` is a line of verse, `foreign`
+  another language. Bible references use `cRef`, for example `2-paralipomenon.31.5`.
 
 The files in `../exports/` are disposable. The website still uses `export.py`.
 

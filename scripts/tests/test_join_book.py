@@ -87,7 +87,7 @@ def test_the_words_are_the_pages_words(key):
             return [t for v in o for t in texts(v)]
         return [o] if isinstance(o, str) else []
     pages_words = sum(len(words(t)) for *_, d in book_pages for k, v in d.items() for t in texts(v)
-                      if k not in ("section_title", "title", "subtitle"))
+                      if k not in ("section_title", "title", "subtitle", *jb.DECISIONS))
     pages_words -= sum(len(words(str(b["verse_ref"]))) for *_, d in book_pages for b in d.get("commentary") or []
                        if isinstance(b["verse_ref"], str))
     fields = list(jb.fields(book))
@@ -219,3 +219,33 @@ def test_review_shows_the_page_after_a_turn(tmp_path):
     with path.open(encoding="utf-8") as f:
         row, = csv.DictReader(f)
     assert (row["page_id"], row["wording"], row["reason"]) == ("x.p2", "chapitre 7", "no_book")
+
+
+@pytest.mark.parametrize("key", FINISHED)
+def test_layout_and_languages(key):
+    """Paragraphs and lines take every line break, once; what is marked is there, in order; readers have settled all."""
+    _, book = made(key)
+    notes = {n["id"] for n in book["notes"]}
+    for holder, name, f in jb.fields(book):
+        text, cuts, lines = f["text"], f.get("paragraphs", []), f.get("lines", [])
+        assert sorted([p["at"] - 1 for p in cuts[1:]] + lines) == [i for i, c in enumerate(text) if c == "\n"]
+        if cuts:
+            assert holder not in notes
+            assert "\n".join(text[p["at"]:p["end"]] for p in cuts) == text
+        for x in f.get("languages", []):
+            said = text[x["at"]:x["end"]]
+            assert said and said == said.strip() and (x["lang"] != "la" or name != "latin")
+    assert not book["unplaced_decisions"]
+    assert not [r for _, _, f in jb.fields(book) for r in f.get("unresolved", []) if jb.is_open(r)]
+    assert not [f for _, _, f in jb.fields(book) if "unsure" in f]
+    for c in (c for ch in book["chapters"] for c in ch["comments"]):
+        ref, r = c["verse_ref"], c["verse_range"]
+        assert ref == r["from"] == r["to"] if isinstance(ref, int) else ref == f"{r['from']}-{r['to']}" and r["from"] < r["to"]
+
+
+def test_a_decision_whose_words_are_gone_is_reported():
+    book = {"unplaced_decisions": []}
+    d = {"language_decisions": [dict(field="footnotes[0].text", text="et fons", lang="la")]}
+    places = {("x.p1", "footnotes[0].text"): ({"text": "et fons, et fons"}, 0, 16)}
+    assert jb.decisions(book, [("x.p1", 1, "x", None, d)], places, "language_decisions") == {}
+    assert book["unplaced_decisions"][0]["reason"] == "2 matches"

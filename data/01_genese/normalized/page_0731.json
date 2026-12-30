@@ -104,5 +104,26 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[5].text",
+      "text": "Chapitre 33:18",
+      "book": "genesis",
+      "chapter": 33,
+      "verse": 18
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "commentary[2].french_commentary",
+      "text": "l'acetabulum de l'os sacrum",
+      "lang": null
+    },
+    {
+      "field": "commentary[2].french_commentary",
+      "text": "Luxatus est",
+      "lang": "la"
+    }
+  ]
 }

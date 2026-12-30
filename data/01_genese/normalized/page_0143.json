@@ -84,5 +84,22 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "et fons",
+      "lang": "la"
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "non declinavit, etc",
+      "lang": "la"
+    },
+    {
+      "field": "footnotes[0].text",
+      "text": "Saadia apud Kimchi et alios",
+      "lang": "la"
+    }
+  ]
 }

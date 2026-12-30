@@ -34,7 +34,7 @@ def test_many_places():
 
 
 @pytest.mark.parametrize("text", [
-    "Rois 3:8", "verset 4 du chapitre 2 des Rois", "Genèse 1:99", "verset 5 du Chapitre suivant",
+    "Rois 3:8", "verset 4 du chapitre 2 des Rois", "Genèse 1:99", "La Genèse, verset 5 du Chapitre suivant",
     "Genèse 1:20-10", "Genèse 2:1-1:5", "Dans le Lévitique, au verset 4", "Voyez aussi 5:9.",
 ])
 def test_leave_uncertain(text):
@@ -69,3 +69,60 @@ def test_chapter_outline_has_limits():
     assert len(limits) == 6 and limits["intro"] == range(100, 500)
     calls.reverse()
     assert not outlines(book)
+
+
+def places(text, book="exodus", chapter=33, **more):
+    refs, left = Reader(text, book, chapter, **more).read()
+    return [(text[r["at"]:r["end"]], r["book"], r["chapter"], r.get("verse")) for r in refs], left
+
+
+@pytest.mark.parametrize("text, expected", [
+    ("Voyez le verset 25 du Chapitre précédent.", [("verset 25 du Chapitre précédent", "exodus", 32, 25)]),
+    ("Au Chapitre suivant, versets 5. 6.", [("Chapitre suivant, versets 5", "exodus", 34, 5), ("6", "exodus", 34, 6)]),
+    ("Voyez les versets 10 et 22 du Chapitre 8.",
+     [("versets 10", "exodus", 8, 10), ("22 du Chapitre 8", "exodus", 8, 22)]),
+    ("Les versets 16, 17 et 18 du Psaume 76.",
+     [("versets 16", "psalms", 76, 16), ("17", "psalms", 76, 17), ("18 du Psaume 76", "psalms", 76, 18)]),
+    ("Voyez infra 31:11.", [("31:11", "exodus", 31, 11)]),
+    ("Chapitre iv. verset 2.", [("Chapitre iv. verset 2", "exodus", 4, 2)]),
+    ("Sur le chapitre 3 de la Lettre aux Galates.", [("chapitre 3 de la Lettre aux Galates", "galatians", 3, None)]),
+    ("4 Esdras 3:6.", [("4 Esdras 3:6", "4-esdras", 3, 6)]),
+])
+def test_relative_and_listed_places(text, expected):
+    assert places(text) == (expected, [])
+
+
+def test_relative_chapter_counts_from_the_comment_only():
+    """After another chapter or book, "suivant" may count from that one."""
+    for text in ("Voyez le chapitre 12:3 et le verset 4 du Chapitre suivant.", "Dans la Genèse, au Chapitre suivant, verset 4."):
+        assert places(text)[1]
+
+
+def decided(text, wording, **what):
+    at = text.index(wording)
+    return dict(at=at, end=at + len(wording), **what)
+
+
+def test_a_reader_decides():
+    text = "Ézéchiel 20:12, et au même endroit, versets 20, 21 ; Solin, chapitre 3."
+    d = [decided(text, "versets 20", book="ezechiel", chapter=20, verse=20),
+         decided(text, "chapitre 3", aside="other_work", why="Solin")]
+    refs, left = Reader(text, "exodus", 2, decisions=d).read()
+    assert [(r["chapter"], r["verse"], r["by"]) for r in refs] == [(20, 12, "name"), (20, 20, "reader"), (20, 21, "reader")]
+    assert [(r["why"], r["by"], r["note"]) for r in left] == [("other_work", "reader", "Solin")]
+
+
+def test_a_decision_stops_the_list_before_it():
+    text = "Psaumes 6:2 ; 8:5 ; 105:20."
+    refs, _ = Reader(text, decisions=[decided(text, "8:5", book="psalms", chapter=8, verse=6, why="autre numérotation")]).read()
+    assert [(r["chapter"], r["verse"]) for r in refs] == [(6, 2), (8, 6), (105, 20)]
+    assert refs[1]["note"]
+
+
+def test_a_decision_must_name_a_real_place():
+    with pytest.raises(ValueError):
+        Reader("verset 99", decisions=[decided("verset 99", "verset 99", book="exodus", chapter=1, verse=99)]).read()
+
+
+def test_a_numbered_paragraph_is_no_chapter():
+    assert places("La langue des Hébreux.\n1. Moïse parle toujours.") == ([], [])

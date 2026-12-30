@@ -89,5 +89,20 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "Chapitre 3:22",
+      "book": "exodus",
+      "chapter": 3,
+      "verse": 22
+    },
+    {
+      "field": "footnotes[4].text",
+      "text": "Chapitre 10",
+      "book": "exodus",
+      "chapter": 10
+    }
+  ]
 }

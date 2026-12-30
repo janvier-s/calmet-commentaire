@@ -16,6 +16,14 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
 - [x] Genesis 219 cites Hebrews 12:24 on Abel's blood. The erratum records the
   print’s « Heb. xii. 2. » alongside the corrected reference.
 
+- [x] Open references and doubtful Latin settled in the five books (RUNBOOK step 9).
+- [ ] Numbers that look wrong. The links go to the place meant; the text is unchanged. Correct them?
+  Genesis p437 « 21:16 » (the print has xvi. 16: our slip); in the print itself: Genesis p348 « 10:23 »
+  (10:22), p672 « 31:25 » (31:15), p771 (c) « 21:25 » (21:24), p877 « verset 25 » (23), p945 (a) « 42:17 »
+  (41:14), Leviticus p272 « chapitre 6 » (10:6).
+- [ ] Genesis p887 (d) cites 43:9, which does not fit. The verse meant is not known.
+- [ ] Genesis p726 « Iaoneus es » is probably « Idoneus es », as Augustine is quoted there. Check the scans.
+
 ## Genesis
 - [x] Compare the Latin footnotes with the print (78 fixes; `scripts/close_book/latin.py`, `fix_latin*.py`).
 - [x] p382 (b): settled on the Vienna scan enlarged: one rho, the second is the ρα ligature; now ἀρακτήνη (agrees with « l'Aracene » in the commentary). (p139 (a) and p275 (a): both scans have "aliquam lucernem" and "universa"; ours keeps the correct forms.)

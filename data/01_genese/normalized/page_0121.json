@@ -140,5 +140,21 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[2].french_commentary",
+      "text": "verset 26",
+      "book": "genesis",
+      "chapter": 1,
+      "verse": 26
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "posuit eas, etc",
+      "lang": "la"
+    }
+  ]
 }

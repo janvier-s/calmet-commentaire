@@ -69,5 +69,22 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "chapitre 21:16",
+      "book": "genesis",
+      "chapter": 16,
+      "verse": 16,
+      "why": "L'imprimé porte xvi. verset 16, comme le sens (Ismaël, 86e année) ; 21:16 est une faute de transcription."
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Verset 3",
+      "book": "genesis",
+      "chapter": 16,
+      "verse": 3
+    }
+  ]
 }

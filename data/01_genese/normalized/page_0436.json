@@ -106,5 +106,36 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[3].french_commentary",
+      "text": "verset 7",
+      "book": "genesis",
+      "chapter": 12,
+      "verse": 7
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "In Haran",
+      "lang": "la"
+    },
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "ex Charan",
+      "lang": "la"
+    },
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "in Charan",
+      "lang": "la"
+    },
+    {
+      "field": "commentary[3].french_commentary",
+      "text": "Elon more",
+      "lang": null
+    }
+  ]
 }

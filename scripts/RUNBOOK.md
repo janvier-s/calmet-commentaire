@@ -298,6 +298,48 @@ can still leave editorial doubts. List each one in the report and link it from `
 - What stays open goes in `TODO.md`. Never drop an open item without saying why.
 - Re-run the Python and JS tests if any text changed after step 8.
 
+### Settle the open references and the doubtful Latin
+
+Do this after step 6, once the text is final. The script links a reference only when the words settle the
+place. You read the rest and write the answer in the page file, so it survives every rebuild.
+
+```sh
+python3 join_book.py "$CALMET_BOOK" --review-refs     # ../exports/<volume>.refs.csv
+python3 join_book.py "$CALMET_BOOK" --review-latin    # italics that may be Latin
+```
+
+1. **Rules first.** If many rows share one form ("verset 5 du chapitre suivant"), teach it to `joined_refs.py`, with a
+   test. Compare the references of all finished books before and after: a new rule may only add or correct.
+2. **Read each row with an empty `decided`**, in its paragraph or, for a note, at its call:
+   - `no_chapter`: the comment's own chapter, or the chapter or book just named ("au même endroit").
+   - `no_book`: the comment's book, "du même Prophète", or the author the sentence names.
+   - `no_such_verse`: another numbering (Psalms in Hebrew numbering, verses of the Greek), or a wrong number.
+   - Read the `other_work` rows too. A few are Bible references or counts ("quatre cents étables").
+3. **Compare the words quoted with the Vulgate verse**, never the number alone. A number that exists can still be
+   the wrong place. If they disagree, read the print: our slip or the printer's?
+4. **Write the decision** in the page, in the form of `schema/page.schema.json`:
+
+```json
+"reference_decisions": [
+ {"field": "commentary[0].french_commentary", "text": "chapitre 42:5", "book": "isaie", "chapter": 42, "verse": 5},
+ {"field": "footnotes[2].text", "text": "chapitre 3", "aside": "other_work", "why": "Solin"}
+],
+"language_decisions": [{"field": "commentary[0].french_commentary", "text": "et fons", "lang": "la"}]
+```
+
+- `text` is copied from the field. Add `nth` if it comes more than once there. Lists and ranges after it
+  ("versets 5, 6") are read on from it.
+- `aside`: `other_work`, `count`, `no_place`, `other_edition` (verses of the Greek), `doubtful`. Always say `why`.
+- A place other than the one the number gives needs a `why` with the number printed. This changes the link, not
+  the text: list the number in `TODO.md` and **ask** before correcting it.
+- `lang`: `la`, or `null` for a name, Hebrew in our letters, or French.
+- Not sure after reading the passage and the print: `doubtful`. Never guess.
+
+5. Build again. Read every decided place beside its verse, then 50 random references the script linked.
+
+**Done when** the build reports 0 still to read, 0 that may be Latin and no "decision not placed", every
+`doubtful` is in `TODO.md`, and the 50 are right. If one is wrong, fix the rule and draw 50 new ones.
+
 ### Build the joined book and TEI
 
 After the last correction, run the following from `scripts/`. Use the work directory from
@@ -310,18 +352,16 @@ curl -fsSL https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng -
 python3 tei_book.py "$CALMET_BOOK" --schema "$W/tei_all.rng"
 ```
 
-Read doubtful joins with `python3 join_book.py "$CALMET_BOOK" --turns`. Review the
-`.refs.csv` by reason. Counts and likely references to other works are listed separately.
-Check for an unlinked note on the scan. Restore a printed call where it occurs. If the
+Read doubtful joins with `python3 join_book.py "$CALMET_BOOK" --turns`. Check for an unlinked note on the scan. Restore a printed call where it occurs. If the
 printer omitted it and the comment is certain, put that comment's page-local number in
 the note's `editorial_commentary_id` and record the reason. Check unplaced
-errata against their page, field and scan. Leave doubtful references as text. Record open
+errata against their page, field and scan. Record open
 items in `TODO.md`. Add the volume to `FINISHED` in `tests/test_page_schema.py` and the
 book key to `FINISHED` in `tests/test_join_book.py`. Run the tests from step 8 again.
 
 **Done when** the pages pass, the joins can be undone in order, the IDs stay the same on
 another run, the TEI text matches the joined book and `xmllint` reports that it validates.
-Account for every erratum and report both reference counts. Keep the two outputs in
+Account for every erratum. Report how many references are linked and how many set aside. Keep the two outputs in
 `../exports/` out of git. Rebuild both after any change to the pages or errata.
 
 Then **ask** before:

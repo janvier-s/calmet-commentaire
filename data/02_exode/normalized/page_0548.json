@@ -135,5 +135,21 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "verset 25",
+      "book": "judges",
+      "chapter": 8,
+      "verse": 25
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "footnotes[2].text",
+      "text": "Et ligabant, et numerabant pecuniam",
+      "lang": "la"
+    }
+  ]
 }

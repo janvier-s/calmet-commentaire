@@ -7,6 +7,8 @@
   "required": ["book_title", "chapter_summary", "chapter_intro", "verses", "commentary", "footnotes", "book_end_marker"],
   "anyOf": [{ "required": ["chapter_number"] }, { "required": ["chapter_title"] }],
   "properties": {
+    "language_decisions": { "type": "array", "items": { "$ref": "#/$defs/language_decision" } },
+    "reference_decisions": { "type": "array", "items": { "$ref": "#/$defs/reference_decision" } },
     "book_title": { "$ref": "#/$defs/text_or_null" },
     "chapter_number": { "description": "The chapter that opens on this page.", "type": ["integer", "null"], "minimum": 1 },
     "chapter_title": { "description": "The heading as printed. A page has chapter_number, chapter_title or both.", "$ref": "#/$defs/text_or_null" },
@@ -19,6 +21,34 @@
     "book_end_marker": { "$ref": "#/$defs/text_or_null" }
   },
   "$defs": {
+    "language_decision": {
+      "description": "What a reader settled about words the script could not place: Latin, or (null) no other language. Read by join_book.py.",
+      "type": "object", "additionalProperties": false, "required": ["field", "text", "lang"],
+      "properties": {
+        "field": { "$ref": "#/$defs/text" }, "text": { "$ref": "#/$defs/text" }, "nth": { "type": "integer", "minimum": 1 },
+        "lang": { "enum": ["la", null] }
+      }
+    },
+    "reference_decision": {
+      "description": "What a reader settled about words in this page's text: the Bible place meant (book: a key of books.json, Vulgate numbering), or why there is none. Lists and ranges that follow are read from there. Read by join_book.py.",
+      "anyOf": [
+        {
+          "type": "object", "additionalProperties": false, "required": ["field", "text", "book", "chapter"],
+          "properties": {
+            "field": { "$ref": "#/$defs/text" }, "text": { "$ref": "#/$defs/text" }, "nth": { "type": "integer", "minimum": 1 },
+            "book": { "type": "string", "pattern": "^([1-4]-)?[a-z-]+$" }, "chapter": { "type": "integer", "minimum": 1 }, "verse": { "type": "integer", "minimum": 1 },
+            "why": { "description": "Needed where the place is not the one the words give.", "$ref": "#/$defs/text" }
+          }
+        },
+        {
+          "type": "object", "additionalProperties": false, "required": ["field", "text", "aside", "why"],
+          "properties": {
+            "field": { "$ref": "#/$defs/text" }, "text": { "$ref": "#/$defs/text" }, "nth": { "type": "integer", "minimum": 1 },
+            "aside": { "enum": ["other_work", "count", "no_place", "other_edition", "doubtful"] }, "why": { "$ref": "#/$defs/text" }
+          }
+        }
+      ]
+    },
     "text": { "description": "Not empty, no tab, no invisible sign.", "type": "string", "pattern": "^(?=[\\s\\S]*\\S)[^\\t\\r\\u00ad\\u200b-\\u200f\\u2060\\ufeff]*$" },
     "text_or_null": { "anyOf": [{ "type": "null" }, { "$ref": "#/$defs/text" }] },
     "verse_or_range": {

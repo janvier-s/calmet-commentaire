@@ -68,5 +68,28 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "verset 4 du Deutéronome, 6",
+      "book": "deuteronomy",
+      "chapter": 6,
+      "verse": 4
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "verset 9",
+      "book": "deuteronomy",
+      "chapter": 6,
+      "verse": 9
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "verset 13 de l'onzième Chapitre",
+      "book": "deuteronomy",
+      "chapter": 11,
+      "verse": 13
+    }
+  ]
 }

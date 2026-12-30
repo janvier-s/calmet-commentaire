@@ -2,6 +2,7 @@
 
   python3 join_book.py <volume|book> ...        -> exports/<volume>.json
   python3 join_book.py <volume|book> --review-refs   also write a CSV of unresolved candidates
+  python3 join_book.py <volume|book> --review-latin  lists the italics that may be Latin
   python3 join_book.py <volume|book> --turns     lists every page turn joined other than by a space
 
 Never edit the result: correct the page (data/<volume>/normalized) and run this again.
@@ -11,12 +12,13 @@ Never edit the result: correct the page (data/<volume>/normalized) and run this 
   chapters   [{id, chapter, title, summary: FIELD, intro: FIELD, argument: FIELD, verses, comments}]
     verses     {id, verse, parts: [{page, latin: FIELD, french: FIELD, annotations: FIELD}]}: one part for each time
                the print gives the verse (or a piece of it)
-    comments   {id, verse_ref, pages, latin: FIELD, translation: FIELD, commentary: FIELD}
+    comments   {id, verse_ref, verse_range: {from, to} (the same twice for one verse), pages, latin: FIELD, translation: FIELD, commentary: FIELD}
   notes      [{id, page, marker, tags, titles, body: FIELD}], in the order of the pages
   pages      [{id, page, volume, part}]: `page` is the number of the page file, not the printed one
+  unplaced, unplaced_decisions      errata and readers' decisions whose words are not (or not only once) in their field
   end        [{page, text}]: "Fin du Lévitique."; a word set at the foot of a page to announce the next is here too
 
-FIELD: {page, page_id, text, turns, calls, refs, unresolved, errata} (empty lists are left out)
+FIELD: {page, page_id, text, turns, calls, refs, unresolved, errata, paragraphs, lines, languages, unsure} (empty lists are left out)
   page       where the text starts
   turns      [{page, at, join, glue, cut}]: text[at:] is on `page`. What the join did is written down, so that it can be
              undone: `glue` was put between the two pages; `cut` was taken off [the first's end, the second's start].
@@ -25,6 +27,7 @@ FIELD: {page, page_id, text, turns, calls, refs, unresolved, errata} (empty list
              repeat (the page file has a piece of the word twice)
   calls      [{at, end, marker, note}]: the footnote call ^{(a)} at that place is that note's
   refs       the Bible references of the text (joined_refs.py)
+  paragraphs, lines, languages, unsure      the layout and the Latin, Greek, Hebrew in it (joined_marks.py)
   errata     the pairs in errata.json with their offsets. Unplaced pairs go in the book’s unplaced list.
 Places count characters (Unicode code points) from 0. The text keeps the pages' marks: _italics_, ^{(a)}, a line break
 for a paragraph.
@@ -43,11 +46,13 @@ from calmet import COMPOUND
 from continuations import LEMMA_START, continues, opens_with_capital, sentence_ended
 from export import chapter_of
 from joined_errata import corrections
+from joined_marks import marks
 from joined_refs import references
 from paths import BOOKS, BY_VOLUME, DATA, STUDIUM, load, pages, volumes_of
 from seam_join import WORDS
 
 OUT = STUDIUM / "exports"
+DECISIONS = ("reference_decisions", "language_decisions")       # a reader's; not the page's text
 CALL = re.compile(r"\^\{(\([a-z&]\))\}")
 WORD = re.compile(r"[^\W\d_]+")
 HYPHEN = re.compile(r"([^\W\d_]+)-([^\W\d_]+)")
@@ -109,7 +114,7 @@ class Joiner:
     """Makes the FIELDs of one book."""
 
     def __init__(self, vocab, notes, volumes=None):
-        self.volumes, self.sources = volumes or {}, {}
+        self.volumes, self.sources, self.places = volumes or {}, {}, {}
         self.vocab, self.notes, self.used = vocab, notes, set()
 
     def field(self, pieces):
@@ -119,7 +124,7 @@ class Joiner:
             text = (text or "").strip()
             if not text:
                 continue
-            origins.append((self.volumes[pid], page, path[0]) if path else None)
+            origins.append((pid, page, path[0]) if path else None)
             if out is None:
                 out = {"page": page, "page_id": pid, "text": text, "turns": [], "calls": [], "refs": []}
                 spans = [(0, pid)]
@@ -140,7 +145,8 @@ class Joiner:
         ends = [t["at"] - len(t["glue"]) for t in out["turns"]] + [len(out["text"])]
         for origin, (start, _), end in zip(origins, spans, ends):
             if origin:
-                self.sources[origin] = result, start, end
+                pid, page, path = origin
+                self.sources[self.volumes[pid], page, path] = self.places[pid, path] = result, start, end
         return result
 
 
@@ -160,6 +166,14 @@ def goes_on(last, block, first):
     if last[-1]["chapter"] == block["chapter"] and same_verse(last[-1], block):
         return not LEMMA_START.match(block["french_commentary"])
     return continues(last[-1]["french_commentary"] or "", block)
+
+
+def verse_range(ref):
+    """16 and "16-17" as numbers."""
+    if ref is None:
+        return None
+    n = [int(x) for x in str(ref).split("-")]
+    return {"from": n[0], "to": n[-1]}
 
 
 def same_verse(a, b):
@@ -205,7 +219,7 @@ def build(key, book_pages=None):
             used_ids.add(nid)
             ids.setdefault((pid, f["marker"]), nid)
             notes.append((nid, pid, page, f, i))
-    joiner = Joiner(Vocabulary(t for *_, d in book_pages for t in strings(d)), ids,
+    joiner = Joiner(Vocabulary(t for *_, d in book_pages for t in strings({k: v for k, v in d.items() if k not in DECISIONS})), ids,
                     {pid: vol for pid, _, vol, _, _ in book_pages})
     out = {"generated": "by scripts/join_book.py from the page files; do not edit", "id": bid,
            "volumes": BOOKS[key]["studium"], "title": None, "book": BOOKS[key]["fr"], "intro": [], "chapters": [], "notes": [],
@@ -227,7 +241,7 @@ def build(key, book_pages=None):
             head = [t for t in (d.get("section_title"), d.get("title"), d.get("subtitle")) if t]
             x["title"] = x["title"] or " ".join(head)
             x["titles"] += [{"page": page, "page_id": pid, "text": t} for t in head]
-            x["body"].append((pid, page, d.get("body_text")))
+            x["body"].append((pid, page, d.get("body_text"), "body_text"))
             for e in d.get("entries") or []:
                 x["entries"].append({"page": page, "year": e["year"], "text": joiner.field([(pid, page, e["text"])])})
             continue
@@ -239,7 +253,7 @@ def build(key, book_pages=None):
             c["title"] = d["chapter_title"] if c["title"] is None else f"{c['title']}\n{d['chapter_title']}"
         for k in ("summary", "intro", "argument"):
             if d.get(f"chapter_{k}"):
-                chapter(current)[k].append((pid, page, d[f"chapter_{k}"]))
+                chapter(current)[k].append((pid, page, d[f"chapter_{k}"], f"chapter_{k}"))
         for i, v in enumerate(d["verses"]):
             c = chapter(v["chapter"])
             c["verses"].setdefault(v["verse_number"], []).append(
@@ -258,7 +272,7 @@ def build(key, book_pages=None):
         b = blocks[0][2]
         c = chapter(b["chapter"])
         n = 1 + sum(x["verse_ref"] == b["verse_ref"] for x in c["comments"])
-        c["comments"].append({"id": f"{c['id']}.{b['verse_ref']}.c{n}", "verse_ref": b["verse_ref"], "pages": [p for _, p, _, _ in blocks],
+        c["comments"].append({"id": f"{c['id']}.{b['verse_ref']}.c{n}", "verse_ref": b["verse_ref"], "verse_range": verse_range(b["verse_ref"]), "pages": [p for _, p, _, _ in blocks],
                               **{k: joiner.field([(pid, p, x[f], f"commentary[{i}].{f}") for pid, p, x, i in blocks]) for k, f in
                                  (("latin", "latin_quote"), ("translation", "french_translation"), ("commentary", "french_commentary"))}})
         for pid, _, block, _ in blocks:
@@ -278,8 +292,27 @@ def build(key, book_pages=None):
             if nid in joiner.used:
                 raise ValueError(f"{nid} has both a printed call and an editorial link")
             out["notes"][-1]["editorial_target"] = comment_ids[pid, f["editorial_commentary_id"]]
+    out["unplaced_decisions"] = []
     corrections(out, joiner.sources)
-    references(out, key)
+    references(out, key, decisions(out, book_pages, joiner.places, "reference_decisions"))
+    marks(fields(out), {n["id"] for n in out["notes"]}, decisions(out, book_pages, joiner.places, "language_decisions"))
+    return out
+
+
+def decisions(book, book_pages, places, key):
+    """{id of a FIELD: what the pages' `key` says of its words, at their place in it}. One whose words are not (or not
+    only once, and it does not say which) in the page's field goes in the book's unplaced_decisions."""
+    out = {}
+    for pid, page, _, _, d in book_pages:
+        for x in d.get(key, []):
+            field, start, end = places.get((pid, x["field"]), ({"text": ""}, 0, 0))
+            hits = [m.start() for m in re.finditer(re.escape(x["text"]), field["text"][start:end])]
+            nth = x.get("nth", 1)
+            if len(hits) < nth or "nth" not in x and len(hits) > 1:
+                book["unplaced_decisions"].append(dict(x, page_id=pid, reason=f"{len(hits)} matches"))
+                continue
+            at = start + hits[nth - 1]
+            out.setdefault(id(field), []).append(dict(x, at=at, end=at + len(x["text"])))
     return out
 
 
@@ -312,17 +345,22 @@ def keys_of(args):
     return list(dict.fromkeys(BY_VOLUME[v] for v in volumes_of(args)))
 
 
+def is_open(r):
+    """An unresolved passage that a reader has still to settle (reference_decisions in the page)."""
+    return "by" not in r and r["why"] not in ("other_work", "count")
+
+
 def review_refs(book, path):
     """List each uncertain passage at its actual page, even in a long joined field."""
     with path.open("w", encoding="utf-8", newline="") as out:
         rows = csv.writer(out)
-        rows.writerow(["page_id", "holder", "field", "at", "end", "reason", "before", "wording", "after"])
+        rows.writerow(["page_id", "holder", "field", "at", "end", "reason", "decided", "before", "wording", "after"])
         for holder, name, f in fields(book):
             t = f["text"]
             for r in f.get("unresolved", []):
                 a, b = r["at"], r["end"]
                 pid = next((turn["page_id"] for turn in reversed(f.get("turns", [])) if turn["at"] <= a), f["page_id"])
-                rows.writerow([pid, holder, name, a, b, r["why"], t[max(0, a-100):a], t[a:b], t[b:b+65]])
+                rows.writerow([pid, holder, name, a, b, r["why"], r.get("by", ""), t[max(0, a-100):a], t[a:b], t[b:b+65]])
 
 
 def main(argv):
@@ -348,10 +386,21 @@ def main(argv):
         print(f"  {len(book['chapters'])} chapters, {sum(len(c['verses']) for c in book['chapters'])} verses, "
               f"{sum(len(c['comments']) for c in book['chapters'])} comments, {len(book['notes'])} notes; "
               f"page turns joined: {', '.join(f'{n} {k}' for k, n in kinds.most_common())}")
+        marked = Counter(x["lang"] for _, _, f in fields(book) for x in f.get("languages", []))
+        unsure = [(i, f, x) for i, _, f in fields(book) for x in f.get("unsure", [])]
+        print(f"  languages: {', '.join(f'{n} {k}' for k, n in marked.most_common())}; {len(unsure)} that may be Latin")
+        if "--review-latin" in argv:
+            for i, f, x in unsure:
+                a, b = x["at"], x["end"]
+                print(f"  {i}: …{f['text'][max(0, a - 30):a]}[[{f['text'][a:b]}]]{f['text'][b:b + 25]}…".replace("\n", "¶"))
         counts = Counter(r["by"] for _, _, f in fields(book) for r in f.get("refs", []))
-        left = Counter(r["why"] for _, _, f in fields(book) for r in f.get("unresolved", []))
-        print(f"  references: {sum(counts.values())} resolved ({counts['context']} by context), "
-              f"{sum(left.values())} unresolved {dict(left)}")
+        left = [r for _, _, f in fields(book) for r in f.get("unresolved", [])]
+        to_read = Counter(r["why"] for r in left if is_open(r))
+        aside = Counter(r["why"] for r in left if not is_open(r))
+        print(f"  references: {sum(counts.values())} resolved ({counts['context']} by context, {counts['reader']} by a reader), "
+              f"{sum(aside.values())} set aside {dict(aside)}, {sum(to_read.values())} still to read {dict(to_read)}")
+        for x in book["unplaced_decisions"]:
+            print(f"  decision not placed: {x['page_id']} {x['field']} {x['text']!r}: {x['reason']}")
         lost = [c for _, _, f in fields(book) for c in f.get("calls", []) if not c["note"]]
         idle = [n["id"] for n in book["notes"] if not n["called"] and "editorial_target" not in n]
         if lost or idle:

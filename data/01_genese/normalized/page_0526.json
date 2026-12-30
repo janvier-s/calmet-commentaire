@@ -79,5 +79,21 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "chapitre 10:19",
+      "book": "genesis",
+      "chapter": 10,
+      "verse": 19
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "qui est",
+      "lang": null
+    }
+  ]
 }

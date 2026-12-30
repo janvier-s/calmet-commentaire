@@ -110,5 +110,25 @@
     }
   ],
   "book_end_marker": null,
-  "chapter_title": null
+  "chapter_title": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "Genèse 400",
+      "aside": "count",
+      "why": "Quatre cents étables."
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Isch noter",
+      "lang": null
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Isch soter",
+      "lang": null
+    }
+  ]
 }

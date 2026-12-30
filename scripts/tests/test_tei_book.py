@@ -1,5 +1,6 @@
 """Read the TEI back independently, including both readings of every choice."""
 from collections import Counter
+import copy
 import xml.etree.ElementTree as ET
 
 import pytest
@@ -27,7 +28,7 @@ def test_complete_tei(key):
     set_ids = set(ids)
     assert [p.get(XML_ID) for p in root.iter(T + "pb")] == [p["id"] for p in book["pages"]]
     expected = [x["id"] for c in book["chapters"] for x in c["verses"] + c["comments"]]
-    assert [x.get(XML_ID) for x in root.iter(T + "ab") if x.get(XML_ID)] == expected
+    assert [x.get(XML_ID) for x in root.iter() if x.get("type") in ("verse", "comment")] == expected
     assert [n.get(XML_ID) for n in root.iter(T + "note")] == [n["id"] for n in book["notes"]]
     for source_note, node in zip(book["notes"], root.iter(T + "note")):
         if "editorial_target" in source_note:
@@ -44,6 +45,20 @@ def test_complete_tei(key):
 
     def read(e, name):
         return "".join(e.find(T + name).itertext())
+
+    fields = [f for _, _, f in jb.fields(book)]
+    read_as = copy.deepcopy(root)
+    for choice in read_as.iter(T + "choice"):
+        choice.remove(choice.find(T + "sic"))
+    latin = ["".join(e.itertext()) for e in read_as.iter(T + "foreign") if e.get(XML_LANG) == "la"]
+    marked = [tei.visible(f["text"][x["at"]:x["end"]]) for f in fields for x in f.get("languages", []) if x["lang"] == "la"]
+    assert Counter("".join(latin).split()) == Counter("".join(marked).split())
+    comments = {c["id"]: c["commentary"] for ch in book["chapters"] for c in ch["comments"]}
+    for div in root.iter(T + "div"):
+        if div.get("type") == "comment":
+            f = comments[div.get(XML_ID)]
+            assert len(div.findall(T + "p")) == (len(f.get("paragraphs", [0])) if f else 0)
+    assert len(list(root.iter(T + "lb"))) == sum(len(f.get("lines", [])) for f in fields)
 
     pairs = Counter((read(c, "sic"), read(c, "corr")) for c in root.iter(T + "choice"))
     source = Counter()

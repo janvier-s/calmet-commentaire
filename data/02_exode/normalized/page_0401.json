@@ -83,5 +83,19 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Chapitre 20",
+      "book": "exodus",
+      "chapter": 20
+    },
+    {
+      "field": "commentary[2].french_commentary",
+      "text": "Chapitres 20",
+      "book": "exodus",
+      "chapter": 20
+    }
+  ]
 }
