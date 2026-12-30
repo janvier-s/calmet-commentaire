@@ -1,6 +1,6 @@
 # 02_exode footnote references that differ from raw_json
 
-133 notes have a number replaced. Check each difference against the scans.
+139 notes have a number replaced. Check each difference against the scans.
 The OCR can put a number in the wrong note. This list excludes the commentary.
 
 | page | note | raw_json (OCR) | our text |
@@ -30,6 +30,8 @@ The OCR can put a number in the wrong note. This list excludes the commentary.
 | 149 | (d) | Chap. x. 12. | Chapitre 10:13. |
 | 153 | (a) | Voyez les ℣℣. 10. & 11. du Ch. VIII. où la même expression se rencontre. | Voyez les versets 10 et 22 du Chapitre 8 où la même expression se rencontre. |
 | 160 | (a) | Joël. 1. 2. & 11. 2. Populus multus & fortis ſimilis ei non fuit à principio, & poſt eum non erit uſque in annos generationis & generationis. | Joël 1:2 ; 2:2. Populus multus et fortis ; similis ei non fuit à principio, et post eum non erit usque in annos generationis et generationis. |
+| 164 | (a) | Chap. VIII. 29. | Chapitre 10:29. |
+| 164 | (b) | Chap. IX. ℣. 4. & ſuiv. | Chapitre 11:4 et suivants. |
 | 165 | (d) | Diod. l. 2. c. 5. | Diodore de Sicile, livre 2, chapitre 3. |
 | 171 | (b) | Epiph. hæreſ. 30. Bonfr. Cornel. à Lapide in ℣. 13. | Saint Épiphane, Hérésie 50 ; Bonfrère ; Cornelius a Lapide, sur le verset 13. |
 | 177 | (a) | Levit. 1. 2. 3. 4. 5. 10. 11. & III. 3. & IV. 24. | Lévitique 1:2-5, 10-11 ; 3:8 ; 4:24. |
@@ -41,10 +43,12 @@ The OCR can put a number in the wrong note. This list excludes the commentary.
 | 190 | (b) | Luc. II. 14. | Luc 2:41. |
 | 191 | (b) | ℣. 5. Sumat unuſquiſque agnum. | Verset 3. Sumat unusquisque agnum. |
 | 193 | (a) | Voyez Léon de Modéne, _cérém. des Juifs_, 1. partie, ch. 11. Buxtorf. _de Synag. Jud. c. 11._ | Voyez Léon de Modène, Cérémonies des Juifs, 4e partie, chapitre 12 ; Buxtorf, Synagogue judaïque, chapitre 21 ; Selden, Du droit naturel et des gens, etc. |
+| 199 | (g) | Voyez Geneſ. VII 11. | Voyez Genèse 7:13. |
 | 203 | (a) | Voyez 1. Eſdr. VIII. 10. 12. | Voyez 2 Esdras 8:10, 12. |
 | 204 | (a) | Vide Selden. de jure nat. & gent l. 2. c. 2. | Voyez Selden, Du droit naturel et des gens, livre 2, chapitre 3. |
 | 205 | (b) | Boch. de animal. ſacr. l. 2. c. 6. 30. | Bochart, De animalibus sacris, tome 1, livre 2, chapitre 30. |
-| 209 | (f) | Agg. II. 24. Ezech. XLIX. 14. | Aggée 2:24 ; Isaïe 49:16. |
+| 209 | (a) | Vide ℣. 6. hic. Deut. VI. 8. & XI. 18. | Voyez ici le verset 16 ; Deutéronome 6:8 ; 11:18. |
+| 209 | (f) | Agg. II. 24. Ezech. XLIX. 14. | Aggée 2:24 ; Ecclésiastique 49:13. |
 | 212 | (e) | Vatab. Grot. Boch. ad Deut. XXII. 30. | Vatable ; Grotius ; Bochart, sur Deutéronome 23. |
 | 214 | (g) | Eſther. VIII. 15. & Ezech. XIV. 17. & 23. | Esther 8:15 ; Ézéchiel 24:17, 23. |
 | 215 | (a) | 1. Paral. VII. 22. | 1 Paralipomènes 7:21. |
@@ -69,18 +73,20 @@ The OCR can put a number in the wrong note. This list excludes the commentary.
 | 268 | (a) | Aug. ſerm. 352. de temp. nov. edit. & lib. x11. contra Fauſt. c. 30. & l. 4. de Trinit. c. 15. Juſtin Dialog. contra Tryphon. Irenæus, l. 4. Nazianz. orat. ad Patrem, & Apologet. 1. & alib. Tertull. l. 3. adverſ. Marcion. c. 18. Hieron. in Oſee x11. | Saint Augustin, Sermon 352 de tempore, nouvelle édition, et Contre Fauste, livre 12, chapitre 30, et De la Trinité, livre 4, chapitre 15 ; Saint Justin, Dialogue avec Tryphon ; Saint Irénée, livre 4 ; Saint Grégoire de Nazianze, Discours à son père, et Apologétique 1, et ailleurs ; Tertullien, Contre Marcion, livre 3, chapitre 18 ; Saint Jérôme, sur Osée 12. |
 | 268 | (c) | 1. Paralip. 11. 19. 20. | 1 Paralipomènes 2:19-20. |
 | 277 | (f) | Ariſt. Politic. l. 2. c. 9. | Aristote, Politique, livre 3, chapitre 9. |
-| 279 | (d) | Mich. v. 2. _Et tu Bethleem Ephrata , parvulus es in millibus Juda_. Vide & Matt. 11. 6. | Michée 5:2. Et tu Bethlehem Ephrata, parvulus es in millibus Juda. Voyez aussi Matthieu 2:6. |
+| 279 | (d) | Mich. v. 2. _Et tu Bethleem Ephrata , parvulus es in millibus Juda_. Vide & Matt. 11. 6. | Michée 5:2. Et tu Betlehem Ephrata, parvulus es in millibus Juda. Voyez aussi Matthieu 2:6. |
+| 289 | (f) | Pytag. apud Laert. l. 7. | Pythagore, dans Diogène Laërce, livre 8. |
 | 297 | (b) | Matt. XXII. 40. & VII. 32. Marc. XII. 31. &c. | Matthieu 22:40 ; 7:12 ; Marc 12:31, etc. |
 | 302 | (d) | Ezech. XXXIII. 3. 15. 16. & ſequ. Oſea IV. 10. | Ézéchiel 23:3, 15-16 et suivants ; Osée 4:10. |
 | 302 | (g) | Aug. contra Adimant. c. 7. n. 1. & 2. & qu. 12. in Deut. & Author quæſt. veter. Teſtam. qu. 14. apud Aug. Greg. Mag. l. 15. Moral. c. 2. &c. | Saint Augustin, Contre Adimante, chapitre 7, numéros 1 et 2, et question 42 sur le Deutéronome ; et l'auteur des Questions sur l'Ancien Testament, question 14, dans saint Augustin ; Saint Grégoire le Grand, Morales sur Job, livre 15, chapitre 22, etc. |
 | 303 | (a) | Num. XIV. 15. | Nombres 14:33. |
 | 308 | (d) | Vide Deut. V. 10. Exod. XX. 16. Levit. XIX. 12. Pſal. IV. 3. XXXVII. 13. LXI. 10. Ezech. XII. 24. & XIII. 6. Oſee X. 4. & XII. 11. Jonas II. 9. Zach. X. 2. Matt. V. 33. | Voyez Deutéronome 5:20 ; Exode 20:16 ; Lévitique 19:12 ; Psaumes 4:3 ; 37:13 ; 61:10 ; Ézéchiel 12:24 ; 13:6 ; Osée 10:4 ; 12:11 ; Jonas 2:9 ; Zacharie 10:2 ; Matthieu 5:33. |
 | 310 | (a) | _Geneſ._ XI. 3. | Genèse 2:3. |
-| 314 | (b) | Matt. XII. 35. | Matthieu 12:3, 5. |
+| 314 | (b) | Matt. XII. 35. | Matthieu 12:11. |
 | 315 | (d) | Vide Num. XXIV, 1. I. Timoth. v. 3. 17. | Voyez Nombres 24:11 ; 1 Timothée 5:3, 17. |
 | 317 | (f) | Hieron. l. 3. in Ep. ad Galat. & Dialog. contra Pelag. Aug qu. 91. in Exod & in cap. III. Ep ad Galat. & lib. 1. contra duas ſ. Legis & Prophetarum. | Saint Jérôme, livre 3 sur l'Épître aux Galates ; et Dialogue contre les Pélagiens. Saint Augustin, Question 92 sur l'Exode ; et sur le chapitre 3 de l'Épître aux Galates ; et livre 1, Contre l'adversaire de la Loi et des Prophètes. |
 | 319 | (f) | Levit. XX. 10. & XVIII. 20. 19. Deut. XXII. 23. 24. | Lévitique 20:10 ; 18:20, 29 ; Deutéronome 22:23-24. |
 | 323 | (c) | Jerem. II. 30. | Jérémie 2:31. |
+| 325 | (b) | Virgil. Æneid. XII. v. 18. | Virgile, Énéide, livre 12, vers 118. |
 | 325 | (h) | Vide Iſai. LXVI. 3. Amos VI. 6. & 1. Par. XVI. 4. & Ludovic. de Dieu, in Levit. II. 2. | Voyez Isaïe 66:3 ; Amos 6:11 ; et 1 Paralipomènes 16:4 ; et Louis de Dieu, sur le Lévitique 2:2. |
 | 326 | (e) | Ita Spencer de legib. ritualib. L. 2. c. 9. | De même Spencer, De legibus ritualibus, livre 2, chapitre 5. |
 | 336 | (b) | Dionyſ. Halicarn. L. 2. Cicerol. l. de Orator Chryſoſt. orat. 15. | Denys d'Halicarnasse, livre 1 ; Cicéron, De l'orateur, livre 1 ; Saint Jean Chrysostome, Discours 15. |
