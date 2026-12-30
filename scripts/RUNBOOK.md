@@ -11,8 +11,12 @@ end.
 **Decide yourself** whatever the scans, the Vulgate or the rules below settle. **Stop and ask** when:
 - the two scans disagree, or neither can be read, and the choice changes the meaning;
 - following the print would break a rule below, or the print looks wrong and nothing settles it;
-- a step would spend money or a large share of a usage limit (the agent review, any script that
-  calls a model), delete something that is not in git, close a GitHub issue, push, publish or post.
+- a step would spend money beyond the review's first batch (step 8), delete something that is not in
+  git, merge into `main`, close a GitHub issue, publish or post.
+
+**No need to ask** (settled by the user, December 2026): correcting a plain slip of the print, words
+included (`Héros` for `Hérauts`), as long as it is listed; the introduction; the review's first batch and
+its `--write`; pushing the book's own branch.
 
 Ask in plain chat text, never in a pop-up question box: the user may not see it in a terminal tab. Ask
 once, with all the open questions together, and go on with whatever does not depend on the answer.
@@ -22,8 +26,8 @@ the user asks.
 **Rules for the text**
 - Content as close to the printed page as possible; modern spelling and Calmet's updated wording stay
   (`README.md` conventions). Never reorder or renumber notes or verses.
-- A plain mistake of the print is corrected: a wrong Bible reference, a letter wrong on both scans.
-  List each one.
+- A plain mistake of the print is corrected: a wrong Bible reference, a letter wrong on both scans, a word
+  the sentence itself shows to be wrong. List each one in `docs/changes/<vol>.md`.
 - Greek and Hebrew are copied from the print, not from a modern or Septuagint edition. A plain printer's
   slip in Greek (accent, breathing, letter) gets the correct form, in every note of the book, and is
   listed. Put a space before Greek semicolons (` ;`), matching French style. No vowel points in Hebrew.
@@ -35,7 +39,8 @@ the user asks.
 
 **Git.** Work in the project folder, on a branch `close-<volume>`. No worktree or second copy unless the
 user asks; if the folder is busy, ask. Commit after each step, naming only your own paths (the
-tree may hold someone else's uncommitted work). No pull request per step: merge into `main` once, when
+tree may hold someone else's uncommitted work). Push the branch after each step, as the backup; never
+force-push. No pull request per step: merge into `main` once, when
 the book is done. `raw_json` and `cache/` are not in git: copy a folder to `~/Data/31.01-calmet/`
 before editing it.
 
@@ -150,7 +155,7 @@ reference. Read the print on both scans for each doubtful one.
 
 ## 7. Intro, preface, dissertations
 
-Only if asked for this volume. `raw_json/intro` is not a faithful transcription: it drops clauses, swaps
+Part of every book that has one. `raw_json/intro` is not a faithful transcription: it drops clauses, swaps
 words and rewrites Greek, so each page is read against its image, not only its word diff. Output:
 `data/<vol>/intro/<part>/page_NNNN.json` (tracked). The scripts in `close_book/intro/` take
 the volume from `CALMET_BOOK`; `"intro"` in `volumes.json` gives the Vienna image of a page (one offset or
@@ -160,9 +165,9 @@ out in French in `fixes_<vol>.py`, `apply.py`, `verify.py`. (Genesis: the notes 
 stop mid-word with the rest missing. The preface errata are the last errata block of the volume; Genesis:
 errata page p is intro page p + 8, Vienna image p + 14.
 
-## 8. Verify and run the agent review (ask first)
+## 8. Verify and run the agent review
 
-Before asking to run the agent review, verify from `scripts/`:
+First verify, from `scripts/`:
 - `python3 close_book/book.py check`
 - `uv run --no-project --with pytest --with pillow --with numpy python -m pytest tests -q`
 - `node --test $(find .. -name "*.test.js" -not -path "*/node_modules/*" -not -path "*/.kraken-venv/*")`
@@ -170,15 +175,25 @@ Before asking to run the agent review, verify from `scripts/`:
 - Ten whole pages, drawn at random, read against the scan: words, punctuation, italics, names, notes.
   An error on more than one page means the step that missed it is run again on the whole book.
 
-Then **ask** before running the agent review (`NEXT_VOLUMES.md` §4 step 14; `--write` only with the
-user's OK). Once approved:
-- Try two pages first, one with small type, and read the report before the rest. Save it: the next batch
+Then run the agent review (`NEXT_VOLUMES.md` §4 step 14), without asking for the first batch:
+
+```sh
+python3 agent_review.py read "$CALMET_BOOK" <two pages> --sonnet sonnet --gemini opus --jobs 2     # trial, writes nothing
+python3 agent_review.py read "$CALMET_BOOK" --write --limit 50 --sonnet sonnet --gemini opus       # first batch
+```
+
+`--gemini opus` puts Opus in the place of the second reader. It cost about $0.26 a page on Exodus.
+- Trial: two pages, one with small type. Read the report before going on. Save it: the next batch
   replaces it. Then check `python3 agent_review.py status "$CALMET_BOOK"` and the failed page count.
+- Commit before the batch, so that its changes can be read as one diff. Read that diff whole.
+- After the batch, give the user one line: real errors found per page, wrong changes undone, cost of the
+  rest of the book. **Ask** once whether to go on; the answer covers the rest of the book.
 - Check every proposed change to an erratum, a citation, a call or a verse at a chapter break against
   your earlier decisions and the pages before and after.
 - For Greek or Hebrew, enlarge the print beside the same letter elsewhere before you accept a change or
   make a card. On Judith 55 (e) the readers took `ȣ` for υ, and a right reading was replaced by a wrong one.
-- Go through the cards with the user in this chat, one at a time: a crop, the text now, the text proposed.
+- Settle a card yourself when the print, or the plain sense of the sentence, settles it, and list it.
+- Go through the cards that are left with the user in this chat, one at a time: a crop, the text now, the text proposed.
   Save each answer before the next card. Leave skipped cards open.
 - When an answer changes a reading, update `data/<vol>/errata.json`, `scripts/TODO.md` and
   `docs/changes/<vol>_refs.md` too.
@@ -198,7 +213,7 @@ user's OK). Once approved:
 - Re-run the Python and JS tests if any text changed after step 8.
 
 Then **ask** before:
-- merging `close-<volume>` into `main` and pushing;
+- merging `close-<volume>` into `main`;
 - closing the book's GitHub issue (`gh issue close <n> --comment ...` linking `docs/changes/<vol>.md`);
 - publishing (`NEXT_VOLUMES.md` §8).
 
