@@ -96,7 +96,7 @@ F={
 42:[("l'avoir fait ; pendant","l'avoir fait, pendant"),("lit de la mer, n'est","lit de la mer n'est"),("Scaliger ;^{(a)}","Scaliger,^{(a)}")],
 43:[("décrépites","décrépits"),("dés le soir","dès le soir")],
 44:[("où la présence jeta","où sa présence jeta"),("extrémi-té","extrémité")],
-45:[("la basse-Égypte","la basse Égypte"),("^{(b)} qui est à l'extrémité du désert, c'est","^{(b)} _qui est à l'extrémité du désert_, c'est")],
+45:[("nous la mettrons à deux","nous la mettons à deux"),("la basse-Égypte","la basse Égypte"),("^{(b)} qui est à l'extrémité du désert, c'est","^{(b)} _qui est à l'extrémité du désert_, c'est")],
 46:[("qu'Etham ne soit la même ville que Buthus","qu'_Etham_ ne soit la même ville que _Buthus_"),("ordinairement Buthan.","ordinairement _Buthan_."),("Phihahirot ; ce est dit dans le v. 9. du Chapitre xiv. de","Phihahirot ; ce fut Pharaon qui occupa cet endroit, comme il est dit dans le verset 9 du Chapitre 14 de"),
    ("^{(c)} qu'étant partis d'Etham, ils retournèrent vers Phihahirot, _qui est devant Béelséphon_ ; et qu'étant campés vis-à-vis de Migdol, ou","^{(c)} _qu'étant partis d'Etham, ils retournèrent vers Phihahirot, qui est devant Béelséphon ; et qu'étant campés vis-à-vis de Migdol_, ou"),
    ("Phihahirot, ou simplement","_Phihahirot_, ou simplement"),("que Phagroriopolis","que _Phagroriopolis_"),("canton Phagroriopolite","canton _Phagroriopolite_"),("des défilez","des défilés"),("Magdalum n'était pas","_Magdalum_ n'était pas")],
