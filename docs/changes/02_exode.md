@@ -95,6 +95,50 @@ Print corrections in this batch (the earlier reference table below also covers m
 | 314 | `Matt. XII. 35.` | `12:11.` |
 | 325 | `18.` | `118.` |
 
+## Agent review, pp. 330-419 (except p. 417)
+
+Gemini Helium (`gemini-helium-medium`, `gemini-helium-high`, and `gemini-helium-high` as tie-breaker) read 89 pages
+while Claude was at its five-hour limit. I read all 175 applied changes, checked doubtful items against the scans,
+undid one wrong Hebrew edit on p. 383 (the print and Masoretic text both read `עזב`, not `עזוב`), and settled all
+11 open cards and 6 of 7 flagged problems:
+
+- P. 340 and p. 399: moved roman commentary text (`Irrémissiblement,` and `dont les Philistins habitaient les bords.`)
+  out of `french_translation` into `french_commentary`.
+- P. 370 (g): expanded `Uzielidis` as `du fils d'Uziel` (Jonathan ben Uziel).
+- P. 413 (g): Pausanias quote reads `τῆς Ἰουδαίων βύσσου` on both scans (matching "de la Judée" in the body),
+  replacing the earlier `Ἑβραίων`.
+- Kept as printed/normalised: `substrahit` on p. 374 (g) (Maurist Latin spelling), `assiérez` on p. 381 (mechanical
+  modernisation), and `39:27` on p. 415 (confirmed by Vulgate Exodus 39:27 `feminalia quoque linea, byssina`).
+- Left open: p. 404 (`les 20, 21, 23 et 24 Chapitres de l'Exode`, omitting chapter 22 as printed; ambiguous whether
+  Calmet meant 20-23 or 20-24).
+
+Print corrections in this batch:
+
+| Page | Printed | Corrected |
+|---|---|---|
+| 350 | `(e) ואם אסון יהיה` / `(f) ולא יהיה אסון` | swapped to match vv. 22 and 23 |
+| 352 | `Deut. XIX. 18. 19. 20.` | `Deutéronome 19:19-21.` |
+| 356 | `domestiques, (b)` / `Platon (a)` | calls `(a)` and `(b)` swapped |
+| 359 | `Digest. L. XIX. tit. 1.` | livre `9`, titre 1 |
+| 363 | `אם אין ונמכר` | `אם אין לו ונמכר` |
+| 368 | `אם טרף יטרף` | `אם גנב יגנב` |
+| 371 | `Hébreu (c)` / `l'Hébreu, (d)` | calls `(d)` and `(e)` |
+| 374 | `il les condamnoient` | `ils les condamnaient` |
+| 375 | `Psal. CXIV.` | `Psaume 14.` |
+| 375 | `enferment` | `enferme` |
+| 378 | `Horat. l. 2. Sat. 8.` | satire `5.` |
+| 378 | `Idyll. 142.` | idylle `17.` |
+| 380 | `accentavisset,` | `occentavisset,` |
+| 384 | `au verset 4.` | `au verset 3.` |
+| 389 | `Chap. XXIV. 22.` | `Chapitre 34:22` |
+| 391 | `Psal. LXXXIII. & CXX.` | `Psaumes 83 et 121.` |
+| 392 | `recherche du pain sans levain` | `recherche du pain levé` |
+| 405 | `לבנות` | `לבנת` |
+| 411 | `Ovid. Amor. l. 3.` | `Ovide, Art d'aimer, livre 3` |
+| 413 | `shanam` | `_shanan_` |
+| 413 | `ſcheſ h` | `_schesch_` |
+| 416 | `Amosis` | `Amasis` |
+
 ## Introduction (`data/02_exode/intro/`)
 
 Preface (pp. 7-19), three dissertations (miracles 20-34, Red Sea 35-49, Hebrew poetry 50-60) and the chronological
@@ -3437,3 +3481,223 @@ Also in `data/02_exode/errata.json` (not in git).
 | 0325 | footnotes[(b)].text | Virgile, Énéide, livre 12, vers 18. | Virgile, Énéide, livre 12, vers 118. |
 | 0329 | commentary[1].french_commentary | …danger de se découvrir en y montant, sur tout après les précautions que Moïse ava… | …danger de se découvrir en y montant, surtout après les précautions que Moïse ava… |
 | 0329 | commentary[1].verse_ref | 26 | 26 |
+
+## 484d1b14a Exode: Helium review pp. 330-419 (except 417), settle 11 cards and 6 problems
+
+213 fields.
+
+| page | field | before | after |
+|---|---|---|---|
+| 0331 | commentary[1].verse_ref | 2 | 2 |
+| 0331 | commentary[2].verse_ref | 3 | 3 |
+| 0331 | commentary[3].verse_ref | 4 | 4 |
+| 0331 | verses[3].latin | Cum quali veste intraverit, cum tali exeat : si habens uxorem, et uxor egrediatur simul. | Cùm quali veste intraverit, cum tali exeat : si habens uxorem, et uxor egredietur simul. |
+| 0331 | verses[4].latin | …t liberi ejus erunt domini sui, ipse vero exibit cum vestitu suo. | …t liberi ejus erunt domini sui, ipse verò exibit cum vestitu suo. |
+| 0333 | commentary[1].verse_ref | 4 | 4 |
+| 0333 | commentary[2].verse_ref | 6 | 6 |
+| 0333 | verses[5].latin | Quod si dixerit servus : Diligo dominum meu… | Quòd si dixerit servus : Diligo dominum meu… |
+| 0333 | verses[6].latin | …t postes, perforabitque aurem ejus subula : et erit ei servus in sæculum. | …t postes, perforabitque aurem ejus subulâ : et erit ei servus in sæculum. |
+| 0334 | commentary[2].french_commentary | L'Hébreu^{(c)} et le Chaldéen : _A la porte, ou aux montants._ On ne doit … | L'Hébreu^{(c)} et le Chaldéen : _À la porte, ou aux montants._ On ne doit … |
+| 0334 | commentary[3].french_commentary | … : _Ita tanquam servi Æthiopes, et præsto tibi erimus in tormentorum genera hilar… | … : _Ita tanquam servi Æthiopes, et præstò tibi erimus in tormentorum genera hilar… |
+| 0334 | commentary[3].latin_quote | PERFORABITQUE AUREM EIUS SUBULA. | PERFORABITQUE AUREM EJUS SUBULA. |
+| 0335 | commentary[1].french_commentary | …ez long. Horace : _Serviet æternum, quia, parvo nesciet uti_ : Il sera assujetti … | …ez long. Horace : _Serviet æternum, quia parvo nesciet uti_ : Il sera assujetti … |
+| 0337 | commentary[2].french_commentary | …s. C'est pourquoi quelques Commentateurs, ^{(f)} croient que ces termes, _Populo a… | …s. C'est pourquoi quelques Commentateurs^{(f)} croient que ces termes, _Populo a… |
+| 0338 | commentary[4].french_commentary | …utre celle dont il est parlé au verset 9 il aura soin que cette première épouse … | …utre celle dont il est parlé au verset 9. il aura soin que cette première épouse … |
+| 0338 | verses[10].latin | Quod si alteram ei acceperit, providebit pu… | Quòd si alteram ei acceperit, providebit pu… |
+| 0338 | verses[9].latin | Si autem filio suo desponderit eam, juxta … | Sin autem filio suo desponderit eam, juxta … |
+| 0339 | commentary[1].french_commentary | …, du temps qu'elle a servi. Les Septante^{(a)} sa conversation, que l'on entend … | …, du temps qu'elle a servi. Les Septante,^{(a)} sa conversation, que l'on entend … |
+| 0339 | commentary[1].verse_ref | 10 | 10 |
+| 0339 | commentary[2].verse_ref | 11 | 11 |
+| 0340 | commentary[1].verse_ref | 11 | 11 |
+| 0340 | commentary[2].french_commentary | …Hébreu, auquel plusieurs Hébreux concourraient, le même arrivait, lorsqu'il n'y avait q… | …Hébreu, auquel plusieurs Hébreux concouraient ; le même arrivait, lorsqu'il n'y avait q… |
+| 0340 | commentary[2].verse_ref | 12 | 12 |
+| 0340 | commentary[3].french_commentary | disent quelques Commentateurs ; ce qui e… | Irrémissiblement, disent quelques Commentateurs ; ce qui e… |
+| 0340 | commentary[3].french_translation | Sera mis à mort : Irrémissiblement, | Sera mis à mort : |
+| 0340 | commentary[3].verse_ref | 12 | 12 |
+| 0341 | commentary[1].french_commentary | …t tué sans y tâcher Eunome fils d'Architéle, voulut subir la peine ordonnée par les Lois, et s'exila volontairement.^{(d)} Cephalus ayant tué Procris cachée dans des… | …t tué sans y tâcher Eunome fils d'Architèle, voulut subir la peine ordonnée par les Lois, et s'exila volontairement.^{(d)} Céphalus ayant tué Procris cachée dans des… |
+| 0342 | commentary[1].french_commentary | …eux, mais non pas dans le même tombeau. I. On compte dans la Loi jusqu'à trente-six… | …eux, mais non pas dans le même tombeau. On compte dans la Loi jusqu'à trente-six… |
+| 0346 | commentary[2].french_commentary | …; et les Juifs ne se croient pas défendus par cette Loi, sous peine de mort, de v… | …; et les Juifs ne se croient pas défendu par cette Loi, sous peine de mort, de v… |
+| 0347 | commentary[1].verse_ref | 18 | 18 |
+| 0347 | commentary[2].french_commentary | … qui est obligé de se soutenir. _Innocents erit_, celui qui l'aura frappé, sera e… | … qui est obligé de se soutenir. _Innocens erit_, celui qui l'aura frappé, sera e… |
+| 0347 | commentary[2].verse_ref | 19 | 19 |
+| 0348 | commentary[1].french_commentary | … m'a créé dans le sein de ma mère, n'a-t'il pas aussi créé celui qui me sert, et … | … m'a créé dans le sein de ma mère, n'a-t-il pas aussi créé celui qui me sert, et … |
+| 0348 | commentary[1].verse_ref | 20 | 20 |
+| 0348 | verses[20].latin | …rcusserit servum suum, vel ancillam virga, et mortui fuerint in manibus ejus, cri… | …rcusserit servum suum, vel ancillam virgâ, et mortui fuerint in manibus ejus, cri… |
+| 0350 | commentary[1].verse_ref | 21 | 21 |
+| 0350 | commentary[2].french_translation | Si des hommes ont querellé entre eux, et que l'un d'eux ayant bles… | Si des hommes ont querelle entre eux, et que l'un d'eux ayant bles… |
+| 0350 | commentary[2].verse_ref | 22 | 22 |
+| 0350 | footnotes[(e)].text | ואם אסון יהיה | ולא יהיה אסון |
+| 0350 | footnotes[(f)].text | ולא יהיה אסון | ואם אסון יהיה |
+| 0350 | verses[22].french | Si des hommes ont querellé entre eux, et que l'un d'eux ayant bles… | Si des hommes ont querelle entre eux, et que l'un d'eux ayant bles… |
+| 0352 | commentary[1].verse_ref | 22 | 22 |
+| 0352 | commentary[2].verse_ref | 23 | 23 |
+| 0352 | commentary[3].french_commentary | …re eux sur le sens de cette Loi. Les Saducéens soutenaient qu'elle devait se prendre à la rigueur ; et l'Écriture dans le Deutéronome, semble exclure toutes les mitigations que l'on y pourrait apporter :^{(c)} _Auferes malum de medio tui, ut audientes cæteri, timorem habeant… Non misereberis ejus ; sed animam pro anima, oculum pro oculo, etc._ Les autres Juifs, qui donnent beaucoup à la tradition, prétendent qu'on doit prendre cette Loi dans un sens mitigé, et non pas dans sa rigueur littérale, et qu'il faut l'entendre d'une amende pécuniaire, dont on pouvait racheter la peine réelle marquée dans la Loi ; par exemple, ce que l'on donnerait pour racheter un œil, si l'on se trouvait dans la nécessité de le perdre, ou de le racheter. Ce sens paraît le plus juste et le plus naturel à plusieurs habiles Écrivains ;^{(d)} et l'opinion contraire emporte des inconvénients, qui rendent cette Loi d'une exécution très difficile, et même très dommageable à la République, dans plusieurs rencontres. Le Targum de Jérusalem, et Jonathan l'ont pris dans ce dernier sens. - Au reste il ne faut pas s'imaginer que c… | …re eux sur le sens de cette Loi. Les Sadducéens soutenaient qu'elle devait se prendre à la rigueur ; et l'Écriture dans le Deutéronome, semble exclure toutes les mitigations que l'on y pourrait apporter :^{(c)} _Auferes malum de medio tui, ut audientes ceteri, timorem habeant… Non misereberis ejus ; sed animam pro anima, oculum pro oculo, etc._ Les autres Juifs, qui donnent beaucoup à la tradition, prétendent qu'on doit prendre cette Loi dans un sens mitigé, et non pas dans sa rigueur littérale, et qu'il faut l'entendre d'une amende pécuniaire, dont on pouvait racheter la peine réelle marquée dans la Loi ; par exemple, ce que l'on donnerait pour racheter un œil, si l'on se trouvait dans la nécessité de le perdre, ou de le racheter. Ce sens paraît le plus juste et le plus naturel à plusieurs habiles Écrivains ;^{(d)} et l'opinion contraire emporte des inconvénients, qui rendent cette Loi d'une exécution très difficile, et même très dommageable à la République, dans plusieurs rencontres. Le Targum de Jérusalem, et Jonathan l'ont pris dans ce dernier sens. Au reste il ne faut pas s'imaginer que c… |
+| 0352 | commentary[3].verse_ref | 24 | 24 |
+| 0352 | footnotes[(c)].text | Deutéronome 19:18-20. | Deutéronome 19:19-21. |
+| 0353 | commentary[1].french_commentary | …ia est ; non quia iniquum est ut recipias unusquisque quod feceris ; alioquin Lex nequaquam id constitueret, sed quia ulciscendi libido vitiosa est, etc._ Les Lois Grecques et Romaines autorisaient la Loi du Talion. On attribue ce règlement à Radamante : _Æquum est ut idem patiatur aliquis … | …ia est ; non quia iniquum est ut recipiat unusquisque quod fecerit ; alioquin Lex nequaquam id constitueret, sed quia ulciscendi libido vitiosa est, etc._ Les Lois Grecques et Romaines autorisaient la Loi du Talion. On attribue ce règlement à Rhadamanthe : _Æquum est ut idem patiatur aliquis … |
+| 0355 | commentary[3].latin_quote | …EM QUOQUE SI EXCUSSERIT SERVO VEL ANCILLE, DIMITTET EOS LIBEROS. | …EM QUOQUE SI EXCUSSERIT SERVO VEL ANCILLÆ, DIMITTET EOS LIBEROS. |
+| 0355 | verses[27].latin | Dentem quoque si excusserit servo aut ancillæ suæ, similiter dimittet eos lib… | Dentem quoque si excusserit servo vel ancillæ suæ, similiter dimittet eos lib… |
+| 0356 | commentary[1].verse_ref | 28 | 28 |
+| 0356 | commentary[2].french_commentary | … tous les autres animaux domestiques,^{(b)} lorsqu'ils causent la mort à quelques personnes. Platon^{(a)} établit une Loi à peu près semblable … | … tous les autres animaux domestiques,^{(a)} lorsqu'ils causent la mort à quelques personnes. Platon^{(b)} établit une Loi à peu près semblable … |
+| 0356 | commentary[2].verse_ref | 28 | 28 |
+| 0356 | commentary[3].verse_ref | 29 | 29 |
+| 0356 | commentary[4].verse_ref | 29 | 29 |
+| 0356 | verses[29].latin | Quod si bos cornupeta fuerit ab heri et nud… | Quòd si bos cornupeta fuerit ab heri et nud… |
+| 0356 | verses[30].latin | Quod si pretium fuerit ei impositum, dabit … | Quòd si pretium fuerit ei impositum, dabit … |
+| 0357 | commentary[1].french_commentary | …qu'un chien qui avait mordu quelqu'un, fut livré à celui qui avait été blessé, avec une chaîne de quatre coudées. Les Lois Romaines ordonnaient que si un cheval vicieux, ou un bœuf frappaient quelqu'un, on abandonnât ces animaux à celui qui aurait été frappé, et que le maître du bœuf payât le dommage qui en était arrivé. ^{(d)} _Si equus calcitrosus calceo percusserit, aut bos cornu petierit, si lex voluit aut dari id quod nocuit, id … | …qu'un chien qui avait mordu quelqu'un, fût livré à celui qui avait été blessé, avec une chaîne de quatre coudées. Les Lois Romaines ordonnaient que si un cheval vicieux, ou un bœuf frappaient quelqu'un, on abandonnât ces animaux à celui qui aurait été frappé, et que le maître du bœuf payât le dommage qui en était arrivé, ^{(d)} _Si equus calcitrosus calceo percusserit, aut bos cornu petere solitus, cornu petierit, lex voluit aut dari id quod nocuit, id … |
+| 0357 | commentary[2].french_commentary | …verset suivant fait juger qu'il ne s'agissait que des enfants de famille, et d'une co… | …verset suivant fait juger qu'il ne s'agit ici que des enfants de famille, et d'une co… |
+| 0357 | commentary[2].latin_quote | FILIUM QUOQUE, ET FILIAM SI CORNU PERCUSSERIT. | FILIUM QUOQUE ET FILIAM SI CORNU PERCUSSERIT, SIMILI SENTENTIÆ SUBJACEBIT. |
+| 0357 | commentary[3].french_commentary | Les Septante | Les Septante : |
+| 0357 | commentary[3].french_translation | …un esclave, le maître du taureau payera de cette sorte. | …un esclave, le maître du taureau payera trente sicles. |
+| 0357 | commentary[3].latin_quote | SI SERVUM, ETC. TRIGINTA SICLOS ARGENTI, ETC. | SI SERVUM… TRIGINTA SICLOS ARGENTI, ETC. |
+| 0357 | verses[31].latin | Filiam quoque et filium si cornu percusserit, simili sententiæ… | Filium quoque et filiam si cornu percusserit, simili sententiæ… |
+| 0357 | verses[32].latin | …nta siclos argenti domino dabit, bos vero lapidibus opprimetur. | …nta siclos argenti domino dabit, bos verò lapidibus opprimetur. |
+| 0358 | commentary[1].french_commentary | _Trente drachmes_, environ seize écus de notre monnaie. C'était le prix ordinaire d'un esclave, et Jésus-Christ. fut vendu à ce prix par Judas. Un homme… | _Trente didrachmes_, environ seize écus de notre monnaie. C'était le prix ordinaire d'un esclave, et Jésus-Christ fut vendu à ce prix par Judas. Un homme… |
+| 0358 | commentary[2].french_commentary | …nairement : _Si in itineribus fecerit, eóque aliquid deciderit, factúmque de- | …nairement : _Si in itineribus fecerit, eòque aliquid deciderit, factumque de- |
+| 0359 | commentary[1].french_commentary | terius est, Lege Aqu'iliâ obligati sunt ; at si in aliis loci… | terius est, Lege Aquiliâ obligati sunt ; at si in aliis loci… |
+| 0359 | commentary[1].verse_ref | 33 | 33 |
+| 0359 | commentary[2].verse_ref | 35 | 35 |
+| 0359 | commentary[3].verse_ref | 36 | 36 |
+| 0359 | commentary[4].verse_ref | 1 | 1 |
+| 0359 | footnotes[(a)].text | Digeste, livre 19, titre 1. | Digeste, livre 9, titre 1. |
+| 0359 | verses[36].latin | Sin autem sciebat quod bos cornupeta esset ab heri et nudiustertius, et non custodivit eum Dominus suus ; … | Sin autem sciebat quòd bos cornupeta esset ab heri et nudiustertiùs, et non custodivit eum Dominus suus ; … |
+| 0360 | commentary[1].french_commentary | …ouverez vos Dieux, soit mis à mort : _Quod autem furti me arguis, apud quemcumque… | …ouverez vos Dieux, soit mis à mort : _Quòd autem furti me arguis, apud quemcumque… |
+| 0361 | commentary[1].french_commentary | …, munimentoque pecora et armenta habentisti, quid salvum esses, si furari liceret ?_ Tirinus croit que toutes les peines portées dans ces Lois, et dans les suivantes, jusqu'au Chapitre 25 ne s'exécutent qu'après la Sentence des Juges. On v… | …, munimentoque pecora et armenta habentibus, quid salvum esset, si furari liceret ?_ Tirinus croit que toutes les peines portées dans ces Lois, et dans les suivantes, jusqu'au Chapitre 25 ne s'exécutaient qu'après la Sentence des Juges. On v… |
+| 0361 | verses[2].french | …a blessé sera regardé comme innocent de la mort. | …a blessé sera regardé comme innocent de sa mort. |
+| 0362 | verses[3].latin | Quod si orto sole hoc fecerit, homicidium p… | Quòd si orto sole hoc fecerit, homicidium p… |
+| 0363 | footnotes[(a)].text | דמים לו שלם ישלם אם אין ונמכר בגנבתו | דמים לו שלם ישלם אם אין לו ונמכר בגנבתו |
+| 0364 | commentary[2].french_commentary | …Samaritain après, _sive ovis_, ajoute, _in toute sorte d'animaux._ | …Samaritain après, _sive ovis_, ajoute, _en toute sorte d'animaux._ |
+| 0365 | commentary[2].verse_ref | 6 | 6 |
+| 0365 | commentary[3].verse_ref | 7 | 7 |
+| 0365 | commentary[4].verse_ref | 8 | 8 |
+| 0365 | verses[8].latin | Si latet fur, dominus domus applicabitur ad Deos, et jurabit quod non extenderit manum in rem proximi su… | Si latet fur, dominus domûs applicabitur ad Deos, et jurabit quòd non extenderit manum in rem proximi su… |
+| 0366 | commentary[2].french_commentary | …s d'un autre, comme nous appartenant.) _l'un et l'autre_, (l'accusateur et l'accu… | …s d'un autre, comme nous appartenant.) _L'un et l'autre_, (l'accusateur et l'accu… |
+| 0366 | verses[9].latin | Ad perpetrandam fraudem, tam in bove, quam in asino, et ove ac vestimento, et qui… | Ad perpetrandam fraudem, tam in bove, quàm in asino, et ove ac vestimento, et qui… |
+| 0367 | commentary[1].verse_ref | 9 | 9 |
+| 0367 | commentary[2].verse_ref | 10 | 10 |
+| 0367 | commentary[3].verse_ref | 12 | 12 |
+| 0367 | verses[10].latin | …ebilitatum, vel captum ab hostibus, nullusque hoc viderit ; | …ebilitatum, vel captum ab hostibus, nullúsque hoc viderit ; |
+| 0367 | verses[11].latin | Jusjurandum erit in medio, quod non extenderit manum ad rem proximi sui : suscipietque dominus juramentum : et ille redder… | Jusjurandum erit in medio, quòd non extenderit manum ad rem proximi sui : suscipiétque dominus juramentum : et ille redder… |
+| 0367 | verses[12].latin | Quod si furto ablatum fuerit, restituet dam… | Quòd si furto ablatum fuerit, restituet dam… |
+| 0368 | commentary[1].french_commentary | …urait été pris par les voleurs. Quelques uns expliquent l'Hébreu^{(a)} de cette s… | …urait été pris par les voleurs. Quelques-uns expliquent l'Hébreu^{(a)} de cette s… |
+| 0368 | footnotes[(a)].text | אם טרף יטרף | אם גנב יגנב |
+| 0368 | verses[13].latin | Si comestum a bestia ; deferat ad eum quod occisum es… | Si comestum à bestia ; deferat ad eum quod occisum es… |
+| 0368 | verses[14].latin | Qui a proximo suo quidquam horum mutuo postulaverit, et debilitatum aut mortuu… | Qui à proximo suo quidquam horum mutuò postulaverit, et debilitatum aut mortuu… |
+| 0369 | verses[15].latin | Quod si in præsentiarum dominus fuerit, non… | Quòd si in præsentiarum dominus fuerit, non… |
+| 0370 | commentary[1].verse_ref | 15 | 15 |
+| 0370 | commentary[2].verse_ref | 16 | 16 |
+| 0370 | footnotes[(g)].text | Le Targum de Jérusalem, et celui d'Uziel ; Saadias Gaon ; et l'Arabe d'Erp… | Le Targum de Jérusalem, et celui du fils d'Uziel ; Saadias Gaon ; et l'Arabe d'Erp… |
+| 0370 | verses[16].latin | …uis virginem necdum desponsatam, dormieritque cum ea : dotabit eam, et habebit ea… | …uis virginem necdum desponsatam, dormierítque cum ea : dotabit eam, et habebit ea… |
+| 0371 | commentary[3].french_commentary | Le terme Hébreu^{(c)} _Mecaschephah_, est féminin, et plusieurs le traduisent par, _une Magicienne,_ une Sorcière. Comme les femmes sont communément plus adonnées que les hommes aux secrets de la magie, de la sorcellerie, de l'enchantement, à dire la bonne ou mauvaise aventure, à prédire l'avenir, à révéler les choses cachées, Moïse a compris sous le nom. de _Magicienne_, tous ceux et celles qu… | Le terme Hébreu^{(d)} _Mecaschephah_, est féminin, et plusieurs le traduisent par, _une Magicienne,_ une Sorcière. Comme les femmes sont communément plus adonnées que les hommes aux secrets de la magie, de la sorcellerie, de l'enchantement, à dire la bonne ou mauvaise aventure, à prédire l'avenir, à révéler les choses cachées, Moïse a compris sous le nom de _Magicienne_, tous ceux et celles qu… |
+| 0371 | commentary[4].latin_quote | QUI COIERIT CUM IUMENTO, MORTE MORIATUR. | QUI COIERIT CUM JUMENTO, MORTE MORIATUR. |
+| 0371 | commentary[5].french_commentary | l'Hébreu,^{(d)} _sera_ | l'Hébreu,^{(e)} _sera_ |
+| 0371 | verses[19].latin | Qui coierit cum jumento, morte moriatur. | Qui coïerit cum jumento, morte moriatur. |
+| 0372 | verses[21].latin | … neque affliges eum : advenæ enim et ipse fuistis in terra Ægypti. | … neque affliges eum : advenæ enim et ipsi fuistis in terra Ægypti. |
+| 0372 | verses[24].latin | Et indignabitur furor meus, percutiamque vos gladio, erunt uxores vestræ vid… | Et indignabitur furor meus, percutiámque vos gladio, erunt uxores vestræ vid… |
+| 0373 | commentary[1].french_commentary | …ra naturam quæsita nomina ?_ Enfin l'on fait cette parole célèbre de Caton : _Qui… | …ra naturam quæsita nomina ?_ Enfin l'on sait cette parole célèbre de Caton : _Qui… |
+| 0373 | commentary[1].verse_ref | 25 | 25 |
+| 0374 | commentary[1].french_commentary | riers, il les condamnait à restituer au quadruple, montrant par… | riers, ils les condamnaient à restituer au quadruple, montrant par… |
+| 0375 | commentary[1].french_commentary | …otre frère, mais de l'étranger_, enferment deux précep- | …otre frère, mais de l'étranger_, enferme deux précep- |
+| 0375 | footnotes[(a)].text | Saint Basile, sur le Psaume 114. | Saint Basile, sur le Psaume 14. |
+| 0376 | commentary[1].french_commentary | … de l'Hébreu :^{(b)} _Lo tiheieh lo cenocheh_, que la Vulgate a traduit par : _N… | … de l'Hébreu :^{(b)} _Lo tiheieh lo cenoscheh_, que la Vulgate a traduit par : _N… |
+| 0376 | footnotes[(h)].text | …ues 5:3. Expoliavi me tunicâ meâ, quomodo induar illâ ? | …ues 5:3. Expoliavi me tunicâ meâ, quomodò induar illâ ? |
+| 0377 | commentary[1].verse_ref | 26 | 26 |
+| 0377 | commentary[2].french_commentary | …gers ; et la raison qu'il en donne dans les Livres contre Apion, c'est, dit-il, p… | …gers ; et la raison qu'il en donne dans ses Livres contre Apion, c'est, dit-il, p… |
+| 0377 | commentary[2].verse_ref | 28 | 28 |
+| 0377 | commentary[3].verse_ref | 29 | 29 |
+| 0378 | commentary[1].verse_ref | 29 | 29 |
+| 0378 | commentary[2].verse_ref | 30 | 30 |
+| 0378 | footnotes[(c)].text | Horace, livre 2, satire 8. | Horace, livre 2, satire 5. |
+| 0378 | footnotes[(f)].text | Idylle 142. | Idylle 17. |
+| 0378 | verses[30].latin | …ptem diebus sit cum matre sua, die octava reddes illum mihi. | …ptem diebus sit cum matre sua, die octavâ reddes illum mihi. |
+| 0379 | verses[31].latin | Viri sancti eritis mihi : carnem, quæ a bestiis fuerit prægustata, non comedeti… | Viri sancti eritis mihi : carnem, quæ à bestiis fuerit prægustata, non comedeti… |
+| 0380 | commentary[1].french_commentary | … à la réputation de votre prochain : Ne fis autor falsi rumoris_.^{(e)} Les Lois des douze Tables^{(f)} portaient peine de mort contre ceux qui faisaient des chansons ou des vers contre la réputation du prochain : _Si quis accentavisset, sive carmen condidisset, q… | … à la réputation de votre prochain : Ne sis autor falsi rumoris_.^{(e)} Les Lois des douze Tables^{(f)} portaient peine de mort contre ceux qui faisaient des chansons ou des vers contre la réputation du prochain : _Si quis occentavisset, sive carmen condidisset, q… |
+| 0381 | commentary[1].french_commentary | …que l'occasion leur manque : _Maledicus a malefico, nisi occasione non differt._ | …que l'occasion leur manque : _Maledicus à malefico, nisi occasione non differt._ |
+| 0381 | verses[2].latin | …io, plurimorum acquiesces sententiæ, ut a vero devies. | …io, plurimorum acquiesces sententiæ, ut à vero devies. |
+| 0382 | commentary[1].french_commentary | …s qu'Onkelos, Jonathan, le Paraphraste Jerosolimitain et Saadias Gaon l'ont enten… | …s qu'Onkelos, Jonathan, le Paraphraste Jérosolimitain et Saadias Gaon l'ont enten… |
+| 0382 | commentary[1].verse_ref | 2 | 2 |
+| 0382 | commentary[2].verse_ref | 3 | 3 |
+| 0382 | commentary[3].verse_ref | 5 | 5 |
+| 0383 | commentary[1].french_commentary | …e laisser sans lui donner du secours ? _vous quitterez votre haine, qui vous inspire de l'abandonner._ Le Chaldéen l'explique dans ce sens : _Lorsque vous verrez l'âne de votre ennemi, … vous ne différerez point de lui pardonner. Vous quitterez la haine que vous aviez contre lui, et vous l'aiderez à le relever._ Le Syriaque : Voudriez-vous ne le pas aider à se relever ? Aidez-le à le relever. L'Arabe fait un sens clair, et assez littéral : Gardez-vous bien de le laisser en cet état ; mais il faut que vous le déchargiez. Les Septante et la Vulgate ont pris le terme Hébreu _asab_, en deux sens tout différents dans la même phrase ; ils le traduisent par, _vous passerez_ dans le premier membre, _et vous relèverez_ dans le second, ou peut-être qu'ils ont lu _abar_,^{(e)} passer, au lieu d'_asab_, abandonner, dans la première partie du verset. Si l'on mettait dans le Texte^{(f)} (_lo, lamed aleph_,) non, au lieu de (_lo, lamed vau_,)^{(g)} _ei_, le sens serait aisé : _Cessares derelinquendo ? Non deserendo deseres eum_ : Vous demeureriez en repos, et vous le laisseriez ? Non, vous ne l'abandonnerez point. On peut aussi traduire l'Hébreu de cette sorte, sans y rien changer : _Abstinebis a deserendo ei, (onus cui succumbit) relinquendo an relinquerès cum ipso ?_ Gardez-vous bien de le lai… | …e laisser sans lui donner du secours ? _Vous quitterez votre haine, qui vous inspire de l'abandonner._ Le Chaldéen l'explique dans ce sens : _Lorsque vous verrez l'âne de votre ennemi, … vous ne différerez point de lui pardonner. Vous quitterez la haine que vous aviez contre lui, et vous l'aiderez à le relever._ Le Syriaque : Voudriez-vous ne le pas aider à se relever ? Aidez-le à le relever. L'Arabe fait un sens clair, et assez littéral : Gardez-vous bien de le laisser en cet état ; mais il faut que vous le déchargiez. Les Septante et la Vulgate ont pris le terme Hébreu _asab_, en deux sens tout différents dans la même phrase ; ils le traduisent par, _vous passerez_ dans le premier membre, _et vous relèverez_ dans le second, ou peut-être qu'ils ont lu _abar_,^{(e)} passer, au lieu d'_asab_, abandonner, dans la première partie du verset. Si l'on mettait dans le Texte^{(f)} (_lo, lamed aleph_,) non, au lieu de (_lo, lamed vau_,)^{(g)} _ei_, le sens serait aisé : _Cessares derelinquendo ? Non deserendo deseres eum_ : Vous demeureriez en repos, et vous le laisseriez ? Non, vous ne l'abandonnerez point. On peut aussi traduire l'Hébreu de cette sorte, sans y rien changer : _Abstinebis à deserendo ei, (onus cui succumbit) relinquendo an relinqueres cum ipso ?_ Gardez-vous bien de le lai… |
+| 0384 | commentary[2].french_commentary | …différent de celui qui se lit au verset 4. Moïse défend ici de condamner le pauvr… | …différent de celui qui se lit au verset 3. Moïse défend ici de condamner le pauvr… |
+| 0384 | commentary[4].french_commentary | L'Hébreu : _Éloignez vous des paroles du mensonge_. Les Septa… | L'Hébreu : _Éloignez-vous des paroles du mensonge_. Les Septa… |
+| 0384 | verses[7].latin | Insontem et justum non occides : quia av… | Mendacium fugies. Insontem et justum non occides : quia av… |
+| 0385 | commentary[1].french_commentary | …et de condamner un innocent, dit le même-Auteur ; mais qui ne font point de diffi… | …et de condamner un innocent, dit le même Auteur ; mais qui ne font point de diffi… |
+| 0385 | verses[11].latin | … et requiescere facies, ut comedant paupères populi tui : et quidquid reliquum fu… | … et requiescere facies, ut comedant pauperes populi tui : et quidquid reliquum fu… |
+| 0387 | commentary[1].french_commentary | …e n'est dans les temps heureux et tranqu'illes. L'Écriture ne fait mention expres… | …e n'est dans les temps heureux et tranquilles. L'Écriture ne fait mention expres… |
+| 0387 | commentary[2].french_commentary | …in^{(f)} répond que peut-être on ensemencait les terres ; mais que les propriétai… | …in^{(f)} répond que peut-être on ensemençait les terres ; mais que les propriétai… |
+| 0387 | commentary[3].latin_quote | PER NOMEN EXTERN ORUM DEORUM NON JURA- | PER NOMEN EXTERNORUM DEORUM NON JURA- |
+| 0389 | commentary[1].verse_ref | 15 | 15 |
+| 0389 | commentary[2].french_commentary | Elle est nommée au Chapitre 24:22 la _Fête des semaines_. Les Grecs lui ont donné le nom de Pentecôte, à cause qu'elle se célèbre cinquante jours après la Fête de Pâques ; elle est appelée ici la _Fête des prémices_, parce qu'on offrait ce jour-là au Temple des pains des prémices, et des autres fruits cueillis depuis la Fête de Pâques. Par ces offrandes, l'on rendait grâces… | Elle est nommée au Chapitre 34:22 la _Fête des semaines_. Les Grecs lui ont donné le nom de Pentecôte, à cause qu'elle se célèbre cinquante jours après la Fête de Pâque ; elle est appelée ici la _Fête des prémices_, parce qu'on offrait ce jour-là au Temple des pains des prémices, et des autres fruits cueillis depuis la Fête de Pâque. Par ces offrandes, l'on rendait grâces… |
+| 0389 | commentary[2].verse_ref | 16 | 16 |
+| 0389 | verses[16].french | Vous ferez aussi la fête de la moisson, des prémices de votre travail, et de tou… | Vous ferez aussi la fête de la moisson, et des prémices de votre travail, et de tou… |
+| 0391 | commentary[1].french_commentary | …gation universelle. Les Juifs Rabbanites, avouent que les femmes sont obligées à … | …gation universelle. Les Juifs Rabbanites avouent que les femmes sont obligées à … |
+| 0391 | footnotes[(d)].text | Psaumes 83 et 120. | Psaumes 83 et 121. |
+| 0391 | verses[18].latin | …manebit adeps solemnitatis meæ usque mane. | …manebit adeps solemnitatis meæ usque manè. |
+| 0392 | commentary[1].verse_ref | 17 | 17 |
+| 0392 | commentary[2].french_commentary | …ain. On commençait la recherche du pain sans levain dès le jour qui précédait la Pâque, et … | …ain. On commençait la recherche du pain levé dès le jour qui précédait la Pâque, et … |
+| 0392 | commentary[2].verse_ref | 18 | 18 |
+| 0392 | commentary[3].verse_ref | 18 | 18 |
+| 0393 | commentary[1].verse_ref | 18 | 18 |
+| 0393 | commentary[2].verse_ref | 19 | 19 |
+| 0393 | commentary[3].french_commentary | …aient cuire un chevreau dans le lait de la mère, et arrosaient de ce lait leurs a… | …aient cuire un chevreau dans le lait de sa mère, et arrosaient de ce lait leurs a… |
+| 0393 | commentary[3].verse_ref | 19 | 19 |
+| 0395 | commentary[1].french_commentary | …'une armée, un Maréchal de Camp, ou un Maître de Camp. Saint Michel était le condu… | …'une armée, un Maréchal de Camp, ou un Mestre de Camp. Saint Michel était le condu… |
+| 0395 | verses[22].latin | Quod si audieris vocem ejus, et feceris omn… | Quòd si audieris vocem ejus, et feceris omn… |
+| 0396 | verses[23].french | … vous fera entrer dans le pays des Amorrhéens, des Héthéens, des Phérézéens, des Cananéens, des Hévéens, et des… | … vous fera entrer dans le pays des Amorréens, des Héthéens, des Phéréséens, des Cananéens, des Hévéens, et des… |
+| 0396 | verses[23].latin | …ethæum, et Pherezæum, Cananæumque, et Heuæum, et Jebusæum, quos ego conteram. | …ethæum, et Pherezæum, Cananæumque, et Hevæum, et Jebusæum, quos ego conteram. |
+| 0397 | commentary[4].french_commentary | On peut traduire l'Hébreu :^{(c)} _je jetterai le trouble,_ je mettrai en dé… | On peut traduire l'Hébreu :^{(c)} _Je jetterai le trouble,_ je mettrai en dé… |
+| 0397 | verses[27].latin | …m populum, ad quem ingredieris : cunctorumque inimicorum tuorum coram te terga ve… | …m populum, ad quem ingredieris : cunctorúmque inimicorum tuorum coram te terga ve… |
+| 0397 | verses[28].latin | Emittens crabrones prius, qui fugabunt Hevæum, et Chananæum, et Hethæum, antequam introeas. | Emittens crabrones priùs, qui fugabunt Hevæum, et Chananæum, et Hethæum, antequam introëas. |
+| 0398 | commentary[1].french_commentary | … de même : _Misisti antecessores exercitus tui vespas, ut illos paulatim exterminarent._ Saint Augustin^{(b)} et quelques autres croient qu'on pourrait l'entendre figurément de la terreur que Dieu envoya aux Cananéens : mais il préfère le sentiment qui l'explique des guêpes. On a peine à concevoir que les mouches, ou de semblables insectes, puissent chasser de leurs pays des peuples entiers : mais on doit considérer que dans les pays chauds, ces animaux sont bien plus communs et bien plus incommodes que dans les pays septe… | … de même : _Misisti antecessores exercitûs tui vespas, ut illos paulatim exterminarent._ Saint Augustin^{(b)} et quelques autres croient qu'on pourrait l'entendre figurément de la terreur que Dieu envoya aux Cananéens : mais il préfère le sentiment qui l'explique des guêpes. On a peine à concevoir que les mouches, ou de semblables insectes, puissent chasser de leurs pays des peuples entiers : mais on doit considérer que dans les pays chauds, ces animaux sont bien plus communs et plus incommodes que dans les pays septe… |
+| 0398 | commentary[1].verse_ref | 28 | 28 |
+| 0398 | commentary[2].verse_ref | 28 | 28 |
+| 0398 | verses[29].latin | Non ejiciam eos a facie tua anno uno : ne terra in solitudinem redigatur… | Non ejiciam eos à facie tua annò uno : ne terra in solitudinem redigatur… |
+| 0399 | commentary[3].french_commentary | Et _a deserto, usque ad fluvium_ : Depuis l'A… | dont les Philistins habitaient les bords. Et _à deserto, usque ad fluvium_ : Depuis l'A… |
+| 0399 | commentary[3].french_translation | …r rouge, jusqu'à la mer des Philistins ; dont les Philistins habitaient les bords. | …r rouge, jusqu'à la mer des Philistins ; |
+| 0399 | verses[31].latin | Ponam autem terminos tuos a mari rubro usque ad mare Palæstinorum, et a deserto usque ad fluvium : tradam in ma… | Ponam autem terminos tuos à mari rubro usque ad mare Palæstinorum, et à deserto usque ad fluvium : tradam in ma… |
+| 0400 | commentary[1].french_commentary | … détruirez et les peuples, et les idoles | … détruirez et les peuples, et les idoles. |
+| 0400 | verses[33].latin | Non habitent in terra tua, ne forte peccare te faciant in me, si servieris Diis eorum : quod tibi certe erit in scandalum. | Non habitent in terra tua, ne fortè peccare te faciant in me, si servieris Diis eorum : quod tibi certè erit in scandalum. |
+| 0401 | commentary[1].verse_ref | 1 | 1 |
+| 0401 | commentary[2].verse_ref | 2 | 2 |
+| 0401 | commentary[3].verse_ref | 3 | 3 |
+| 0401 | verses[2].latin | Solusque Moyses ascendet ad Dominum, et illi… | Solúsque Moyses ascendet ad Dominum, et illi… |
+| 0401 | verses[3].latin | … judicia : responditque omnis populus una voce : Omnia verba Domini, quæ locutus … | … judicia : responditque omnis populus unâ voce : Omnia verba Domini, quæ locutus … |
+| 0401 | verses[4].latin | …oyses universos sermones Domini : et mane consurgens ædificavit altare ad radices… | …oyses universos sermones Domini : et manè consurgens ædificavit altare ad radices… |
+| 0402 | commentary[1].verse_ref | 4 | 4 |
+| 0402 | commentary[2].french_commentary | …plus solennelle des alliances que l'on fit dans ces anciens temps ; et chacune de… | …plus solennelle des alliances que l'on fît dans ces anciens temps ; et chacune de… |
+| 0402 | commentary[2].verse_ref | 4 | 4 |
+| 0403 | verses[5].latin | Misitque juvenes de filiis Israel, et obtulerunt holocausta, immolaverun… | Misitque juvenes de filiis Israël, et obtulerunt holocausta, immolaverun… |
+| 0404 | verses[7].latin | Assumensque volumen foederis, legit, audiente populo, qui dixer… | Assuménsque volumen fœderis, legit, audiente populo, qui dixer… |
+| 0404 | verses[8].latin | Ille vero sumptum sanguinem respersit in populum, et ait : Hic est sanguis foederis quod pepigit Dominus vobiscum supe… | Ille verò sumptum sanguinem respersit in populum, et ait : Hic est sanguis fœderis quod pepigit Dominus vobiscum supe… |
+| 0405 | footnotes[(e)].text | כמעשה לבנות הספיר | כמעשה לבנת הספיר |
+| 0405 | verses[10].latin | Et viderunt Deum Israel ; et sub pedibus ejus quasi opus lapidis sapphirini, et quasi Cœlum cum serenum est. | Et viderunt Deum Israël ; et sub pedibus ejus quasi opus lapidis sapphirini, et quasi Cœlum cùm serenum est. |
+| 0405 | verses[9].latin | Ascenderuntque Moyses et Aaron, Nadab et Abiu, et septuaginta de senioribus Israel. | Ascenderúntque Moyses et Aaron, Nadab et Abiu, et septuaginta de senioribus Israël, |
+| 0407 | verses[13].latin | …t Moyses et Josue minister ejus : ascendensque Moyses in montem Dei, | …t Moyses et Josue minister ejus : ascendénsque Moyses in montem Dei, |
+| 0407 | verses[14].latin | Senioribus ait : Exspectate hic donec revertamur ad vos. Habetis Aaron… | Senioribus ait : Exspectate hîc donec revertamur ad vos. Habetis Aaron… |
+| 0408 | commentary[1].verse_ref | 13 | 13 |
+| 0408 | commentary[2].verse_ref | 14 | 14 |
+| 0408 | commentary[3].verse_ref | 18 | 18 |
+| 0408 | verses[16].latin | Et habitavit gloria Domini super Sinai, tegens illum nube sex diebus ; septimo… | Et habitavit gloria Domini super Sinaï, tegens illum nube sex diebus ; septimo… |
+| 0409 | verses[1].french | L Seigneur parla donc à Moïse, et lui dit… | Le Seigneur parla donc à Moïse, et lui dit… |
+| 0409 | verses[1].latin | Locutusque est Dominus ad Moysen, dicens : | Locutúsque est Dominus ad Moysen, dicens : |
+| 0409 | verses[2].latin | Loquere filiis Israel, ut tollant mihi primitias : ab omni h… | Loquere filiis Israël, ut tollant mihi primitias : ab omni h… |
+| 0409 | verses[4].latin | Hyacinthum et purpuram, coccumque bis tinctum, et byssum, pilos capra… | Hyacinthum et purpuram, coccúmque bis tinctum, et byssum, pilos capra… |
+| 0410 | commentary[1].verse_ref | 4 | 4 |
+| 0410 | commentary[2].french_commentary | …que la couleur que les Latins nomment _pœniceus_. Lucrèce :^{(k)} _Purpura pœniceusque color clarissime mulit._ On voulait que la pourpre frappât dou… | …que la couleur que les Latins nomment _puniceus_. Lucrèce :^{(k)} _Purpura puniceúsque color clarissimu' multò._ On voulait que la pourpre frappât dou… |
+| 0410 | footnotes[(i)].text | …ulgens, unde et Homero purpureus dicitur, sanguis. | …ulgens, unde et Homero purpureus dicitur sanguis. |
+| 0411 | commentary[2].french_commentary | …ange ensuite en celle de pourpre : _Primum satiatur immaturâ viridique cortinâ, m… | …ange ensuite en celle de pourpre : _Primùm satiatur immaturâ viridique cortinâ, m… |
+| 0411 | footnotes[(c)].text | Ovide, Amours, livre 3 ; et Sénèque, Hercule sur l'Œt… | Ovide, Art d'aimer, livre 3 ; et Sénèque, Hercule sur l'Œt… |
+| 0413 | commentary[1].french_commentary | …i_, peut dériver du verbe Hébreu, _shanam_, _aiguiser_, comme s'il voulait marque… | …i_, peut dériver du verbe Hébreu, _shanan_, _aiguiser_, comme s'il voulait marque… |
+| 0413 | commentary[2].french_commentary | …ment des Rabbins, sur le sujet du _schesh_ ; il ne reconnaît qu'une sorte de lin, qui est nommé _bad_, quand il est d'un seul double, ou d'un seul fil ; et _schesch_, lorsqu'il est de six doubles. Il croit que ces fils de lin retors de six doubles, servaient à la trame des habits de couleurs de pourpre, et d'hyacinthe. Philon^{(e)} semble avoir cru que la tunique du grand Prêtre était faite d'un lin incorruptible, apparemment de celui qu'on appelle _vivum_ et _asbestinum_,^{(f)} qui ne se consume point par le feu. Voici comme il en parle : Cette toile ne se rompt que très difficilement, elle n'est point faite d'une matière mortelle et corruptible, et lorsqu'on la nettoie comme il faut, elle devient d'une blancheur très brillante. Mais pour parler du _byssus_ avec plus d'exactitude, il est bon de remarquer que ce terme se prend quelquefois pour une couleur jaune, et tirant sur l'or : _Byssineus color aureo proximus_, dit Scaliger ; on le prend aussi pour une laine précieuse, dont les anciens ont souvent parlé ; ils distinguent quatre sortes de _byssus_ : celui de Judée, celui d'Égypte, celui d'Achaïe, et celui des Indes. Pausanias^{(g)} nous apprend que le _byssus_ d'Élis, dans le Péloponèse, ou celui d'Achaïe, était le plus e… | …ment des Rabbins, sur le sujet du _schesch_ ; il ne reconnaît qu'une sorte de lin, qui est nommé _bad_, quand il est d'un seul double, ou d'un seul fil ; et _schesch_, lorsqu'il est de six doubles. Il croit que ces fils de lin retors de six doubles, servaient à la trame des habits de couleurs de pourpre, et d'hyacinthe. Philon^{(e)} semble avoir cru que la tunique du grand Prêtre était faite d'un lin incorruptible, apparemment de celui qu'on appelle _vivum_ et _asbestinum_,^{(f)} qui ne se consume point par le feu. Voici comme il en parle : Cette toile ne se rompt que très difficilement, elle n'est point faite d'une matière mortelle et corruptible, et lorsqu'on la nettoie comme il faut, elle devient d'une blancheur très brillante. Mais pour parler du _byssus_ avec plus d'exactitude, il est bon de remarquer que ce terme se prend quelquefois pour une couleur jaune, et tirant sur l'or : _Byssinus color aureo proximus_, dit Scaliger ; on le prend aussi pour une laine précieuse, dont les anciens ont souvent parlé ; ils distinguent quatre sortes de _byssus_ : celui de Judée, celui d'Égypte, celui d'Achaïe, et celui des Indes. Pausanias^{(g)} nous apprend que le _byssus_ d'Élis, dans le Péloponnèse, ou celui d'Achaïe, était le plus e… |
+| 0413 | footnotes[(g)].text | …usanias, Élide, livre 1. Οὐκ ἀποδεῖ τῆς Ἑβραίων βύσσου, ἔστι δὲ οὐχ ὁμοίως ξανθή. | …usanias, Élide, livre 1. Οὐκ ἀποδεῖ τῆς Ἰουδαίων βύσσου, ἔστι δὲ οὐχ ὁμοίως ξανθή. |
+| 0415 | commentary[1].french_commentary | …donne communément l'épithète de _mascheser_,^{(d)} ou retors, au _schesch_, mais … | …donne communément l'épithète de _maschesar_,^{(d)} ou retors, au _schesch_, mais … |
+| 0416 | commentary[1].french_commentary | serait visiblement composé de xi, ou sches, et linum. On sait que le coton a souvent été confondu avec le lin ; on a appelé cette sorte de laine lin, de xes, ou de _sches, xylinum_, à cause des toiles qu'on en faisait, comme on en fait du lin. 3°. Le nom de _gossypium_, qui signifie du coton en Grec et en Latin, est formé d'egos,^{(a)} qui signifie une noix en Hébreu, et pe, ou pi, la bouche ; ou _pioth_,^{(b)} les bouches ; parce que la noix, dans laquelle se trouve le coton, s'entr'ouvre et bâille dans le temps de sa maturité, et donne la matière des toiles de coton. 4°. Le coton était autrefois bien plus rare et plus recherché qu'il ne l'est aujourd'hui. On disait qu'il n'en venait que dans les Indes ; mais aujourd'hui on en trouve beaucoup dans l'Arabie et dans l'Égypte ; et Pline nous apprend^{(c)} que les Prêtres Égyptiens estimaient extrêmement les vêtements de coton, et que rien n'était ni plus blanc, ni plus fin que ces habits. Est-il croyable que Moïse voulant employer aux habillements des Prêtres tout ce qu'il y avait de plus riche, de plus beau et de plus précieux dans l'Égypte et dans l'Arabie, eût oublié le coton, qui était alors et plus estimé, et plus précieux que le lin, et qui d'ailleurs ne pouvait pas lui être inconnu, ni étranger ? Belon^{(d)} assure que les toiles qu'on fait de coton dans ce pays-là, sont plus fines que les ouvrages de soie, et plus blanches que nos toiles de lin, ou de chanvre. Hérodote^{(e)} marque assez l'estime qu'on en faisait autrefois dans l'Égypte, lorsqu'il raconte qu'Amosis Roi d'Égypte, envoya au Roi de Lacéd… | raît visiblement composé de xi, ou sches, et linum. On sait que le coton a souvent été confondu avec le lin ; on a appelé cette sorte de laine lin, de xes, ou de _sches, xylinum_, à cause des toiles qu'on en faisait, comme on en fait du lin. 3°. Le nom de _gossypium_, qui signifie du coton en Grec et en Latin, est formé d'egos,^{(a)} qui signifie une noix en Hébreu, et pe, ou pi, la bouche ; ou _pioth_,^{(b)} les bouches ; parce que la noix, dans laquelle se trouve le coton, s'entr'ouvre et bâille dans le temps de sa maturité, et donne la matière des toiles de coton. 4°. Le coton était autrefois bien plus rare et plus recherché qu'il ne l'est aujourd'hui. On disait qu'il n'en venait que dans les Indes ; mais aujourd'hui on en trouve beaucoup dans l'Arabie et dans l'Égypte ; et Pline nous apprend^{(c)} que les Prêtres Égyptiens estimaient extrêmement les vêtements de coton, et que rien n'était ni plus blanc, ni plus fin que ces habits. Est-il croyable que Moïse voulant employer aux habillements des Prêtres tout ce qu'il y avait de plus riche, de plus beau et de plus précieux dans l'Égypte et dans l'Arabie, eût oublié le coton, qui était alors et plus estimé, et plus précieux que le lin, et qui d'ailleurs ne pouvait pas lui être inconnu, ni étranger ? Belon^{(d)} assure que les toiles qu'on fait de coton dans ce pays-là, sont plus fines que les ouvrages de soie, et plus blanches que nos toiles de lin, ou de chanvre. Hérodote^{(e)} marque assez l'estime qu'on en faisait autrefois dans l'Égypte, lorsqu'il raconte qu'Amasis Roi d'Égypte, envoya au Roi de Lacéd… |
+| 0418 | commentary[1].verse_ref | 5 | 5 |
+| 0418 | commentary[2].latin_quote | PELLES IANTHINAS. | PELLES JANTHINAS. |
+| 0418 | commentary[2].verse_ref | 5 | 5 |
+| 0418 | commentary[3].french_commentary | …(i)} Ailleurs ils le traduisent par du bouis,^{(k)} ou du lentisque ;^{(l)} Symma… | …(i)} Ailleurs ils le traduisent par du buis,^{(k)} ou du lentisque ;^{(l)} Symma… |
+| 0418 | commentary[3].verse_ref | 5 | 5 |
+| 0419 | commentary[1].french_commentary | …l'Arabe _set_, qui est long ; ou _sitta_ ; une ligne ; ou _schoset_, un bâton, sel… | …l'Arabe _set_, qui est long ; ou _sitta_, une ligne ; ou _schoset_, un bâton, sel… |
+| 0419 | commentary[1].verse_ref | 5 | 5 |
+| 0419 | verses[6].latin | …anda : aromata in unguentum, et thymiama boni odoris : | …anda : aromata in unguentum, et thymiamata boni odoris : |

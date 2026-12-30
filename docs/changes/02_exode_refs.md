@@ -1,6 +1,6 @@
 # 02_exode footnote references that differ from raw_json
 
-139 notes have a number replaced. Check each difference against the scans.
+144 notes have a number replaced. Check each difference against the scans.
 The OCR can put a number in the wrong note. This list excludes the commentary.
 
 | page | note | raw_json (OCR) | our text |
@@ -93,16 +93,21 @@ The OCR can put a number in the wrong note. This list excludes the commentary.
 | 336 | (c) | L. 21. de patrib. qui fil. diſtrah. Eod. L. 15. | Loi 2, De patribus qui filios distraxerunt ; au même titre, loi 15. |
 | 341 | (c) | Grot. de jure belli & pacis, l. 1. c. 2. n. | Grotius, Du droit de la guerre et de la paix, livre 1, chapitre 1. |
 | 349 | (b) | Diodor. Sicul. l. 1. Bibliot. | Diodore de Sicile, Bibliothèque historique, livre 2. |
-| 352 | (c) | Deut. XIX. 19. 20. | Deutéronome 19:18-20. |
+| 352 | (c) | Deut. XIX. 19. 20. | Deutéronome 19:19-21. |
 | 356 | (c) | Vide Guid. Papam Deciſione 218. & Ranchin. ibi. Rebuff. ad Reg. Conſt. gloſ. 5. §. 46. Abulenſ. ad Levit. xx. qu. 14. Selden. de jure nat. & gent. l. 1. c. 5. | Voyez Guy Pape, Décision 238, et Ranchin, au même endroit ; Rebuffe, sur les Constitutions royales, glose 5, § 46 ; Tostat, sur Lévitique 20, question 14 ; Selden, Du droit naturel et des gens, livre 1, chapitre 5. |
+| 359 | (a) | Digeſt. L. XIX. tit. I. | Digeste, livre 9, titre 1. |
 | 361 | (c) | Ita Tyr. Oleast. &c. Vide G ad Jerem. 11. 34. | De même Tirin ; Oleaster, etc. Voyez aussi sur Jérémie 2:34. |
 | 374 | (c) | Carol. Molin. tract. de contract. uſurar. Item Calvinus, Ameſius, Rivetus, Spanhemius. Dub. Evang. 127. Salmaſ. lib. de uſur. & lib. de modo uſurar. & Grot. de jure belli & pacis, l. 2. c. 12. art. 10. | Charles Du Moulin, Traité des contrats et des usures ; de même Calvin ; Amesius ; Rivet ; Spanheim, Dubia evangelica 127 ; Saumaise, livre Des usures et livre Du mode des usures ; et Grotius, Du droit de la guerre et de la paix, livre 2, chapitre 12, article 20. |
 | 374 | (e) | Matt. XXIII. 45. | Matthieu 5:45. |
+| 375 | (a) | Baſil. in Pſal. CXIV. | Saint Basile, sur le Psaume 14. |
 | 375 | (g) | Serm. 16. & Epiſt. 1. | Sermon 16 ; et Lettre 3. |
 | 375 | (k) | Apud Selden. l 3. c. 9. de jure nat. & gent. | Dans Selden, livre 5, chapitre 9, Du droit naturel et des gens. |
+| 378 | (c) | Horat. l. 2. Sat. 8. | Horace, livre 2, satire 5. |
+| 378 | (f) | Idyll. 142. | Idylle 17. |
 | 384 | (a) | Deut. XXII. 1. _Si videris aſinum fratris tui... cecidiſſe in via, non deſpicies, ſed ſublevabis cum eo._ | Deutéronome 22:4. Si videris asinum fratris tui… cecidisse in via, non despicies, sed sublevabis cum eo. |
 | 384 | (b) | Diod. Sicul. l. 2. c. 4. | Diodore de Sicile, livre 2, chapitre 3. |
 | 391 | (a) | Deut. XVI. 12. In unum populo congregato, tam viris quàm mulieribus, parvulis, & advenis. | Deutéronome 31:12. In unum populo congregato, tam viris quàm mulieribus, parvulis et advenis. |
+| 391 | (d) | Pſal. LXXXIII. & CXX. | Psaumes 83 et 121. |
 | 397 | (g) | Deut. VII. 21. 22. | Deutéronome 7:20. |
 | 409 | (b) | Vide 1. Reg. x. 27. & ſuprà Exod. XXIII. 35. | Voyez 1 Rois 10:27 ; et ci-dessus, Exode 23:15. |
 | 416 | (g) | Iliad. 1. Η' δὴ μέγαν ἱςὸν ὕφαινε Δίπλακα παμφαίνωσαν. | Iliade, livre 3. Ἣ δὴ μέγαν ἱστὸν ὕφαινε Δίπλακα μαρμαρέην. |
