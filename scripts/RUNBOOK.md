@@ -183,7 +183,8 @@ python3 agent_review.py read "$CALMET_BOOK" <two pages> --sonnet sonnet --gemini
 python3 agent_review.py read "$CALMET_BOOK" --write --limit 50 --sonnet sonnet --gemini opus       # first batch
 ```
 
-`--gemini opus` puts Opus in the place of the second reader. On Exodus 50 pages took two minutes
+`--gemini opus` puts Opus in the place of the second reader. Keep that pair: on 12 pages with 58 known
+corrections Sonnet and Opus found 39, two Sonnets 36 (missing the ones that change the meaning), Haiku 3. On Exodus 50 pages took two minutes
 and cost $8.70.
 - Trial: two pages, one with small type. Read the report before going on. Save it: the next batch
   replaces it. Then check `python3 agent_review.py status "$CALMET_BOOK"` and the failed page count.

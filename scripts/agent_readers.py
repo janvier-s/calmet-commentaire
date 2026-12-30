@@ -4,6 +4,7 @@ Each call runs in its own empty folder that holds only a copy of the scan, so ne
 repository or the other's answer. Answers are cached in cache/agent_review/ by model, prompt and scan."""
 import hashlib
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -14,6 +15,8 @@ from pathlib import Path
 from paths import SCRIPTS
 
 CACHE = SCRIPTS / "cache" / "agent_review"
+# One call never reuses what another stored, and the default one-hour cache costs more to write (28% a page, Dec 2026).
+ENV = {"FORCE_PROMPT_CACHING_5M": "1"}
 SONNET, GEMINI, OPUS = "sonnet", "agy:gemini-4-neon-low", "opus"
 TIMEOUT = 600
 LIMIT = re.compile(r"hit your (?:session |usage |weekly )?limit|quota|exhausted|\b429\b|rate limit", re.I)
@@ -105,7 +108,7 @@ def ask(model, prompt, scan, schema=SCHEMA, cache=None, run=subprocess.run):
         t = time.time()
         try:
             r = run(argv if on_stdin else argv + [text], input=text if on_stdin else None, capture_output=True,
-                    text=True, timeout=TIMEOUT + 60, cwd=str(folder))
+                    text=True, timeout=TIMEOUT + 60, cwd=str(folder), env=dict(os.environ, **ENV))
         except subprocess.TimeoutExpired:
             raise ReaderError("timed out")
         ans, usage = parse(r.stdout, r.stderr, schema)
