@@ -411,7 +411,7 @@ def main(argv):
                 stats["already set right"] += 1  # the text a fix wrote in: not asked again
                 continue
             if (it["where"], it["field"], it["written"]) in loose:  # only the words round it moved
-                log[it["key"]] = log.pop(loose[(it["where"], it["field"], it["written"])])
+                log[it["key"]] = log.pop(loose.pop((it["where"], it["field"], it["written"])))  # once: written twice, the other is checked again
                 stats["kept: only the words round it moved"] += 1
                 if log[it["key"]]["verdict"] != "ok" and "second" not in log[it["key"]]:
                     seconds.append(it)

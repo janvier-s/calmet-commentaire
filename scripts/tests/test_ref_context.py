@@ -25,3 +25,19 @@ def test_arbitrate_takes_the_verse_that_has_the_quoted_words():
              second=dict(fix="Amos 7:2", why="et demolientur excelsa idoli, et sanctificationes Israel desolabuntur"))
     assert R.arbitrate(v) == "Amos 7:9"
     assert R.arbitrate(dict(v, verdict="wrong")) is None
+
+
+def test_a_reference_written_twice_reuses_its_old_verdict_once(tmp_path, monkeypatch):
+    import json
+    import ref_context as rc
+    at = dict(where="02_exode/page_0100", field="commentary/0/french_commentary", written="Exode 3:4")
+    log = {"old": dict(at, verdict="ok", by="m"), "fix": dict(at, written="x", applied="y", verdict="wrong", by="m")}
+    (tmp_path / "log.json").write_text(json.dumps(log), encoding="utf-8")
+    monkeypatch.setattr(rc, "LOG", tmp_path / "log.json")
+    monkeypatch.setattr(rc, "volumes_of", lambda a: ["02_exode"])
+    monkeypatch.setattr(rc, "collect", lambda vol: [dict(at, key="n1"), dict(at, key="n2")])
+    monkeypatch.setattr(rc, "local", lambda it: False)
+    monkeypatch.setattr(rc, "write_review", lambda *a: None)
+    rc.main(["02_exode", "--local"])
+    out = json.loads((tmp_path / "log.json").read_text(encoding="utf-8"))
+    assert "n1" in out and "n2" not in out and "old" not in out
