@@ -1,10 +1,64 @@
 {
  "false_positives": {
+  "03_levitique/0033/ocr_gap/ddeaab9d": {
+   "book_dir": "03_levitique",
+   "kind": "ocr_gap",
+   "msg": "A whole note missing? The scan has, after “…IRE LITTÉRAL SUR LE LÉVITIQUE.”: “CHAPITRE PREMIER. JE”",
+   "page": 33
+  },
+  "03_levitique/0037/lemma_unknown_word/876abadc": {
+   "book_dir": "03_levitique",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: IMMOLABITQUE in “IMMOLABITQUE VITULUM CORAM DOMINO.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 37
+  },
+  "03_levitique/0038/lemma_unknown_word/4b1118b9": {
+   "book_dir": "03_levitique",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: DETRACTA in “DETRACTA PELLE.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 38
+  },
   "03_levitique/0040/hebrew_in_translation/e4b63916": {
    "book_dir": "03_levitique",
    "kind": "hebrew_in_translation",
    "msg": "“ou” in the translation of “SI AUTEM DE AVIBUS HOLOCAUSTI OBLATIO FU”: “Si l'on offre des oiseaux au Seigneur en holocauste, on offrira des tourterelles, ou des petits de c…”: commentary or a variant run into the translation?",
    "page": 40
+  },
+  "03_levitique/0040/lemma_unknown_word/8a25ddf5": {
+   "book_dir": "03_levitique",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: DIVIDENTQUE in “DIVIDENTQUE MEMBRA.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 40
+  },
+  "03_levitique/0040/lemma_unknown_word/fe9a3dcf": {
+   "book_dir": "03_levitique",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: IMMOLABITQUE in “IMMOLABITQUE AD LATUS ALTARIS QUOD RESPICIT AQUILONEM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 40
+  },
+  "03_levitique/0040/ocr_both/41c42bb4": {
+   "book_dir": "03_levitique",
+   "kind": "ocr_both",
+   "msg": "The scan has “col” where the text has “cou”",
+   "page": 40
+  },
+  "03_levitique/0041/lemma_unknown_word/a79e7630": {
+   "book_dir": "03_levitique",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: VESICULAM in “VESICULAM GUTTURIS, ET PLUMAS.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 41
+  },
+  "03_levitique/0041/ocr_both/39d7baa6": {
+   "book_dir": "03_levitique",
+   "kind": "ocr_both",
+   "msg": "The scan has “col” where the text has “cou”",
+   "page": 41
+  },
+  "03_levitique/0043/first_no_lemma/1afa5718": {
+   "book_dir": "03_levitique",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“On compte dans ce Chapitre jusqu'à cinq espèces de…”) has no latin_quote or french_translation, but the page before ends a sentence (… _oblatio triticea, ou, de num farreum._): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 43
   },
   "03_levitique/0045/ocr_italic/63081f75": {
    "book_dir": "03_levitique",
@@ -12,11 +66,65 @@
    "msg": "The scan prints “verserez” in italics; the text has it in roman",
    "page": 45
   },
+  "03_levitique/0045/ocr_unscanned/11293af7": {
+   "book_dir": "03_levitique",
+   "kind": "ocr_unscanned",
+   "msg": "The text runs on past the scan's page: “Mais à l'égard du sel, il y a quelque sujet de douter si les Anciens en mê” (the next page's?)",
+   "page": 45
+  },
+  "03_levitique/0051/ocr_gap/f3a640a6": {
+   "book_dir": "03_levitique",
+   "kind": "ocr_gap",
+   "msg": "The scan has “Cernis odoratis ut luceat ignibus æther, Ut sonet accensis spica cilisse facis.” after “… de l'huile, et tout l'encens.”",
+   "page": 51
+  },
+  "03_levitique/0052/lemma_unknown_word/eb39d8d9": {
+   "book_dir": "03_levitique",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: FOEMINAM in “MAREM, SIVE FOEMINAM IMMACULATAM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 52
+  },
+  "03_levitique/0052/ocr_word/d260dfd5": {
+   "book_dir": "03_levitique",
+   "kind": "ocr_word",
+   "msg": "The scan has “le” where the text has “mâle”",
+   "page": 52
+  },
   "03_levitique/0053/hebrew_in_translation/0e9d0cc4": {
    "book_dir": "03_levitique",
    "kind": "hebrew_in_translation",
    "msg": "“ou” in the translation of “”: “dre un mâle, ou une femelle, qui soient sans défauts.…”: commentary or a variant run into the translation?",
    "page": 53
+  },
+  "03_levitique/0055/lemma_unknown_word/8050360b": {
+   "book_dir": "03_levitique",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: ADOLEBUNTQUE in “ADOLEBUNTQUE EA SUPER ALTARE, IN HOLOCAUSTUM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 55
+  },
+  "03_levitique/0056/ref_context/11c7d51f": {
+   "book_dir": "03_levitique",
+   "kind": "ref_context",
+   "msg": "; 22:16: not about sacrifices as bread/food of God (cf. Lévitique 21:6, 21:8, 22:7, 22:25)",
+   "page": 56
+  },
+  "03_levitique/0068/ocr_both/9917fe78": {
+   "book_dir": "03_levitique",
+   "kind": "ocr_both",
+   "msg": "The scan has “ure” where the text has “une”",
+   "page": 68
+  },
+  "03_levitique/0071/ocr_gap/cbdf1795": {
+   "book_dir": "03_levitique",
+   "kind": "ocr_gap",
+   "msg": "The scan has “Non audituri numina vana Jovis. Mais dans la vraie Religion, on n’en étoit pas quitte à ce prix.” after “…e ; il sera coupable de péché.”",
+   "page": 71
+  },
+  "03_levitique/0072/first_no_lemma/d179dec4": {
+   "book_dir": "03_levitique",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“_Deliquit_, elle doit offrir le sacrifice nommé en…”) has no latin_quote or french_translation, but the page before ends a sentence (…e sacrifice pour les péchés d'ignorance.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 72
   },
   "03_levitique/0072/hebrew_in_translation/e19e03f3": {
    "book_dir": "03_levitique",
@@ -24,11 +132,41 @@
    "msg": "“ou” in the translation of “ANIMA QUÆ JURAVERIT, ET PROTULERIT LABII”: “Si un homme ayant juré, et prononcé de ses lèvres, et confirmé par serment qu'il ferait quelque chos…”: commentary or a variant run into the translation?",
    "page": 72
   },
+  "03_levitique/0072/ocr_both/7c531872": {
+   "book_dir": "03_levitique",
+   "kind": "ocr_both",
+   "msg": "The scan has “Quelques-us” where the text has “Quelques-uns”",
+   "page": 72
+  },
   "03_levitique/0074/no_translation/827f1720": {
    "book_dir": "03_levitique",
    "kind": "no_translation",
    "msg": "Note 3 (℣ 8): latin_quote “RETORQUEBIT CAPUT EJUS AD PENNULAS.” has no french_translation; the comment starts “Voyez le Chapitre 1:15.…”: the translation run into the commentary?",
    "page": 74
+  },
+  "03_levitique/0075/lemma_unknown_word/793910c6": {
+   "book_dir": "03_levitique",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CEREMONIAS in “ANIMA SI PRÆVARICANS CEREMONIAS PER ERROREM, IN HIS QUÆ SUNT”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 75
+  },
+  "03_levitique/0080/first_no_lemma/be20b750": {
+   "book_dir": "03_levitique",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Les Commentateurs tâchent de diminuer l'horreur de…”) has no latin_quote or french_translation, but the page before ends a sentence (…rdonne de plus grands châtiments. ^{(a)}): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 80
+  },
+  "03_levitique/0081/lemma_unknown_word/02e94790": {
+   "book_dir": "03_levitique",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CONVICTA in “CONVICTA DELICTI, REDDET OMNIA QUÆ PER FRAUDEM VOLUIT OBTINE”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 81
+  },
+  "03_levitique/0081/ocr_unscanned/02a132a9": {
+   "book_dir": "03_levitique",
+   "kind": "ocr_unscanned",
+   "msg": "The scan does not have “voulu faire tort”",
+   "page": 81
   },
   "03_levitique/0096/hebrew_in_translation/ff071aa3": {
    "book_dir": "03_levitique",
@@ -283,37 +421,55 @@
   "verses": []
  },
  "status": {
+  "03_levitique/0033/ocr_gap/ddeaab9d": "false_positive",
   "03_levitique/0035/ocr_italic/0f3bc585": "resolved",
   "03_levitique/0035/ocr_italic/82830f6a": "resolved",
   "03_levitique/0036/footnote_writeout/d92f3e43": "resolved",
+  "03_levitique/0037/lemma_unknown_word/876abadc": "false_positive",
   "03_levitique/0037/ocr_italic/de95b7d4": "resolved",
   "03_levitique/0038/footnote_no_period/a1c3d9ca": "resolved",
+  "03_levitique/0038/lemma_unknown_word/4b1118b9": "false_positive",
   "03_levitique/0040/hebrew_in_translation/e4b63916": "false_positive",
+  "03_levitique/0040/lemma_unknown_word/8a25ddf5": "false_positive",
+  "03_levitique/0040/lemma_unknown_word/fe9a3dcf": "false_positive",
+  "03_levitique/0040/ocr_both/41c42bb4": "false_positive",
   "03_levitique/0040/ocr_italic/5c94bb11": "resolved",
+  "03_levitique/0041/lemma_unknown_word/a79e7630": "false_positive",
+  "03_levitique/0041/lemma_unknown_word/d2c72e92": "resolved",
+  "03_levitique/0041/ocr_both/39d7baa6": "false_positive",
+  "03_levitique/0043/first_no_lemma/1afa5718": "false_positive",
   "03_levitique/0043/footnote_no_period/d1c33485": "resolved",
   "03_levitique/0043/ocr_italic/a26a5026": "resolved",
   "03_levitique/0044/ocr_italic/becd56aa": "resolved",
   "03_levitique/0045/ocr_italic/63081f75": "false_positive",
   "03_levitique/0045/ocr_italic/8957d161": "resolved",
+  "03_levitique/0045/ocr_unscanned/11293af7": "false_positive",
   "03_levitique/0046/footnote_writeout/32b77c92": "resolved",
   "03_levitique/0047/ocr_italic/41b88590": "resolved",
   "03_levitique/0048/footnote_no_period/52bbe531": "resolved",
   "03_levitique/0049/footnote_asterisk/b78ad7d9": "resolved",
   "03_levitique/0049/ocr_italic/a8a5a745": "resolved",
+  "03_levitique/0050/lemma_unknown_word/2c8e97ed": "resolved",
   "03_levitique/0050/ocr_italic/1dc6d520": "resolved",
   "03_levitique/0050/ocr_italic/7ac71c5a": "resolved",
   "03_levitique/0050/ocr_italic/ee2f5f27": "resolved",
+  "03_levitique/0051/ocr_both/32a37ffb": "resolved",
+  "03_levitique/0051/ocr_gap/f3a640a6": "false_positive",
+  "03_levitique/0052/lemma_unknown_word/eb39d8d9": "false_positive",
   "03_levitique/0052/ocr_italic/0d111987": "resolved",
+  "03_levitique/0052/ocr_word/d260dfd5": "false_positive",
   "03_levitique/0053/footnote_no_period/ece87800": "resolved",
   "03_levitique/0053/hebrew_in_translation/0e9d0cc4": "false_positive",
   "03_levitique/0054/leading_call/e6edf09f": "resolved",
   "03_levitique/0054/ocr_italic/072fcf54": "resolved",
   "03_levitique/0054/ocr_italic/27e091be": "resolved",
   "03_levitique/0055/footnote_no_period/85680a1f": "resolved",
+  "03_levitique/0055/lemma_unknown_word/8050360b": "false_positive",
   "03_levitique/0055/long_translation/06407a5d": "resolved",
   "03_levitique/0055/ocr_italic/5500f379": "resolved",
   "03_levitique/0056/long_translation/493f8c17": "resolved",
   "03_levitique/0056/ocr_italic/f4d965fa": "resolved",
+  "03_levitique/0056/ref_context/11c7d51f": "false_positive",
   "03_levitique/0057/no_lemma/999cf05b": "resolved",
   "03_levitique/0057/ocr_italic/c14486b3": "resolved",
   "03_levitique/0058/ocr_italic/64ee3518": "resolved",
@@ -324,14 +480,20 @@
   "03_levitique/0062/ocr_italic/e4945d46": "resolved",
   "03_levitique/0062/ocr_word/4c036c5e": "resolved",
   "03_levitique/0063/long_translation/71914b83": "resolved",
+  "03_levitique/0064/lemma_unknown_word/13475089": "resolved",
   "03_levitique/0066/ocr_italic/8fe4c54e": "resolved",
   "03_levitique/0067/ocr_italic/9def2973": "resolved",
+  "03_levitique/0068/ocr_both/9917fe78": "false_positive",
   "03_levitique/0069/ocr_italic/de95f5bd": "resolved",
   "03_levitique/0070/ocr_unscanned/3c6cea36": "resolved",
+  "03_levitique/0071/ocr_gap/cbdf1795": "false_positive",
   "03_levitique/0071/ocr_italic/246f2e24": "resolved",
   "03_levitique/0071/ocr_italic/33caa946": "resolved",
   "03_levitique/0071/ocr_italic/819be7dd": "resolved",
+  "03_levitique/0072/first_no_lemma/d179dec4": "false_positive",
   "03_levitique/0072/hebrew_in_translation/e19e03f3": "false_positive",
+  "03_levitique/0072/lemma_unknown_word/c80f3bdd": "resolved",
+  "03_levitique/0072/ocr_both/7c531872": "false_positive",
   "03_levitique/0072/seam_unclear/0071": "resolved",
   "03_levitique/0073/etc_for_et/4d7277a6": "resolved",
   "03_levitique/0073/ocr_italic/412a63f9": "resolved",
@@ -340,6 +502,7 @@
   "03_levitique/0074/ocr_italic/286de866": "resolved",
   "03_levitique/0074/ocr_italic/808fe07f": "resolved",
   "03_levitique/0075/footnote_asterisk/a7af8929": "resolved",
+  "03_levitique/0075/lemma_unknown_word/793910c6": "false_positive",
   "03_levitique/0075/long_translation/74d54b61": "resolved",
   "03_levitique/0075/long_translation/be561fb6": "resolved",
   "03_levitique/0075/ocr_italic/0f986bba": "resolved",
@@ -350,9 +513,12 @@
   "03_levitique/0077/ocr_italic/9cbd4232": "resolved",
   "03_levitique/0078/ocr_italic/4194b982": "resolved",
   "03_levitique/0078/ocr_italic/5e1fd25e": "resolved",
+  "03_levitique/0080/first_no_lemma/be20b750": "false_positive",
   "03_levitique/0080/footnote_writeout/b5683054": "resolved",
   "03_levitique/0080/ocr_italic/233c3984": "resolved",
   "03_levitique/0080/ocr_italic/67a114e6": "resolved",
+  "03_levitique/0081/lemma_unknown_word/02e94790": "false_positive",
+  "03_levitique/0081/ocr_unscanned/02a132a9": "false_positive",
   "03_levitique/0082/no_lemma/fbf0240e": "resolved",
   "03_levitique/0082/ocr_italic/6d82237d": "resolved",
   "03_levitique/0082/ocr_italic/b9364fa0": "resolved",
