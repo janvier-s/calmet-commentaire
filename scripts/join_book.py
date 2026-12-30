@@ -15,7 +15,7 @@ Never edit the result: correct the page (data/<volume>/normalized) and run this 
   pages      [{id, page, volume, part}]: `page` is the number of the page file, not the printed one
   end        [{page, text}]: "Fin du Lévitique."; a word set at the foot of a page to announce the next is here too
 
-FIELD: {page, text, turns, calls, refs} (empty lists are left out)
+FIELD: {page, page_id, text, turns, calls, refs, unresolved, errata} (empty lists are left out)
   page       where the text starts
   turns      [{page, at, join, glue, cut}]: text[at:] is on `page`. What the join did is written down, so that it can be
              undone: `glue` was put between the two pages; `cut` was taken off [the first's end, the second's start].
@@ -24,6 +24,7 @@ FIELD: {page, text, turns, calls, refs} (empty lists are left out)
              repeat (the page file has a piece of the word twice)
   calls      [{at, note}]: the footnote call ^{(a)} at that place is that note's
   refs       the Bible references of the text (joined_refs.py)
+  errata     the pairs in errata.json with their offsets. Unplaced pairs go in the book’s unplaced list.
 Places count characters (Unicode code points) from 0. The text keeps the pages' marks: _italics_, ^{(a)}, a line break
 for a paragraph.
 
@@ -39,6 +40,7 @@ from collections import Counter
 from calmet import COMPOUND
 from continuations import LEMMA_START, continues, opens_with_capital, sentence_ended
 from export import chapter_of
+from joined_errata import corrections
 from joined_refs import references
 from paths import BOOKS, BY_VOLUME, DATA, STUDIUM, load, pages, volumes_of
 from seam_join import WORDS
@@ -104,23 +106,26 @@ def turn(tail, head, vocab):
 class Joiner:
     """Makes the FIELDs of one book."""
 
-    def __init__(self, vocab, notes):
+    def __init__(self, vocab, notes, volumes=None):
+        self.volumes, self.sources = volumes or {}, {}
         self.vocab, self.notes, self.used = vocab, notes, set()
 
     def field(self, pieces):
         """The FIELD of [(page id, page number, text or None), ...]; None if there is no text."""
-        out = None
-        for pid, page, text in pieces:
+        out, origins = None, []
+        for pid, page, text, *path in pieces:
             text = (text or "").strip()
             if not text:
                 continue
+            if path:
+                origins.append((self.volumes[pid], page, path[0]))
             if out is None:
-                out = {"page": page, "text": text, "turns": [], "calls": [], "refs": []}
+                out = {"page": page, "page_id": pid, "text": text, "turns": [], "calls": [], "refs": []}
                 spans = [(0, pid)]
                 continue
             join, glue, end, start = turn(out["text"], text, self.vocab)
             body = out["text"][:len(out["text"]) - len(end)] + glue
-            out["turns"].append({"page": page, "at": len(body), "join": join, "glue": glue, "cut": [end, start]})
+            out["turns"].append({"page": page, "page_id": pid, "at": len(body), "join": join, "glue": glue, "cut": [end, start]})
             spans.append((len(body), pid))
             out["text"] = body + text[len(start):]
         if out is None:
@@ -130,7 +135,11 @@ class Joiner:
             note = self.notes.get((pid, m.group(1)))
             out["calls"].append({"at": m.start(), "note": note})
             self.used.add(note)
-        return {k: v for k, v in out.items() if v != []}
+        result = {k: v for k, v in out.items() if v != []}
+        ends = [t["at"] - len(t["glue"]) for t in out["turns"]] + [len(out["text"])]
+        for origin, (start, _), end in zip(origins, spans, ends):
+            self.sources[origin] = result, start, end
+        return result
 
 
 # ---- the book --------------------------------------------------------------------------
@@ -186,14 +195,15 @@ def build(key, book_pages=None):
     book_pages = book_pages or read(key)
     ids, notes = {}, []
     for pid, page, vol, part, d in book_pages:
-        for f in d.get("footnotes") or []:
+        for i, f in enumerate(d.get("footnotes") or []):
             base = nid = f"{pid}.{f['marker'].strip('()').replace('&', 'amp')}"
             k = 2
             while nid in ids.values():
                 nid, k = f"{base}-{k}", k + 1
             ids.setdefault((pid, f["marker"]), nid)
-            notes.append((nid, pid, page, f))
-    joiner = Joiner(Vocabulary(t for *_, d in book_pages for t in strings(d)), ids)
+            notes.append((nid, pid, page, f, i))
+    joiner = Joiner(Vocabulary(t for *_, d in book_pages for t in strings(d)), ids,
+                    {pid: vol for pid, _, vol, _, _ in book_pages})
     out = {"generated": "by scripts/join_book.py from the page files; do not edit", "id": bid,
            "volumes": BOOKS[key]["studium"], "title": None, "book": BOOKS[key]["fr"], "intro": [], "chapters": [], "notes": [],
            "pages": [{"id": pid, "page": page, "volume": vol, "part": part} for pid, page, vol, part, _ in book_pages],
@@ -213,7 +223,7 @@ def build(key, book_pages=None):
                                                "body": [], "entries": []})
             head = [t for t in (d.get("section_title"), d.get("title"), d.get("subtitle")) if t]
             x["title"] = x["title"] or " ".join(head)
-            x["titles"] += [{"page": page, "text": t} for t in head]
+            x["titles"] += [{"page": page, "page_id": pid, "text": t} for t in head]
             x["body"].append((pid, page, d.get("body_text")))
             for e in d.get("entries") or []:
                 x["entries"].append({"page": page, "year": e["year"], "text": joiner.field([(pid, page, e["text"])])})
@@ -227,25 +237,25 @@ def build(key, book_pages=None):
         for k in ("summary", "intro", "argument"):
             if d.get(f"chapter_{k}"):
                 chapter(current)[k].append((pid, page, d[f"chapter_{k}"]))
-        for v in d["verses"]:
+        for i, v in enumerate(d["verses"]):
             c = chapter(v["chapter"])
             c["verses"].setdefault(v["verse_number"], []).append(
-                {"page": page, **{k: joiner.field([(pid, page, v[k])]) for k in ("latin", "french", "annotations")}})
+                {"page": page, **{k: joiner.field([(pid, page, v[k], f"verses[{i}].{k}")]) for k in ("latin", "french", "annotations")}})
         for i, b in enumerate(d["commentary"]):
             if goes_on(last and [x[2] for x in last], b, i == 0):
-                last.append((pid, page, b))
+                last.append((pid, page, b, i))
             else:
-                last = [(pid, page, b)]
+                last = [(pid, page, b, i)]
                 comments.append(last)
         if d["book_end_marker"]:
-            out["end"].append({"page": page, "text": d["book_end_marker"]})
+            out["end"].append({"page": page, "page_id": pid, "text": d["book_end_marker"]})
 
     for blocks in comments:
         b = blocks[0][2]
         c = chapter(b["chapter"])
         n = 1 + sum(x["verse_ref"] == b["verse_ref"] for x in c["comments"])
-        c["comments"].append({"id": f"{c['id']}.{b['verse_ref']}.c{n}", "verse_ref": b["verse_ref"], "pages": [p for _, p, _ in blocks],
-                              **{k: joiner.field([(pid, p, x[f]) for pid, p, x in blocks]) for k, f in
+        c["comments"].append({"id": f"{c['id']}.{b['verse_ref']}.c{n}", "verse_ref": b["verse_ref"], "pages": [p for _, p, _, _ in blocks],
+                              **{k: joiner.field([(pid, p, x[f], f"commentary[{i}].{f}") for pid, p, x, i in blocks]) for k, f in
                                  (("latin", "latin_quote"), ("translation", "french_translation"), ("commentary", "french_commentary"))}})
     for x in parts.values():
         x["body"] = joiner.field(x["body"])
@@ -255,9 +265,10 @@ def build(key, book_pages=None):
             c[k] = joiner.field(c[k])
         c["verses"] = [{"id": f"{c['id']}.{n}", "verse": n, "parts": p} for n, p in c["verses"].items()]
         out["chapters"].append(c)
-    for nid, pid, page, f in notes:
+    for nid, pid, page, f, i in notes:
         out["notes"].append({"id": nid, "page": page, "marker": f["marker"], **{k: f[k] for k in ("tags", "titles") if k in f},
-                             "called": nid in joiner.used, "body": joiner.field([(pid, page, f["text"])])})
+                             "called": nid in joiner.used, "body": joiner.field([(pid, page, f["text"], f"footnotes[{i}].text")])})
+    corrections(out, joiner.sources)
     references(out, key)
     return out
 

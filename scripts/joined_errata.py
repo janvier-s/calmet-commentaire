@@ -1,0 +1,44 @@
+"""Locate corrections in the joined text, within the original page and field only."""
+import re
+
+from paths import DATA, load
+
+# When the same word occurs twice, require the context in the correction's explanation
+# or on the scan (Judith 41, the second name, and 97, the bottom of the first column).
+CONTEXT = {
+    ("03_levitique", 112, "priez"): ("", " pour lui"),
+    ("03_levitique", 241, "se"): ("pour ", " venger"),
+    ("03_levitique", 282, "ils"): ("et ", " ne mourront"),
+    ("03_levitique", 339, "_chamanim_"): ("les ", " étaient"),
+    ("18_judith", 41, "_Jadason_"): ("aussi que ", " est mis"),
+    ("18_judith", 97, "de"): ("la mort ", " Samuel"),
+}
+
+
+def place(sources, volume, entry):
+    """Add an erratum to its FIELD. Return the reason if it cannot be placed."""
+    page, text = entry["page"], entry["text"]
+    source = sources.get((volume, page, entry["field"]))
+    if not source or not text:
+        return "missing field or reading"
+    field, start, end = source
+    before, after = CONTEXT.get((volume, page, text), ("", ""))
+    hits = list(re.finditer(re.escape(before + text + after), field["text"][start:end]))
+    if len(hits) != 1:
+        return f"{len(hits)} matches"
+    at = start + hits[0].start() + len(before)
+    stop = at + len(text)
+    if any(at < e["end"] and stop > e["at"] for e in field.get("errata", [])):
+        return "overlap"
+    field.setdefault("errata", []).append(dict(entry, at=at, end=stop, volume=volume))
+    return None
+
+
+def corrections(book, sources):
+    book["unplaced"] = []
+    for vol in book["volumes"]:
+        path = DATA / vol / "errata.json"
+        for e in load(path) if path.exists() else []:
+            reason = place(sources, vol, e)
+            if reason:
+                book["unplaced"].append(dict(e, volume=vol, reason=reason))

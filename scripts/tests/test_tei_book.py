@@ -1,0 +1,66 @@
+"""Read the TEI back independently, including both readings of every choice."""
+from collections import Counter
+import xml.etree.ElementTree as ET
+
+import pytest
+
+import join_book as jb
+import tei_book as tei
+from joined_errata import place
+from paths import DATA, load
+from test_join_book import FINISHED, made
+
+XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
+XML_LANG = "{http://www.w3.org/XML/1998/namespace}lang"
+T = "{" + tei.NS + "}"
+
+
+@pytest.mark.parametrize("key", FINISHED)
+def test_complete_tei(key):
+    _, book = made(key)
+    xml = tei.make(book)
+    assert tei.verify(book, xml) > 0
+    root = ET.fromstring(xml)
+    assert root.tag == T + "TEI" and root.get(XML_LANG) == "fr"
+    ids = [e.get(XML_ID) for e in root.iter() if XML_ID in e.attrib]
+    assert len(set(ids)) == len(ids)
+    set_ids = set(ids)
+    assert [p.get(XML_ID) for p in root.iter(T + "pb")] == [p["id"] for p in book["pages"]]
+    expected = [x["id"] for c in book["chapters"] for x in c["verses"] + c["comments"]]
+    assert [x.get(XML_ID) for x in root.iter(T + "ab") if x.get(XML_ID)] == expected
+    assert [n.get(XML_ID) for n in root.iter(T + "note")] == [n["id"] for n in book["notes"]]
+    for e in root.iter():
+        for attr in ("target", "corresp"):
+            if attr in e.attrib:
+                assert e.get(attr).removeprefix("#") in set_ids
+    refs = [r for _, _, f in jb.fields(book) for r in f.get("refs", [])]
+    assert [e.get("cRef") for e in root.iter(T + "ref") if e.get("type") == "bible"] == [tei.cite(r) for r in refs]
+    assert {e.get(XML_LANG) for e in root.iter()} >= {"fr", "la", "grc", "he"}
+    assert any(e.get("rend") == "italic" for e in root.iter(T + "hi"))
+
+    def read(e, name):
+        return "".join(e.find(T + name).itertext())
+
+    pairs = Counter((read(c, "sic"), read(c, "corr")) for c in root.iter(T + "choice"))
+    source = Counter()
+    for vol in book["volumes"]:
+        path = DATA / vol / "errata.json"
+        if path.exists():
+            source.update((tei.visible(e["printed"]), tei.visible(e["text"])) for e in load(path))
+    assert not book["unplaced"]
+    assert pairs == source
+
+
+def test_errata_need_a_unique_reading_in_the_named_field():
+    f = {"text": "Il dit, il dit."}
+    e = dict(page=8, field="verses[0].french", printed="dis", text="dit")
+    src = {("vol", 8, e["field"]): (f, 0, len(f["text"]))}
+    assert place(src, "vol", e) == "2 matches"
+    assert place(src, "vol", dict(e, page=9))
+    assert "errata" not in f
+
+
+def test_lost_text_fails_verification():
+    _, book = made("judith")
+    with pytest.raises(ValueError, match="differ"):
+        tei.verify(book, tei.make(book).replace(b"Jadason", b"", 1))
