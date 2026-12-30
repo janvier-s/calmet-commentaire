@@ -4,14 +4,14 @@
 the commands. The [inventory](page-inventory.md) lists the original fields, types and
 scripts using them.
 
-| Book | Pages incl. intro | Changed | Comments after joining | References resolved | Left as text | Errata placed | Words in both outputs |
+| Book | Pages incl. intro | Changed | Comments after joining | References resolved | Unlinked candidates | Errata placed | Words in both outputs |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Genesis | 874 | 384 | 1,257 | 1,632 | 244 | 0 | 409,983 |
-| Exodus | 613 | 55 | 925 | 1,594 | 231 | 0 | 311,532 |
-| Leviticus | 357 | 136 | 659 | 674 | 111 | 60 | 170,322 |
-| Judith | 131 | 22 | 210 | 324 | 28 | 11 | 61,053 |
-| Esther | 130 | 17 | 198 | 244 | 48 | 0 | 61,464 |
-| Total | 2,105 | 614 | 3,249 | 4,468 | 662 | 71 | 1,014,354 |
+| Genesis | 874 | 389 | 1,257 | 1,649 | 223 | 0 | 409,984 |
+| Exodus | 613 | 57 | 925 | 1,649 | 186 | 0 | 311,531 |
+| Leviticus | 357 | 136 | 659 | 708 | 79 | 60 | 170,322 |
+| Judith | 131 | 22 | 210 | 327 | 25 | 11 | 61,053 |
+| Esther | 130 | 17 | 198 | 246 | 45 | 0 | 61,464 |
+| Total | 2,105 | 621 | 3,249 | 4,579 | 558 | 71 | 1,014,354 |
 
 ## What changed on the pages
 
@@ -34,11 +34,23 @@ optional titles. Introduction notes need only a marker and text.
 | Tab or invisible space cleaned | 2 | Genesis 739, tab to space. Exodus 470, U+200B removed. |
 | Numbered points taken out of note markup | 3 on one page | Exodus 78, `^{1°}` to `1°` |
 | Quotation ends moved from translation to commentary | 2 | Exodus 198, « de richesses. » and Judith 80, « conduire dans les montagnes » |
+| Italics repaired in joined comments | 4 | Genesis 380, 483, 548 to 549 and Exodus 199 to 200. Restored the page split in « Dominus ». |
+| Printed call restored | 1 | Genesis 481, (f) after ISMÆL |
+| Editorial link without a printed call | 1 | Genesis 716, (c) תוף belongs to the comment on the tympanum. Neither scan shows the call. |
 
 The scan shows one paragraph in Exodus 523. The retained comment reads « Livre, comme ».
 The discarded duplicate had this punctuation, transcribed here in full for comparison.
 
 > Les onze premiers versets de ce Chapitre ne se lisent pas ici dans le Samaritain ; mais on les y trouve à la fin du Chapitre 26 de ce Livre ; comme on le marque sur cet endroit.
+
+## Unlinked candidates
+
+The original 662 were possible citations. The parser now recognizes chapter outlines,
+numbered epistles and more references with the book named after the chapter. Lists can
+yield several links. Of 558 unlinked passages, 158 likely cite other works and two count
+titles. The other 398 comprise 195 missing chapters, 191 missing book names, nine places
+absent from the Vulgate text and three uncertain numbered books. Some may also concern
+other works. Use `join_book.py --review-refs` for the context and wording of every case.
 
 ## Checks and limits
 
@@ -47,11 +59,12 @@ The discarded duplicate had this punctuation, transcribed here in full for compa
   migration had nothing to do. Both the local checker and a Draft 2020-12 validator passed.
 - All 1,744 joins undo to the page texts in order. Six remove repeated fragments, for
   example « cérémonies » followed by « nies ». The 20 random joins and 50 random resolved
-  references passed manual review (seed 20261230 for each, in table order). At Leviticus
+  references passed manual review (seed 20261230 for each, in table order). Another
+  50 passed after the parser changes (seed 20261231). At Leviticus
   105 to 106, `leviticus.8.14.c1` joins « On con- » to « tinua cette cérémonie sept jours
   de suite. » The two builds were byte-identical.
 - Counts cover detected references, one per verse, range or chapter cited. Context supplies
-  745 of the resolved readings. Other works can appear among the unresolved candidates.
+  847 of the resolved readings. Other works can appear among the unresolved candidates.
   The counts do not measure references missed altogether. The Vulgate check tests that
   the place exists. It cannot establish that the author meant that passage.
 - All five files passed [TEI P5 4.12.0](https://tei-c.org/release/doc/tei-p5-doc/en/html/ref-choice.html)
@@ -60,10 +73,11 @@ The discarded duplicate had this punctuation, transcribed here in full for compa
   have `errata.json`. Judith's existing file was added to git unchanged. Latin fields and
   Greek and Hebrew script are marked. Latin phrases in French prose are not inferred.
 - The website export built all 149 chapters locally. Renumbering changed an audit ID at
-  Genesis 374 and exposed a missing translation flag at 616. Two notes lack calls and
-  four joined fields have unmatched italics. See [TODO](../../scripts/TODO.md) for these
-  and the likely readings « cheval » and « Galaad ». No paid review ran.
-- 823 Python tests passed, 4 skipped, and all 54 JavaScript tests passed. Keep the 12.7 MB
+  Genesis 374 and exposed a missing translation flag at 616. The scan goes directly
+  from the Latin names to commentary there. The site now retains the (&) note after
+  (z) on Exodus 186. See [TODO](../../scripts/TODO.md) for the open readings.
+  No paid review ran.
+- 840 Python tests passed, 4 skipped, and all 54 JavaScript tests passed. Keep the 13.1 MB
   of joined JSON and 9.7 MB of XML out of git. Both rebuild from tracked inputs.
 
 ## Remaining volumes

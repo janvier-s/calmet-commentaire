@@ -45,6 +45,15 @@ gives the commands at the start and end of a book.
   `bible_refs.py`. For a reference or an unresolved candidate, `text[at:end]` is the
   original wording, counted in Unicode characters. `joined_errata.py` looks for the
   corrected reading within the named page and field. Ambiguous pairs go in `unplaced`.
+- Add `--review-refs` to `join_book.py` to get a `.refs.csv` alongside the JSON.
+  Each row gives the source page, field, wording, context and reason for leaving the
+  passage unlinked. Filter out `count` and review `other_work` separately. Those rows
+  include line numbers in poetry and chapters in books by other authors.
+- Keep calls as `^{(a)}` in page text. The joined field's `calls` gives the start,
+  exclusive end, marker and note ID. A note printed without a call can carry an
+  `editorial_commentary_id` pointing to its comment on the page. The joined note then
+  has an `editorial_target` and `called: false`. TEI links the note to the comment
+  without adding a marker to the printed text.
 - `python3 tei_book.py 03_levitique --schema /path/to/tei_all.rng` reads that JSON,
   checks the corrected text field by field and writes the XML beside it. The optional
   schema check needs `xmllint`. Page breaks follow the commentary and introduction.

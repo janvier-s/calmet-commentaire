@@ -8,10 +8,14 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
   for reference counts, the page changes and validation.
 - [ ] Numbers next. Check the 165 pages flagged by `check_pages.py 04_nombres` and
   review the migration preview before applying it (RUNBOOK step 0).
-- [ ] Check the unmatched italics in Genesis 10:9, 16:13, 20:16 and Exodus 12:41.
-  Two Genesis notes have no call, p481 (f) and p716 (c).
-- [ ] Genesis p589 has `wheval` for the print's `cheval`. Check `Ga-` and `Iaad` at
-  pp881 to 882 against the print's `Ga-` and `laad`. Both readings were left alone.
+- [x] Italics checked on the scans in Genesis 10:9, 16:13, 20:16 and Exodus 12:41.
+  Restored (f) after ISMÆL on Genesis 481. Both scans omit the call for note (c) on
+  Genesis 716. Linked the Hebrew word for drum to the comment on the tympanum.
+- [ ] Genesis p589 has `wheval` for the print's `cheval`. Both scans show `Ga-` and
+  `laad` at pp881 to 882, transcribed as `Ga-` and `Iaad`. Wording changes on hold.
+- [ ] Genesis 219 gives Hebrews 12:244. The scan reads « Heb. xii. 2. » and the
+  Vulgate passage about Abel's blood is Hebrews 12:24. Keep the discrepancy visible
+  until the reading is settled.
 
 ## Genesis
 - [x] Compare the Latin footnotes with the print (78 fixes; `scripts/close_book/latin.py`, `fix_latin*.py`).

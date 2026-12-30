@@ -305,12 +305,16 @@ Setup for the public [TEI P5 schema](https://tei-c.org/release/xml/tei/custom/sc
 
 ```sh
 python3 check_pages.py "$CALMET_BOOK"
-python3 join_book.py "$CALMET_BOOK"
+python3 join_book.py "$CALMET_BOOK" --review-refs
 curl -fsSL https://tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng -o "$W/tei_all.rng"
 python3 tei_book.py "$CALMET_BOOK" --schema "$W/tei_all.rng"
 ```
 
-Read doubtful joins with `python3 join_book.py "$CALMET_BOOK" --turns`. Check unplaced
+Read doubtful joins with `python3 join_book.py "$CALMET_BOOK" --turns`. Review the
+`.refs.csv` by reason. Counts and likely references to other works are listed separately.
+Check for an unlinked note on the scan. Restore a printed call where it occurs. If the
+printer omitted it and the comment is certain, put that comment's page-local number in
+the note's `editorial_commentary_id` and record the reason. Check unplaced
 errata against their page, field and scan. Leave doubtful references as text. Record open
 items in `TODO.md`. Add the volume to `FINISHED` in `tests/test_page_schema.py` and the
 book key to `FINISHED` in `tests/test_join_book.py`. Run the tests from step 8 again.
