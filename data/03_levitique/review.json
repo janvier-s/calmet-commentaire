@@ -168,10 +168,46 @@
    "msg": "The scan does not have “voulu faire tort”",
    "page": 81
   },
+  "03_levitique/0083/ocr_word/dab5afd6": {
+   "book_dir": "03_levitique",
+   "kind": "ocr_word",
+   "msg": "The scan has “ci” where the text has “Voici”",
+   "page": 83
+  },
+  "03_levitique/0086/ocr_both/20cc1551": {
+   "book_dir": "03_levitique",
+   "kind": "ocr_both",
+   "msg": "The scan has “lies” where the text has “lieu”",
+   "page": 86
+  },
+  "03_levitique/0088/ocr_unscanned/a3b9d925": {
+   "book_dir": "03_levitique",
+   "kind": "ocr_unscanned",
+   "msg": "The scan does not have “Ces hosties pour le péché, sont”",
+   "page": 88
+  },
+  "03_levitique/0094/lemma_unknown_word/21646e6e": {
+   "book_dir": "03_levitique",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: GRA in “PANES QUOQUE FERMENTATOS, CUM HOSTIA GRA-”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 94
+  },
+  "03_levitique/0095/lemma_unknown_word/b6395fb1": {
+   "book_dir": "03_levitique",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: TIARUM in “TIARUM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 95
+  },
   "03_levitique/0096/hebrew_in_translation/ff071aa3": {
    "book_dir": "03_levitique",
    "kind": "hebrew_in_translation",
    "msg": "“ou” in the translation of “SI VOTO, VEL SPONTE QUISPIAM OBTULERIT H”: “Si quelqu'un, après avoir fait un vœu, ou par simple dévotion, offre une hostie.…”: commentary or a variant run into the translation?",
+   "page": 96
+  },
+  "03_levitique/0096/lemma_unknown_word/3b3f4515": {
+   "book_dir": "03_levitique",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: QUICQUID in “QUICQUID TERTIUS DIES INVENERIT, IGNIS ABSUMET.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
    "page": 96
   },
   "03_levitique/0100/ocr_italic/1a41784e": {
@@ -179,6 +215,24 @@
    "kind": "ocr_italic",
    "msg": "The scan prints “Aaron” in italics; the text has it in roman",
    "page": 100
+  },
+  "03_levitique/0100/ocr_word/584ef344": {
+   "book_dir": "03_levitique",
+   "kind": "ocr_word",
+   "msg": "The scan has “fore” where the text has “foie”",
+   "page": 100
+  },
+  "03_levitique/0101/lemma_unknown_word/66a498f6": {
+   "book_dir": "03_levitique",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CEREMONIIS in “IN CEREMONIIS DOMINI, IN DIE QUO OBTULIT EOS MOYSES.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 101
+  },
+  "03_levitique/0101/ocr_word/f0ca471c": {
+   "book_dir": "03_levitique",
+   "kind": "ocr_word",
+   "msg": "The scan has “le” where the text has “la”",
+   "page": 101
   },
   "03_levitique/0128/hebrew_in_translation/735d3aa5": {
    "book_dir": "03_levitique",
@@ -524,20 +578,27 @@
   "03_levitique/0082/ocr_italic/b9364fa0": "resolved",
   "03_levitique/0083/ocr_italic/d4313289": "resolved",
   "03_levitique/0083/ocr_italic/f3457775": "resolved",
+  "03_levitique/0083/ocr_word/dab5afd6": "false_positive",
+  "03_levitique/0085/lemma_unknown_word/8d29734b": "resolved",
   "03_levitique/0085/ocr_italic/f7e60391": "resolved",
+  "03_levitique/0086/ocr_both/20cc1551": "false_positive",
   "03_levitique/0086/ocr_italic/33d3cfe7": "resolved",
   "03_levitique/0086/ocr_italic/69603675": "resolved",
   "03_levitique/0087/ocr_italic/3a2018c5": "resolved",
   "03_levitique/0087/ocr_italic/e583ec44": "resolved",
   "03_levitique/0088/footnote_writeout/370c008a": "resolved",
+  "03_levitique/0088/ocr_unscanned/a3b9d925": "false_positive",
   "03_levitique/0091/ocr_italic/d39f51bf": "resolved",
   "03_levitique/0092/no_lemma/5387f571": "resolved",
   "03_levitique/0092/ocr_italic/0982943e": "resolved",
   "03_levitique/0092/ocr_italic/5a157799": "resolved",
   "03_levitique/0093/ocr_italic/f10b1d85": "resolved",
   "03_levitique/0094/hebrew_in_translation/27befcf9": "resolved",
+  "03_levitique/0094/lemma_unknown_word/21646e6e": "false_positive",
+  "03_levitique/0095/lemma_unknown_word/b6395fb1": "false_positive",
   "03_levitique/0096/footnote_writeout/3f414b1a": "resolved",
   "03_levitique/0096/hebrew_in_translation/ff071aa3": "false_positive",
+  "03_levitique/0096/lemma_unknown_word/3b3f4515": "false_positive",
   "03_levitique/0097/footnote_writeout/401c7cee": "resolved",
   "03_levitique/0097/ocr_italic/0dff6dc6": "resolved",
   "03_levitique/0097/ocr_italic/3dc1c526": "resolved",
@@ -548,11 +609,15 @@
   "03_levitique/0099/extra_footnotes/a29273ea": "resolved",
   "03_levitique/0100/ocr_italic/1a41784e": "false_positive",
   "03_levitique/0100/ocr_italic/d0a288f1": "resolved",
+  "03_levitique/0100/ocr_word/584ef344": "false_positive",
+  "03_levitique/0101/lemma_unknown_word/66a498f6": "false_positive",
+  "03_levitique/0101/lemma_unknown_word/7e8755ba": "resolved",
   "03_levitique/0101/ocr_italic/1fe98d55": "resolved",
   "03_levitique/0101/ocr_italic/4ad00926": "resolved",
   "03_levitique/0101/ocr_italic/6a8b66d7": "resolved",
   "03_levitique/0101/ocr_italic/9742fb46": "resolved",
   "03_levitique/0101/ocr_unscanned/19fec4a6": "resolved",
+  "03_levitique/0101/ocr_word/f0ca471c": "false_positive",
   "03_levitique/0101/ref_order/1a850b94": "resolved",
   "03_levitique/0101/stray_underscore/820b8482": "resolved",
   "03_levitique/0101/verse_mismatch/2366c630": "resolved",
