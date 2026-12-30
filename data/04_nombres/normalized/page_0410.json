@@ -52,5 +52,37 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Verset 4",
+      "book": "numbers",
+      "chapter": 35,
+      "verse": 4
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "verset 5",
+      "nth": 1,
+      "book": "numbers",
+      "chapter": 35,
+      "verse": 5
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "verset 4",
+      "book": "numbers",
+      "chapter": 35,
+      "verse": 4
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "verset 5",
+      "nth": 2,
+      "book": "numbers",
+      "chapter": 35,
+      "verse": 5
+    }
+  ]
 }

@@ -60,5 +60,20 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "chapitre 33",
+      "book": "numbers",
+      "chapter": 33
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "versets 45",
+      "book": "numbers",
+      "chapter": 33,
+      "verse": 45
+    }
+  ]
 }

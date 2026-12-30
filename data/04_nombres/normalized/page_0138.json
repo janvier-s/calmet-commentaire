@@ -41,7 +41,7 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "Psaume 101:5. Voyez et verset 12. Et Lamentations 4:8.",
+      "text": "Psaume 101:5. Voyez aussi le verset 12, et Lamentations 4:8.",
       "tags": [
         "verse"
       ]
@@ -105,5 +105,14 @@
     }
   ],
   "book_end_marker": null,
-  "chapter_title": null
+  "chapter_title": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[0].text",
+      "text": "verset 12",
+      "book": "psalms",
+      "chapter": 101,
+      "verse": 12
+    }
+  ]
 }

@@ -48,7 +48,7 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "עיי העברים 70. γαὶ ἐν τῷ πέραν.",
+      "text": "עיי העברים. Les Septante : γαὶ ἐν τῷ πέραν.",
       "tags": [
         "hebrew",
         "greek",
@@ -71,7 +71,7 @@
     },
     {
       "marker": "(d)",
-      "text": "Ibidem, verset 13, 14.",
+      "text": "Au même endroit, versets 13, 14.",
       "tags": [
         "ibid"
       ]
@@ -92,5 +92,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[3].text",
+      "text": "versets 13",
+      "book": "deuteronomy",
+      "chapter": 2,
+      "verse": 13
+    }
+  ]
 }

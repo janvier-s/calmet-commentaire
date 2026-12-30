@@ -88,9 +88,18 @@
     },
     {
       "marker": "(c)",
-      "text": "Là-même, verset 3.",
+      "text": "Au même endroit, verset 3.",
       "tags": []
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[2].text",
+      "text": "verset 3",
+      "book": "leviticus",
+      "chapter": 16,
+      "verse": 3
+    }
+  ]
 }

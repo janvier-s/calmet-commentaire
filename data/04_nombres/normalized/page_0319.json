@@ -55,7 +55,7 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "70. εἰς τὴν κάμινον, καὶ ἀπεκέντησεν ἀμφοτέρους τόν τε ἄνθρωπον… καὶ τὴν γυναῖκα διὰ τῆς μήτρας αὐτῆς.",
+      "text": "Les Septante : εἰς τὴν κάμινον, καὶ ἀπεκέντησεν ἀμφοτέρους τόν τε ἄνθρωπον… καὶ τὴν γυναῖκα διὰ τῆς μήτρας αὐτῆς.",
       "tags": [
         "greek",
         "versions"
@@ -76,5 +76,21 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "verset 10",
+      "book": "numbers",
+      "chapter": 25,
+      "verse": 10
+    },
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "verset 1 du chapitre 26",
+      "book": "numbers",
+      "chapter": 26,
+      "verse": 1
+    }
+  ]
 }

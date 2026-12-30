@@ -77,5 +77,29 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Chapitre 14:45",
+      "book": "numbers",
+      "chapter": 14,
+      "verse": 45
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "verset 21",
+      "book": "numbers",
+      "chapter": 21,
+      "verse": 21
+    },
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "Chapitre 5",
+      "book": "numbers",
+      "chapter": 21,
+      "verse": 5,
+      "why": "Le chapitre 5 imprimé : le murmure est au verset 5 de ce chapitre 21."
+    }
+  ]
 }

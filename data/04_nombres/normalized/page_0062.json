@@ -83,5 +83,21 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "verset 25",
+      "book": "numbers",
+      "chapter": 3,
+      "verse": 25
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "footnotes[0].text",
+      "text": "Principes Sacerdotum Annas et Caïphe",
+      "lang": "la"
+    }
+  ]
 }

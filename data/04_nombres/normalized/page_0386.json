@@ -68,5 +68,20 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "chapitre 7 des Paralipomènes",
+      "book": "1-paralipomenon",
+      "chapter": 7
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "chapitre 1",
+      "book": "1-paralipomenon",
+      "chapter": 2,
+      "why": "Imprimé chapitre 1 ; Hesron et la fille de Machir sont en 1 Paralipomènes 2:21, comme le dit la note."
+    }
+  ]
 }

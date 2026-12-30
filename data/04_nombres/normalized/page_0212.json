@@ -93,5 +93,17 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "virgam vigilantem",
+      "lang": "la"
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "cette verge veillante",
+      "lang": null
+    }
+  ]
 }
