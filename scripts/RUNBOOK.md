@@ -316,3 +316,11 @@ Then **ask** before:
   found about one a page on Exodus 63-112 after every other step was done.
 - Before changing a cross-reference to Calmet's own notes, read the note it points to (Exodus 72: the print's
   12:37 was right, and we had "corrected" it).
+- A long s read as f gives real words (`font` for `sont`, `fera` for `sera`): over twenty in Leviticus. Look at every
+  pair that differs only by f and s on the scan, never dismiss them as OCR noise.
+- A leaf can be photographed twice in place of another (Leviticus in Vienna: about 60 pages have no image). Match the pages
+  to the images by their words, not by a fixed offset, and use the local scan for the rest.
+- When a quotation runs over a page turn, its end may sit in `latin_quote` or `french_translation` of the next
+  page's first comment. Look there before you say that words are missing (Leviticus 58, 135, 233).
+- The same sentence stands in the verse and in the lemma with different punctuation. Check which one a mark
+  belongs to before changing it (Leviticus 266, 267, 300).
