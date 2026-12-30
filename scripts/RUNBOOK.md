@@ -107,10 +107,10 @@ python3 $C/compare.py     # align our words with the Vienna reading (align.pkl);
 python3 $C/report.py      # numbers.md, words.md, missing_from_text.md, only_in_text.md
 python3 $C/rest.py && python3 $C/filt.py && python3 $C/list.py     # list.txt, likely ones first (A, N, then B)
 python3 $C/sheet2.py "0-99"                                        # r01.png...: each candidate on the image
-python3 $C/absent.py      # passages missing on one side
+python3 $C/absent.py      # passages missing on one side; skipped.md: short skips, page by page
 ```
 
-Look at every A and N candidate and every passage in the two "absent" files; sample the B ones and go
+Look at every A and N candidate and every passage in the two "absent" files and `skipped.md`; sample the B ones and go
 through them all if the sample holds real errors. Check each change on **both** scans (ours:
 `data/<vol>/source_images/commentaire/page_NNNN.png`, our page number).
 
@@ -228,3 +228,5 @@ Then **ask** before:
   sense. It also misses roman words inside an italic passage (Judith 156).
 - Check the next page before restoring a verse, or a comment, that runs across a page turn.
 - Keep `punct.py` and `names.py` read-only and verify every hit on the scan before editing.
+- A copy can jump from one phrase to the same phrase lower down (Exodus 402 lost six lines). Only `skipped.md`
+  shows it when the lost words also occur elsewhere in the book.
