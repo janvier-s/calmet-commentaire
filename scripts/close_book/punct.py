@@ -64,7 +64,7 @@ def text_words(txt):
     txt = txt.replace("_", " ").replace("*", "")
     out = []
     for tok in txt.split():
-        if tok in (";", ":", "!", "?", ".") and out:
+        if tok in (",", ";", ":", "!", "?", ".") and out:
             nw, pu, orig = out[-1]
             out[-1] = (nw, pu + tok, orig + " " + tok)
             continue
