@@ -71,3 +71,8 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
 - [ ] 48 pages have no Vienna image and were checked on our own scans only.
 - [ ] Doubtful readings kept as printed are listed in the report.
 - [x] The historian is "Josèphe" everywhere in Genesis, Exodus, Judith and Esther (the patriarch stays "Joseph").
+
+## Leviticus (03_levitique)
+- [ ] File 284 (b): both the print and our text say Nombres 15:5 (libations). The sentence is about eating holy things with contempt, punished by death. Nombres 15:30 (`per superbiam`) fits but is not proven. Kept as printed.
+- [ ] File 230 (b): the first Greek words are unreadable on the local scan and Vienna has no image of the page. Files 139 (c) and (d): the Hebrew names of the birds are not certain.
+- [ ] 93 pages have no Vienna image (leaves photographed twice, and files 331 to 358 are not in that volume). They were checked on the local scans only.
