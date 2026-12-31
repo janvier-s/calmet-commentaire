@@ -65,6 +65,40 @@ punctuation report (about 1,250 differences, mostly OCR noise). The agent review
 - Doubtful, left as printed: p. 189 (c) Exode 12:12; p. 230 (a) Exode 2:4; p. 421 (h) "1 Machabées 8:40" (no such verse);
   p. 252 (e) Genèse 43:16; p. 438 (a) Jérémie 34:21.
 
+## Step 7, preface and dissertations (intro pages 1-70)
+
+Every page was read against its Vienna image (page + 466) with Sonnet: 963 corrections and all the footnotes
+written out in French, in `scripts/close_book/intro/fixes_05_deuteronome.py`. The raw transcription had dropped
+clauses and note calls and could not be trusted. Page 6 was broken JSON and was transcribed again from the scan.
+The 8 preface errata of the print are applied. Parts: `03_preface` (1-22), `04_divorce` (22-38), `05_supplices` (38-70).
+
+- The print has two separate notes (ſ) and (s) on some pages: both markers kept, and the schema now allows (ſ).
+- Page 16: the print has note (a) "Deutéronome 35:11" but no call for it, and there is no such verse.
+- Not checked: the footnote references against the Vulgate; the readings were not read a second time.
+
+Plain slips of the print corrected:
+
+- intro p. 2: depuis quelque mois -> depuis quelques mois (misprint)
+- intro p. 3: quarantième anné du -> quarantième année du (misprint : « anné » dans l'imprimé)
+- intro p. 9: Une de principales -> Une des principales (misprint (print has « Une de principales »))
+- intro p. 13: une Villes des Cananéens -> une Ville des Cananéens (misprint : le texte imprimé porte « une Villes »)
+- intro p. 16: Si un fille -> Si une fille (misprint)
+- intro p. 24: David ne repudia pas -> David ne répudia pas (the print has « repudia » without the accent; modern spelling (misprint))
+- intro p. 27: que _si un femme quitte -> que _si une femme quitte (misprint (« un femme » in print))
+- intro p. 28: ôtait quelquefois le clefs -> ôtait quelquefois les clefs (misprint (print: le clefs))
+- intro p. 32: corporelles; quecet homme -> corporelles ; que cet homme (misprint « quecet »; space before ;)
+- intro p. 38: sont encore de motifs -> sont encore des motifs (misprint: the print has « de motifs »)
+- intro p. 38: les roties, et par divers autres sortes -> les roues, et par diverses autres sortes (print has « roues » ; « divers autres sortes » is a misprint for « diverses »)
+- intro p. 39: pour prouver cesentiment -> pour prouver ce sentiment (misprint (words run together))
+- intro p. 47: dans la puateur -> dans la puanteur (misprint (the print has « puateur »))
+- intro p. 47: d'Architophel -> d'Achitophel (misprint (the print has « Architophel »))
+- intro p. 51: et resteindre ce qui -> et restreindre ce qui (misprint (print: resteindre))
+- intro p. 52: dit Salomon (m) Et -> dit Salomon ^{(m)}. Et (Format de l'appel de note ; point absent ou invisible, coquille corrigée (misprint).)
+- intro p. 53: qu'il lui avaient mis -> qu'ils lui avaient mis (misprint: print has « qu'il lui avoient »)
+- intro p. 56: dant toutes ces occasions -> dans toutes ces occasions (misprint (print has « dant »))
+- intro p. 64: Le git, est une sorte -> Le _git_, est une sorte (git is italic; the print doubles « est, est » (misprint), kept single)
+- intro p. 66: éléphants. ^{(e)} -> éléphants ^{(e)}. (note call position; the period is missing in print (misprint))
+
 ## Field changes by commit
 
 ## fe7f91c38 Deuteronomy step 0: page files pass the schema; restore two notes, drop a doubled sentence

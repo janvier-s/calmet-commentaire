@@ -50,7 +50,7 @@
             "additionalProperties": false,
             "required": ["marker", "text"],
             "properties": {
-              "marker": { "type": "string", "pattern": "^\\(([a-z]|&)\\)$" },
+              "marker": { "type": "string", "pattern": "^\\(([a-zſ]|&)\\)$" },
               "text": { "$ref": "#/$defs/text" }
             }
           }
