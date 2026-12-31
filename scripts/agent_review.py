@@ -10,7 +10,7 @@ and what is still open goes to the review editor.
   python3 agent_review.py seed 47_matthieu 186 193 --errors 10  plant errors in a copy: how many does each reader find?
         (--plausible: word swaps that only the scan reveals; --wrong-scan: another page's scan, to be refused)
 
-read: Claude Sonnet and Gemini (agy) read separately (agent_readers.py); agent_gate.py compares them; Opus looks at
+read: Claude Sonnet and Opus read separately (agent_readers.py); agent_gate.py compares them; Opus looks at
 what they left open, and two of three (three of three for numbers, calls and the like) settle it.
 Text missing from the page is added. The report goes to reports/agent_review/<volume>.md (not in git). With --write
 or --log everything is logged in docs/agent_review/<volume>.json, from which the review editor
@@ -569,7 +569,7 @@ def main(argv):
     ap.add_argument("--limit", type=int)
     ap.add_argument("--errors", type=int, default=10)
     ap.add_argument("--sonnet", default=R.SONNET)
-    ap.add_argument("--gemini", default=R.GEMINI)
+    ap.add_argument("--gemini", default=R.OPUS, help="the second reader")
     ap.add_argument("--opus", default=R.OPUS)
     a = ap.parse_args(argv)
     if a.write and a.log:
