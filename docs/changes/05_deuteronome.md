@@ -245,7 +245,7 @@ Note (c) prints Lévitique 26:4. Corrected to Lévitique 26:41, where the Vulgat
 
 ### Step 8, second check of the sixteen remaining flags
 
-Nine flags settled on eight pages. The [seven remaining readings](05_deuteronome_questions.md)
+Nine flags settled on eight pages. The [six remaining readings](05_deuteronome_questions.md)
 await decisions about the displayed Bible numbers. File and print page numbers follow.
 
 - [141 / 71](file:///Volumes/muzik4djay/commentary/archive/calmet_onb/04_nombres_deuteronome_1709/page_0607.jpg), two flags. Keep “Minsiens”. Both parts of the word are clear.
@@ -280,6 +280,10 @@ await decisions about the displayed Bible numbers. File and print page numbers f
   Recorded both occurrences separately.
 - Excluded rejected proposals and transcription fixes from the printer’s errata.
   Explicit contexts distinguish repeated words, including the last גבר in file 306 (h).
+
+### Approved correction on file 125, printed page 55
+
+Corrected Exode 20:27 to Exode 20:17. Calmet discusses the Samaritan altar on Mount Garizim in Exodus file 321. The printed chapter ends at verse 26.
 
 ## Field changes by commit
 

@@ -1,12 +1,11 @@
 # Deuteronomy, open readings after 361 pages
 
-Seven decisions remain about the displayed text. Six links now use the matching verses. The uncertain 1 Machabées 8:40 is unlinked.
+Six decisions remain about the displayed text. Five links now use the matching verses. The uncertain 1 Machabées 8:40 is unlinked.
 
 The Vienna links use the local archive. Numbers in this table are file and printed pages.
 
 | File | Print | Evidence and possible correction |
 |---|---|
-| [125](file:///Volumes/muzik4djay/commentary/archive/calmet_onb/04_nombres_deuteronome_1709/page_0591.jpg) | 55 | Exode 20:27 does not exist. Calmet discusses Garizim at 20:17, Exodus file 321. |
 | [222](file:///Volumes/muzik4djay/commentary/archive/calmet_onb/04_nombres_deuteronome_1709/page_0688.jpg) | 152 | The food rules printed as 13:15-17 match Deutéronome 12:15-17. Chapter 13 describes a condemned town. |
 | [291](file:///Volumes/muzik4djay/commentary/archive/calmet_onb/04_nombres_deuteronome_1709/page_0757.jpg) | 221 | Note (b) prints Deutéronome 6:16. Our 7:16 concerns destruction. The marriage prohibition is 7:3, as in the earlier reference table. |
 | [387](file:///Volumes/muzik4djay/commentary/archive/calmet_onb/04_nombres_deuteronome_1709/page_0853.jpg) | 317 | Note (b) prints 1 Rois 22. The smoke in Psaume 17:9 matches 2 Rois 22:9. |
