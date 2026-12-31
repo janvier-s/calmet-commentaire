@@ -23,7 +23,7 @@ out=[];total=0;noraw=[]
 for p in book.PAGES:
     try: n=json.load(open(f'{B}/normalized/page_{p:04d}.json'));r=json.loads(open(f'{B}/raw_json/commentaire/page_{p:04d}.json').read(),strict=False)
     except (FileNotFoundError,json.JSONDecodeError): print('skip',p);continue
-    rm={x['marker']:x['text'] for x in r.get('footnotes',[])}
+    rm={x.get('marker'):x.get('text') or '' for x in r.get('footnotes') or []}
     for x in n.get('footnotes',[]):
         t=x['text']
         if re.search('[\u0590-\u05ff\u0370-\u03ff\u1f00-\u1fff]',t): continue
