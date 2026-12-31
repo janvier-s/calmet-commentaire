@@ -195,6 +195,19 @@ p. 43 (full Porphyre note, and a full stop), p. 45 (Herodotus 1.131).
 Left as printed: p. 17 (Psaumes 10:9-10), p. 37 (Greek in note (c)), p. 45 (the note says Histoires 5, the quotation
 is from Germania 9).
 
+### Step 8, partial review through file page 432
+
+Sonnet and Opus reached 361 of 388 pages. File page 431 and pages 433 to 458 remain.
+Restored the printer's corrections on file pages 144, 279, 284 and 394.
+Checked these note calls against the Vienna images.
+
+- File 252, print 182, image 718. Kept (e) at the slaughter for a feast
+  (Genesis 43:16) and removed the repeated call after Pentecost.
+- File 287, print 217, image 753. Removed a stray (a) after the elders
+  and a duplicate Homer quotation in (a). The quotation belongs to (b).
+- File 299, print 229, image 765. The printed footnote labels are reversed.
+  Matched Josephus to call (a) and Sopater to (b), moving their tags too.
+
 ## Field changes by commit
 
 ## fe7f91c38 Deuteronomy step 0: page files pass the schema; restore two notes, drop a doubled sentence
