@@ -135,3 +135,30 @@ def test_editorial_note_link_must_point_to_a_comment_on_the_page():
     assert cp.problems(d) == []
     d["footnotes"][0]["editorial_commentary_id"] = 2
     assert cp.problems(d)
+
+
+def test_an_erratum_that_the_page_no_longer_has_is_found():
+    pages = {3: good()}
+    kept = {"page": 3, "field": "commentary[0].french_commentary", "text": "Il dit."}
+    assert cp.lost_errata(pages, [kept]) == []
+    lost = dict(kept, text="Il a dit.")
+    assert cp.lost_errata(pages, [lost]) == [lost]
+    assert cp.lost_errata(pages, [dict(lost, page=9)]) == []  # not a page of the text: the intro's own
+
+
+def test_a_verse_copied_onto_a_second_page_is_listed():
+    first = good()
+    first["verses"][0]["latin"] = "Idcirco dicitur in proverbio : Venite in Hesebon."
+    half = copy.deepcopy(first)
+    half["verses"][0]["latin"] = "aedificetur et construatur civitas Sehon."
+    assert cp.copied_verses({3: first, 4: half}) == []  # a verse cut at the page turn
+    assert cp.copied_verses({3: first, 4: copy.deepcopy(first)}) == [(4, 3, 3, 1)]
+
+
+def test_a_phrase_doubled_in_a_comment_is_listed():
+    page = good()
+    once = "les environs de Jéricho, les montagnes du Midi du pays"
+    page["commentary"][0]["french_commentary"] = once
+    assert cp.doubled_phrases({3: page}) == []
+    page["commentary"][0]["french_commentary"] = f"{once} ; par exemple, {once}."
+    assert [p for p, _ in cp.doubled_phrases({3: page})] == [3]

@@ -107,6 +107,10 @@ python3 close_book/notes.py greek $W      # also: hebrew, latin, all; add page n
 python3 close_book/refs.py $W/refs.json   # reference notes whose numbers or names differ from raw_json
 ```
 
+Reading hundreds of crops in the main session is the dearest way to do this. Send the sheets or strips to
+Sonnet with `claude -p` and `FORCE_PROMPT_CACHING_5M=1`, in small images, and open only what it flags
+(all of Numbers' notes cost $1.58 that way). Run one small batch first and say what it cost.
+
 Each sheet shows the print with our text under it. Read about 8 notes at a time; enlarge every doubtful
 one before changing it (crop the image tighter). `<kind>.json` lists the notes whose place was not found:
 they show the whole footnote area. Then:
@@ -135,6 +139,17 @@ python3 $C/absent.py      # passages missing on one side; skipped.md: short skip
 Look at every A and N candidate and every passage in the two "absent" files and `skipped.md`; sample the B ones and go
 through them all if the sample holds real errors. Check each change on **both** scans (ours:
 `data/<vol>/source_images/commentaire/page_NNNN.png`, our page number).
+
+The Vienna copy is not corrected by the volume's errata list: never apply a candidate that puts such a
+fault back. After applying, run these two from `scripts/`; both must come out clean of undone and unplaced
+errata (Numbers lost three this way and it only showed at the very end):
+
+```sh
+python3 check_pages.py "$CALMET_BOOK"     # undone errata; also lists copied verses and doubled phrases
+python3 join_book.py "$CALMET_BOOK"       # "decision not placed" and unplaced errata
+```
+
+Look at the scan for every "to look at" line.
 
 `compare.py` looks at words only, so run the punctuation and name checks from `scripts/` too:
 
@@ -209,7 +224,7 @@ review_book() {
 review_book "${trial_a:?}" "${trial_b:?}" --jobs 2
 ```
 
-`--gemini opus` puts Opus in the place of the second reader. Keep that pair: on 12 pages with 58 known
+`--gemini opus` puts Opus in the place of the second reader (the default). Keep that pair: on 12 pages with 58 known
 corrections Sonnet and Opus found 39, two Sonnets 36 (missing the ones that change the meaning), Haiku 3. On Exodus 50 pages took two minutes
 and cost $8.70.
 
@@ -256,6 +271,10 @@ before starting more paid calls. Record the branch, checkout, scratch path, last
 models and remaining pages at handoff.
 
 ### Check the edits and record doubts
+
+First run `check_pages.py` and `join_book.py` again, as after step 4, and add the book to `FINISHED` in
+both test files. The review changes words that reference and Latin decisions point at, and can undo an
+erratum; update or drop what no longer fits.
 
 - Read both the cards and the separate problem flags. Group repeated flags for the same passage.
   Count pages applied, changes verified and unresolved readings separately.

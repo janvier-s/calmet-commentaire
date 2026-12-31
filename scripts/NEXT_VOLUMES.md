@@ -217,6 +217,9 @@ the page format, add it to the field lists in `review_web/app.js` and `review_st
 
 ## 8. Publishing
 
+The website is a separate repository, `dom-calmet-web`. `export.py` writes to it beside this one; if it is
+cloned elsewhere, set `CALMET_WEB=<dom-calmet-web>/src/lib/data`. In a fresh clone run `npm ci` there first.
+
 1. `python3 export.py <key>` (or `--published` for every book already on the site). It
    writes `raw/<site>/chapter_NN.json` (verses, grouped by `chapter`, same-number entries
    merged across a page break) and `calmet/<site>/calmet_chapter_NN.json` (notes sewn across
@@ -231,7 +234,9 @@ the page format, add it to the field lists in `review_web/app.js` and `review_st
 4. Check against the production worker, not `vite dev` (they differ: the dev server rendered
    pages the build didn't contain): `npx wrangler dev --port 8799`, then curl a few chapters of
    the new book for 200.
-5. Commit the website, then `npm run deploy` (only when the user asks), and curl the live URL.
+5. Check that each chapter of the book has both files (`raw/<site>/` and `calmet/<site>/`): Ecclesiasticus 33
+   gave a 404 for months because one was missing.
+6. Commit the website, then `npm run deploy` (only when the user asks), and curl the live URL.
 
 Site rendering rules already in place (`src/lib/utils/format.ts`): `_x_` → italics; each `\n`
 starts a paragraph, except inside italics (quoted verse), where it is a line break; a lemma with
