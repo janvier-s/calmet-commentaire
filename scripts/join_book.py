@@ -199,7 +199,10 @@ def read(key):
     for vol in vols:
         letter = re.match(r"\d+([a-z]?)", vol).group(1) if len(vols) > 1 else ""
         for p in sorted((DATA / vol / "intro").glob("*/page_[0-9][0-9][0-9][0-9].json")):
-            out.append((f"{book_id(key)}.i{letter}{int(p.stem[5:])}", int(p.stem[5:]), vol, p.parent.name, load(p)))
+            pid = f"{book_id(key)}.i{letter}{int(p.stem[5:])}"
+            if any(x[0] == pid for x in out):  # one printed page shared by two parts: the second takes its name
+                pid += f".{p.parent.name}"
+            out.append((pid, int(p.stem[5:]), vol, p.parent.name, load(p)))
         for p in pages(vol):
             out.append((f"{book_id(key)}.p{letter}{int(p.stem[5:])}", int(p.stem[5:]), vol, None, load(p)))
     return out

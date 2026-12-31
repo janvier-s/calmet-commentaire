@@ -26,7 +26,13 @@ def test_complete_tei(key):
     ids = [e.get(XML_ID) for e in root.iter() if XML_ID in e.attrib]
     assert len(set(ids)) == len(ids)
     set_ids = set(ids)
-    assert [p.get(XML_ID) for p in root.iter(T + "pb")] == [p["id"] for p in book["pages"]]
+    # A page holding only verses breaks in the verse text, ahead of the commentary before it: each stream is in order.
+    order = [p["id"] for p in book["pages"]]
+    breaks = [p.get(XML_ID) for p in root.iter(T + "pb")]
+    assert sorted(breaks) == sorted(order)
+    in_verses = {p.get(XML_ID) for v in root.iter(T + "ab") if v.get("type") == "verse" for p in v.iter(T + "pb")}
+    for stream in (in_verses, set(order) - in_verses):
+        assert [b for b in breaks if b in stream] == [o for o in order if o in stream]
     expected = [x["id"] for c in book["chapters"] for x in c["verses"] + c["comments"]]
     assert [x.get(XML_ID) for x in root.iter() if x.get("type") in ("verse", "comment")] == expected
     assert [n.get(XML_ID) for n in root.iter(T + "note")] == [n["id"] for n in book["notes"]]
