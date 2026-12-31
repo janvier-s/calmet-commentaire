@@ -6,8 +6,9 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
 
 - [x] Five books checked and exported. See [the report](../docs/changes/structured-export.md)
   for reference counts, the page changes and validation.
-- [ ] Numbers next. Check the 165 pages flagged by `check_pages.py 04_nombres` and
-  review the migration preview before applying it (RUNBOOK step 0).
+- [x] Numbers closed; see [the report](../docs/changes/04_nombres.md). Before the next Kraken training, refresh the
+  17 training labels that `kraken_set.py audit 04_nombres` lists as changed (8 unmatched).
+- [ ] Deuteronomy next (05_deuteronome), RUNBOOK step 0.
 - [x] Italics checked on the scans in Genesis 10:9, 16:13, 20:16 and Exodus 12:41.
   Restored (f) after ISMÆL on Genesis 481. Both scans omit the call for note (c) on
   Genesis 716. Linked the Hebrew word for drum to the comment on the tympanum.
@@ -98,3 +99,24 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
 - [ ] File 284 (b): both the print and our text say Nombres 15:5 (libations). The sentence is about eating holy things with contempt, punished by death. Nombres 15:30 (`per superbiam`) fits but is not proven. Kept as printed.
 - [ ] File 230 (b): the first Greek words are unreadable on the local scan and Vienna has no image of the page. Files 139 (c) and (d): the Hebrew names of the birds are not certain.
 - [ ] 93 pages have no Vienna image (leaves photographed twice, and files 331 to 358 are not in that volume). They were checked on the local scans only.
+
+## Numbers (04_nombres)
+
+Page numbers are file numbers (printed page + 38); "intro" pages are the introduction's own files.
+Every reading below is as printed, unless it says otherwise.
+
+- [ ] References that do not fit, with no certain correction: intro 8 (d) "livre 10"; intro 10 (c) 2 Rois 15:2-4 (the
+  call is about asking for a king: 1 Rois 8?); intro 11 (f) Jérémie 27 (26?); intro 12 (h) and (k); intro 13 (e);
+  intro 14 (c) 4 Rois 15:15; intro 17 (n) 1 Paralipomènes 2:54; intro 21 (k) Matthieu 5:2 (5:22?); intro 23 (i)
+  Nombres 21:41 (22:41?); intro 25 (a) 2 Paralipomènes 9:16 (15:16?); intro 29 (e) Thesmophories.
+- [ ] The same in the commentary: 68 "chapitre 5:7-14" (4:7-14?); 94 (i) Pline 13; 121 verset 29; 178 (a) Exode 17:2;
+  294 (a) Isaïe 21:11.
+- [ ] Chronological table (intro 33-34): "quarante-neuf ans" at 2552 (about thirty-nine expected). Exode 30:2, 11 was
+  changed to 30:11-12, and the date 2530 put in brackets in the text.
+- [ ] Names: intro "Labadias" (Zabadias?) and "Antigone Soceus"; 167 "Zinna" (the print has Ziuna).
+- [ ] 355 (a): the Samaritan Greek "πελάσας ἐπισχέσεως" is not certain. 424 (c): "chapitre 18" cannot be seen on the
+  Vienna copy, where the end of the note is blank.
+- [ ] 70: the print has PANES SEMPER IN EO ERUNT; the Vulgate has "in ea".
+- [ ] 288: "Balaam conduisit Balak sur ces hauteurs", as printed; the story has Balak leading Balaam.
+- [ ] 174: the Psalm number in the note printed as 91:1 is badly inked on our scan (90:1?).
+- [ ] 284: "dans tout ce que le monde voit"; one reading of the scan gives "dans ce que tout ce que".
