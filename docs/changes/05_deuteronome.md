@@ -63,7 +63,7 @@ punctuation report (about 1,250 differences, mostly OCR noise). The agent review
 - Kept as a correction of the print although the print differs: p. 80 (a) 9:23, p. 100 (d) 12:30, p. 123 (a) 3:19,
   p. 149 (b) 2 Rois 8:8, p. 187 (c) 7:20, p. 382 (a) 12:8, p. 404 (a) Deutéronome 4:26 (print "Num. IV. 6").
 - Doubtful, left as printed: p. 189 (c) Exode 12:12; p. 230 (a) Exode 2:4;
-  p. 252 (e) Genèse 43:16; p. 438 (a) Jérémie 34:21.
+  p. 252 (e) Genèse 43:16.
 
 ## Step 7, preface and dissertations (intro pages 1-70)
 
@@ -197,7 +197,7 @@ is from Germania 9).
 
 ### Step 8, partial review through file page 432
 
-Sonnet and Opus reached 361 of 388 pages. File page 431 and pages 433 to 458 remain.
+Sonnet and Opus reached 361 of 388 pages. A manual review covered the remaining 27 pages.
 Restored the printer's corrections on file pages 144, 279, 284 and 394.
 Checked these note calls against the Vienna images.
 
@@ -287,6 +287,17 @@ Corrected Exode 20:27 to Exode 20:17. Calmet discusses the Samaritan altar on Mo
 ### Approved correction on file 222, printed page 152
 
 Corrected Deutéronome 13:15-17 to 12:15-17. The passage concerns permission to eat meat.
+
+### Manual review of files 431 and 433 to 458
+
+I compared 33 verses, 72 commentary blocks and 134 notes with the Vienna scans.
+Files 435, 437, 447 and 454 needed no text changes. The paired review log remains at 361 pages.
+
+- I checked ועזר, וממגד and שחקים on files 431, 436 and 445 against [Deuteronomy 33 in Hebrew](https://mechon-mamre.org/p/pt/pt0533.htm), verses 7, 14 and 26.
+- On 437 the OCR paired the Exodus citation in (i) with (h). I removed that comparison. On 438 the horns point to Ézéchiel 34:21. On 439 Issachar belongs to Genèse 49:14-15. On 442 the print gives both Juges 14:5 and 14:14.
+- On 450 I retained Psalm 68 in the text and linked the quotation to Vulgate Psalm 67:19. On 452 I read “Quid. Hebr.” as “Quelques Hébreux”.
+- On 455 I removed repeated marginal quotation marks and restored “énigmes”. On 456 I restored Justin’s Exhortation aux Grecs. On 457 I rendered Tullium as Cicéron.
+- I added 15 records to errata.json, including earlier corrections verified during this pass.
 
 ## Field changes by commit
 

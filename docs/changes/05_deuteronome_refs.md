@@ -77,7 +77,7 @@ The OCR can put a number in the wrong note. This list excludes the commentary.
 | 434 | (b) | Vide Levit. VI. 23. Deut. XIII. 16. & Judic. XX. 40. I. Reg. VII. 9. Pſal. LI. 21. | Voyez Lévitique 6:23 ; Deutéronome 13:16 ; Juges 20:40 ; 1 Rois 7:9 ; Psaumes 50:21. |
 | 437 | (b) | Vide Pſal. XXIII. I. XL. 12. Iſai. XXXIV. I. &c. | Voyez Psaumes 23:1 ; 49:12 ; Isaïe 34:1 etc. |
 | 437 | (c) | I. Par. XVI. 32. Pſal. XCV. II. XCVI. 7. | 1 Paralipomènes 16:32 ; Psaumes 95:11 ; 97:7. |
-| 437 | (h) | Vide ad Exod. XII. 12. 29. | שור Voyez Exode 34:19 ; Nombres 18:17 ; Deutéronome 15:19 ; Lévitique 22:28 ; Juges 6:25 ; Job 21:10. |
 | 437 | (l) | Bochart. de animal. ſacr. parte I. l. 2. c. 29. | Bochart, De animalibus sacris, partie 1, livre 2, chapitre 9. |
-| 438 | (a) | 3. Reg. XXII. 12. Pſal. XLIII. 6. Jerem. XXXIV. 21. Zach. 1. 19. & 1. Macc. VII. 46. | 3 Rois 22:11 ; Psaumes 43:6 ; Jérémie 34:21 ; Zacharie 1:19 ; 1 Machabées 7:46. |
+| 438 | (a) | 3. Reg. XXII. 12. Pſal. XLIII. 6. Jerem. XXXIV. 21. Zach. 1. 19. & 1. Macc. VII. 46. | 3 Rois 22:11 ; Psaumes 43:6 ; Ézéchiel 34:21 ; Zacharie 1:19 ; 1 Machabées 7:46. |
+| 439 | (a) | Vide Geneſ. XLIX. 13. | Voyez Genèse 49:14-15. |
 | 455 | (c) | Matt. XVII. 13. | Matthieu 17:3. |

@@ -8,7 +8,7 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
   for reference counts, the page changes and validation.
 - [x] Numbers closed; see [the report](../docs/changes/04_nombres.md). Before the next Kraken training, refresh the
   17 training labels that `kraken_set.py audit 04_nombres` lists as changed (8 unmatched).
-- [ ] Deuteronomy (05_deuteronome, branch close-05_deuteronome): step 8 at 361/388. Finish 431 and 433-458, samples and step 9.
+- [ ] Deuteronomy (05_deuteronome, branch close-05_deuteronome): Step 8 covered 361 pages with paired readers and 27 manually (431 and 433-458). The paired pass on those 27 remains outstanding. Finish samples and step 9.
   - [Reference decisions](../docs/changes/05_deuteronome_questions.md) applied. File 421 (h) uses the probable reading 1 Machabées 9:40.
 - [x] Italics checked on the scans in Genesis 10:9, 16:13, 20:16 and Exodus 12:41.
   Restored (f) after ISMÆL on Genesis 481. Both scans omit the call for note (c) on
