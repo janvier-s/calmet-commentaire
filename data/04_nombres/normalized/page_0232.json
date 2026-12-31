@@ -15,22 +15,22 @@
       "verse_number": 17,
       "chapter": 19,
       "latin": "Tollentque de cineribus combustionis atque peccati, et mittent aquas vivas super eos in vas :",
-      "french": "On prendra des cendres de la vache qui a été brûlée pour le péché ; et on mettra de l'eau vive par-dessus ces cendres, dans un vase ;",
+      "french": "On prendra des cendres de la vache qui a été brûlée pour le péché ; et on mettra de l'eau vive par-dessus ces cendres, dans un vaisseau ;",
       "annotations": null
     }
   ],
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "15",
+      "verse_ref": 15,
       "chapter": 19,
       "latin_quote": null,
       "french_translation": null,
-      "french_commentary": "ou, selon l'expression littérale du Texte, comme des bracelets sur le bras. Tibulle parlant d'une cruche dont le bouchon est poissé, et enveloppé de filasse, se sert à peu près de la même expression qu'on voit ici. Il faut ôter les liens de cette cruche de vin de Chios :\n_Nunc mihi fumosos veteris proferre salernos_\n_Consulis, et Chio solvere vincla cado._\nD'autres prétendent que l'Hébreu signifie, Que tout vase qui n'aura point un couvercle adhérent, sera impur. En effet, le terme du Texte se met souvent, pour marquer les choses qui vont par paires, et qui sont liées l'une avec l'autre. On peut aussi l'expliquer d'un coffre qui se trouvera ouvert, et dont le couvercle ne lui sera pas attaché par un lien, comme c'était autrefois la coutume : car on ne fermait point les coffres, comme aujourd'hui, avec des ferrures et des clefs, on les liait d'une manière artificieuse, avec des liens, comme il se voit par Homère, ^{(a)} et par ses Commentateurs. Le Samaritain lit : _Le vase qui n'aura ni liens, ni fils, sera impur._"
+      "french_commentary": "ou, selon l'expression littérale du Texte, comme des bracelets sur le bras. Tibulle parlant d'une cruche dont le bouchon est poissé, et enveloppé de filasse, se sert à peu près de la même expression qu'on voit ici. Il faut ôter les liens de cette cruche de vin de Chios :\n_Nunc mihi fumosos veteris proferre falernos_\n_Consulis, et Chio solvere vincla cado._\nD'autres prétendent que l'Hébreu signifie, Que tout vase qui n'aura point un couvercle adhérent, sera impur. En effet, le terme du Texte se met souvent, pour marquer les choses qui vont par paires, et qui sont liées l'une avec l'autre. On peut aussi l'expliquer d'un coffre qui se trouvera ouvert, et dont le couvercle ne lui sera pas attaché par un lien, comme c'était autrefois la coutume : car on ne fermait point les coffres, comme aujourd'hui, avec des serrures et des clefs, on les liait d'une manière artificieuse, avec des liens, comme il se voit par Homère, ^{(a)} et par ses Commentateurs. Le Samaritain lit : _Le vase qui n'aura ni liens, ni fils, sera impur._"
     },
     {
       "commentary_id": 2,
-      "verse_ref": "16",
+      "verse_ref": 16,
       "chapter": 19,
       "latin_quote": "SI QUIS IN AGRO TETIGERIT CADAVER… SIVE OS ILLIUS, VEL SEPULCRUM, ETC.",
       "french_translation": "Si quelqu'un à la campagne touche le corps d'un homme mort… ou ses os, ou son tombeau.",
@@ -38,7 +38,7 @@
     },
     {
       "commentary_id": 3,
-      "verse_ref": "17",
+      "verse_ref": 17,
       "chapter": 19,
       "latin_quote": "MITTENT AQUAS VIVAS SUPER EOS IN VAS.",
       "french_translation": "On mettra de l'eau vive par-dessus ces cendres, dans un vase.",
@@ -48,12 +48,19 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "Homère, Odyssée, verset Αὐτὰρ ἐγὼ ἐς δῶμα, θεᾶς δ᾽ ἐπὶ δεσμὸν ἰήλω.",
+      "text": "Homère, Odyssée, θ.\nΑὐτὸς νῦν ἴδε πῶμα, θοῶς δ' ἐπὶ δεσμὸν ἴηλον.",
       "tags": [
         "greek",
         "classical"
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Consulis, et Chio solvere vincla cado",
+      "lang": "la"
+    }
+  ]
 }

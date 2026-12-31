@@ -21,7 +21,7 @@ def walk(o):
         for x in o: yield from walk(x)
     elif isinstance(o,dict):
         for k,v in o.items():
-            if k in("footnotes","tags","marker","verse_ref","book_title","chapter_number","book_end_marker","commentary_id","chapter","verse_number","number","type","id"): continue
+            if k in("reference_decisions","language_decisions","footnotes","tags","marker","verse_ref","book_title","chapter_number","book_end_marker","commentary_id","chapter","verse_number","number","type","id"): continue
             yield from walk(v)
 for pg in book.PAGES:
     for s in walk(book.page(pg)):

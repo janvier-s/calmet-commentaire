@@ -26,7 +26,7 @@
       "chapter": 21,
       "latin_quote": null,
       "french_translation": null,
-      "french_commentary": "tion de ^{(a)} Gaï, ou Haï, qui est la même que Jée près de la ville de Petra en Arabie. Et Moïse nous dit, qu'elle est à l'Orient du pays de Moab ; _In solitudine quæ respicis Moab contra Orientalem plagam_. Je pense que Jée est la même ville de Gaï, ou Haï dont parle Jérémie, ^{(b)} et qu'il semble placer dans le pays de Moab : _Ulula Hesebon, quoniam vastata est Haï_.\nLe Samaritain ajoute en cet endroit : Dieu dit à Moïse : _Ne combattez point contre les Moabites, car j'ai donné aux fils de Lot le pays d'Ar pour leur héritage, et je ne vous donnerai rien de leur pays_. Ce qui est tiré du Deutéronome, chapitre 2, verset 9."
+      "french_commentary": "tion de ^{(a)} Gaï, ou Haï, qui est la même que Jée près de la ville de Petra en Arabie. Et Moïse nous dit, qu'elle est à l'Orient du pays de Moab ; _In solitudine quæ respicit Moab contra Orientalem plagam_. Je pense que Jée est la même ville de Gaï, ou Haï dont parle Jérémie, ^{(b)} et qu'il semble placer dans le pays de Moab : _Ulula Hesebon, quoniam vastata est Haï_.\nLe Samaritain ajoute en cet endroit : Dieu dit à Moïse : _Ne combattez point contre les Moabites, car j'ai donné aux fils de Lot le pays d'Ar pour leur héritage, et je ne vous donnerai rien de leur pays_. Ce qui est tiré du Deutéronome, chapitre 2, verset 9."
     },
     {
       "commentary_id": 2,
@@ -48,7 +48,7 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "עיי העברים 70. γαὶ ἐν τῷ μίσαν.",
+      "text": "עיי העברים. Les Septante : γαὶ ἐν τῷ πέραν.",
       "tags": [
         "hebrew",
         "greek",
@@ -71,7 +71,7 @@
     },
     {
       "marker": "(d)",
-      "text": "Ibidem, verset 13, 14.",
+      "text": "Au même endroit, versets 13, 14.",
       "tags": [
         "ibid"
       ]
@@ -92,5 +92,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[3].text",
+      "text": "versets 13",
+      "book": "deuteronomy",
+      "chapter": 2,
+      "verse": 13
+    }
+  ]
 }

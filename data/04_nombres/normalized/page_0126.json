@@ -7,7 +7,7 @@
     {
       "verse_number": 6,
       "chapter": 10,
-      "latin": "In secunda autem sonitu et pari ululatu tubæ, levabunt tentoria qui habitant ad meridiem, et juxta hunc modum reliqui facient, ululantibus tubis in profectionem.",
+      "latin": "In secundo autem sonitu et pari ululatu tubæ, levabunt tentoria qui habitant ad meridiem, et juxta hunc modum reliqui facient, ululantibus tubis in profectionem.",
       "french": "Et au second son de la trompette, semblable au premier, ceux qui sont au Midi détendront leurs tentes, et les autres feront de même au bruit des trompettes, qui sonneront le signal pour décamper.",
       "annotations": null
     },
@@ -28,7 +28,7 @@
     {
       "verse_number": 9,
       "chapter": 10,
-      "latin": "Si exieritis ad bellum de terra vestra contra hostes, qui dimicant adversum vos, clangetis ululantibus tubis, et erit recordatio vestri coram Domino Deo vestro, ut eruamini de manibus inimicorum vestrorum.",
+      "latin": "Si exieritis ad bellum de terra vestra contra hostes, qui dimicant adversùm vos, clangetis ululantibus tubis, et erit recordatio vestri coram Domino Deo vestro, ut eruamini de manibus inimicorum vestrorum.",
       "french": "Si vous allez à la guerre contre vos ennemis qui vous attaquent, vous sonnerez de ces trompettes, et le Seigneur votre Dieu se souviendra de vous, pour vous délivrer des mains de vos ennemis.",
       "annotations": null
     }
@@ -36,7 +36,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "5",
+      "verse_ref": 5,
       "chapter": 10,
       "latin_quote": null,
       "french_translation": null,
@@ -44,7 +44,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "5",
+      "verse_ref": 5,
       "chapter": 10,
       "latin_quote": "QUI SUNT AD ORIENTALEM PLAGAM.",
       "french_translation": "Ceux qui sont du côté de l'Orient.",
@@ -52,7 +52,7 @@
     },
     {
       "commentary_id": 3,
-      "verse_ref": "6",
+      "verse_ref": 6,
       "chapter": 10,
       "latin_quote": "JUXTA HUNC MODUM RELIQUI FACIENT.",
       "french_translation": "Les autres feront de même.",
@@ -60,7 +60,7 @@
     },
     {
       "commentary_id": 4,
-      "verse_ref": "8",
+      "verse_ref": 8,
       "chapter": 10,
       "latin_quote": "FILII AARON SACERDOTES CLANGENT TUBIS.",
       "french_translation": "Les Prêtres enfants d'Aaron sonneront des trompettes.",
@@ -70,25 +70,33 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "תקעתן יבבתא",
+      "text": "תתקעון יבבתא",
       "tags": [
         "hebrew"
       ]
     },
     {
       "marker": "(b)",
-      "text": "Σαλπίσετε σημασίαν.",
+      "text": "Σαλπιεῖτε σημασίαν.",
       "tags": [
         "greek"
       ]
     },
     {
       "marker": "(c)",
-      "text": "Monsieur Malvenda.",
+      "text": "Montanus ; Malvenda.",
       "tags": [
         "commentators"
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "chapitre 2",
+      "book": "numbers",
+      "chapter": 2
+    }
+  ]
 }

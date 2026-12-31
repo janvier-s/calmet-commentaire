@@ -7,21 +7,21 @@
     {
       "verse_number": 12,
       "chapter": 8,
-      "latin": "Levitæ quoque ponent manus suas super capita boum, e quibus unum facies pro peccato, et alterum in holocaustum Domini, ut depreceris pro eis.",
-      "french": "Les Lévites mettront aussi leurs mains sur la tête des deux bœufs, dont vous sacrifierez l'un pour le péché, et vous offrirez l'autre au Seigneur en holocauste, afin d'obtenir par vos prières que Dieu leur soit favorable.",
+      "latin": "Levitæ quoque ponent manus suas super capita boum, è quibus unum facies pro peccato, et alterum in holocaustum Domini, ut depreceris pro eis.",
+      "french": "Les Lévites mettront aussi leurs mains sur la tête des _deux_ bœufs, dont vous sacrifierez l'un pour le péché, et vous offrirez l'autre au Seigneur en holocauste, afin d'obtenir par vos prières que Dieu leur soit favorable.",
       "annotations": null
     },
     {
       "verse_number": 13,
       "chapter": 8,
-      "latin": "Statuesque Levitas in conspectu Aaron et filiorum ejus, et consecrabis oblatos Domino.",
+      "latin": "Statuésque Levitas in conspectu Aaron et filiorum ejus, et consecrabis oblatos Domino,",
       "french": "Vous présenterez ensuite les Lévites devant Aaron et ses fils, et vous les consacrerez, après les avoir offerts au Seigneur.",
       "annotations": null
     },
     {
       "verse_number": 14,
       "chapter": 8,
-      "latin": "Ac separabis de medio filiorum Israel, ut sint mei.",
+      "latin": "Ac separabis de medio filiorum Israël, ut sint mei.",
       "french": "Vous les séparerez du milieu des enfants d'Israël, afin qu'ils soient à moi :",
       "annotations": null
     }
@@ -29,7 +29,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "11",
+      "verse_ref": 11,
       "chapter": 8,
       "latin_quote": null,
       "french_translation": "Lévites, comme une offrande, en la présence du Seigneur.",
@@ -37,7 +37,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "12",
+      "verse_ref": 12,
       "chapter": 8,
       "latin_quote": "EX QUIBUS UNUM FACIES PRO PECCATO.",
       "french_translation": "Vous en immolerez un pour le péché.",
@@ -47,14 +47,14 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "תניף אתם תנופה לפני יהוה",
+      "text": "הניף את הלוים תנופה",
       "tags": [
         "hebrew"
       ]
     },
     {
       "marker": "(b)",
-      "text": "Ita Chald. Onkelos. ארים יתהון ארמה…קדם ייי",
+      "text": "Ita Chald. Onkelos. וירים… ארמה קדם ייי",
       "tags": [
         "hebrew",
         "versions"
@@ -62,12 +62,21 @@
     },
     {
       "marker": "(c)",
-      "text": "2 Paralipomènes 29:34. Levitæ quippe faciliori ritu sanctificantur, quam sacerdotes.",
+      "text": "2 Paralipomènes 29:34. Levitæ quippe faciliori ritu sanctificantur, quàm sacerdotes.",
       "tags": [
         "verse",
         "latin"
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "versets 13",
+      "book": "numbers",
+      "chapter": 8,
+      "verse": 13
+    }
+  ]
 }

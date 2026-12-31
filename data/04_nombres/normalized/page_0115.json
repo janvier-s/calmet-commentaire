@@ -7,7 +7,7 @@
     {
       "verse_number": 21,
       "chapter": 8,
-      "latin": "Purificati sunt, et laverunt vestimenta sua. Elevavitque eos Aaron in conspectu Domini : et oravit pro eis,",
+      "latin": "Purificatique sunt, et laverunt vestimenta sua. Elevavitque eos Aaron in conspectu Domini : et oravit pro eis,",
       "french": "Ils furent purifiés, et lavèrent leurs habits, et Aaron les présenta en offrande devant le Seigneur, et pria pour eux,",
       "annotations": null
     },
@@ -43,7 +43,7 @@
       "verse_number": 26,
       "chapter": 8,
       "latin": "Eruntque ministri fratrum suorum in tabernaculo foederis, ut custodiant quæ sibi fuerint commendata, opera autem ipsa non faciant. Sic dispones Levitis in custodiis suis.",
-      "french": "Ils aideront seulement leurs frères dans le Tabernacle de l'Alliance, pour garder ce qui leur a été confié ; mais ils ne feront plus leurs fonctions accoutumées. C'est ainsi que vous régulerez les Lévites touchant les fonctions de leurs charges.",
+      "french": "Ils aideront seulement leurs frères dans le Tabernacle de l'Alliance, pour garder ce qui leur a été confié ; mais ils ne feront plus leurs fonctions accoutumées. C'est ainsi que vous réglerez les Lévites touchant les fonctions de leurs charges.",
       "annotations": null
     }
   ],
@@ -54,7 +54,7 @@
       "chapter": 8,
       "latin_quote": null,
       "french_translation": null,
-      "french_commentary": "c'est-à-dire, pour le prix des premiers-nés ; en la place des premiers nez d'Israël."
+      "french_commentary": "c'est-à-dire, pour le prix des premiers-nés ; en la place des premiers-nés d'Israël."
     },
     {
       "commentary_id": 2,
@@ -62,7 +62,7 @@
       "chapter": 8,
       "latin_quote": "ORAVIT PRO EIS.",
       "french_translation": "Il pria pour eux.",
-      "french_commentary": "C'est le même terme Hébreu que nous venons de voir traduit par, _il expia_, ou, il rachètera."
+      "french_commentary": "C'est le même terme Hébreu que nous venons de voir traduit par, _il expia_, ou, il racheta."
     },
     {
       "commentary_id": 3,
@@ -78,24 +78,33 @@
       "chapter": 8,
       "latin_quote": "CUMQUE QUINQUAGESIMUM ANNUM ÆTATIS IMPLEVERINT, SERVIRE CESSABUNT.",
       "french_translation": "Ils cesseront de servir, quand ils auront atteint l'âge de cinquante ans.",
-      "french_commentary": "Ils seront dispensés des gros travaux, mais non pas de faire de moindres ouvrages proportionnés à leur force. Ils ne porteront plus les fardeaux, ils ne feront plus occupeés à des œuvres serviles et laborieuses : car c'est la propre signification du terme de l'original ; ^{(a)} mais ils s'occuperont dans le Tabernacle avec leurs frères, ^{(b)} avec les Prêtres, ou avec les autres Lévites de leur âge, à des occupations plus nobles, et plus aisées : c'est ce qui est marqué au verset suivant."
+      "french_commentary": "Ils seront dispensés des gros travaux, mais non pas de faire de moindres ouvrages proportionnés à leur force. Ils ne porteront plus les fardeaux, ils ne seront plus occupés à des œuvres serviles et laborieuses : car c'est la propre signification du terme de l'original ; ^{(a)} mais ils s'occuperont dans le Tabernacle avec leurs frères, ^{(b)} avec les Prêtres, ou avec les autres Lévites de leur âge, à des occupations plus nobles, et plus aisées : c'est ce qui est marqué au verset suivant."
     }
   ],
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "העבודה ועבד עבד",
+      "text": "העבודה ולא יעבד עוד",
       "tags": [
         "hebrew"
       ]
     },
     {
       "marker": "(b)",
-      "text": "Λειτουργῆσαι μετὰ ἀδελφῶν αὐτῶν.",
+      "text": "Λειτουργήσει μετὰ ἀδελφῶν αὐτοῦ.",
       "tags": [
         "greek"
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[2].french_commentary",
+      "text": "chapitre 4",
+      "nth": 2,
+      "book": "numbers",
+      "chapter": 4
+    }
+  ]
 }

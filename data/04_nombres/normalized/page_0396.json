@@ -21,8 +21,8 @@
     {
       "verse_number": 39,
       "chapter": 33,
-      "latin": "Cum esset annorum centum viginti trium.",
-      "french": "Étant âgé de cent vingt-trois ans.",
+      "latin": "Cùm esset annorum centum viginti trium.",
+      "french": "Étant âgé de six-vingt-trois ans.",
       "annotations": null
     },
     {
@@ -51,15 +51,15 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "37",
+      "verse_ref": 37,
       "chapter": 33,
       "latin_quote": "LE MONT DE HOR,",
       "french_translation": null,
-      "french_commentary": "devait être dans l'Idumée, et à peu près vers le passage de l'Arabie ou de l'Idumée dans le pays de Canaan. Le nom du campement où l'on était au pied du mont de Hor, était _Mosera_, comme on le voit dans le Deutéronome. ^{(c)} Quelques Israélites étant entrés dans le pays du roi d'Arad, ce prince les attaqua et les poursuivit ; mais les Israélites ayant dévoué son pays à l'anathème, ^{(d)} ils remportèrent sur le roi d'Arad une glorieuse victoire. En comparant ce passage avec le chapitre 14, verset 45 et le chapitre 21, verset 3, il paraît que les Israélites voulaient entrer dans le pays de Canaan cette seconde fois, par le même chemin qu'ils avaient pris la première. Il semble même que c'était alors la route ordinaire pour aller de la terre de Canaan, dans l'Arabie, entre l'Idumée à l'Orient, le mont Sehir au couchant, et les Amalécites plus bas vers la mer Rouge."
+      "french_commentary": "devait être dans l'Idumée, et à peu près vers le passage de l'Arabie ou de l'Idumée dans le pays de Canaan. Le nom du campement où l'on était au pied du mont de Hor, était _Mosera_, comme on le voit dans le Deutéronome. ^{(c)} Quelques Israélites étant entrés dans le pays du roi d'Arad, ce prince les attaqua et les poursuivit ; mais les Israélites ayant dévoué son pays à l'anathème, ^{(d)} ils remportèrent sur le roi d'Arad une glorieuse victoire. En comparant ce passage avec le chapitre 14, verset 45 et le chapitre 21, verset 3, il paraît que les Israélites voulaient entrer dans le pays de Canaan cette seconde fois, par le même chemin qu'ils avaient pris la première. Il semble même que c'était alors la route ordinaire pour aller de la terre de Canaan, dans l'Arabie, entre l'Idumée à l'Orient, le mont Séhir au couchant, et les Amalécites plus bas vers la mer Rouge."
     },
     {
       "commentary_id": 3,
-      "verse_ref": "41",
+      "verse_ref": 41,
       "chapter": 33,
       "latin_quote": "SALMONA.",
       "french_translation": null,
@@ -76,7 +76,7 @@
     },
     {
       "marker": "(b)",
-      "text": "Nombres 14.",
+      "text": "Nombres 20:14.",
       "tags": [
         "verse"
       ]
@@ -104,5 +104,21 @@
     }
   ],
   "book_end_marker": null,
-  "chapter_title": null
+  "chapter_title": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "chapitre 14, verset 45",
+      "book": "numbers",
+      "chapter": 14,
+      "verse": 45
+    },
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "chapitre 21, verset 3",
+      "book": "numbers",
+      "chapter": 21,
+      "verse": 3
+    }
+  ]
 }

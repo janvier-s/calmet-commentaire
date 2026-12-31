@@ -29,7 +29,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "19",
+      "verse_ref": 19,
       "chapter": 19,
       "latin_quote": null,
       "french_translation": null,
@@ -37,7 +37,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "21",
+      "verse_ref": 21,
       "chapter": 19,
       "latin_quote": "IPSE QUOQUE QUI ASPERGIT AQUAS, LAVABIT VESTIMENTA SUA.",
       "french_translation": "Celui aussi qui aura fait ces aspersions, lavera ses vêtements.",
@@ -45,11 +45,11 @@
     },
     {
       "commentary_id": 3,
-      "verse_ref": "22",
+      "verse_ref": 22,
       "chapter": 19,
       "latin_quote": "QUIDQUID TETIGERIT IMMUNDUS, IMMUNDUM FACIET.",
       "french_translation": "Celui qui est souillé, souillera tout ce qu'il touchera.",
-      "french_commentary": "Ceci ne peut pas s'entendre de toutes sortes de souillures ; il y en avait de certaines, qui ne souillaient point ceux avec qui on avait commerce, ni les choses qu'on touchait. elles éloignaient simplement de la participation aux choses sacrées : la souillure contractée par l'attouchement des eaux d'expiation elles-mêmes, ne se communiquait point, et ne durait que jusqu'au soir. ^{(a)} Ce passage ne doit donc s'entendre que de ceux qui"
+      "french_commentary": "Ceci ne peut pas s'entendre de toutes sortes de souillures ; il y en avait de certaines, qui ne souillaient point ceux avec qui on avait commerce, ni les choses qu'on touchait. Elles éloignaient simplement de la participation aux choses sacrées : la souillure contractée par l'attouchement des eaux d'expiation elles-mêmes, ne se communiquait point, et ne durait que jusqu'au soir. ^{(a)} Ce passage ne doit donc s'entendre que de ceux qui"
     }
   ],
   "footnotes": [
@@ -62,5 +62,12 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "footnotes[0].text",
+      "text": "contra vero Cornelius a Lapide",
+      "lang": "la"
+    }
+  ]
 }

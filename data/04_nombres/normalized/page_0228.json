@@ -14,7 +14,7 @@
     {
       "verse_number": 5,
       "chapter": 19,
-      "latin": "Comburetque eam cunctis videntibus, tam pelle et carnibus ejus, quàm sanguine et fimo flammæ traditis.",
+      "latin": "Comburétque eam cunctis videntibus, tam pelle et carnibus ejus, quàm sanguine et fimo flammæ traditis.",
       "french": "Et il la brûlera en la présence de tout le peuple, en mettant sur les flammes, tant la peau, et la chair, que le sang, et les excréments de l'hostie.",
       "annotations": null
     },
@@ -29,7 +29,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "3",
+      "verse_ref": 3,
       "chapter": 19,
       "latin_quote": null,
       "french_translation": null,
@@ -37,7 +37,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "4",
+      "verse_ref": 4,
       "chapter": 19,
       "latin_quote": "TINGENS DIGITUM IN SANGUINE EJUS.",
       "french_translation": "Il trempera son doigt dans le sang de cette victime.",
@@ -45,7 +45,7 @@
     },
     {
       "commentary_id": 3,
-      "verse_ref": "6",
+      "verse_ref": 6,
       "chapter": 19,
       "latin_quote": "SACERDOS MITTET IN FLAMMAM.",
       "french_translation": "Il les jettera dans le feu.",
@@ -68,5 +68,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "versets 7",
+      "book": "numbers",
+      "chapter": 19,
+      "verse": 7
+    }
+  ]
 }

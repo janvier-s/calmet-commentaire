@@ -7,7 +7,7 @@
     {
       "verse_number": 5,
       "chapter": 34,
-      "latin": "Ibique per gyrum terminus ab Asemona usque ad Torrentem Ægypti, et maris magni littore finietur.",
+      "latin": "Ibitque per gyrum terminus ab Asemona usque ad Torrentem Ægypti, et maris magni littore finietur.",
       "french": "D'Asemona, ils iront en tournant jusqu'au torrent de l'Égypte, et ils finiront au bord de la grande mer.",
       "annotations": null
     }
@@ -19,7 +19,7 @@
       "chapter": 34,
       "latin_quote": "PER ASCENSUM SCORPIONIS.",
       "french_translation": "Par la montée du scorpion.",
-      "french_commentary": "L'hébreu : ^{(a)} _Par la montée d'Akrabim_. Ce lieu était au Couchant de la mer Morte, et vers sa pointe méridionale ; il ne devait pas être fort éloigné de Petra capitale d'Arabie. ^{(b)} L'Acrabatène, connue dans les Livres des Machabées, ^{(c)} et qui était un Canton au midi du partage de Juda, l'Acrabatène prenait son nom de la ville d'Acrabim. Il y a encore une autre Acrabatène dans la Samarie, dont parlent Pline, ^{(d)} Josèphe, ^{(e)} et Eusèbe. ^{(f)} On peut voir Saint Jérôme sur Abdias, verset 9."
+      "french_commentary": "L'hébreu : ^{(a)} _Par la montée d'Akrabim_. Ce lieu était au Couchant de la mer Morte, et vers sa pointe méridionale ; il ne devait pas être fort éloigné de Petra capitale d'Arabie. ^{(b)} L'Acrabatène, connue dans les Livres des Machabées, ^{(c)} et qui était un Canton au midi du partage de Juda, l'Acrabatène prenait son nom de la ville d'_Acrabim_. Il y a encore une autre Acrabatène dans la Samarie, dont parlent Pline, ^{(d)} Josèphe, ^{(e)} et Eusèbe. ^{(f)} On peut voir Saint Jérôme sur Abdias, verset 9."
     },
     {
       "commentary_id": 2,
@@ -51,7 +51,7 @@
       "chapter": 34,
       "latin_quote": "LE TORRENT D'EGYPTE,",
       "french_translation": null,
-      "french_commentary": "ou, comme il est appelé ailleurs : ^{(h)} _Le fleuve d'Égypte,_ ou, _Le Torrent du Désert_, comme l'appelle Amos ; ^{(i)} ou enfin, _Le fleuve trouble qui arrose l'Égypte_, ainsi qu'il est nommé dans Josué. ^{(k)} Ce fleuve, ou ce torrent, n'est apparemment autre que le bras le plus oriental du Nil. C'est ainsi que les rabbins et le Targum l'expliquent ; ^{(l)} Dieu donne aux Hébreux tout le terrain qui est compris entre l'Euphrate et le Nil. Ailleurs ^{(m)} l'Écriture donne à la Terre promise toute la longueur, depuis l'entrée d'Emath, jusqu'au torrent de l'Égypte. Ici Moïse fixe la largeur de la portion méridionale de ce pays, depuis la pointe de la mer Morte, jusqu'au Torrent de l'Égypte. Enfin, les terres des Philistins ont pour limites ce même fleuve d'Égypte. ^{(n)} Nous ne connaissons aucun fleuve ni torrent dans"
+      "french_commentary": "ou, comme il est appelé ailleurs : ^{(h)} _Le fleuve d'Égypte,_ ou, _Le Torrent du Désert_, comme l'appelle Amos ; ^{(i)} ou enfin, _Le fleuve trouble qui arrose l'Égypte_, ainsi qu'il est nommé dans Josué. ^{(k)} Ce fleuve, ou ce torrent, n'est apparemment autre que le bras le plus oriental du Nil. C'est ainsi que les rabbins et le Targum l'expliquent ^{(l)} : Dieu donne aux Hébreux tout le terrain qui est compris entre l'Euphrate et le Nil. Ailleurs ^{(m)} l'Écriture donne à la Terre promise toute la longueur, depuis l'entrée d'Emath, jusqu'au torrent de l'Égypte. Ici Moïse fixe la largeur de la portion méridionale de ce pays, depuis la pointe de la mer Morte, jusqu'au Torrent de l'Égypte. Enfin, les terres des Philistins ont pour limites ce même fleuve d'Égypte. ^{(n)} Nous ne connaissons aucun fleuve ni torrent dans"
     }
   ],
   "footnotes": [
@@ -92,7 +92,7 @@
     },
     {
       "marker": "(e)",
-      "text": "Josèphe, Guerre des Juifs, livre 2, chapitre 2.",
+      "text": "Josèphe, Guerre des Juifs, livre 2, chapitre 11.",
       "tags": [
         "rabbis",
         "classical"
@@ -100,15 +100,15 @@
     },
     {
       "marker": "(f)",
-      "text": ".Eusèbe, Onomasticon",
+      "text": "Eusèbe, Des lieux hébreux.",
       "tags": [
         "fathers",
         "title"
       ],
       "titles": [
         {
-          "fr": "Onomasticon",
-          "original": "Onomasticon"
+          "fr": "Des lieux hébreux",
+          "original": "De locis Hebraicis"
         }
       ]
     },
@@ -128,7 +128,7 @@
     },
     {
       "marker": "(i)",
-      "text": "Amos 6:14.",
+      "text": "Amos 6:15.",
       "tags": [
         "verse"
       ]
@@ -145,7 +145,6 @@
       "text": "Rabbins sur Josué, au même endroit, et Targum sur 1 Paralipomènes 13:5.",
       "tags": [
         "verse",
-        "rabbis",
         "versions"
       ]
     },
@@ -165,5 +164,14 @@
     }
   ],
   "book_end_marker": null,
-  "chapter_title": null
+  "chapter_title": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "verset 9",
+      "book": "abdias",
+      "chapter": 1,
+      "verse": 9
+    }
+  ]
 }

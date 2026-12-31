@@ -21,8 +21,8 @@
     {
       "verse_number": 11,
       "chapter": 25,
-      "latin": "Phinees filius Eleazari filii Aaron Sacerdotis avertit iram meam à filiis Israël : quia Zelo meo commotus est contra eos, ut non ipse delerem filios Israël in Zelo meo.",
-      "french": "Phinée fils d'Eléazar fils du Grand-Prêtre Aaron, a détourné ma colère des enfants d'Israël ; parce qu'il a été animé de mon zèle contr'eux, pour m'empêcher de détruire moi-même les enfants d'Israël dans ma colère.",
+      "latin": "Phinees filius Eleazari filii Aaron Sacerdotis avertit iram meam à filiis Israël : quia zelo meo commotus est contra eos, ut non ipse delerem filios Israël in zelo meo.",
+      "french": "Phinée fils d'Éléazar fils du Grand-Prêtre Aaron, a détourné ma colère des enfants d'Israël ; parce qu'il a été animé de mon zèle contre eux, pour m'empêcher de détruire moi-même les enfants d'Israël dans ma colère.",
       "annotations": null
     }
   ],
@@ -41,7 +41,7 @@
       "chapter": 25,
       "latin_quote": "CESSAVITQUE PLAGA A FILIIS ISRAEL.",
       "french_translation": "Et la plaie dont les enfants d'Israël avaient été frappés, cessa.",
-      "french_commentary": "On croit communément que Dieu, pour punir le crime des Hébreux, les avait frappés de peste, ou de quelque autre maladie, qui en consuma un grand nombre. Cette plaie est fort bien exprimée dans l'Hébreu du Psaume 105:29 et ici au verset 10 et au verset 1 du chapitre 26, selon l'Hébreu. Plusieurs Nouveaux veulent, qu'en cet endroit Moïse ait voulu simplement marquer, qu'aussitôt que Phinées eût tué Zambri, la colère de Dieu s'arrêta, et qu'on cessa de faire mourir, par l'ordre des Juges, ceux des Israélites qui étaient convaincus d'Idolâtrie. Mais il nous paraît que les vingt-quatre mille morts, dont il est parlé au verset suivant, furent frappés de Dieu. Les termes du Texte ne nous marquent point une mort violente ordonnée par la Justice, mais une plaie extraordinaire envoyée du Ciel."
+      "french_commentary": "On croit communément que Dieu, pour punir le crime des Hébreux, les avait frappés de peste, ou de quelque autre maladie, qui en consuma un grand nombre. Cette plaie est fort bien exprimée dans l'Hébreu du Psaume 105:29 et ici au verset 10 et au verset 1 du chapitre 26, selon l'Hébreu. Plusieurs Nouveaux veulent, qu'en cet endroit Moïse ait voulu simplement marquer, qu'aussitôt que Phinées eut tué Zambri, la colère de Dieu s'arrêta, et qu'on cessa de faire mourir, par l'ordre des Juges, ceux des Israélites qui étaient convaincus d'Idolâtrie. Mais il nous paraît que les vingt-quatre mille morts, dont il est parlé au verset suivant, furent frappés de Dieu. Les termes du Texte ne nous marquent point une mort violente ordonnée par la Justice, mais une plaie extraordinaire envoyée du Ciel."
     },
     {
       "commentary_id": 3,
@@ -55,7 +55,7 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "70. εἰς τὼν κάμινον, et ἀπεκέντησεν ἀμφοτέ-ῥᾶς τόντε αἰσχρόν.. … ἐ τῶς γυναικὸς διὰ τῆς μή-τρας ἀυτῆς.",
+      "text": "Les Septante : εἰς τὴν κάμινον, καὶ ἀπεκέντησεν ἀμφοτέρους τόν τε ἄνθρωπον… καὶ τὴν γυναῖκα διὰ τῆς μήτρας αὐτῆς.",
       "tags": [
         "greek",
         "versions"
@@ -76,5 +76,21 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "verset 10",
+      "book": "numbers",
+      "chapter": 25,
+      "verse": 10
+    },
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "verset 1 du chapitre 26",
+      "book": "numbers",
+      "chapter": 26,
+      "verse": 1
+    }
+  ]
 }

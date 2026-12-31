@@ -7,14 +7,14 @@
     {
       "verse_number": 2,
       "chapter": 11,
-      "latin": "Cumque clamasset populus ad Moysen, oravit Moyses ad Dominum, et absorptus est ignis.",
+      "latin": "Cúmque clamasset populus ad Moysen, oravit Moyses ad Dominum, et absorptus est ignis.",
       "french": "Alors le peuple ayant crié à Moïse, Moïse pria le Seigneur, et le feu fut englouti,",
       "annotations": null
     },
     {
       "verse_number": 3,
       "chapter": 11,
-      "latin": "Vocavitque nomen loci illius, Incensio : eo quod incensus fuisset contra eos ignis Domini.",
+      "latin": "Vocavítque nomen loci illius, Incensio : eò quòd incensus fuisset contra eos ignis Domini.",
       "french": "Et il donna à ce lieu le nom d'embrasement ; parce que le feu du Seigneur s'y était allumé contre eux.",
       "annotations": null
     }
@@ -50,7 +50,7 @@
       "chapter": 11,
       "latin_quote": "VOCAVIT NOMEN LOCI ILLIUS, INCENSIO.",
       "french_translation": "Il appela ce lieu-là, Embrasement.",
-      "french_commentary": "Il porta le nom d'Embrasement, à cause de ce feu miraculeux dont on vient de parler. Saint Jérôme croit ^{(g)} qu'ensuite on lui donna le nom de _Sépulcres de Concupiscence_, à cause de la mort de ceux qui avaient demandé des cailles, et qui en avaient mangé avec avidité. Mais nous ne voyons point de nécessité de confondre ces deux campements ; celui de l'Embrasement, est nommé en Hébreu, _Tabéra_ ; ^{(h)} et celui des Sépulcres de Concupiscence, est appelé en Hébreu, _Kaberoth abah._"
+      "french_commentary": "Il porta le nom d'Embrasement, à cause de ce feu miraculeux dont on vient de parler. Saint Jérôme croit ^{(g)} qu'ensuite on lui donna le nom de _Sépulcres de Concupiscence_, à cause de la mort de ceux qui avaient demandé des cailles, et qui en avaient mangé avec avidité. Mais nous ne voyons point de nécessité de confondre ces deux campements ; celui de l'Embrasement, est nommé en Hébreu, _Tabéra_ ; ^{(h)} et celui des Sépulcres de Concupiscence, est appelé en Hébreu, _Kiberoth abah._"
     }
   ],
   "footnotes": [
@@ -63,21 +63,21 @@
     },
     {
       "marker": "(b)",
-      "text": "בקצה המחנה",
+      "text": "תאכל בקצה המחנה",
       "tags": [
         "hebrew"
       ]
     },
     {
       "marker": "(c)",
-      "text": "Voyez Genèse 47:2.",
+      "text": "Voyez sur Genèse 47:2.",
       "tags": [
         "verse"
       ]
     },
     {
       "marker": "(d)",
-      "text": "Κατέφαγεν μέρος τι τῆς παρεμβολῆς.",
+      "text": "Κατέφαγε μέρος τι τῆς παρεμβολῆς.",
       "tags": [
         "greek"
       ]
@@ -99,7 +99,7 @@
     },
     {
       "marker": "(g)",
-      "text": "Voyez saint Jérôme, À Fabiola, sur les 41 stations dans le désert, station 13.",
+      "text": "Voyez saint Jérôme, À Fabiola, sur les 42 stations dans le désert, station 13.",
       "tags": [
         "fathers"
       ]
@@ -112,5 +112,12 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[3].french_commentary",
+      "text": "Kiberoth abah",
+      "lang": null
+    }
+  ]
 }

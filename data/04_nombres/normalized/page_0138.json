@@ -27,7 +27,7 @@
       "chapter": 11,
       "latin_quote": "NIHIL ALIUD ASPICIUNT OCULI NOSTRI, NISI MAN.",
       "french_translation": "Nos yeux ne voient que de la manne.",
-      "french_commentary": "Cette nourriture nous suit partout. Nous en sommes si dégoûtés, qu'elle se présente toujours à nos yeux, comme un objet odieux. C'est ainsi que David disait, Que son iniquité était continuellement devant ses yeux : ^{(b)} _Peccatum meum contra me est semper._ Et ailleurs : ^{(c)} Que sa honte lui est toujours présente, _tota die verecundia mea contra me est._ On peut aussi l'entendre en ce sens : Nos yeux ne voient que de la manne ; nous n'avons rien autre chose à attendre. C'est une expression assez ordinaire : Nos yeux ne voient, ne considèrent que vous ; nous attendons tout de votre bonté."
+      "french_commentary": "Cette nourriture nous suit partout. Nous en sommes si dégoûtés, qu'elle se présente toujours à nos yeux, comme un objet odieux. C'est ainsi que David disait, Que son iniquité était continuellement devant ses yeux : ^{(b)} _Peccatum meum contra me est semper._ Et ailleurs : ^{(c)} Que sa honte lui est toujours présente, _Tota die verecundia mea contra me est._ On peut aussi l'entendre en ce sens : Nos yeux ne voient que de la manne ; nous n'avons rien autre chose à attendre. C'est une expression assez ordinaire : Nos yeux ne voient, ne considèrent que vous ; nous attendons tout de votre bonté."
     },
     {
       "commentary_id": 3,
@@ -41,7 +41,7 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "Psaume 101:5. Voyez et verset 12. Et Lamentations 4:8.",
+      "text": "Psaume 101:5. Voyez aussi le verset 12, et Lamentations 4:8.",
       "tags": [
         "verse"
       ]
@@ -105,5 +105,14 @@
     }
   ],
   "book_end_marker": null,
-  "chapter_title": null
+  "chapter_title": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[0].text",
+      "text": "verset 12",
+      "book": "psalms",
+      "chapter": 101,
+      "verse": 12
+    }
+  ]
 }

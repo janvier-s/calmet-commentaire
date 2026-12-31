@@ -24,6 +24,15 @@ CONTEXT = {
     ("03_levitique", 339, "_chamanim_"): ("les ", " étaient"),
     ("18_judith", 41, "_Jadason_"): ("aussi que ", " est mis"),
     ("18_judith", 97, "de"): ("la mort ", " Samuel"),
+    ("04_nombres", 119, "ils"): ("", " ne laissaient pas"),
+    ("04_nombres", 236, "dix-neuf"): ("y passa ", " ans"),
+    ("04_nombres", 247, "Éléazar,"): ("et à ", ""),
+    ("04_nombres", 261, "Zared_,"): ("torrent de ", ""),
+    ("04_nombres", 297, "celle"): (": ", " du poisson"),
+    ("04_nombres", 300, "תם"): ("tum, ", " pur"),
+    ("04_nombres", 346, "premier"): ("Quant au ", " point"),
+    ("04_nombres", 403, "et"): ("Philistins ", " l'Égypte"),
+    ("04_nombres", 411, "mille"): ("au-delà des ", " coudées"),
 }
 
 

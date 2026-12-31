@@ -15,21 +15,21 @@
       "verse_number": 5,
       "chapter": 33,
       "latin": "Castrametati sunt in Soccoth.",
-      "french": "Ils allèrent camper à Soccoth.",
+      "french": "Ils allèrent camper à Socoth.",
       "annotations": null
     },
     {
       "verse_number": 6,
       "chapter": 33,
       "latin": "Et de Soccoth venerunt in Etham, quæ est in extremis finibus solitudinis.",
-      "french": "De Soccoth, ils vinrent à Etham, qui est dans l'extrémité du désert.",
+      "french": "De Socoth, ils vinrent à Etham, qui est dans l'extrémité du désert.",
       "annotations": null
     },
     {
       "verse_number": 7,
       "chapter": 33,
       "latin": "Inde egressi venerunt contra Phihahiroth, quæ respicit Beel-sephon, et castrametati sunt ante Magdalum.",
-      "french": "Étant sortis de là, ils vinrent vis-à-vis de Phihahiroth, qui regarde Béel-sephon, et ils campèrent devant Magdalum.",
+      "french": "Étant sortis de là, ils vinrent vis-à-vis Phihahiroth, qui regarde Béel-sephon, et ils campèrent devant Magdalum.",
       "annotations": null
     },
     {
@@ -78,7 +78,7 @@
       "chapter": 33,
       "latin_quote": "BEEL-SEPHON.",
       "french_translation": null,
-      "french_commentary": "Nous croyons que c'est la ville de Clysm, ou Colzan, près de laquelle les Hébreux passèrent la Mer rouge."
+      "french_commentary": "Nous croyons que c'est la ville de Clysma, ou Colzan, près de laquelle les Hébreux passèrent la Mer rouge."
     },
     {
       "commentary_id": 5,
@@ -86,7 +86,7 @@
       "chapter": 33,
       "latin_quote": "DESERTUM ETHAM.",
       "french_translation": "Le désert d'Etham,",
-      "french_commentary": "est nommé désert de Sur, dans l'Exode 15:22."
+      "french_commentary": "est nommé désert de _Sur_, dans l'Exode 15:22."
     },
     {
       "commentary_id": 6,
@@ -114,5 +114,12 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[2].french_commentary",
+      "text": "Socoth, et Buthan",
+      "lang": null
+    }
+  ]
 }

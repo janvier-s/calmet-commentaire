@@ -7,7 +7,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "3",
+      "verse_ref": 3,
       "chapter": 4,
       "latin_quote": null,
       "french_translation": null,
@@ -17,7 +17,7 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "1 Paralipomènes 23:24. Qui faciebant opera ministerii domus Domini a viginti annis et supra.",
+      "text": "1 Paralipomènes 23:24. Qui faciebant opera ministerii domûs Domini à viginti annis et suprà.",
       "tags": [
         "verse",
         "latin"
@@ -39,7 +39,7 @@
     },
     {
       "marker": "(d)",
-      "text": "Voyez l'auteur des Questions hébraïques sur 1 Paralipomènes 23, inter opera Hieronymi ; et les rabbins, dans le Talmud, traité Massekhta cholim.",
+      "text": "Voyez l'auteur des Questions hébraïques sur 1 Paralipomènes 23, parmi les œuvres de saint Jérôme ; et les rabbins, dans le Talmud, traité Massekhta cholim.",
       "tags": [
         "verse",
         "fathers",
@@ -85,5 +85,13 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "chapitre 8",
+      "book": "numbers",
+      "chapter": 8
+    }
+  ]
 }

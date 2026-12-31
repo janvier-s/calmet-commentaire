@@ -3,6 +3,7 @@ from lib import *
 words={}
 for f in sorted(glob.glob(OUT+'/*/*.json')):
     n=int(f[-9:-5]); d=json.load(open(f))
+    if 'body_text' not in d: continue  # a table
     body=d['body_text']
     o=mod(ocr_text(n))
     a=[w for w in re.split(r"[\s'’]+",body) if key(w)]; b=[w for w in re.split(r"[\s'’]+",o) if key(w)]

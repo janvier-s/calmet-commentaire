@@ -15,13 +15,13 @@
       "verse_number": 14,
       "chapter": 35,
       "latin": "Tres erunt trans Jordanem, et tres in Terra Chanaan.",
-      "french": "Il y en aura trois au-deçà du Jourdain, et trois dans le pays de Canaan.",
+      "french": "Il y en aura trois au-deçà du Jourdain, et trois dans le pays de Canaan,",
       "annotations": null
     },
     {
       "verse_number": 15,
       "chapter": 35,
-      "latin": "Tam filiis Israël quam advenis atque peregrinis, ut confugiat ad eas qui nolens sanguinem fuderit.",
+      "latin": "Tam filiis Israël quàm advenis atque peregrinis, ut confugiat ad eas qui nolens sanguinem fuderit.",
       "french": "Qui serviront, et aux enfants d'Israël, et aux étrangers qui seront venus de dehors, afin que celui qui aura répandu contre sa volonté le sang d'un homme, y trouve un refuge.",
       "annotations": null
     },
@@ -61,7 +61,7 @@
       "chapter": 35,
       "latin_quote": null,
       "french_translation": null,
-      "french_commentary": "ple assemblé avec les Juges à la porte de la Ville. On donnait une escorte au coupable pour venir en sûreté de la Ville de refuge, et pour s'en retourner de même, s'il était déclaré innocent par les Juges."
+      "french_commentary": "ple assemblé avec les Juges à la porte de la Ville. On donnait une escorte au coupable pour venir en sûreté de la Ville de refuge, et pour s'y en retourner de même, s'il était déclaré innocent par les Juges."
     },
     {
       "commentary_id": 2,
@@ -77,21 +77,29 @@
       "chapter": 35,
       "latin_quote": "PROPINQUUS OCCISI HOMICIDAM INTERFICIET.",
       "french_translation": "Le proche parent de celui qui aura été mis à mort, tuera le meurtrier.",
-      "french_commentary": "Si celui-ci était rencontré avant son jugement, et avant qu'il se fût retiré dans une ville de refuge, par the parent du mort, ce parent pouvait impunément le mettre à mort. Mais si le meurtrier, après avoir été condamné par les Juges, était livré au parent de celui qui avait été tué, ce parent ne pouvait lui pardonner, ni recevoir de lui de l'argent, pour le garantir de la mort. ^{(a)} Comme il n'était que l'exécuteur de la sentence des Juges, il n'avait pas la liberté de le laisser vivre. Auparavant la Sentence des Juges, la Loi donne seulement l'impunité à celui qui venge la mort de son frère ; mais après la condamnation du"
+      "french_commentary": "Si celui-ci était rencontré avant son jugement, et avant qu'il se fût retiré dans une ville de refuge, par le parent du mort, ce parent pouvait impunément le mettre à mort. Mais si le meurtrier, après avoir été condamné par les Juges, était livré au parent de celui qui avait été tué, ce parent ne pouvait lui pardonner, ni recevoir de lui de l'argent, pour le garantir de la mort. ^{(a)} Comme il n'était que l'exécuteur de la sentence des Juges, il n'avait pas la liberté de le laisser vivre. Auparavant la Sentence des Juges, la Loi donne seulement l'impunité à celui qui venge la mort de son frère ; mais après la condamnation du"
     }
   ],
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "Deutéronome 19:12-13 et ici, verset 21 et 31. | Voir saint Augustin, question 65 sur les Nombres, Bonfrerius, Estius, Hostellius, etc.",
+      "text": "Deutéronome 19:12-13 ; et ici, versets 21 et 31. Voyez saint Augustin, Question 65 sur les Nombres ; Bonfrère ; Estius ; Onkelos ; etc.",
       "tags": [
         "verse",
         "fathers",
-        "commentators",
-        "old-ref",
-        "bad-ref"
+        "versions",
+        "commentators"
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[0].text",
+      "text": "versets 21",
+      "book": "numbers",
+      "chapter": 35,
+      "verse": 21
+    }
+  ]
 }

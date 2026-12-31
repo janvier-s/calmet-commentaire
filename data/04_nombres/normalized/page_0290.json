@@ -28,7 +28,7 @@
     {
       "verse_number": 8,
       "chapter": 23,
-      "latin": "Quomodo maledicam, cui non maledixit Deus ? Quâ ratione detester quem Dominus non detestatur ?",
+      "latin": "Quomodò maledicam, cui non maledixit Deus ? Quâ ratione detester quem Dominus non detestatur ?",
       "french": "Comment maudirai-je celui que Dieu n'a point maudit ? comment détesterai-je celui que le Seigneur ne déteste point ?",
       "annotations": null
     }
@@ -72,7 +72,7 @@
     },
     {
       "marker": "(b)",
-      "text": "Jérémie 3:2. Leva oculos tuos in directum. Hébreu. על שפיים",
+      "text": "Jérémie 3:2. Leva oculos tuos in directum. Hébreu. על שפים",
       "tags": [
         "hebrew",
         "verse",
@@ -82,8 +82,9 @@
     },
     {
       "marker": "(c)",
-      "text": "Le même, chapitre 45:6. Steterunt in rupibus.",
+      "text": "Le même, chapitre 14:6. Steterunt in rupibus. עמדו על שפים",
       "tags": [
+        "hebrew",
         "verse",
         "versions",
         "latin",
@@ -92,10 +93,9 @@
     },
     {
       "marker": "(d)",
-      "text": "Une plaine. שפיא Aplanir. שפה",
+      "text": "Une plaine. שפיא Aplanir. שפי",
       "tags": [
-        "hebrew",
-        "explanation"
+        "hebrew"
       ]
     },
     {
@@ -113,5 +113,21 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[2].text",
+      "text": "chapitre 14:6",
+      "book": "jeremie",
+      "chapter": 14,
+      "verse": 6
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "commentary[2].french_commentary",
+      "text": "Aram Naharaïm",
+      "lang": null
+    }
+  ]
 }

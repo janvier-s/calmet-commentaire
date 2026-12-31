@@ -7,15 +7,15 @@
     {
       "verse_number": 8,
       "chapter": 11,
-      "latin": "Circuibatque populus, et colligens illud, frangebat mola, sive terebat in mortario, coquens in olla, et faciens ex eo tortulas saporis quasi panis oleati.",
+      "latin": "Circuibátque populus, et colligens illud, frangebat molâ, sive terebat in mortario, coquens in olla, et faciens ex eo tortulas saporis quasi panis oleati.",
       "french": "Le peuple l'allait recueillir autour du camp, et il la broyait sous la meule, ou il la pilait dans un mortier ; il la mettait cuire en un pot, et il en faisait des gâteaux, qui avaient le goût comme d'un pain pétri avec de l'huile.",
       "annotations": null
     },
     {
       "verse_number": 9,
       "chapter": 11,
-      "latin": "Cumque descenderet nocte super castra ros, descendebat pariter et man.",
-      "french": "Quand la rosée tombait sur le camp, pendant la nuit, la manne y tomboit aussi en même temps.",
+      "latin": "Cúmque descenderet nocte super castra ros, descendebat pariter et man.",
+      "french": "Quand la rosée tombait sur le camp, pendant la nuit, la manne y tombait aussi en même temps.",
       "annotations": null
     }
   ],
@@ -34,7 +34,7 @@
       "chapter": 11,
       "latin_quote": "FRANGEBAT MOLA, SIVE TEREBAT IN MORTARIO.",
       "french_translation": "Il la broyait sous la meule, ou il la pilait dans le mortier.",
-      "french_commentary": "La manne naturelle d'Arabie, est trop grasse pour pouvoir être réduite en poudre, ou en farine ; on peut l'écraser, et la mettre en masse : et c'est peut-être ce que faisaient les Israélites, en pilant, ou en broyant leur manne ; ils la réduisaient en forme de petits gâteaux, qu'ils cuisaient ensuite dans le feu ou dans la poêle, et qui avait le goût de gâteaux pétris avec de l'huile, _tortulas saporis quasi oleati_. Dans l'Exode, il est dit, qu'elle avait le goût d'un pain pétri avec du miel, _quasi similæ cum melle_. Mais là on parle du goût _de la manne_ crue, et ici de la manne broyée, cuite et préparée ; ou bien, la manne avait une douceur de miel, semblable à celle d'un pain pétri avec de l'huile. Le Texte Hébreu ^{(c)} de cet endroit est un peu différent de la Vulgate : _On en faisait des gâteaux cuits dans le feu, et son goût était comme quand on suce de l'huile_, (ou de la graisse). Le Paraphraste Jonathan : Elle avait le goût comme d'une mamelle couverte de graisse. Aquila et Symmaque l'ont pris de même. ^{(d)} Mais les Septante, ^{(e)} Onkélos, ^{(f)} et l'Auteur de la Vulgate, ont pris l'Hébreu _Leshad_, comme un nom d'une espèce de pain ou de gâteau pétri avec de l'huile. D'autres traduisent : _Son goût était comme une humeur_, (ou une liqueur)"
+      "french_commentary": "La manne naturelle d'Arabie, est trop grasse pour pouvoir être réduite en poudre, ou en farine ; on peut l'écraser, et la mettre en masse : et c'est peut-être ce que faisaient les Israélites, en pilant, ou en broyant leur manne ; ils la réduisaient en forme de petits gâteaux, qu'ils cuisaient ensuite dans le feu ou dans la poêle, et qui avait le goût de gâteaux pétris avec de l'huile, _tortulas saporis quasi oleati_. Dans l'Exode, il est dit, qu'elle avait le goût d'un pain pétri avec du miel, _quasi similæ cum melle_. Mais là on parle du goût _de la manne_ crue, et ici de la manne broyée, cuite et préparée ; ou bien, la manne avait une douceur de miel, semblable à celle d'un pain pétri avec de l'huile. Le Texte Hébreu ^{(c)} de cet endroit est un peu différent de la Vulgate : _On en faisait des gâteaux cuits dans le feu, et son goût était comme quand on suce de l'huile_, (ou de la graisse). Le Paraphraste Jonathan : Elle avait le goût comme d'une mamelle couverte de graisse. Aquila et Symmaque l'ont pris de même. ^{(d)} Mais les Septante, ^{(e)} Onkelos, ^{(f)} et l'Auteur de la Vulgate, ont pris l'Hébreu _Leschad_, comme un nom d'une espèce de pain ou de gâteau pétri avec de l'huile. D'autres traduisent : _Son goût était comme une humeur_, (ou une liqueur)"
     }
   ],
   "footnotes": [
@@ -48,11 +48,10 @@
     },
     {
       "marker": "(b)",
-      "text": "Voyez Dalecampii notas sur Pline.",
+      "text": "Voyez les notes de Dalechamps sur Pline.",
       "tags": [
         "classical",
-        "commentators",
-        "latin"
+        "commentators"
       ]
     },
     {
@@ -64,7 +63,7 @@
     },
     {
       "marker": "(d)",
-      "text": "Dans Drusius : μαστὸς ἐλαίου, μαστὸς λίπους.",
+      "text": "Dans Drusius : μαστοῦ ἔλαιον, μαστοῦ εἰς λίπος.",
       "tags": [
         "greek",
         "commentators"
@@ -79,12 +78,19 @@
     },
     {
       "marker": "(f)",
-      "text": "כטעם דיו בשמשא",
+      "text": "כטעים דיש במשחא",
       "tags": [
         "hebrew"
       ]
     }
   ],
   "book_end_marker": null,
-  "chapter_title": null
+  "chapter_title": null,
+  "language_decisions": [
+    {
+      "field": "footnotes[0].text",
+      "text": "Bactriano nidor siccus, multique candidi ungues, ou velutique candidi unguis",
+      "lang": "la"
+    }
+  ]
 }

@@ -14,7 +14,7 @@
     {
       "verse_number": 14,
       "chapter": 20,
-      "latin": "Misit intereà nuntios Moyses de Cades ad regem Edom, qui dicerent : Hæc mandat frater tuus Israël : Nostri omnem laborem, qui apprehendit nos :",
+      "latin": "Misit intereà nuntios Moyses de Cades ad regem Edom, qui dicerent : Hæc mandat frater tuus Israël : Nosti omnem laborem, qui apprehendit nos :",
       "french": "Cependant Moïse envoya de Cadés au Roi d'Édom des ambassadeurs, pour lui dire : Voici ce que votre frère Israël vous mande ; vous savez tous les travaux que nous avons soufferts ;",
       "annotations": null
     }
@@ -32,7 +32,7 @@
       "commentary_id": 2,
       "verse_ref": 13,
       "chapter": 20,
-      "latin_quote": "AQUA CONTRADICTIONIS ;",
+      "latin_quote": "AQUÆ CONTRADICTIONIS ;",
       "french_translation": "Les eaux de Contradiction.",
       "french_commentary": "L'Hébreu : ^{(a)} _Les eaux de Mériba,_de querelle, de contestation, de murmure de la part du peuple contre Moïse, et contre Dieu."
     },
@@ -63,5 +63,14 @@
     }
   ],
   "book_end_marker": null,
-  "chapter_title": null
+  "chapter_title": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[2].french_commentary",
+      "text": "Chapitre 3, verset 24",
+      "book": "deuteronomy",
+      "chapter": 3,
+      "verse": 24
+    }
+  ]
 }

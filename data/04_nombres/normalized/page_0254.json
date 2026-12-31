@@ -7,7 +7,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "8",
+      "verse_ref": 8,
       "chapter": 21,
       "latin_quote": null,
       "french_translation": null,
@@ -33,7 +33,7 @@
     },
     {
       "marker": "(c)",
-      "text": "Arnobe, livre 2, Contre les Gentils. Adversus istos noxios, et venenatos colubrorum morsus, remedia sæpe conquiritmus, et protegimur nos laminis, Phylliis, Marsisque vendentibus, etc.",
+      "text": "Arnobe, livre 2, Contre les Gentils. Adversùs ictus noxios, et venenatos colubrorum morsus, remedia sæpe conquirimus, et protegimus nos laminis, Psyllis, Marsisque vendentibus, etc.",
       "tags": [
         "fathers",
         "commentators",
@@ -80,5 +80,12 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "footnotes[2].text",
+      "text": "Adversùs ictus noxios, et venenatos colubrorum morsus, remedia sæpe conquirimus, et protegimus nos laminis, Psyllis, Marsisque vendentibus, etc",
+      "lang": "la"
+    }
+  ]
 }

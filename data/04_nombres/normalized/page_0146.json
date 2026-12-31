@@ -22,7 +22,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "25",
+      "verse_ref": 25,
       "chapter": 11,
       "latin_quote": null,
       "french_translation": null,
@@ -30,15 +30,15 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "26",
+      "verse_ref": 26,
       "chapter": 11,
       "latin_quote": "REMANSERUNT IN CASTRIS DUO VIRI.",
-      "french_translation": "Étant demeurés dans le camp.",
-      "french_commentary": "Ou parce qu'ils n'avaient point été avertis, ou parce que quelques affaires les avaient empêché de se trouver au Tabernacle, ou enfin, ils ne s'y trouvèrent pas, par un esprit d'humilité et de modestie, comme Saül s'absenta de l'assemblée où il devait être élu Roi. Mais l'Esprit de Dieu ne laissa pas de se communiquer à eux, de même qu'aux autres qui étaient présents au Tabernacle. La Tradition avait conservé quelques Prophéties d'Eldad et de Medad, et on les trouve citées dans le Livre d'Hermas, intitulé, le Pasteur. Quelques Hébreux avancent de leur propre autorité, que ces deux Sénateurs étaient frères utérins de Moïse, et fils de Jocabed et d'Élisaphan. D'autres prétendent qu'Amram, père de Moïse, ayant répudié Jocabed, épousa une autre femme, dont il eut Eldad et Medad. Tout cela est aussi assuré, que ce qu'ils disent encore sur le verset 27 que l'enfant qui courut avertir Moïse, que ces deux hommes prophétisaient, était Gersom son fils. Ils ajoutent qu'ils prédisaient la mort de Moïse, et les persécutions de Gog et de Magog. Mais sous le terme de prophétiser, on peut fort bien entendre, qu'ils louaient Dieu, et que par un enthousiasme divin, ils proféraient des discours pleins de piété et de sagesse. La prophétie ne marque pas toujours prédire l'avenir."
+      "french_translation": "Deux de ces hommes étant demeurés dans le camp.",
+      "french_commentary": "Ou parce qu'ils n'avaient point été avertis, ou parce que quelques affaires les avaient empêchés de se trouver au Tabernacle, ou enfin, ils ne s'y trouvèrent pas, par un esprit d'humilité et de modestie, comme Saül s'absenta de l'assemblée où il devait être élu Roi. Mais l'Esprit de Dieu ne laissa pas de se communiquer à eux, de même qu'aux autres qui étaient présents au Tabernacle. La Tradition avait conservé quelques Prophéties d'Eldad et de Medad, et on les trouve citées dans le Livre d'Hermas, intitulé, le Pasteur. Quelques Hébreux avancent de leur propre autorité, que ces deux Sénateurs étaient frères utérins de Moïse, et fils de Jocabed et d'Élisaphan. D'autres prétendent qu'Amram, père de Moïse, ayant répudié Jocabed, épousa une autre femme, dont il eut Eldad et Medad. Tout cela est aussi peu assuré, que ce qu'ils disent encore sur le verset 27 que l'enfant qui courut avertir Moïse, que ces deux hommes prophétisaient, était Gersom son fils. Ils ajoutent qu'ils prédisaient la mort de Moïse, et les persécutions de Gog et de Magog. Mais sous le terme de prophétiser, on peut fort bien entendre, qu'ils louaient Dieu, et que par un enthousiasme divin, ils proféraient des discours pleins de piété et de sagesse. La prophétie ne marque pas toujours prédire l'avenir."
     },
     {
       "commentary_id": 3,
-      "verse_ref": "28",
+      "verse_ref": 28,
       "chapter": 11,
       "latin_quote": "JOSUE… MINISTER MOYSI, ET ELECTUS E PLURIBUS.",
       "french_translation": "Josué serviteur de Moïse, et choisi entre plusieurs autres.",
@@ -54,5 +54,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "verset 27",
+      "book": "numbers",
+      "chapter": 11,
+      "verse": 27
+    }
+  ]
 }

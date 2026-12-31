@@ -7,14 +7,14 @@
     {
       "verse_number": 5,
       "chapter": 21,
-      "latin": "Locutusque contra Deum et Moysen, ait : Cur eduxisti nos de Ægypto, ut moreremur in solitudine ? Deest panis, non sunt aquæ, anima nostra jam nauseat super cibo isto levissimo.",
+      "latin": "Locutúsque contra Deum et Moysen, ait : Cur eduxisti nos de Ægypto, ut moreremur in solitudine ? Deest panis, non sunt aquæ, anima nostra jam nauseat super cibo isto levissimo.",
       "french": "Et il parla contre Dieu, et contre Moïse, en disant : Pourquoi nous avez-vous fait sortir de l'Égypte, pour nous faire mourir dans ce désert ? Le pain nous manque, nous n'avons point d'eau ; cette chétive nourriture nous fait soulever le cœur.",
       "annotations": null
     },
     {
       "verse_number": 6,
       "chapter": 21,
-      "latin": "Quamobrem misit Dominus in populum ignitos serpentes, ad quorum plagas et mortes plurimorum.",
+      "latin": "Quamobrem misit Dominus in populum ignitos serpentes, ad quorum plagas et mortes plurimorum,",
       "french": "C'est pourquoi le Seigneur envoya contre le peuple des serpents, dont la morsure brûlait comme le feu. Et comme plusieurs en furent blessés ou tués,",
       "annotations": null
     }
@@ -34,20 +34,20 @@
       "chapter": 21,
       "latin_quote": "IGNITOS SERPENTES.",
       "french_translation": "Des Serpents brûlants.",
-      "french_commentary": "L'Hébreu à la lettre : ^{(c)} _Des Serpents séraphins_, ou, _des Serpents brûlants_. Car le terme, _séraphim_, signifie, ce qui brûle : d'où vient qu'on a donné le nom de _Séraphim_, à un des neuf chœurs des Anges, à cause de leur ardeur toute de feu. La plupart des Interprètes croient, que sous le nom de Serpents brûlants, Moïse a voulu marquer le _Præster_, qu'on a quelquefois confondu avec le serpent Dipsas ; celui-ci tire son nom de la soif qu'il cause, et il est nommé _Zimaon_ par Moïse, ^{(d)} d'un terme qui signifie la même chose en Hébreu, que _Dipsas_ en Grec, c'est-à-dire la soif. Le nom de _Præster_ signifie proprement la brûlure : ce serpent cause par sa morsure une enflure par tout le corps, et une grande inflammation sur le visage. ^{(e)}\nBochart veut, que le terme de l'original signifie un hydre, ou un chersydre. Ces serpents sont proprement appelés hydres, tandis qu'ils vivent dans l'eau ; et chersydres, lorsque leurs marais étant desséchés, ils sont obligés de vivre hors de l'eau : alors ils sont plus venimeux ; leur morsure cause des inflammations, enflures, douleurs ardentes, meurtrissures, plaies sanguineuses, résolution des membres, vomissements colériques et puants."
+      "french_commentary": "L'Hébreu à la lettre : ^{(c)} _Des Serpents séraphims_, ou, _des Serpents brûlants_. Car le terme, _séraphim_, signifie, ce qui brûle : d'où vient qu'on a donné le nom de _Séraphim_, à un des neuf chœurs des Anges, à cause de leur ardeur toute de feu. La plupart des Interprètes croient, que sous le nom de Serpents brûlants, Moïse a voulu marquer le _Præster_, qu'on a quelquefois confondu avec le serpent Dipsas ; celui-ci tire son nom de la soif qu'il cause, et il est nommé _Zimaon_ par Moïse, ^{(d)} d'un terme qui signifie la même chose en Hébreu, que _Dipsas_ en Grec, c'est-à-dire la soif. Le nom de _Præster_ signifie proprement la brûlure : ce serpent cause par sa morsure une enflure par tout le corps, et une grande inflammation sur le visage. ^{(e)}\nBochart veut, que le terme de l'original signifie un hydre, ou un chersydre. Ces serpents sont proprement appelés hydres, tandis qu'ils vivent dans l'eau ; et chersydres, lorsque leurs marais étant desséchés, ils sont obligés de vivre hors de l'eau : alors ils sont plus venimeux ; leur morsure cause des inflammations, enflures, douleurs ardentes, meurtrissures, plaies fangeuses, résolution des membres, vomissements colériques et puants."
     }
   ],
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "נפשנו קצרה בלחם הקלוקל",
+      "text": "נפשנו קצרה בלחם הקלקל",
       "tags": [
         "hebrew"
       ]
     },
     {
       "marker": "(b)",
-      "text": "Ἐν τῷ ἄρτῳ διακένῳ τωτω.",
+      "text": "Ἐν τῷ ἄρτῳ διακένῳ τούτῳ.",
       "tags": [
         "greek"
       ]
@@ -69,12 +69,19 @@
     },
     {
       "marker": "(e)",
-      "text": "Lucain, livre 9.\nNasidium Marsi cultorem torridus agri\nPercussit Præster : illi rubor igneus ora\nSuccendit, tenditque cutem, percussa figura,\nMíscens cuncta tumor, toto jam corpore major. Humanúmque egressa modum, super omnia membra\nEfflatur sanies, latè tollente venena.",
+      "text": "Lucain, livre 9.\nNasidium Marsi cultorem torridus agri\nPercussit Præster : illi rubor igneus ora\nSuccendit, tendítque cutem, pereunte figurâ,\nMiscens cuncta tumor, toto jam corpore major,\nHumanúmque egressa modum, super omnia membra\nEfflatur sanies, latè tollente veneno.",
       "tags": [
         "classical",
         "latin"
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "footnotes[4].text",
+      "text": "Efflatur sanies, latè tollente veneno",
+      "lang": "la"
+    }
+  ]
 }
