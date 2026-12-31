@@ -183,6 +183,18 @@ Latin of all flagged verses (`vulgate_check.py`) was read on the scan. Applied w
 
 Two stray italic marks fixed (file pages 211, 385).
 
+## Step 8, agent review, first batch (file pages 71-120)
+
+50 pages: 89 agreed, 79 settled by Opus, 13 left, 14 open cards. Cost $6.92. The review had undone the errata
+on file page 115 (« étiez » for « serez »): restored.
+
+Open cards settled here: p. 8 (two), p. 13 (Ésaïe 7:14, 15 et 16; the print's « xv. 16 » does not exist),
+p. 24 (2 Rois 24), p. 26 (Trachonite), p. 27 (doubled Latin quote), p. 34 (Greek καὶ τῷ), p. 40 (Lepidotus),
+p. 43 (full Porphyre note, and a full stop), p. 45 (Herodotus 1.131).
+
+Left as printed: p. 17 (Psaumes 10:9-10), p. 37 (Greek in note (c)), p. 45 (the note says Histoires 5, the quotation
+is from Germania 9).
+
 ## Field changes by commit
 
 ## fe7f91c38 Deuteronomy step 0: page files pass the schema; restore two notes, drop a doubled sentence
