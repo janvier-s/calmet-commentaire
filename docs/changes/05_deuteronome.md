@@ -13,6 +13,15 @@ Read by judgment:
 - p. 340: "de le pratiquer" (the list only says "les, lisez le").
 
 Open:
-- p. 37 and p. 103 (Greek): the notes themselves are garbled; apply in step 3 (πατρίοις, βαθμοί).
 - p. 211 l. 26 "effacez en": not applied. No "en" near that line can go without breaking the sentence.
 - Preface and dissertations (8 entries, pp. xiii-xl): step 7.
+
+## Step 3, footnotes
+Every Greek, Hebrew and Latin note compared with the Vienna print (Sonnet, a second reading, Opus as
+tie-breaker, the rest read by hand). Much of the Greek had been replaced by modern Septuagint or classical
+wording, καὶ by "et", and several notes held their neighbour's text.
+
+Printer's slips given the correct form: p107 (c) ἀλείπταις ; p153 (b) ἀπαραιτήτως ; p364 (b) ἐγκαταλείμματα ;
+p372 (a) זיתך ; p398 (g) תקרא את התורה ; p406 (d) אל אמונה.
+
+Least certain: p217 (a) γειτόνιος (a ligature).
