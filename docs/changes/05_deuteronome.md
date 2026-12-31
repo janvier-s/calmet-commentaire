@@ -37,3 +37,18 @@ Kept against the other reading: p. 299 "contre des parricides" (blurred), p. 347
 
 Not checked: the less likely candidates (448, not sampled), the number differences as a set, and the
 punctuation report (about 1,250 differences, mostly OCR noise). The agent review (step 8) rereads every page.
+
+### Step 4, second pass: the B candidates and punctuation
+
+- All 448 B candidates read by Sonnet on our-side crops of the print (118 flagged), then checked by eye; about 90 applied.
+- Kept against the print, printer slips: p. 75 "Di-zahab" (errata), p. 279 "sont conditionnelles" (errata), "Gaza" for "Naza" (errata),
+  "instructi" (print "instructis"), "laveront" (print "leveront", Latin "lavabunt"), "sentence" (print "sertence").
+- Corrected slip: print "multiplicitet", given "multiplicet". Kept as printed: "possidebitis".
+- Punctuation: 40 differences sampled; a few real swaps of comma, semicolon and colon. Not gone through one by one; left to the step 8 review.
+
+## Step 5: italics
+
+- 179 words in the French verses and 40 commentary spots flagged by the two scripts, read by Sonnet on crops ($0.17), then checked by eye.
+- Supplied words in the verses put in italics (about 30); commentary names put in italics and six wrong italics removed.
+- Not changed, the crop being unclear: p. 414 "nation, dans les", p. 422 "comme les femmes" (type leaning at the page edge).
+- Chapter arguments and lemmas are italic by design and were left.
