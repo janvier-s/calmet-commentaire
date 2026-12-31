@@ -1,6 +1,6 @@
 # 05_deuteronome footnote references that differ from raw_json
 
-70 notes have a number replaced. Check each difference against the scans.
+71 notes have a number replaced. Check each difference against the scans.
 The OCR can put a number in the wrong note. This list excludes the commentary.
 
 | page | note | raw_json (OCR) | our text |
@@ -25,6 +25,7 @@ The OCR can put a number in the wrong note. This list excludes the commentary.
 | 149 | (b) | 3. Reg. XVIII. 8. | 2 Rois 8:8. |
 | 157 | (b) | Exod. xxiv. 1. 2. . . . . 28. | Exode 34:1-2, … 28. |
 | 164 | (e) | Vide ad Num. XVI. XVII. & XVIII. | Voyez Nombres 17:1-10. |
+| 167 | (c) | Levit. XXVI. 4. Donec erubefcat incircumciſa mens eorum. | Lévitique 26:41 Donec erubescat incircumcisa mens eorum. |
 | 175 | (b) | Geneſ. XLIII. 27. & Judic. XIX. 19. | Genèse 42:27 ; Juges 19:19. |
 | 182 | (c) | Voyez ce qu'on a dit ſur la Geneſe xxviii. 19. | Voyez Genèse 28:18. |
 | 187 | (c) | Levit. VIII. 20. | Lévitique 7:20. |

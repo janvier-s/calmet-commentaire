@@ -239,6 +239,10 @@ mean the existing text was right. See [remaining questions](05_deuteronome_quest
   218, 282, 306, 325, 335, 353 and 371. Both roots on 385 read יסף.
   Kept the earlier correction on 406. Retained Greek readings on 206 and 367.
 
+### Approved correction on file 167, printed page 97
+
+Note (c) prints Lévitique 26:4. Corrected to Lévitique 26:41, where the Vulgate reads “Donec erubescat incircumcisa mens eorum”.
+
 ## Field changes by commit
 
 ## fe7f91c38 Deuteronomy step 0: page files pass the schema; restore two notes, drop a doubled sentence

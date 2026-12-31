@@ -6,7 +6,6 @@ The Vienna links use the local archive. Numbers in this table are file and print
 |---|---|
 | [125](file:///Volumes/muzik4djay/commentary/archive/calmet_onb/04_nombres_deuteronome_1709/page_0591.jpg) | 55 | Exode 20:27 does not exist. Calmet discusses Garizim at 20:17, Exodus file 321. |
 | [141](file:///Volumes/muzik4djay/commentary/archive/calmet_onb/04_nombres_deuteronome_1709/page_0607.jpg) | 71 | Two flags on “Minsiens”. The print is clear. The proposed spelling Myusiens needs independent evidence. |
-| [167](file:///Volumes/muzik4djay/commentary/archive/calmet_onb/04_nombres_deuteronome_1709/page_0633.jpg) | 97 | Note (c) prints Lévitique 26:4. “Donec erubescat incircumcisa mens eorum” occurs at 26:41. |
 | [204](file:///Volumes/muzik4djay/commentary/archive/calmet_onb/04_nombres_deuteronome_1709/page_0670.jpg) | 134 | Note (g) clearly prints Pline 33.8. The proposed reversal to 8.33 needs source evidence. |
 | [222](file:///Volumes/muzik4djay/commentary/archive/calmet_onb/04_nombres_deuteronome_1709/page_0688.jpg) | 152 | The food rules printed as 13:15-17 match Deutéronome 12:15-17. Chapter 13 describes a condemned town. |
 | [241](file:///Volumes/muzik4djay/commentary/archive/calmet_onb/04_nombres_deuteronome_1709/page_0707.jpg) | 171 | Note (b), Josephus. The Greek ending in ἀμφισβητημένων is indistinct. Check another copy. |
