@@ -1,6 +1,6 @@
 # 05_deuteronome footnote references that differ from raw_json
 
-68 notes have a number replaced. Check each difference against the scans.
+70 notes have a number replaced. Check each difference against the scans.
 The OCR can put a number in the wrong note. This list excludes the commentary.
 
 | page | note | raw_json (OCR) | our text |
@@ -29,6 +29,7 @@ The OCR can put a number in the wrong note. This list excludes the commentary.
 | 182 | (c) | Voyez ce qu'on a dit ſur la Geneſe xxviii. 19. | Voyez Genèse 28:18. |
 | 187 | (c) | Levit. VIII. 20. | Lévitique 7:20. |
 | 196 | (g) | Deut. XXVIII. 54. 2. Reg. 12. 18. Eccli. IX. 1. Mich. VII. 5. | Deutéronome 28:54 ; 2 Rois 12:8 ; Ecclésiastique 9:1 ; Michée 7:5. |
+| 198 | (f) | Hieron. in Nahum c. 1. & in Iſai. c. 57. | Saint Jérôme, sur Nahum, chapitre 1, et sur Isaïe, chapitre 27. |
 | 205 | (g) | תאו ou תוא dans Iſaïe, _c. 11. 20._ | תאו ou תוא dans Ésaïe 51:20. |
 | 207 | (i) | Vide apud Boch. de anim. ſacr. part. I. l. 2. c. 14. | Voyez dans Bochart, De animalibus sacris, partie 2, livre 2, chapitre 14. |
 | 216 | (a) | Scaliger, in Elench. trihær. l. 18. _Veri Judæi non mendicabant, neque mendicant hodie, propter φιλανλίαν eorum, &c._ V.atab. Vide Buxtorf. Synag. Jud. c. 7. & 38. | Scaliger, dans Elenchus trihæresii, livre 28. Veri Judæi non mendicabant, neque mendicant hodie, propter φιλάλληλον eorum, etc. Vatable. Voyez Buxtorf, Synagogue juive, chapitres 7 et 32. |
@@ -38,13 +39,14 @@ The OCR can put a number in the wrong note. This list excludes the commentary.
 | 230 | (a) | (a) נדבת eft un mot Cald. qui fignifie la même chofe que נדבה en Hebreu. Voyez Exode II. 4. Prov. XXI. 8. c'est-à-dire, la fubftance, ce qui fuffit pour une oblation volontaire. Grot. | מסה est un mot chaldéen qui signifie la même chose que די en Hébreu. Voyez Exode 2:4 Proverbes 30:8 c'est-à-dire, la suffisance, ce qui suffit pour une oblation volontaire. Grotius. |
 | 247 | (a) | Maimonid. Halac. Melachim, c. 3. Vide Schikard. de jure regis, c. 1. | Maïmonide, Halachoth Melachim, chapitre 3. Voyez Schikard, De jure regis, chapitre 2. |
 | 248 | (d) | Josue VIII. 31. Scripsit super lapides Deuteronomium legis Moysi, quod ille digessit coram filiis Israel. | Josué 8:32 Scripsit super lapides Deuteronomium legis Moysi, quod ille digesserat coram filiis Israel. |
+| 256 | (o) | _De civit. l. 7. c. 27._ | La Cité de Dieu, livre 7, chapitre 17. |
 | 279 | (d) | 3. Reg. IX. 2. & 2. Par. VIII. 7. | 3 Rois 9:20-21 ; 2 Paralipomènes 8:7. |
 | 288 | (a) | Vide Num. XXIV. 11. & Prov. XIII. 15. & Jerem. XLIX. 19. | Voyez Nombres 24:21 ; Proverbes 13:15 ; Jérémie 49:19. |
-| 291 | (b) | Exod. XXXIV. 15. Deut. VII. 16. | Exode 34:15 ; Deutéronome 7:3. |
 | 292 | (f) | Iſai. XV. 23. XXII. 12. Jerem. XLVII. 5. XLVIII. 37. Ezech. VII. 18. XXVII. 31. Amos VIII. 10. Mich. I. 16. | Isaïe 15:2, 22:12 Jérémie 47:5, 48:37. Ézéchiel 7:18, 27:31 Amos 8:10 Michée 1:16. |
 | 312 | (f) | Franciſc. Valeſ. de ſacra Philoſoph. c. 21. | François Valès, De la philosophie sacrée, chapitre 25. |
 | 317 | (f) | Exod. XII. 48. Vide & Levit. XXII. 18. & Num. IX. 19. | Exode 12:48 Voir et Lévitique 22:18 et Nombres 9:14. |
 | 320 | (f) | 2. Eſdr. IX. 1. 2. | 2 Esdras 13:1-2. |
+| 327 | (g) | Vide Caſaubon. in Baron. Exercitat. 2. §. 29. & Grot. hic. | Voyez Casaubon, sur Baronius, Exercitation 2, section 19, et Grotius, sur ce passage. |
 | 328 | (b) | Vide Baruch. VI. 42. Herodot. l. 1. c. 199. Lucian. de Dea Syr. Euſeb. Præpar. l. 4. c. 6. Aug. de civit. l. 4. c. 10. Juſtin. l. 18. c. 5. Strabo, l. 8. & 12. Athen. l. 13. c. 6. | Voir Baruch 6:42 ; Hérodote, livres 1 et 2 ; Lucien, De la déesse syrienne ; Eusèbe, Préparation évangélique, livre 4, chapitre 6 ; Saint Augustin, La Cité de Dieu, livre 4, chapitre 10 ; Justin, livre 18, chapitre 5 ; Strabon, livres 8 et 12 ; Athénée, livre 13, chapitre 6. |
 | 333 | (a) | Marc. I. 2. | Marc 10:2. |
 | 336 | (h) | Pallad. apud Pignor. de ſervis, p. 243. Ut ſi aqua copia patiatur, ſuſuram balnearum ſuſcipiant piſtrina, ut ibi formatis aquariis molis, ſine animalium vel hominum labore frumenta frangant. | Palladius, dans Pignorius, Des esclaves, page 248 Ut si aqua copia patiatur, fusuram balnearum suscipiant pistrina, ut ibi formatis aquariis molis, sine animalium vel hominum labore frumenta frangant. |

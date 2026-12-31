@@ -53,7 +53,7 @@ from seam_join import WORDS
 
 OUT = STUDIUM / "exports"
 DECISIONS = ("reference_decisions", "language_decisions")       # a reader's; not the page's text
-CALL = re.compile(r"\^\{(\([a-z&]\))\}")
+CALL = re.compile(r"\^\{(\([a-zſ&]\))\}")
 WORD = re.compile(r"[^\W\d_]+")
 HYPHEN = re.compile(r"([^\W\d_]+)-([^\W\d_]+)")
 

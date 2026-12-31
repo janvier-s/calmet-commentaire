@@ -110,6 +110,12 @@ def test_ids_are_unique_and_stay(key):
     assert jb.build(key) == book                                    # read again: the same file
 
 
+def test_long_s_and_s_call_different_notes():
+    notes = {("i4", "(ſ)"): "i4.ſ", ("i4", "(s)"): "i4.s"}
+    field = jb.Joiner(None, notes).field([("i4", 4, "mort^{(ſ)}. Saint^{(s)}.")])
+    assert [call["note"] for call in field["calls"]] == ["i4.ſ", "i4.s"]
+
+
 @pytest.mark.parametrize("key", FINISHED)
 def test_calls_lead_to_notes_of_their_page(key):
     _, book = made(key)

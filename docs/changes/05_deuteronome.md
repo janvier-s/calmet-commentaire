@@ -208,6 +208,37 @@ Checked these note calls against the Vienna images.
 - File 299, print 229, image 765. The printed footnote labels are reversed.
   Matched Josephus to call (a) and Sopater to (b), moving their tags too.
 
+### Step 8, readings checked after the second and third batches
+
+Resolved 63 disputed or held edits and 42 problem flags. A resolved flag can
+mean the existing text was right. See [remaining questions](05_deuteronome_questions.md).
+
+- Intro 4 and 55 distinguish long ſ from s in both calls and notes. Intro 16
+  (printed xviii) has shifted letters. Matched the hand, ox, adultery, incest,
+  crimes against nature and prostitution to (a) through (f), placed (g) at
+  the dowry, (h) at repudiation, (i) at the menstrual prohibition and (k) at
+  forbidden desires. Retained the printed numbers pending review.
+- Vienna 599–600 and 848–849 confirm repeated text across files 133–134 and
+  382–383. Removed the first copy and the duplicate note (e) on 133.
+  The continuations at 176, 262, 310, 330, 404 and 417 occur once.
+- File 140 restores “De ces grandes tentations”. File 167 removes a repeated
+  phrase and takes the blot after “auparavant” as a full stop. Kept the
+  upright gloss on 170. Separated the gloss from the italic translation on 363.
+- Matched LOQUERIS to 26:5, the continuation on 356 to 26:17-18, HEBAL to
+  27:4 and the order to Joshua on 401–402 to 31:23.
+- Restored the verse 10 pointer on 197, Selden's title on 311 and the Latin
+  quotation on 421. Read Jerome's chapter as 27 on 198, Augustine's as 17
+  on 256 and Casaubon's section as 19 on 327. The printed Augustine citation
+  may itself be wrong. The thanks for food on 150 identify 1 Timothy 4:4.
+- File 200 reads “ce violement”. Modernized “paîtris” to “pétris” on 209.
+  File 360 names the tribe of Joseph. File 393 reads possis with Deut 30:12.
+- Preserved printed Latin variants on 201, 275, 281, 309, 335, 339 and 353.
+  Kept the Vulgate book names on 259, 293 and 396. File 382 points to
+  12:8 because the comment on file 184 discusses ceremonial law in the desert.
+- At 248 (e) read כשבתו. Retained printed Hebrew spellings on 138, 178,
+  218, 282, 306, 325, 335, 353 and 371. Both roots on 385 read יסף.
+  Kept the earlier correction on 406. Retained Greek readings on 206 and 367.
+
 ## Field changes by commit
 
 ## fe7f91c38 Deuteronomy step 0: page files pass the schema; restore two notes, drop a doubled sentence
