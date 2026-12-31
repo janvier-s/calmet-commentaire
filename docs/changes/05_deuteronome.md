@@ -245,7 +245,7 @@ Note (c) prints Lévitique 26:4. Corrected to Lévitique 26:41, where the Vulgat
 
 ### Step 8, second check of the sixteen remaining flags
 
-Nine flags settled on eight pages. The [six remaining readings](05_deuteronome_questions.md)
+Nine flags settled on eight pages. The [five remaining readings](05_deuteronome_questions.md)
 await decisions about the displayed Bible numbers. File and print page numbers follow.
 
 - [141 / 71](file:///Volumes/muzik4djay/commentary/archive/calmet_onb/04_nombres_deuteronome_1709/page_0607.jpg), two flags. Keep “Minsiens”. Both parts of the word are clear.
@@ -284,6 +284,10 @@ await decisions about the displayed Bible numbers. File and print page numbers f
 ### Approved correction on file 125, printed page 55
 
 Corrected Exode 20:27 to Exode 20:17. Calmet discusses the Samaritan altar on Mount Garizim in Exodus file 321. The printed chapter ends at verse 26.
+
+### Approved correction on file 222, printed page 152
+
+Corrected Deutéronome 13:15-17 to 12:15-17. The passage concerns permission to eat meat.
 
 ## Field changes by commit
 

@@ -9,7 +9,7 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
 - [x] Numbers closed; see [the report](../docs/changes/04_nombres.md). Before the next Kraken training, refresh the
   17 training labels that `kraken_set.py audit 04_nombres` lists as changed (8 unmatched).
 - [ ] Deuteronomy (05_deuteronome, branch close-05_deuteronome): step 8 at 361/388. Finish 431 and 433-458, the [open readings](../docs/changes/05_deuteronome_questions.md), samples and step 9.
-  - Confirm displayed numbers on files 222 (13:15-17), 291 (printed 6:16, now 7:16),
+  - Confirm displayed numbers on files 291 (printed 6:16, now 7:16),
     387 (1 Rois 22), 407 (verse 6) and 424 (Psaume 96:8). The links use the matching passages.
   - File 421 (h), 1 Machabées 8:40 remains doubtful. The survivors in 9:40 fit the parallel in 16:8.
     Verify before changing the number. Also check the separate preface file 16 questions.
