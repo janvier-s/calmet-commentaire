@@ -58,11 +58,11 @@ punctuation report (about 1,250 differences, mostly OCR noise). The agent review
   were read again, blind, on the Vienna print ($0.31) and checked against the Vulgate.
 - Corrected (earlier changes that did not hold): p. 73 (b) 18:7, (e) 33:48 (print "XXIII. 48"); p. 84 (e) Exode 8:21;
   p. 87 (d) 10:9-10; p. 164 (e) Nombres 16 ; 17 et 18; p. 182 (c) 28:19; p. 279 (d) 3 Rois 9:21 (print "IX. 2");
-  p. 291 (b) 7:16; p. 388 (b) 9:24; p. 398 (a) Nombres 3 et 4; p. 199 (a) "Ici, et Deutéronome 15:9" (we had Josué);
+  p. 291 (b) 7:3 (revised at step 8); p. 388 (b) 9:24; p. 398 (a) Nombres 3 et 4; p. 199 (a) "Ici, et Deutéronome 15:9" (we had Josué);
   p. 389 (c) Psaume 147:20 (print "CXLVI. 20").
 - Kept as a correction of the print although the print differs: p. 80 (a) 9:23, p. 100 (d) 12:30, p. 123 (a) 3:19,
   p. 149 (b) 2 Rois 8:8, p. 187 (c) 7:20, p. 382 (a) 12:8, p. 404 (a) Deutéronome 4:26 (print "Num. IV. 6").
-- Doubtful, left as printed: p. 189 (c) Exode 12:12; p. 230 (a) Exode 2:4; p. 421 (h) "1 Machabées 8:40" (no such verse);
+- Doubtful, left as printed: p. 189 (c) Exode 12:12; p. 230 (a) Exode 2:4;
   p. 252 (e) Genèse 43:16; p. 438 (a) Jérémie 34:21.
 
 ## Step 7, preface and dissertations (intro pages 1-70)
@@ -73,7 +73,7 @@ clauses and note calls and could not be trusted. Page 6 was broken JSON and was 
 The 8 preface errata of the print are applied. Parts: `03_preface` (1-22), `04_divorce` (22-38), `05_supplices` (38-70).
 
 - The print has two separate notes (ſ) and (s) on some pages: both markers kept, and the schema now allows (ſ).
-- Page 16: the print has note (a) "Deutéronome 35:11" but no call for it, and there is no such verse.
+- Page 16: the print has note (a) "Deutéronome 35:11" without a matching call. Corrected to 25:11 at step 8.
 - Not checked: the footnote references against the Vulgate; the readings were not read a second time.
 
 Plain slips of the print corrected:
@@ -245,8 +245,7 @@ Note (c) prints Lévitique 26:4. Corrected to Lévitique 26:41, where the Vulgat
 
 ### Step 8, second check of the sixteen remaining flags
 
-Nine flags settled on eight pages. The [five remaining readings](05_deuteronome_questions.md)
-await decisions about the displayed Bible numbers. File and print page numbers follow.
+Nine flags settled on eight pages. The [five remaining readings and three preface notes](05_deuteronome_questions.md) were corrected with approval. File and print page numbers follow.
 
 - [141 / 71](file:///Volumes/muzik4djay/commentary/archive/calmet_onb/04_nombres_deuteronome_1709/page_0607.jpg), two flags. Keep “Minsiens”. Both parts of the word are clear.
   [Pausanias 7.2](https://pausanias.symmachus.org/annotations/sentences/7_2.html)

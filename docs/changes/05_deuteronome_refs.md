@@ -1,6 +1,6 @@
 # 05_deuteronome footnote references that differ from raw_json
 
-73 notes have a number replaced. Check each difference against the scans.
+76 notes have a number replaced. Check each difference against the scans.
 The OCR can put a number in the wrong note. This list excludes the commentary.
 
 | page | note | raw_json (OCR) | our text |
@@ -44,6 +44,7 @@ The OCR can put a number in the wrong note. This list excludes the commentary.
 | 256 | (o) | _De civit. l. 7. c. 27._ | La Cité de Dieu, livre 7, chapitre 17. |
 | 279 | (d) | 3. Reg. IX. 2. & 2. Par. VIII. 7. | 3 Rois 9:20-21 ; 2 Paralipomènes 8:7. |
 | 288 | (a) | Vide Num. XXIV. 11. & Prov. XIII. 15. & Jerem. XLIX. 19. | Voyez Nombres 24:21 ; Proverbes 13:15 ; Jérémie 49:19. |
+| 291 | (b) | Exod. XXXIV. 15. Deut. VII. 16. | Exode 34:15 ; Deutéronome 7:3. |
 | 292 | (f) | Iſai. XV. 23. XXII. 12. Jerem. XLVII. 5. XLVIII. 37. Ezech. VII. 18. XXVII. 31. Amos VIII. 10. Mich. I. 16. | Isaïe 15:2, 22:12 Jérémie 47:5, 48:37. Ézéchiel 7:18, 27:31 Amos 8:10 Michée 1:16. |
 | 312 | (f) | Franciſc. Valeſ. de ſacra Philoſoph. c. 21. | François Valès, De la philosophie sacrée, chapitre 25. |
 | 317 | (f) | Exod. XII. 48. Vide & Levit. XXII. 18. & Num. IX. 19. | Exode 12:48 Voir et Lévitique 22:18 et Nombres 9:14. |
@@ -60,6 +61,7 @@ The OCR can put a number in the wrong note. This list excludes the commentary.
 | 369 | (a) | Vide Exod. XV. 26. & Deut. VI. 15. & XXVIII. 60. | Voyez Exode 15:26 ; Deutéronome 7:15 ; 28:60. |
 | 376 | (b) | Jerem. Thren. 11. 20. Ergóne comedent mulieres fructum ſuum, parvulos ad menſuram palmæ? | Lamentations 2:20 Ergóne comedent mulieres fructum suum, parvulos ad mensuram palmæ ? |
 | 382 | (a) | Deut. VIII. 4. | Deutéronome 12:8. |
+| 387 | (b) | Pſal. XVII. 9. & I. Reg. XXII. Job XLI. | Psaume 17:9 et 2 Rois 22, Job 41. |
 | 388 | (b) | Deut. IX. 24. | Deutéronome 4:19. |
 | 392 | (e) | Rom. x. 6. 7. 8. | Romains 10:6-8. |
 | 396 | (b) | Deut. XXVIII. 7. Pſal. CXX. ult. | Deutéronome 28:6 Psaume 120 (ult.). |
@@ -68,6 +70,7 @@ The OCR can put a number in the wrong note. This list excludes the commentary.
 | 412 | (c) | Vide Pſal. LXXX. 17. CXLVII. 14. | Voyez Psaumes 80:17 ; 147:3. |
 | 412 | (e) | Plin. l. 14. c. 19. Vinum potaturus, memento te bibere ſanguinem terræ. | Pline, livre 14, chapitre 15. Vinum potaturus, Rex, memento te bibere sanguinem terræ. |
 | 414 | (d) | _Vide Rom. I. 19. & Tertull. l. 4. contra Marcion. c. 31. Origen. homil. 2. in Exod. & l. 1. in Pſal. 36. & Clem. l. 2. ſtromat. & Theodoret. qu. 41. in Deut. &c._ | Voyez Romains 10:19, Tertullien, Contre Marcion, livre 4, chapitre 31, Origène, Homélie 2 sur l'Exode, et livre 1 sur le Psaume 36, saint Clément d'Alexandrie, Stromates, livre 2, Théodoret, Question 41 sur le Deutéronome, etc. |
+| 421 | (h) | 3. Reg. XXI. 21. 4. Reg. IX. 8. & XIV. 26. I. Macc. VIII. 40. & XVI. 8. & 2. Macc. XII. 11. | 3 Rois 21:21 ; 4 Rois 9:8 ; 14:26 ; 1 Machabées 9:40 ; 16:8 ; 2 Machabées 12:11. |
 | 428 | (d) | Pſal. CXVIII. III. Hæreditatem acquiſivi teſtimonia tua in æternum. | Psaume 118:111 Hæreditate acquisivi testimonia tua in æternum. |
 | 429 | (f) | Vide Geneſ. II. 6. Pſal. I. 5. IX. 19. XLIII. 19. XLIX. 8. & XCI. Prov. XXXI. 1. Iſai. XXII. 4. XII. 28. & XXVIII. 27. | Voyez Genèse 2:6 ; Psaumes 1:5 ; 9:19 ; 43:19 ; 49:8 ; 91 ; Proverbes 31:1 ; Isaïe 23:4 ; 41:28 ; 28:27. |
 | 433 | (e) | Levit. X. 16. Exod. XXVIII. 30. Deut. XVII. 8. 9. & XIX. 17. | Lévitique 10:11 ; Exode 28:30 ; Deutéronome 17:8-9 ; 19:17. |

@@ -83,10 +83,9 @@
     },
     {
       "marker": "(h)",
-      "text": "3 Rois 21:21 ; 4 Rois 9:8 ; 14:26 ; 1 Machabées 8:40 ; 16:8 ; 2 Machabées 12:11.",
+      "text": "3 Rois 21:21 ; 4 Rois 9:8 ; 14:26 ; 1 Machabées 9:40 ; 16:8 ; 2 Machabées 12:11.",
       "tags": [
-        "verse",
-        "bad-ref"
+        "verse"
       ]
     },
     {
@@ -97,21 +96,5 @@
       ]
     }
   ],
-  "book_end_marker": null,
-  "reference_decisions": [
-    {
-      "field": "footnotes[7].text",
-      "text": "1 Machabées 8:40",
-      "why": "Printed 8:40 does not exist. The survivors in 9:40 fit the other citations but the intended number is uncertain.",
-      "aside": "doubtful"
-    },
-    {
-      "field": "footnotes[7].text",
-      "text": "16:8",
-      "why": "The preceding reference names 1 Machabées.",
-      "book": "1-machabees",
-      "chapter": 16,
-      "verse": 8
-    }
-  ]
+  "book_end_marker": null
 }
