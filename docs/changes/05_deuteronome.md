@@ -25,3 +25,15 @@ Printer's slips given the correct form: p107 (c) ἀλείπταις ; p153 (b) 
 p372 (a) זיתך ; p398 (g) תקרא את התורה ; p406 (d) אל אמונה.
 
 Least certain: p217 (a) γειτόνιος (a ligature).
+
+## Step 4, comparison with Vienna
+The likely candidates (473) were read on the image; about 90 fixes, checked on our scan as well. Most were a long s
+misread ("la" for "sa", "font" for "sont"), a few were other words ("veuve" for "vertu", "dîmes" for "décimes").
+Doubled passages removed on pages 207, 328 and 375; two notes cut at a column break restored (109, 322).
+"Sehon" → "Séhon" in the French.
+
+Kept against the other reading: p. 299 "contre des parricides" (blurred), p. 347 "frère" (the print's lemma has
+"père", the Latin is fratris).
+
+Not checked: the less likely candidates (448, not sampled), the number differences as a set, and the
+punctuation report (about 1,250 differences, mostly OCR noise). The agent review (step 8) rereads every page.
