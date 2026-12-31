@@ -8,7 +8,7 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
   for reference counts, the page changes and validation.
 - [x] Numbers closed; see [the report](../docs/changes/04_nombres.md). Before the next Kraken training, refresh the
   17 training labels that `kraken_set.py audit 04_nombres` lists as changed (8 unmatched).
-- [ ] Deuteronomy (05_deuteronome, branch close-05_deuteronome): steps 0-3 done, step 4 mostly
+- [ ] Deuteronomy (05_deuteronome, branch close-05_deuteronome): steps 0-6 done; next step 7 (70 intro pages in raw_json/intro; page_0006.json is broken JSON), then 8 (review) and 9.
   (sample the B candidates and punctuation), then step 5.
 - [x] Italics checked on the scans in Genesis 10:9, 16:13, 20:16 and Exodus 12:41.
   Restored (f) after ISMÆL on Genesis 481. Both scans omit the call for note (c) on
