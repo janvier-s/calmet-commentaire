@@ -99,6 +99,90 @@ Plain slips of the print corrected:
 - intro p. 64: Le git, est une sorte -> Le _git_, est une sorte (git is italic; the print doubles « est, est » (misprint), kept single)
 - intro p. 66: éléphants. ^{(e)} -> éléphants ^{(e)}. (note call position; the period is missing in print (misprint))
 
+## Step 8, checks
+
+Ten random pages read against the Vienna scan showed small errors on several, mostly in the Latin verses, so the
+Latin of all flagged verses (`vulgate_check.py`) was read on the scan. Applied where the print reads as the Vulgate:
+
+- p. 20 (2:14): castrorum, -> castris,
+- p. 25 (3:4): Vastamus -> Vastantes
+- p. 44 (4:28): manibus -> manu
+- p. 51 (5:3): inprasentiarum -> inpræsentiarum
+- p. 63 (6:22): Et edidit -> Fecitque
+- p. 64 (7:1): Gergesæum, -> Gergezæum et,
+- p. 82 (8:19): di pereas. -> dispereas.
+- p. 86 (9:11): foederis. -> fœderis.
+- p. 90 (9:26): perdas -> disperdas
+- p. 90 (9:28): (nothing) -> est
+- p. 95 (10:10): sui -> steti
+- p. 100 (11:4): (nothing) -> et
+- p. 120 (12:23): (nothing) -> et
+- p. 121 (12:30): introeuntessubversæ, -> introëunte subversæ,
+- p. 138 (14:21): (nothing) -> tu
+- p. 152 (15:22): pariter -> similiter
+- p. 166 (17:5): sceleratissimum -> rem sceleratissimam
+- p. 197 (19:9): dupl cabis -> duplicabis
+- p. 226 (21:17): (nothing) -> est; est -> (removed)
+- p. 235 (22:5): fa.it -> facit
+- p. 240 (22:13): (nothing) -> odio
+- p. 287 (27:3): Jordanem -> Jordane
+- p. 296 (28:17): benedictæ -> maledictæ
+- p. 300 (28:32): tradentur -> tradantur; manibus tuis. -> manu tua.
+- p. 304 (28:51): (nothing) -> et; (nothing) -> oleum
+- p. 308 (28:64): (nothing) -> et tu
+- p. 312 (29:7): percussi.us -> percussimus
+- p. 313 (29:14): foedus -> fœdus
+- p. 330 (31:16): terræ, -> in terra,; foedus, -> fœdus,
+- p. 330 (31:19): memoria -> memoriter
+- p. 332 (31:26): (nothing) -> eum; foederis -> fœderis
+- p. 343 (32:19): (nothing) -> sui
+- p. 344 (32:22): (nothing) -> et
+- p. 354 (32:46): in -> (removed)
+- p. 356 (33:2): a. -> .
+- p. 360 (33:7): eris. -> erit.
+- p. 12 (1:34): Clamque -> Cumque
+- p. 23 (2:28): aquan -> aquam
+- p. 33 (3:21): isto -> illo; fecerit -> fecit
+- p. 38 (4:11): eratque -> erantque
+- p. 49 (4:42): confugias -> confugiat
+- p. 60 (6:11): vineas -> vineta
+- p. 61 (6:14): cunctorum -> cunctarum
+- p. 63 (6:23): introducens -> introductis
+- p. 72 (7:24): Traditque -> Tradetque
+- p. 78 (8:8): Terræ -> Terram
+- p. 85 (9:9): acciperan -> acciperem
+- p. 106 (11:18): Ponitis -> Ponite
+- p. 123 (13:2): dixeris -> dixerit
+- p. 134 (14:5): camelopardalem. -> camelopardalum.
+- p. 140 (14:27): Levitæ -> Levites
+- p. 149 (15:18): benedicas -> benedicat
+- p. 160 (16:11): elegeris -> elegerit
+- p. 173 (17:13): tumescat -> intumescat
+- p. 216 (21:2): singularium -> singularum
+- p. 229 (21:21): vesri, -> vestri,
+- p. 230 (21:22): peccaveris -> peccaverit
+- p. 267 (24:9): Memento -> Mementote
+- p. 276 (25:8): faciens, -> facient,
+- p. 278 (25:14): eris -> erit
+- p. 282 (26:12): cunctorum -> cunctarum
+- p. 285 (26:15): coelorum -> cœlorum
+- p. 288 (27:4): transieris -> transieritis; erigis -> erigite; levigabis -> lævigabis
+- p. 292 (27:22): dormis -> dormit
+- p. 292 (27:23): dormis -> dormit
+- p. 294 (28:6): in -> tu
+- p. 294 (28:8): benedictique -> benedicetque
+- p. 297 (28:24): coelum -> cœlo
+- p. 305 (28:54): cubas -> cubat
+- p. 306 (28:57): egreditur -> egrediuntur; fœminum -> feminum
+- p. 312 (29:9): faciatis. -> facitis.
+- p. 352 (32:41): oderant -> oderunt
+- p. 353 (32:42): nudi -> nudati
+- p. 358 (33:4): multitudini -> multitudinis
+- p. 306 (28:56): molliciem -> mollitiem
+- p. 42 (4:23): que -> quæ
+
+Two stray italic marks fixed (file pages 211, 385).
+
 ## Field changes by commit
 
 ## fe7f91c38 Deuteronomy step 0: page files pass the schema; restore two notes, drop a doubled sentence
