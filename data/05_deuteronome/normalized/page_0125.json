@@ -92,5 +92,15 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "Exode, chapitre 20:27",
+      "why": "Printed 20:27 does not exist. Calmet discusses the Samaritan altar at 20:17, Exodus file 321.",
+      "book": "exodus",
+      "chapter": 20,
+      "verse": 17
+    }
+  ]
 }

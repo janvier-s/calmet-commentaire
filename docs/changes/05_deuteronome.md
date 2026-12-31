@@ -243,6 +243,44 @@ mean the existing text was right. See [remaining questions](05_deuteronome_quest
 
 Note (c) prints Lévitique 26:4. Corrected to Lévitique 26:41, where the Vulgate reads “Donec erubescat incircumcisa mens eorum”.
 
+### Step 8, second check of the sixteen remaining flags
+
+Nine flags settled on eight pages. The [seven remaining readings](05_deuteronome_questions.md)
+await decisions about the displayed Bible numbers. File and print page numbers follow.
+
+- [141 / 71](file:///Volumes/muzik4djay/commentary/archive/calmet_onb/04_nombres_deuteronome_1709/page_0607.jpg), two flags. Keep “Minsiens”. Both parts of the word are clear.
+  [Pausanias 7.2](https://pausanias.symmachus.org/annotations/sentences/7_2.html)
+  identifies Myus. Calmet uses “Mysiens” in Exodus file 398. Neither establishes “Myusiens” here.
+- [204 / 134](file:///Volumes/muzik4djay/commentary/archive/calmet_onb/04_nombres_deuteronome_1709/page_0670.jpg), (g). Correct Pline 33.8 to 8.33. The
+  [early Latin edition](https://upload.wikimedia.org/wikipedia/commons/b/b6/C._Plinii_Secundi_historiae_naturalis_libri_XXXVII_%28IA_BIUSante_01575%29.pdf#page=147)
+  places the tragelaphus by the Phasis in VIII, XXXIII.
+- [241 / 171](file:///Volumes/muzik4djay/commentary/archive/calmet_onb/04_nombres_deuteronome_1709/page_0707.jpg), (b). Retain ἀμφισβητημένων with some uncertainty.
+  The second scan in source_images/commentaire/page_0241.png also has compressed type.
+  [Josephus, Against Apion 2.187](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0526.tlg003.perseus-grc2%3A2/)
+  reads ἀμφισβητουμένων in a longer sentence. That edition cannot settle Calmet’s spelling.
+- [243 / 173](file:///Volumes/muzik4djay/commentary/archive/calmet_onb/04_nombres_deuteronome_1709/page_0709.jpg). Correct Grégoire to Augustin, as note (a) indicates.
+  [Augustine, Questions on Deuteronomy](https://www.augustinus.it/latino/questioni_ettateuco/quest_ettateuco_5_libro.htm)
+  has the comparison of excommunication and execution in question 39. Retain the printed
+  question number 38 pending evidence from Calmet’s edition.
+- [342 / 272](file:///Volumes/muzik4djay/commentary/archive/calmet_onb/04_nombres_deuteronome_1709/page_0808.jpg), (c). The oxen and dung occur in
+  [Élien, De la nature des animaux 4.25](https://www.attalus.org/translate/animals4.html).
+  Replaced Histoires variées and its title metadata.
+- [343 / 273](file:///Volumes/muzik4djay/commentary/archive/calmet_onb/04_nombres_deuteronome_1709/page_0809.jpg), (e). Correct 5.6.8 to [Code de Justinien 5.5.8](https://droitromain.univ-grenoble-alpes.fr/Corpus/CJ5.htm).
+  Zeno addresses the marriages of Egyptian men to their brothers’ widows.
+- [356 / 286](file:///Volumes/muzik4djay/commentary/archive/calmet_onb/04_nombres_deuteronome_1709/page_0822.jpg). Restored blessings on Garizim and curses on Hébal
+  in the summary, following 27:12-13 on files 359 and 360.
+- [430 / 360](file:///Volumes/muzik4djay/commentary/archive/calmet_onb/04_nombres_deuteronome_1709/page_0896.jpg), (e). Keep 22000. Nombres 26:14 gives 22200,
+  but Calmet may be rounding his comparison. The type is clear.
+
+### Errata placement check
+
+- File 224, print 154, line 27. The misprint “penpant” occurs after “tous les jours”
+  in the commentary. Both instances in the verse are correctly printed.
+- File 275, print 205. The preposition before “la guerre” is missing twice.
+  Recorded both occurrences separately.
+- Excluded rejected proposals and transcription fixes from the printer’s errata.
+  Explicit contexts distinguish repeated words, including the last גבר in file 306 (h).
+
 ## Field changes by commit
 
 ## fe7f91c38 Deuteronomy step 0: page files pass the schema; restore two notes, drop a doubled sentence

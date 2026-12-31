@@ -1,6 +1,6 @@
 # 05_deuteronome footnote references that differ from raw_json
 
-71 notes have a number replaced. Check each difference against the scans.
+73 notes have a number replaced. Check each difference against the scans.
 The OCR can put a number in the wrong note. This list excludes the commentary.
 
 | page | note | raw_json (OCR) | our text |
@@ -31,6 +31,7 @@ The OCR can put a number in the wrong note. This list excludes the commentary.
 | 187 | (c) | Levit. VIII. 20. | Lévitique 7:20. |
 | 196 | (g) | Deut. XXVIII. 54. 2. Reg. 12. 18. Eccli. IX. 1. Mich. VII. 5. | Deutéronome 28:54 ; 2 Rois 12:8 ; Ecclésiastique 9:1 ; Michée 7:5. |
 | 198 | (f) | Hieron. in Nahum c. 1. & in Iſai. c. 57. | Saint Jérôme, sur Nahum, chapitre 1, et sur Isaïe, chapitre 27. |
+| 204 | (g) | Plin. l. 33. c. 8. | Pline, Histoire naturelle, livre 8, chapitre 33. |
 | 205 | (g) | תאו ou תוא dans Iſaïe, _c. 11. 20._ | תאו ou תוא dans Ésaïe 51:20. |
 | 207 | (i) | Vide apud Boch. de anim. ſacr. part. I. l. 2. c. 14. | Voyez dans Bochart, De animalibus sacris, partie 2, livre 2, chapitre 14. |
 | 216 | (a) | Scaliger, in Elench. trihær. l. 18. _Veri Judæi non mendicabant, neque mendicant hodie, propter φιλανλίαν eorum, &c._ V.atab. Vide Buxtorf. Synag. Jud. c. 7. & 38. | Scaliger, dans Elenchus trihæresii, livre 28. Veri Judæi non mendicabant, neque mendicant hodie, propter φιλάλληλον eorum, etc. Vatable. Voyez Buxtorf, Synagogue juive, chapitres 7 et 32. |
@@ -51,6 +52,7 @@ The OCR can put a number in the wrong note. This list excludes the commentary.
 | 328 | (b) | Vide Baruch. VI. 42. Herodot. l. 1. c. 199. Lucian. de Dea Syr. Euſeb. Præpar. l. 4. c. 6. Aug. de civit. l. 4. c. 10. Juſtin. l. 18. c. 5. Strabo, l. 8. & 12. Athen. l. 13. c. 6. | Voir Baruch 6:42 ; Hérodote, livres 1 et 2 ; Lucien, De la déesse syrienne ; Eusèbe, Préparation évangélique, livre 4, chapitre 6 ; Saint Augustin, La Cité de Dieu, livre 4, chapitre 10 ; Justin, livre 18, chapitre 5 ; Strabon, livres 8 et 12 ; Athénée, livre 13, chapitre 6. |
 | 333 | (a) | Marc. I. 2. | Marc 10:2. |
 | 336 | (h) | Pallad. apud Pignor. de ſervis, p. 243. Ut ſi aqua copia patiatur, ſuſuram balnearum ſuſcipiant piſtrina, ut ibi formatis aquariis molis, ſine animalium vel hominum labore frumenta frangant. | Palladius, dans Pignorius, Des esclaves, page 248 Ut si aqua copia patiatur, fusuram balnearum suscipiant pistrina, ut ibi formatis aquariis molis, sine animalium vel hominum labore frumenta frangant. |
+| 343 | (e) | Cod. Juſtin. l. 5. tit. 6. leg. 8. | Code de Justinien, livre 5, titre 5, loi 8. |
 | 345 | (b) | Num. XXV. 3. | Nombres 27:4. |
 | 347 | (c) | Vide Geneſ. XVI. 11. & Exod. I. 21. | Voyez Genèse 16:2 ; Exode 1:21. |
 | 355 | (a) | Vide Deut. XIII. 17. _Vidiſtis abominationem & ſordes ; id eſt, Idola eorum, &c._ | Voyez Deutéronome 29:17 Vidistis abominationem et sordes ; id est, Idola eorum, etc. |

@@ -75,5 +75,15 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[1].text",
+      "text": "Deutéronome 7:16",
+      "why": "Printed 6:16 and normalized 7:16 do not mention marriage. The prohibition is at 7:3.",
+      "book": "deuteronomy",
+      "chapter": 7,
+      "verse": 3
+    }
+  ]
 }

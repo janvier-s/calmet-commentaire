@@ -323,8 +323,19 @@ def write_errata(vol, progress):
     f = DATA / vol / "errata.json"
     if f.exists():
         hand = [e for e in json.loads(f.read_text(encoding="utf-8")) if e.get("by") == "hand"]
-        same = {(e["page"], e["text"]) for e in hand}
-        found = sorted(hand + [e for e in found if (e["page"], e["text"]) not in same], key=lambda e: (e["page"], e["field"]))
+        # Hand entries can include the book or author while a reader gives only the changed word.
+        def covered(e):
+            for h in hand:
+                if (e["page"], e["field"]) != (h["page"], h["field"]):
+                    continue
+                if e["text"] == h["text"]:
+                    return True
+                old, new = (e[k].rstrip(".") for k in ("printed", "text"))
+                if old and new and old in h["printed"] and h["printed"].replace(old, new, 1) == h["text"]:
+                    return True
+            return False
+
+        found = sorted(hand + [e for e in found if not covered(e)], key=lambda e: (e["page"], e["field"]))
     if found or f.exists():
         rs._atomic_write(f, json.dumps(found, ensure_ascii=False, indent=1) + "\n")
     return found

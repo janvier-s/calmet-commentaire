@@ -202,6 +202,17 @@ def test_errata_added_by_hand_outlive_a_batch(st, monkeypatch):
     assert [e["page"] for e in json.loads(f.read_text())] == [5]
 
 
+def test_hand_reference_covers_shorter_reader_correction_only_in_same_field(st, monkeypatch):
+    monkeypatch.setattr(A, "DATA", st.data)
+    monkeypatch.setattr(A, "DOCS", st.docs)
+    hand = dict(page=186, field=F, printed="Lévitique 26:4", text="Lévitique 26:41", by="hand")
+    (st.data / VOL / "errata.json").write_text(json.dumps([hand]))
+    short = dict(page=186, field=F, printed="26:4.", text="26:41.")
+    other = dict(short, field="footnotes[0].text")
+    monkeypatch.setattr(A, "errata", lambda *args: [short, other])
+    assert A.write_errata(VOL, Progress(st.data)) == [hand, other]
+
+
 def test_opus_is_given_the_verses_in_question(st):
     d, v = st.read(VOL, 186)
     d["commentary"][0]["french_commentary"] = "Voyez Jérémie 31:15. Rachel pleure."

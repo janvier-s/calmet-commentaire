@@ -239,6 +239,14 @@
   "why": "The print reads \"quam dedi tibi in urbibus tuis\", a plain slip for the Vulgate's \"dedit tibi\", as the facing French \"le Seigneur votre Dieu vous aura donnée\" confirms."
  },
  {
+  "page": 204,
+  "field": "footnotes[6].text",
+  "printed": "livre 33, chapitre 8",
+  "text": "livre 8, chapitre 33",
+  "why": "The early Latin edition places the tragelaphus by the Phasis in book VIII, chapter XXXIII. The two numbers were transposed.",
+  "by": "hand"
+ },
+ {
   "page": 205,
   "field": "commentary[1].french_commentary",
   "printed": "Appian",
@@ -261,7 +269,7 @@
  },
  {
   "page": 224,
-  "field": "verses[0].french",
+  "field": "commentary[0].french_commentary",
   "printed": "penpant",
   "text": "pendant",
   "why": "The print's errata list (p. 154).",
@@ -280,6 +288,14 @@
   "printed": "שפתים",
   "text": "שפטים",
   "why": "The print appears to read « שפתים ושטרים » (\"lips\"), a plain misprint: Calmet translates « Des Juges & des Soterims », and Deut. 16:18 has שפטים, so the correction (identical in A and B) is certain."
+ },
+ {
+  "page": 243,
+  "field": "commentary[0].french_commentary",
+  "printed": "Saint Grégoire",
+  "text": "Saint Augustin",
+  "why": "Note (a) names Augustine. His Questions on Deuteronomy, question 39 in the edition checked, contains the quotation on excommunication.",
+  "by": "hand"
  },
  {
   "page": 247,
@@ -348,9 +364,18 @@
  {
   "page": 275,
   "field": "commentary[0].french_commentary",
-  "printed": "la",
-  "text": "à la",
-  "why": "The print has \"obligé à aller la guerre\", the same plain omission of \"à\", which the page prints correctly in \"pour aller à la guerre\"."
+  "printed": "contraindre personne à aller la guerre",
+  "text": "contraindre personne à aller à la guerre",
+  "why": "The same preposition is missing twice on printed page 205, first after “contraindre personne à aller”, then after “obligé à aller”.",
+  "by": "hand"
+ },
+ {
+  "page": 275,
+  "field": "commentary[0].french_commentary",
+  "printed": "obligé à aller la guerre",
+  "text": "obligé à aller à la guerre",
+  "why": "The same preposition is missing twice on printed page 205, first after “contraindre personne à aller”, then after “obligé à aller”.",
+  "by": "hand"
  },
  {
   "page": 275,
@@ -412,6 +437,20 @@
   "why": "The print reads « condamner ceux-ci à rendre aux Israëlites la portion qui leur étoit dûë, comme héritiers du premier-né d'Abraham », a plain slip, since « ceux-ci » are the Israelites being sued by « les descendans d'Ismaël », so the correction to Ismaélites (A and B alike) is certain."
  },
  {
+  "page": 299,
+  "field": "footnotes[0].text",
+  "printed": "Sopater, dans Grotius. ὁ νόμος τοῦτο εἰδὼς ὡς εἰλικρινὴς γένοιτ' ἂν δικαστὴς ὁ πατὴρ, τοῦτο προσέταξε.",
+  "text": "Josèphe, Antiquités judaïques, livre 16, chapitre 17.",
+  "why": "The body has \"Joseph (a) nous apprend\", so note a must be \"Joseph. Antiq. l. 16. c. 17.\"; the print plainly swapped the labels by marking it (b)."
+ },
+ {
+  "page": 299,
+  "field": "footnotes[1].text",
+  "printed": "Josèphe, Antiquités judaïques, livre 16, chapitre 17.",
+  "text": "Sopater, dans Grotius. ὁ νόμος τοῦτο εἰδὼς ὡς εἰλικρινὴς γένοιτ' ἂν δικαστὴς ὁ πατὴρ, τοῦτο προσέταξε.",
+  "why": "The body's (b) follows \"ni plus équitable qu'un pere, dans le châtiment des fautes de son enfant\", which is the sense of \"Sopater apud Grot.\", misprinted as (a)."
+ },
+ {
   "page": 300,
   "field": "commentary[2].french_commentary",
   "printed": "qu'il",
@@ -470,6 +509,22 @@
   "why": "The print appears to read « ורחב », a plain misprint for « ורכב » (Deut. 24:6), which Calmet himself renders « & le chariot »; A and B give the same certain correction."
  },
  {
+  "page": 342,
+  "field": "footnotes[2].text",
+  "printed": "Histoires variées",
+  "text": "De la nature des animaux",
+  "why": "Aelian describes the oxen on the threshing floor in De natura animalium 4.25.",
+  "by": "hand"
+ },
+ {
+  "page": 343,
+  "field": "footnotes[4].text",
+  "printed": "livre 5, titre 6, loi 8",
+  "text": "livre 5, titre 5, loi 8",
+  "why": "The law of Zeno on Egyptians marrying the widows of their brothers is Codex Iustinianus 5.5.8.",
+  "by": "hand"
+ },
+ {
   "page": 346,
   "field": "footnotes[1].text",
   "printed": "abominanda Veneris,",
@@ -489,6 +544,14 @@
   "printed": "EN",
   "text": "ET DOMINUS",
   "why": "The print's errata list (p. 285).",
+  "by": "hand"
+ },
+ {
+  "page": 356,
+  "field": "chapter_summary",
+  "printed": "les malédictions sur la montagne de Garizim, et les bénédictions sur le mont Hébal",
+  "text": "les bénédictions sur la montagne de Garizim, et les malédictions sur le mont Hébal",
+  "why": "The summary reverses the blessings and curses in Deuteronomy 27:12-13 on files 359 and 360.",
   "by": "hand"
  },
  {

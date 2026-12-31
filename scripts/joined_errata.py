@@ -33,6 +33,17 @@ CONTEXT = {
     ("04_nombres", 346, "premier"): ("Quant au ", " point"),
     ("04_nombres", 403, "et"): ("Philistins ", " l'Égypte"),
     ("04_nombres", 411, "mille"): ("au-delà des ", " coudées"),
+    ("05_deuteronome", 104, "un"): ("comme ", " paradis terrestre"),
+    ("05_deuteronome", 155, "la montagne"): ("toujours sur ", " pendant"),
+    ("05_deuteronome", 224, "pendant"): ("jours, ", " cette Fête"),
+    ("05_deuteronome", 253, "les"): ("les Prêtres et ", " Lévites"),
+    ("05_deuteronome", 300, "qui"): ("le mari ", " l'a quittée"),
+    ("05_deuteronome", 306, "גבר"): ("ילבש ", " שמלת"),
+    ("05_deuteronome", 329, "une"): ("contre ", " brebis"),
+    ("05_deuteronome", 396, ":"): ("il leur dit ", " J'ai"),
+    ("05_deuteronome", 397, "a"): ("le Seigneur ", " promise"),
+    ("05_deuteronome", 401, "quam"): ("terram, ", " ei pollicitus"),
+    ("05_deuteronome", 432, "à"): ("non seulement ", " ce qui arriva"),
 }
 
 
