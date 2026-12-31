@@ -11,7 +11,7 @@ first edition was read for all of Numbers and used as a second witness.
 - **Text:** words, punctuation, italics and names compared with the Vienna copy. Dropped words restored, a modern
   remark that was never Calmet's removed, a doubled phrase on 333 removed, verses copied onto 269 removed,
   and a garbled quotation on 299 put right.
-- **Printer's errors:** 130 listed in `data/04_nombres/errata.json`. Three corrections from the volume's own errata list
+- **Printer's errors:** 131 listed in `data/04_nombres/errata.json`. Three corrections from the volume's own errata list
   (139, 261, 291) had been lost in the Vienna comparison and were put back.
 
 ## Agent review

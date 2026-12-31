@@ -117,6 +117,5 @@ Every reading below is as printed, unless it says otherwise.
 - [ ] 355 (a): the Samaritan Greek "πελάσας ἐπισχέσεως" is not certain. 424 (c): "chapitre 18" cannot be seen on the
   Vienna copy, where the end of the note is blank.
 - [ ] 70: the print has PANES SEMPER IN EO ERUNT; the Vulgate has "in ea".
-- [ ] 288: "Balaam conduisit Balak sur ces hauteurs", as printed; the story has Balak leading Balaam.
 - [ ] 174: the Psalm number in the note printed as 91:1 is badly inked on our scan (90:1?).
 - [ ] 284: "dans tout ce que le monde voit"; one reading of the scan gives "dans ce que tout ce que".
