@@ -11,12 +11,11 @@ end.
 **Decide yourself** whatever the scans, the Vulgate or the rules below settle. **Stop and ask** when:
 - the two scans disagree, or neither can be read, and the choice changes the meaning;
 - following the print would break a rule below, or the print looks wrong and nothing settles it;
-- a step would spend money beyond the review's first batch (step 8), delete something that is not in
-  git, merge into `main`, close a GitHub issue, publish or post.
+- a step would delete something that is not in git, merge into `main`, close a GitHub issue, publish or post.
 
 **No need to ask** (settled by the user, December 2026): correcting a plain slip of the print, words
-included (`Héros` for `Hérauts`), as long as it is listed; the introduction; the review's first batch and
-its `--write`; pushing the book's own branch.
+included (`Héros` for `Hérauts`), as long as it is listed; the introduction; the model calls the steps need
+(note sheets, the whole agent review and its `--write`); pushing the book's own branch.
 
 Ask in plain chat text, never in a pop-up question box: the user may not see it in a terminal tab. Ask
 once, with all the open questions together, and go on with whatever does not depend on the answer.
@@ -109,7 +108,7 @@ python3 close_book/refs.py $W/refs.json   # reference notes whose numbers or nam
 
 Reading hundreds of crops in the main session is the dearest way to do this. Send the sheets or strips to
 Sonnet with `claude -p` and `FORCE_PROMPT_CACHING_5M=1`, in small images, and open only what it flags
-(all of Numbers' notes cost $1.58 that way). Run one small batch first and say what it cost.
+(all of Numbers' notes cost $1.58 that way).
 
 Each sheet shows the print with our text under it. Read about 8 notes at a time; enlarge every doubtful
 one before changing it (crop the image tighter). `<kind>.json` lists the notes whose place was not found:
@@ -237,12 +236,12 @@ review_book --write --limit 50 --jobs 6
 python3 agent_review.py status "$CALMET_BOOK"
 ```
 
-Read the whole diff and check the cards below. Report confirmed errors per page, wrong changes
-undone and estimated remaining cost. Ask once before continuing unless the user already approved the rest.
+Read the whole diff and check the cards below. Report confirmed errors per page and wrong changes
+undone, then go on with the rest.
 
 ### Resume and verify coverage
 
-After approval run `review_book --write --jobs 6`. Repeat it after a quota reset in the same checkout.
+Then run `review_book --write --jobs 6`. Repeat it after a quota reset in the same checkout.
 In a new shell restore the setup and function above. Keep the same readers and judge unless the user
 requests a switch. The command skips applied pages and fills gaps. Avoid `--again` for retries.
 Exodus reached p. 437 with pp. 432, 435 and 436 still missing.
