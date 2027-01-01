@@ -946,6 +946,16 @@ The scan comparison (ocr_gaps.py, verse_italics.py) and the leftover candidates 
 - About 45 wrong words corrected, among them Calmet's own forms that had been modernized away ("violement", "efficace", "milles d'Israël", "en delà").
 - Italics set or removed on about 25 passages, in the commentary and for supplied words in verses.
 
+## Step 7, preface, table and dissertations
+
+57 pages read on the page images by Sonnet and Opus separately, then compared; `raw_json/intro` was only a draft, and it had no text for the start of the dissertation on the sun (page 12). Opus's version is the base (it keeps the print's capitals); the real differences were settled on the images. The table (pages 11-12) was read the same way. No errata for the preface were found.
+
+Printer's slips given their correct form: "2 Esdras 8:32" → 7:32 (p. 8); "Josué 13:9" → 12:9 (p. 43); "Amos 4:2" → 6:2 (p. 52); "Ammien 22:33" → 22:14 (p. 53); "Maca" → "Maaca" (p. 54); "avec peste" → "avec perte" (p. 60).
+
+Kept as printed and linked to the place meant: p. 57 "Les Septante Par. XXXIII. 9" (the link goes to Isaïe 33:9).
+
+`join_book.py` now names the fields of table entries, so decisions can be placed on them.
+
 ## Step 6, open references and doubtful Latin
 
 - 86 references settled by reading, 3 set aside as other works; 0 left to read. 50 random links checked (seed 20270101, order of the joined export): all right.
