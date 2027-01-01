@@ -19,7 +19,7 @@
       "chapter": 14,
       "latin_quote": "NON VOS INCIDETIS.",
       "french_translation": "Ne vous faites point d'incisions.",
-      "french_commentary": "Vous ne vous déchirerez point le visage ou la poitrine dans le deuil, comme il était assez ordinaire aux peuples barbares et infidèles, ^{(b)} qui n'avaient point d'autre espérance après cette vie, et qui permettaient à leur douleur, tout ce que la passion lui inspirait. Voyez ce qu'on a dit sur le Lévitique 19:28 On peut aussi l'entendre, des incisions qu'on se faisait en l'honneur de quelques Divinités profanes. Les Hébreux ont toujours pratiqué les cérémonies ordinaires du deuil pour leurs morts, de même que leurs voisins ; mais la Loi leur interdit les incisions en l'honneur du Mort, c'est-à-dire, en l'honneur d'Osiris, ou d'Adonis, qu'on pleurait comme un mort, ainsi que nous le montrons dans la Dissertation sur Chamos.\nLes Septante, ^{(c)} dans la plupart des exemplaires, ne sont point différents de la Vulgate ; mais les anciens Pères, comme Théodoret, et Saint Cyrille, et les exemplaires du Vatican, lisent : ^{(d)} _Vous ne vous purifierez point, et vous ne vous rendrez pas chauve entre les yeux, pour un mort ;_ ce qui ne peut s'entendre que de quelques purifications superstitieuses ; puisque la Loi ordonne des purifications, pour ceux qui ont assisté aux funérailles.\nLe terme Hébreu ^{(e)} peut signifier à la lettre : _Vous n'irez point en troupe_ ; ce qui marque apparemment la manière ancienne dont les Égyptiens, les Babyloniens, et d'autres peuples faisaient leur deuil. ^{(f)} Ils allaient par troupes, et en cérémonies dans les rues, et dans les places publiques, pour pleurer leurs morts, comme il se pratique encore aujourd'hui dans plusieurs endroits de l'Orient et de la Grèce. Mais souvent aussi, le même terme de l'original, se prend pour, _se couper, se faire des incisions_, soit dans le deuil, ^{(g)} soit dans d'autres cérémonies profanes, pour apaiser les Dieux, comme le pratiquaient les Prêtres de Baal, qu'Achab avait assemblés sur le Mont-Carmel pour y sacrifier. ^{(h)}"
+      "french_commentary": "Vous ne vous déchirerez point le visage ou la poitrine dans le deuil, comme il était assez ordinaire aux peuples barbares et infidèles, ^{(b)} qui n'avaient point d'autre espérance après cette vie, et qui permettaient à leur douleur, tout ce que la passion lui inspirait. Voyez ce qu'on a dit sur le Lévitique 19:28. On peut aussi l'entendre, des incisions qu'on se faisait en l'honneur de quelques Divinités profanes. Les Hébreux ont toujours pratiqué les cérémonies ordinaires du deuil pour leurs morts, de même que leurs voisins ; mais la Loi leur interdit les incisions en l'honneur du Mort, c'est-à-dire, en l'honneur d'Osiris, ou d'Adonis, qu'on pleurait comme un mort, ainsi que nous le montrons dans la Dissertation sur Chamos.\nLes Septante, ^{(c)} dans la plupart des exemplaires, ne sont point différents de la Vulgate ; mais les anciens Pères, comme Théodoret, et Saint Cyrille, et les exemplaires du Vatican, lisent : ^{(d)} _Vous ne vous purifierez point, et vous ne vous rendrez pas chauve entre les yeux, pour un mort ;_ ce qui ne peut s'entendre que de quelques purifications superstitieuses ; puisque la Loi ordonne des purifications, pour ceux qui ont assisté aux funérailles.\nLe terme Hébreu ^{(e)} peut signifier à la lettre : _Vous n'irez point en troupe_ ; ce qui marque apparemment la manière ancienne dont les Égyptiens, les Babyloniens, et d'autres peuples faisaient leur deuil. ^{(f)} Ils allaient par troupes, et en cérémonies dans les rues, et dans les places publiques, pour pleurer leurs morts, comme il se pratique encore aujourd'hui dans plusieurs endroits de l'Orient et de la Grèce. Mais souvent aussi, le même terme de l'original, se prend pour, se couper, se faire des incisions, soit dans le deuil, ^{(g)} soit dans d'autres cérémonies profanes, pour apaiser les Dieux, comme le pratiquaient les Prêtres de Baal, qu'Achab avait assemblés sur le Mont-Carmel pour y sacrifier. ^{(h)}"
     },
     {
       "commentary_id": 3,
@@ -33,14 +33,14 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "בניס אתם ליהוה",
+      "text": "בנים אתם ליהוה",
       "tags": [
         "hebrew"
       ]
     },
     {
       "marker": "(b)",
-      "text": "1 Thessaloniciens 4:13 Ut non contristemini, sicut et cæteri qui spem non habent.",
+      "text": "1 Thessaloniciens 4:12 Ut non contristemini, sicut et cæteri qui spem non habent.",
       "tags": [
         "verse",
         "latin"
@@ -48,28 +48,28 @@
     },
     {
       "marker": "(c)",
-      "text": "Ἡ κοφθήσεσθε.",
+      "text": "οὐ κοφθήσεσθε.",
       "tags": [
         "greek"
       ]
     },
     {
       "marker": "(d)",
-      "text": "Ἡ φθείρεσθε.",
+      "text": "οὐ φοιβήσεσθε.",
       "tags": [
         "greek"
       ]
     },
     {
       "marker": "(e)",
-      "text": "לא תתגדד",
+      "text": "לא התגדד",
       "tags": [
         "hebrew"
       ]
     },
     {
       "marker": "(f)",
-      "text": "Voyez Genèse 3.",
+      "text": "Voyez ce qu'on a dit sur la Genèse 50:3.",
       "tags": [
         "verse"
       ]
@@ -90,5 +90,15 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[1].text",
+      "text": "1 Thessaloniciens 4:12",
+      "book": "1-thessalonians",
+      "chapter": 4,
+      "verse": 13,
+      "why": "Printed 1 Thessaloniciens 4:12. The local Vulgate has Ut non contristemini at verse 13."
+    }
+  ]
 }

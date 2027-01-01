@@ -32,7 +32,7 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "Abenexra, Hiscuni, Sa, etc.",
+      "text": "Abenezra, Hiscuni, Sa, etc.",
       "tags": [
         "rabbis"
       ]
@@ -49,19 +49,28 @@
       "text": "Psaume 147:20 Non fecit taliter omni nationi, et judicia sua non manifestavit eis.",
       "tags": [
         "verse",
-        "versions",
         "latin",
         "bad-ref"
       ]
     },
     {
       "marker": "(d)",
-      "text": "והנסתרת ליהוה אלהינו והנגלת לנו ולבנינו",
+      "text": "הנסתרות ליהוה אלהינו והנגלות לנו",
       "tags": [
         "hebrew"
       ]
     }
   ],
   "book_end_marker": null,
-  "chapter_title": null
+  "chapter_title": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[2].text",
+      "text": "Psaume 147:20",
+      "book": "psalms",
+      "chapter": 147,
+      "verse": 9,
+      "why": "Psaume 147:20 refers to Non fecit taliter omni nationi in Vulgate numbering."
+    }
+  ]
 }

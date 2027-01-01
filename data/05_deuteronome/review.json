@@ -1,10 +1,106 @@
 {
  "false_positives": {
+  "05_deuteronome/0071/lemma_unknown_word/38164820": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: HAZEROT in “TRANS JORDANEM, IN SOLITUDINE CAMPESTRI, CONTRA MARE RUBRUM,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 71
+  },
+  "05_deuteronome/0071/ocr_gap/a7789c1f": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_gap",
+   "msg": "A whole note missing? The scan has, after “…E LITTÉRAL SUR LE DEUTÉRONOME.”: “CHAFITNE PREMIER.”",
+   "page": 71
+  },
+  "05_deuteronome/0071/ocr_word/c71a797e": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “doux” where the text has “douze”",
+   "page": 71
+  },
+  "05_deuteronome/0074/no_translation/422be31a": {
+   "book_dir": "05_deuteronome",
+   "kind": "no_translation",
+   "msg": "Note 4 (℣ 1): latin_quote “TOPHEL.” has no french_translation; the comment starts “Autre ville inconnue. Quelques-uns^{(d)} veulent qu'elle ait…”: the translation run into the commentary?",
+   "page": 74
+  },
+  "05_deuteronome/0074/no_translation/eb43eb7a": {
+   "book_dir": "05_deuteronome",
+   "kind": "no_translation",
+   "msg": "Note 5 (℣ 1): latin_quote “LABAN.” has no french_translation; the comment starts “Nous ne trouvons rien de cette ville, non plus que de _Hazer…”: a name Calmet leaves untranslated?",
+   "page": 74
+  },
+  "05_deuteronome/0074/ocr_word/a9d183fc": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “plaire” where the text has “plaine”",
+   "page": 74
+  },
+  "05_deuteronome/0075/lemma_unknown_word/128dd1a8": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: SEHIR, BARNÉ in “UNDECIM DIEBUS DE HOREB PER VIAM MONTIS SEHIR, USQUE AD CADE”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 75
+  },
+  "05_deuteronome/0075/lemma_unknown_word/8c98bbed": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: ASTAROT in “IN ASTAROT, ET IN EDRAI.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 75
+  },
+  "05_deuteronome/0076/ocr_word/4afae9e2": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “de” where the text has “du”",
+   "page": 76
+  },
+  "05_deuteronome/0077/ocr_word/8545e229": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “12” where the text has “18”",
+   "page": 77
+  },
   "05_deuteronome/0078/hebrew_in_translation/f63d2367": {
    "book_dir": "05_deuteronome",
    "kind": "hebrew_in_translation",
    "msg": "“Septante” in the translation of “L'HÉBREU : SAGES ET CONNUS.”: “Les Septante : Des hommes sages et intelligents.…”: commentary or a variant run into the translation?",
    "page": 78
+  },
+  "05_deuteronome/0078/lemma_unknown_word/f76438bd": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: HÉBREU, SAGES, CONNUS in “L'HÉBREU : SAGES ET CONNUS.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 78
+  },
+  "05_deuteronome/0080/ocr_word/f0235882": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “char” where the text has “chair”",
+   "page": 80
+  },
+  "05_deuteronome/0084/lemma_unknown_word/ac831bf7": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: SEHIR in “DE SEHIR USQUE HORMA.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 84
+  },
+  "05_deuteronome/0085/lemma_unknown_word/33027329": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: SEDISTIS, BARNE in “SEDISTIS IN CADES-BARNE MULTO TEMPORE.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 85
+  },
+  "05_deuteronome/0087/lemma_unknown_word/efa6f53c": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: ELAT, ASION, GABER in “PER VIAM CAMPESTREM DE ELAT, ET DE ASION-GABER.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 87
+  },
+  "05_deuteronome/0087/ocr_word/f2cce502": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “Id” where the text has “d”",
+   "page": 87
   },
   "05_deuteronome/0088/ocr_italic/f179e5c4": {
    "book_dir": "05_deuteronome",
@@ -12,16 +108,94 @@
    "msg": "The scan prints “qu'ils” in italics; the text has it in roman",
    "page": 88
   },
+  "05_deuteronome/0091/lemma_unknown_word/8414c824": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: HORRÆOS in “HORRÆOS.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 91
+  },
+  "05_deuteronome/0092/lemma_unknown_word/746a6d58": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CADEMOT in “DE SOLITUDINE CADEMOT.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 92
+  },
+  "05_deuteronome/0093/first_no_lemma/66841b82": {
+   "book_dir": "05_deuteronome",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“La ville de Cademot pouvait être au deçà de ce fle…”) has no latin_quote or french_translation, but the page before ends a sentence (…ue ce désert était au delà de ce fleuve.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 93
+  },
+  "05_deuteronome/0099/lemma_unknown_word/0647c6fd": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: RABBAT in “MONSTRATUR LECTUS EJUS FERREUS, QUI EST IN RABBAT.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 99
+  },
+  "05_deuteronome/0101/lemma_unknown_word/07851ac8": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: AVOTH in “VOCAVIT EX NOMINE SUO BASAN, AVOTH-JAIR … USQUE IN PRÆSENTEM”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 101
+  },
+  "05_deuteronome/0102/ocr_both/c6aca432": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “pour” where the text has “par”",
+   "page": 102
+  },
+  "05_deuteronome/0102/ocr_both/d985dae5": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “pour” where the text has “par”",
+   "page": 102
+  },
+  "05_deuteronome/0102/ocr_gap/c1ba0abc": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_gap",
+   "msg": "The scan has “de celui qui leur a donné ce nom, sur le Livre des Juges, chapitre x. verset” after “…villes que je vous ai données,”",
+   "page": 102
+  },
   "05_deuteronome/0109/hebrew_in_translation/55790f29": {
    "book_dir": "05_deuteronome",
    "kind": "hebrew_in_translation",
    "msg": "“ou” in the translation of “MASCULI VEL FOEMINÆ SIMILITUDINEM.”: “Quelque figure d'homme ou de femme.…”: commentary or a variant run into the translation?",
    "page": 109
   },
+  "05_deuteronome/0109/lemma_unknown_word/00448d8c": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: FOEMINÆ in “MASCULI VEL FOEMINÆ SIMILITUDINEM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 109
+  },
+  "05_deuteronome/0110/ocr_both/5ed399de": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “de” where the text has “le”",
+   "page": 110
+  },
+  "05_deuteronome/0110/ocr_word/226df559": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “rein” where the text has “remuent”",
+   "page": 110
+  },
+  "05_deuteronome/0111/ocr_gap/5b67829f": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_gap",
+   "msg": "The scan has “chapitre xXIX. verset” after “…n peuple. Voyez le Deutéronome”",
+   "page": 111
+  },
   "05_deuteronome/0119/hebrew_in_translation/76fbdcfb": {
    "book_dir": "05_deuteronome",
    "kind": "hebrew_in_translation",
    "msg": "“ou” in the translation of “ANTE UNUM AUT ALTERUM DIEM.”: “Un ou deux jours auparavant.…”: commentary or a variant run into the translation?",
+   "page": 119
+  },
+  "05_deuteronome/0119/lemma_unknown_word/121e021e": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: RAMOT in “RAMOT IN GALAAD.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
    "page": 119
   },
   "05_deuteronome/0120/ocr_italic/b3619b62": {
@@ -36,11 +210,47 @@
    "msg": "The scan prints “venir tout le peuple d'Israël” in italics; the text has it in roman",
    "page": 121
   },
+  "05_deuteronome/0124/lemma_unknown_word/26c9b66a": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: SERVARES, SABBATHI in “IDCIRCO PRÆCEPIT TIBI UT SERVARES DIEM SABBATHI.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 124
+  },
+  "05_deuteronome/0125/agent_differ/7a976b13": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. commentary[2].french_commentary où",
+   "page": 125
+  },
   "05_deuteronome/0125/no_translation/83f7c1f8": {
    "book_dir": "05_deuteronome",
    "kind": "no_translation",
    "msg": "Note 2 (℣ 22): latin_quote “HÆC VERBA, ETC.” has no french_translation; the comment starts “Avant ce verset, le Samaritain met ici une longue addition, …”: the translation run into the commentary?",
    "page": 125
+  },
+  "05_deuteronome/0125/ocr_gap/507fe44d": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_gap",
+   "msg": "The scan has “xx. verset” after “…ddition, sur l'Exode, chapitre”",
+   "page": 125
+  },
+  "05_deuteronome/0138/agent_differ/ce3e1e48": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. footnotes[2].text לשניו",
+   "page": 138
+  },
+  "05_deuteronome/0138/ocr_word/08acf3fe": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “sçautez” where the text has “saurez”",
+   "page": 138
+  },
+  "05_deuteronome/0144/ocr_word/608be96d": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “te” where the text has “ce”",
+   "page": 144
   },
   "05_deuteronome/0147/hebrew_in_translation/0413bb14": {
    "book_dir": "05_deuteronome",
@@ -48,10 +258,34 @@
    "msg": "“ou” in the translation of “SICUT ERUDIT FILIUM SUUM HOMO.”: “Comme un père instruit son fils, ou, comme il le châtie. ^{(g)}…”: commentary or a variant run into the translation?",
    "page": 147
   },
+  "05_deuteronome/0148/ocr_unscanned/2c3e9a70": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_unscanned",
+   "msg": "The scan does not have “dureté et d'une solidité égale à celle du fer. Ésaïe^{(c)} décrivant le bonheur ”",
+   "page": 148
+  },
+  "05_deuteronome/0148/ocr_unscanned/9d9283e4": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_unscanned",
+   "msg": "The text runs on past the scan's page: “une dureté et d'une solidité égale à celle du fer. Ésaïe^{(c)} décrivant le bonh” (the next page's?)",
+   "page": 148
+  },
+  "05_deuteronome/0150/agent_differ/16e1bafa": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Edited by hand. The proposed wording was not used. footnotes[0].text et Timothée",
+   "page": 150
+  },
   "05_deuteronome/0150/ocr_italic/1af7c57d": {
    "book_dir": "05_deuteronome",
    "kind": "ocr_italic",
    "msg": "The scan prints “d'argent” in italics; the text has it in roman",
+   "page": 150
+  },
+  "05_deuteronome/0150/ocr_word/ad33f5bd": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “min” where the text has “main”",
    "page": 150
   },
   "05_deuteronome/0152/no_translation/5de22f02": {
@@ -60,11 +294,41 @@
    "msg": "Note 3 (℣ 19): latin_quote “SI SECUTUS FUERIS DEOS ALIENOS… ECCE NUNC PRÆDICO ” has no french_translation; the comment starts “L'Hébreu est beaucoup plus fort : _J'atteste aujourd'hui con…”: a translation lost?",
    "page": 152
   },
+  "05_deuteronome/0155/lemma_unknown_word/bda334f7": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CONTENDISTIS in “SEMPER ADVERSUS DOMINUM CONTENDISTIS.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 155
+  },
+  "05_deuteronome/0156/lemma_unknown_word/cdc96f47": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: VIDISSEMQUE in “VIDISSEMQUE PECCASSE VOS DOMINO.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 156
+  },
+  "05_deuteronome/0160/ocr_both/08403fee": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “dont” where the text has “donc”",
+   "page": 160
+  },
   "05_deuteronome/0163/no_translation/16f44e00": {
    "book_dir": "05_deuteronome",
    "kind": "no_translation",
    "msg": "Note 2 (℣ 6): latin_quote “IN MOSERA, UBI AARON MORTUUS EST.” has no french_translation; the comment starts “Nous lisons dans le Livre des Nombres, qu'Aaron mourut sur l…”: the translation run into the commentary?",
    "page": 163
+  },
+  "05_deuteronome/0165/ocr_word/86d6ce80": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “émit” where the text has “était”",
+   "page": 165
+  },
+  "05_deuteronome/0166/lemma_unknown_word/4da7b84d": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CIRCUMCIDITE in “CIRCUMCIDITE IGITUR PRÆPUTIUM CORDIS VESTRI.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 166
   },
   "05_deuteronome/0168/hebrew_in_translation/f9522058": {
    "book_dir": "05_deuteronome",
@@ -72,11 +336,71 @@
    "msg": "“ou” in the translation of “IPSE LAUS TUA.”: “Il est votre gloire, ou votre louange.…”: commentary or a variant run into the translation?",
    "page": 168
   },
+  "05_deuteronome/0168/ocr_word/7c7fa613": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “voire” where the text has “votre”",
+   "page": 168
+  },
+  "05_deuteronome/0171/first_no_lemma/e290b59d": {
+   "book_dir": "05_deuteronome",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Nous suppléons, _vous le savez,_ du verset 2 sans …”) has no latin_quote or french_translation, but the page before ends a sentence (…omme vous le savez _encore aujourd'hui._): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 171
+  },
+  "05_deuteronome/0175/lemma_unknown_word/a9a9ea5c": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: IRATUSQUE in “IRATUSQUE DOMINUS CLAUDAT COELUM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 175
+  },
+  "05_deuteronome/0176/ocr_gap/49b24e64": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_gap",
+   "msg": "The scan has “les verses” after “…écrit sur l'un de ces rouleaux”",
+   "page": 176
+  },
+  "05_deuteronome/0177/ocr_both/faac99d9": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “fans” where the text has “enfants”",
+   "page": 177
+  },
+  "05_deuteronome/0177/ocr_gap/31a080fd": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_gap",
+   "msg": "The scan has “du Chapitre vI. du Deutéronome; & dans l’autre, les versets ii14. 15.16.17. 18.19.20. & 2i. de ce Chapitre” after “…, selon qu'il vous l'a promis.”",
+   "page": 177
+  },
+  "05_deuteronome/0178/agent_differ/a74618eb": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. footnotes[1].text מין",
+   "page": 178
+  },
   "05_deuteronome/0178/ocr_italic/0927af07": {
    "book_dir": "05_deuteronome",
    "kind": "ocr_italic",
    "msg": "The scan prints “n'ont” in italics; the text has it in roman",
    "page": 178
+  },
+  "05_deuteronome/0180/agent_differ/67e3d2bd": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. commentary[0].french_commentary de",
+   "page": 180
+  },
+  "05_deuteronome/0180/ocr_word/9f645fad": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “Elan-Moré” where the text has “Elon-Moré”",
+   "page": 180
+  },
+  "05_deuteronome/0181/lemma_unknown_word/252e2e22": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: DISPERDITE in “DISPERDITE NOMINA EORUM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 181
   },
   "05_deuteronome/0181/ocr_italic/8239c4c5": {
    "book_dir": "05_deuteronome",
@@ -84,11 +408,23 @@
    "msg": "The scan prints “Voici” in italics; the text has it in roman",
    "page": 181
   },
+  "05_deuteronome/0181/ocr_word/638787fd": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “choisi” where the text has “Voici”",
+   "page": 181
+  },
   "05_deuteronome/0185/ocr_italic/797abe7a": {
    "book_dir": "05_deuteronome",
    "kind": "ocr_italic",
    "msg": "The scan prints “qu'on” in italics; the text has it in roman",
    "page": 185
+  },
+  "05_deuteronome/0186/lemma_unknown_word/028045d1": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: QUICQUID in “QUICQUID PRÆCIPUUM EST IN MUNERIBUS.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 186
   },
   "05_deuteronome/0187/hebrew_in_translation/05d1dfd6": {
    "book_dir": "05_deuteronome",
@@ -102,6 +438,12 @@
    "msg": "The scan prints “sans” in italics; the text has it in roman",
    "page": 188
   },
+  "05_deuteronome/0189/ref_context/a8bb96f7": {
+   "book_dir": "05_deuteronome",
+   "kind": "ref_context",
+   "msg": "Exode 12:12: Separabis omne quod aperit vulvam Domino... primitivum in pecoribus",
+   "page": 189
+  },
   "05_deuteronome/0190/no_translation/4d8eb273": {
    "book_dir": "05_deuteronome",
    "kind": "no_translation",
@@ -114,11 +456,71 @@
    "msg": "“ou” in the translation of “PROPHETA ILLE, AUT FICTOR SOMNIORUM, INT”: “Ce Prophète, ou cet inventeur de songes, sera puni de mort.…”: commentary or a variant run into the translation?",
    "page": 195
   },
+  "05_deuteronome/0195/lemma_unknown_word/1872eef0": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: INTERFICIE, TUR in “PROPHETA ILLE, AUT FICTOR SOMNIORUM, INTERFICIE-TUR.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 195
+  },
   "05_deuteronome/0197/hebrew_in_translation/1d03e5ce": {
    "book_dir": "05_deuteronome",
    "kind": "hebrew_in_translation",
    "msg": "“ou” in the translation of “UT MISEREARIS ET OCCULTES EUM.”: “À l'épargner, ou à lui donner retraite.…”: commentary or a variant run into the translation?",
    "page": 197
+  },
+  "05_deuteronome/0198/first_no_lemma/f985be3b": {
+   "book_dir": "05_deuteronome",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Mais comme on étranglait le faux Prophète, suivant…”) has no latin_quote or french_translation, but the page before ends a sentence (…llicitât le peuple à l'idolâtrie. ^{(f)}): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 198
+  },
+  "05_deuteronome/0201/agent_differ/a0722746": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. commentary[1].latin_quote SUO.",
+   "page": 201
+  },
+  "05_deuteronome/0203/ocr_word/755085a2": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “temples” where the text has “tempes”",
+   "page": 203
+  },
+  "05_deuteronome/0204/no_translation/5ad73799": {
+   "book_dir": "05_deuteronome",
+   "kind": "no_translation",
+   "msg": "Note 5 (℣ 5): latin_quote “PYGARGUM.” has no french_translation; the comment starts “On connaît un Aigle de ce nom : mais il signifie ici, un ani…”: a name Calmet leaves untranslated?",
+   "page": 204
+  },
+  "05_deuteronome/0205/lemma_unknown_word/c2c9110d": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CAMELOPARDUM in “CAMELOPARDUM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 205
+  },
+  "05_deuteronome/0205/no_translation/254cb46d": {
+   "book_dir": "05_deuteronome",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 5): latin_quote “ORYGEM.” has no french_translation; the comment starts “L'Oryx est mis par les Naturalistes, ^{(b)} au nombre des Ch…”: a name Calmet leaves untranslated?",
+   "page": 205
+  },
+  "05_deuteronome/0206/agent_differ/9f161fb9": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. footnotes[4].text Σμύρναιαν,",
+   "page": 206
+  },
+  "05_deuteronome/0206/lemma_unknown_word/a54815c3": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CHOEROGRYLLUS in “CHOEROGRYLLUS.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 206
+  },
+  "05_deuteronome/0207/lemma_unknown_word/ce4e3d41": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: IXION in “IXION, ET VULTUREM, ET MILVUM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 207
   },
   "05_deuteronome/0211/ocr_italic/0fbdba99": {
    "book_dir": "05_deuteronome",
@@ -138,6 +540,66 @@
    "msg": "The scan prints “ou le renvoi, ou la remise ; ou” in roman; the text has it in italics",
    "page": 211
   },
+  "05_deuteronome/0213/agent_differ/421edbaf": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. commentary[0].french_commentary mises",
+   "page": 213
+  },
+  "05_deuteronome/0213/ocr_both/ca099625": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “mention” where the text has “intention”",
+   "page": 213
+  },
+  "05_deuteronome/0213/ocr_word/a82cca94": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “soit” where the text has “faisait”",
+   "page": 213
+  },
+  "05_deuteronome/0216/agent_differ/5233bbc8": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Edited by hand. The proposed wording was not used. footnotes[1].text Bellona,\nA",
+   "page": 216
+  },
+  "05_deuteronome/0217/lemma_unknown_word/3648e677": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: QUIDPIAM in “NEC AGES QUIDPIAM CALLIDE IN EJUS NECESSITATIBUS… UT BENEDIC”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 217
+  },
+  "05_deuteronome/0217/ocr_word/a73b915e": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “Voire” where the text has “Votre”",
+   "page": 217
+  },
+  "05_deuteronome/0218/agent_differ/4d593248": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. footnotes[0].text תפתה",
+   "page": 218
+  },
+  "05_deuteronome/0219/ocr_gap/e03292f8": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_gap",
+   "msg": "The scan has “chapitre XXI. verset” after “… sur quoi on peut voir l'Exode”",
+   "page": 219
+  },
+  "05_deuteronome/0229/ocr_gap/8ecaf8c7": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_gap",
+   "msg": "The scan has “chapitre XXIII. verset” after “…On a examiné sur le Lévitique”",
+   "page": 229
+  },
+  "05_deuteronome/0234/agent_differ/21909348": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. commentary[1].french_commentary leur Dieu,",
+   "page": 234
+  },
   "05_deuteronome/0235/hebrew_in_translation/970c9200": {
    "book_dir": "05_deuteronome",
    "kind": "hebrew_in_translation",
@@ -150,11 +612,83 @@
    "msg": "“ou” in the translation of “IN ORE DUORUM AUT TRIUM TESTIUM PERIBIT.”: “Il ne sera condamné à la mort, que sur le témoignage de deux ou trois témoins.…”: commentary or a variant run into the translation?",
    "page": 237
   },
+  "05_deuteronome/0240/first_no_lemma/4ab5cfd1": {
+   "book_dir": "05_deuteronome",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Quelques-uns traduisent l'Hébreu par : ^{(a)} Entr…”) has no latin_quote or french_translation, but the page before ends a sentence (…ire, pour peu qu'elle fît de difficulté.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 240
+  },
+  "05_deuteronome/0243/ocr_unscanned/9ffeaded": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_unscanned",
+   "msg": "The scan does not have “de crainte, et”",
+   "page": 243
+  },
+  "05_deuteronome/0246/ocr_both/30a54d69": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “eus” where the text has “ejus”",
+   "page": 246
+  },
+  "05_deuteronome/0247/ocr_both/2db049ba": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “différens” where the text has “différends”",
+   "page": 247
+  },
+  "05_deuteronome/0248/agent_differ/0ebd2b5c": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "The corrected transcription matches the scan. No demonstrated printer error in footnotes[4].text.",
+   "page": 248
+  },
+  "05_deuteronome/0248/ocr_word/c9386f06": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “lin” where the text has “lira”",
+   "page": 248
+  },
+  "05_deuteronome/0250/ocr_both/f73b067b": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “Es” where the text has “Les”",
+   "page": 250
+  },
+  "05_deuteronome/0254/lemma_unknown_word/3947b3cd": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: EANDEM, CÆTERI in “PARTEM CIBORUM EANDEM ACCIPIET, QUAM ET CÆTERI.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 254
+  },
   "05_deuteronome/0255/hebrew_in_translation/f449f8ca": {
    "book_dir": "05_deuteronome",
    "kind": "hebrew_in_translation",
    "msg": "“ou” in the translation of “QUI LUSTRET FILIUM SUUM AUT FILIAM, DUCE”: “Qui prétend purifier son fils ou sa fille, en les faisant passer par le feu.…”: commentary or a variant run into the translation?",
    "page": 255
+  },
+  "05_deuteronome/0255/ocr_gap/d2caded4": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_gap",
+   "msg": "The scan has “chapitre xx.” after “…puni de mort dans le Lévitique”",
+   "page": 255
+  },
+  "05_deuteronome/0257/agent_differ/75bb65d3": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. footnotes[0].text palisibus",
+   "page": 257
+  },
+  "05_deuteronome/0257/agent_differ/bfbd5af9": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. footnotes[0].text Palisia…",
+   "page": 257
+  },
+  "05_deuteronome/0257/agent_differ/db8759c1": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. footnotes[0].text trasiliant,",
+   "page": 257
   },
   "05_deuteronome/0257/hebrew_in_translation/390d157c": {
    "book_dir": "05_deuteronome",
@@ -168,11 +702,53 @@
    "msg": "“Ou” in the translation of “AUT QUI ARIOLOS SCISCITEIUR.”: “Ou qui consulte les Devins.…”: commentary or a variant run into the translation?",
    "page": 257
   },
+  "05_deuteronome/0257/lemma_unknown_word/d3c67b7b": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: SCISCITEIUR in “AUT QUI ARIOLOS SCISCITEIUR.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 257
+  },
   "05_deuteronome/0258/hebrew_in_translation/f886ac13": {
    "book_dir": "05_deuteronome",
    "kind": "hebrew_in_translation",
    "msg": "“Ou” in the translation of “NEQUE PYTHONES CONSULAT.”: “Ou qui consulte ceux qui ont l'esprit de Pythones.…”: commentary or a variant run into the translation?",
    "page": 258
+  },
+  "05_deuteronome/0258/ocr_word/220bd51c": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “âtre” where the text has “être”",
+   "page": 258
+  },
+  "05_deuteronome/0262/ocr_both/ce4558c7": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “contra” where the text has “ont”",
+   "page": 262
+  },
+  "05_deuteronome/0263/ocr_gap/b87e426e": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_gap",
+   "msg": "The scan has “COMMENTAFRE. véritez ont une si parfaite liaison; si Jesus est le vrai Prophéte, il est aussi le vrai Fils de Dieu.” after “…que le Seigneur n'a point dite”",
+   "page": 263
+  },
+  "05_deuteronome/0264/ocr_gap/7e8abbf9": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_gap",
+   "msg": "The scan has “chapitre xIII. verset” after “…e on l'a vu sur le Deutéronome”",
+   "page": 264
+  },
+  "05_deuteronome/0265/lemma_unknown_word/1e88d13e": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: STERNENS in “STERNENS VIAM DILIGENTER.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 265
+  },
+  "05_deuteronome/0270/first_no_lemma/840a1230": {
+   "book_dir": "05_deuteronome",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“_Spargitur et caso communis terminus agno._\nJuvéna…”) has no latin_quote or french_translation, but the page before ends a sentence (…t qu'on les arrosait de son sang. ^{(f)}): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 270
   },
   "05_deuteronome/0270/hebrew_in_translation/dbda6a04": {
    "book_dir": "05_deuteronome",
@@ -180,11 +756,287 @@
    "msg": "“ou” in the translation of “SED IN ORE DUORUM AUT TRIUM TESTIUM, STA”: “Mais tout sera confirmé par la déposition de deux ou trois témoins.…”: commentary or a variant run into the translation?",
    "page": 270
   },
+  "05_deuteronome/0271/lemma_unknown_word/4de9f3d7": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CÆTERI in “UT AUDIENTES CÆTERI TIMOREM HABEANT.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 271
+  },
+  "05_deuteronome/0275/agent_differ/e626ea70": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. verses[0].latin homo",
+   "page": 275
+  },
+  "05_deuteronome/0277/ocr_word/b40b3d5a": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “Ta-t-il” where the text has “a-t-il”",
+   "page": 277
+  },
+  "05_deuteronome/0278/ocr_word/8809835b": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “lis” where the text has “les”",
+   "page": 278
+  },
+  "05_deuteronome/0280/first_no_lemma/71aae81f": {
+   "book_dir": "05_deuteronome",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“On confirme encore cette opinion par ces principes…”) has no latin_quote or french_translation, but the page before ends a sentence (…de leur fraude, et de leur mauvaise foi.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 280
+  },
+  "05_deuteronome/0280/ocr_word/406972e4": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “chique” where the text has “chaque”",
+   "page": 280
+  },
+  "05_deuteronome/0281/agent_differ/e64b3397": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. verses[0].latin ea,",
+   "page": 281
+  },
+  "05_deuteronome/0282/agent_differ/57f431cf": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. footnotes[3].text נשמת",
+   "page": 282
+  },
+  "05_deuteronome/0282/lemma_unknown_word/fffabe29": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: SINES in “NULLUM OMNINO SINES VIVERE.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 282
+  },
+  "05_deuteronome/0282/ocr_word/0bc1ed53": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “commues” where the text has “communes”",
+   "page": 282
+  },
+  "05_deuteronome/0285/ocr_both/14aff701": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “derniéres” where the text has “derniers”",
+   "page": 285
+  },
+  "05_deuteronome/0287/ocr_both/09a71bd9": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “mais” where the text has “jamais”",
+   "page": 287
+  },
+  "05_deuteronome/0288/lemma_unknown_word/57cd7c4b": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: ACCEDENTQUE in “ACCEDENTQUE SACERDOTES FILII LEVI,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 288
+  },
+  "05_deuteronome/0288/ocr_both/6b4265d7": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “mas” where the text has “mais”",
+   "page": 288
+  },
+  "05_deuteronome/0288/ocr_word/7093d81e": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “roches” where the text has “rochers”",
+   "page": 288
+  },
+  "05_deuteronome/0288/ocr_word/e2bff05a": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “li” where the text has “la”",
+   "page": 288
+  },
+  "05_deuteronome/0291/lemma_unknown_word/c457d652": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: PULCRAM in “SI VIDERIS INTER CAPTIVOS MULIEREM PULCRAM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 291
+  },
+  "05_deuteronome/0293/ocr_both/de0d18ef": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “ne” where the text has “ni”",
+   "page": 293
+  },
+  "05_deuteronome/0295/lemma_unknown_word/43891139": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: VOLUERITQUE in “VOLUERITQUE SUBSTANTIAM INTER FILIOS DIVIDERE.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 295
+  },
+  "05_deuteronome/0296/ocr_word/82dd82db": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “urisprudence” where the text has “jurisprudence”",
+   "page": 296
+  },
+  "05_deuteronome/0297/ocr_word/dc77ee6f": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “hypotequées” where the text has “hypothéquées”",
+   "page": 297
+  },
+  "05_deuteronome/0299/ocr_word/5fc43aa2": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “pan” where the text has “par”",
+   "page": 299
+  },
+  "05_deuteronome/0300/ocr_word/1bb6b3d8": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “mont” where the text has “mort”",
+   "page": 300
+  },
+  "05_deuteronome/0300/ocr_word/ff85b250": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “on” where the text has “un”",
+   "page": 300
+  },
+  "05_deuteronome/0302/first_no_lemma/a7d1d679": {
+   "book_dir": "05_deuteronome",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Les Hébreux avaient un très grand soin de donner l…”) has no latin_quote or french_translation, but the page before ends a sentence (…on en ait compassion. _Res sacra miser._): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 302
+  },
+  "05_deuteronome/0306/agent_differ/de0dd5be": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. footnotes[7].text אישה",
+   "page": 306
+  },
+  "05_deuteronome/0308/ocr_both/b96cdca6": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “boëtte” where the text has “boîte”",
+   "page": 308
+  },
+  "05_deuteronome/0308/ocr_word/0ede251b": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “boëtte” where the text has “boîte”",
+   "page": 308
+  },
+  "05_deuteronome/0309/agent_differ/1a0dca68": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. commentary[1].latin_quote IN",
+   "page": 309
+  },
+  "05_deuteronome/0311/lemma_unknown_word/58ed6cc7": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: QUÆSIERITQUE in “QUÆSIERITQUE OCCASIONES.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 311
+  },
+  "05_deuteronome/0311/ocr_gap/4af81d70": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_gap",
+   "msg": "The scan has “voir ce qui a été dit sur le Lévitique, chapitre” after “…é qu'elle n'était point vierge”",
+   "page": 311
+  },
+  "05_deuteronome/0313/ocr_word/326479fc": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “de” where the text has “du”",
+   "page": 313
+  },
+  "05_deuteronome/0314/ocr_word/cdeee4bb": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “sin” where the text has “son”",
+   "page": 314
+  },
+  "05_deuteronome/0316/ocr_word/a40b77c2": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “La” where the text has “a”",
+   "page": 316
+  },
   "05_deuteronome/0318/hebrew_in_translation/8ab0df80": {
    "book_dir": "05_deuteronome",
    "kind": "hebrew_in_translation",
    "msg": "“c'est-à-dire” in the translation of “MAMZER, HOC EST, DE SCORTO NATUS.”: “Un bâtard, c'est-à-dire, celui qui est né d'une femme prostituée.…”: commentary or a variant run into the translation?",
    "page": 318
+  },
+  "05_deuteronome/0325/agent_differ/54c5cc8f": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. footnotes[3].text מעים",
+   "page": 325
+  },
+  "05_deuteronome/0331/ocr_gap/2faed9d2": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_gap",
+   "msg": "The scan has “voir ce qu’on a remarqué sur les vœux, Num.” after “…urrez couper avec la faucille.”",
+   "page": 331
+  },
+  "05_deuteronome/0334/ocr_both/cb645b39": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “quarrez” where the text has “carrés”",
+   "page": 334
+  },
+  "05_deuteronome/0335/agent_differ/b4fd3034": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. commentary[0].french_commentary impius",
+   "page": 335
+  },
+  "05_deuteronome/0339/agent_differ/c78b9bc1": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. verses[3].latin tuus",
+   "page": 339
+  },
+  "05_deuteronome/0347/ocr_both/cdae87b9": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “pere” where the text has “frère”",
+   "page": 347
+  },
+  "05_deuteronome/0348/ocr_word/504fa2cb": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “tu” where the text has “eu”",
+   "page": 348
+  },
+  "05_deuteronome/0349/ocr_both/be126841": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “ms” where the text has “mis”",
+   "page": 349
+  },
+  "05_deuteronome/0349/ocr_gap/7ede91c2": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_gap",
+   "msg": "The scan has “chap. XXIII. verset” after “…e. On peut voir Saint Matthieu”",
+   "page": 349
+  },
+  "05_deuteronome/0350/ocr_word/3d9988f6": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “10” where the text has “5-10”",
+   "page": 350
+  },
+  "05_deuteronome/0353/agent_differ/46446c8a": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. footnotes[3].text מין",
+   "page": 353
+  },
+  "05_deuteronome/0353/agent_differ/58765466": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. commentary[3].latin_quote EO",
+   "page": 353
   },
   "05_deuteronome/0354/ocr_italic/94898c82": {
    "book_dir": "05_deuteronome",
@@ -192,17 +1044,107 @@
    "msg": "The scan prints “j'aie” in italics; the text has it in roman",
    "page": 354
   },
+  "05_deuteronome/0355/ocr_word/b070f2d9": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “voles” where the text has “voies”",
+   "page": 355
+  },
+  "05_deuteronome/0356/agent_differ/b2845907": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. commentary[0].french_commentary engagé",
+   "page": 356
+  },
+  "05_deuteronome/0356/ocr_gap/98e9b5ee": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_gap",
+   "msg": "The scan has “aujourd’huiCOMMENTAIRE. V. I.NIOYSES,” after “…, que je vous prescris aujourd”",
+   "page": 356
+  },
+  "05_deuteronome/0358/no_translation/7e0d8819": {
+   "book_dir": "05_deuteronome",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 3): latin_quote “HEBAL.” has no french_translation; the comment starts “Le Samaritain lit : Garizim, au lieu de Hebal.…”: the translation run into the commentary?",
+   "page": 358
+  },
+  "05_deuteronome/0359/ocr_both/25083c1e": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “Lia” where the text has “Léa”",
+   "page": 359
+  },
+  "05_deuteronome/0359/ocr_both/428327ba": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “Lia” where the text has “Léa”",
+   "page": 359
+  },
+  "05_deuteronome/0359/ocr_both/becad1ce": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “Lia” where the text has “Léa”",
+   "page": 359
+  },
+  "05_deuteronome/0361/no_translation/6a3a3b10": {
+   "book_dir": "05_deuteronome",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 15): latin_quote “AMEN.” has no french_translation; the comment starts “Ce terme signifie en Hébreu, _véritablement_. Il est employé…”: a name Calmet leaves untranslated?",
+   "page": 361
+  },
+  "05_deuteronome/0366/ocr_word/2becff60": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “si” where the text has “sa”",
+   "page": 366
+  },
+  "05_deuteronome/0367/agent_differ/f148b41d": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. footnotes[5].text Σίδηρος",
+   "page": 367
+  },
+  "05_deuteronome/0368/ocr_word/30c3f12b": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “ble” where the text has “terrible”",
+   "page": 368
+  },
+  "05_deuteronome/0371/agent_differ/11f9d9a0": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. footnotes[0].text ומשנינה",
+   "page": 371
+  },
   "05_deuteronome/0371/ocr_italic/e789ce26": {
    "book_dir": "05_deuteronome",
    "kind": "ocr_italic",
    "msg": "The scan prints “beaucoup” in italics; the text has it in roman",
    "page": 371
   },
+  "05_deuteronome/0372/first_no_lemma/92b3085b": {
+   "book_dir": "05_deuteronome",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Quelques-uns traduisent l'Hébreu, par : ^{(a)} _Vo…”) has no latin_quote or french_translation, but the page before ends a sentence (…es olives tomberont avant leur maturité.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 372
+  },
+  "05_deuteronome/0372/ocr_word/46dc74a4": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “Tous” where the text has “Toutes”",
+   "page": 372
+  },
   "05_deuteronome/0377/no_translation/5580070e": {
    "book_dir": "05_deuteronome",
    "kind": "no_translation",
    "msg": "Note 3 (℣ 60): latin_quote “AFFLICTIONES ÆGYPTI.” has no french_translation; the comment starts “Voyez le verset 27.…”: the translation run into the commentary?",
    "page": 377
+  },
+  "05_deuteronome/0378/ocr_word/59b136e7": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “cuirez” where the text has “croirez”",
+   "page": 378
   },
   "05_deuteronome/0380/ocr_italic/1f008f78": {
    "book_dir": "05_deuteronome",
@@ -222,11 +1164,77 @@
    "msg": "The scan prints “Qu'il” in roman; the text has it in italics",
    "page": 384
   },
+  "05_deuteronome/0385/agent_differ/fdb6add5": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. footnotes[3].text יסף",
+   "page": 385
+  },
+  "05_deuteronome/0386/first_no_lemma/21badef8": {
+   "book_dir": "05_deuteronome",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“C'est une menace de Dieu contre le pécheur, qui se…”) has no latin_quote or french_translation, but the page before ends a sentence (…ur n'entraîne l'innocent dans sa perte_.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 386
+  },
+  "05_deuteronome/0386/ocr_word/28494935": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “tous” where the text has “toutes”",
+   "page": 386
+  },
+  "05_deuteronome/0386/ocr_word/b529952a": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “vive” where the text has “vivre”",
+   "page": 386
+  },
+  "05_deuteronome/0390/ocr_both/d65ba01b": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “Ors” where the text has “Lors”",
+   "page": 390
+  },
   "05_deuteronome/0391/ocr_italic/cd238540": {
    "book_dir": "05_deuteronome",
    "kind": "ocr_italic",
    "msg": "The scan prints “n'ait” in italics; the text has it in roman",
    "page": 391
+  },
+  "05_deuteronome/0392/first_no_lemma/8d1ad508": {
+   "book_dir": "05_deuteronome",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“C'était un prélude, pour ainsi dire, de ce qui dev…”) has no latin_quote or french_translation, but the page before ends a sentence (… les Juifs ; l'Idolâtrie n'y régna plus.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 392
+  },
+  "05_deuteronome/0393/agent_differ/cb8742a9": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "The corrected transcription matches the scan. No demonstrated printer error in verses[0].latin.",
+   "page": 393
+  },
+  "05_deuteronome/0400/ocr_word/442807d8": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “toues” where the text has “toutes”",
+   "page": 400
+  },
+  "05_deuteronome/0400/ocr_word/b9496eb0": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “dont” where the text has “donc”",
+   "page": 400
+  },
+  "05_deuteronome/0401/ocr_word/0e15bf96": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “ni” where the text has “ai”",
+   "page": 401
+  },
+  "05_deuteronome/0402/first_no_lemma/87ca076d": {
+   "book_dir": "05_deuteronome",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Les Septante : _Moïse donna cet ordre à Josué… Et …”) has no latin_quote or french_translation, but the page before ends a sentence (… fassent écrire, et apprendre au peuple.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 402
   },
   "05_deuteronome/0404/ocr_italic/930e3917": {
    "book_dir": "05_deuteronome",
@@ -234,11 +1242,95 @@
    "msg": "The scan prints “Cieux, écoutez ce que” in italics; the text has it in roman",
    "page": 404
   },
+  "05_deuteronome/0404/ocr_unscanned/48518096": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_unscanned",
+   "msg": "The scan does not have “Moïse prononça donc les paroles de”",
+   "page": 404
+  },
+  "05_deuteronome/0404/ocr_word/ac3f57e2": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “couvres” where the text has “œuvres”",
+   "page": 404
+  },
+  "05_deuteronome/0405/lemma_unknown_word/7fabb54d": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CONCRESCAT in “CONCRESCAT UT PLUVIA DOCTRINA MEA.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 405
+  },
+  "05_deuteronome/0409/ocr_gap/b71ee919": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_gap",
+   "msg": "The scan has “parrage. CO'MMENTAIRE.” after “… lui, et a pris Jacob pour son”",
+   "page": 409
+  },
+  "05_deuteronome/0415/ocr_word/bb6b5e60": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “25” where the text has “28”",
+   "page": 415
+  },
+  "05_deuteronome/0416/lemma_unknown_word/cde5b934": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: UBINAM in “DIXI : UBINAM SUNT ?”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 416
+  },
+  "05_deuteronome/0416/ocr_both/655167c1": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “mais” where the text has “main”",
+   "page": 416
+  },
+  "05_deuteronome/0416/ocr_word/756f0404": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “pus” where the text has “pas”",
+   "page": 416
+  },
+  "05_deuteronome/0416/ocr_word/95a9291b": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “sont-ile” where the text has “sont-ils”",
+   "page": 416
+  },
+  "05_deuteronome/0417/ocr_both/d8391854": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “Ab” where the text has “Ah”",
+   "page": 417
+  },
+  "05_deuteronome/0418/ocr_gap/d6cd7445": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_gap",
+   "msg": "The scan has “en font une des principales beautez, au sentiment des Maîtres de l’art.” after “… pour juges nos ennemis mêmes.”",
+   "page": 418
+  },
+  "05_deuteronome/0418/ocr_word/5860ef32": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “gant” where the text has “ayant”",
+   "page": 418
+  },
   "05_deuteronome/0420/ocr_italic/96aedf0b": {
    "book_dir": "05_deuteronome",
    "kind": "ocr_italic",
    "msg": "The scan prints “infinis. Rien” in italics; the text has it in roman",
    "page": 420
+  },
+  "05_deuteronome/0421/ocr_word/bec81edc": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “qi” where the text has “qui”",
+   "page": 421
+  },
+  "05_deuteronome/0422/first_no_lemma/e2429c14": {
+   "book_dir": "05_deuteronome",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Quelques-uns entendent, sous le nom de _clausi_, c…”) has no latin_quote or french_translation, but the page before ends a sentence (…ein de sa mère, ni l'homme qui s'enfuit.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 422
   },
   "05_deuteronome/0422/ocr_italic/704230c3": {
    "book_dir": "05_deuteronome",
@@ -246,10 +1338,22 @@
    "msg": "The scan prints “les femmes” in italics; the text has it in roman",
    "page": 422
   },
+  "05_deuteronome/0423/agent_differ/87088978": {
+   "book_dir": "05_deuteronome",
+   "kind": "agent_differ",
+   "msg": "Kept the printed reading. commentary[3].french_commentary l'a",
+   "page": 423
+  },
   "05_deuteronome/0425/hebrew_in_translation/f195a97c": {
    "book_dir": "05_deuteronome",
    "kind": "hebrew_in_translation",
    "msg": "“c'est-à-dire” in the translation of “ABARIM, ID EST, TRANSITUUM.”: “Abarim, c'est-à-dire, des passages.…”: commentary or a variant run into the translation?",
+   "page": 425
+  },
+  "05_deuteronome/0425/ocr_gap/b856b3ee": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_gap",
+   "msg": "The scan has “Dei, filïs Ifraël” after “…TIO, QUA BENEDIXIT MOYSES HOMO”",
    "page": 425
   },
   "05_deuteronome/0426/ocr_italic/3d2eab9d": {
@@ -257,6 +1361,30 @@
    "kind": "ocr_italic",
    "msg": "The scan prints “veuille” in italics; the text has it in roman",
    "page": 426
+  },
+  "05_deuteronome/0428/ocr_word/4bd060cb": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_word",
+   "msg": "The scan has “dons” where the text has “dans”",
+   "page": 428
+  },
+  "05_deuteronome/0429/ref_context/955a4140": {
+   "book_dir": "05_deuteronome",
+   "kind": "ref_context",
+   "msg": "Genèse 2:6: omne virgultum agri antequam oriretur in terra... non enim pluerat (négation sous-entendue).",
+   "page": 429
+  },
+  "05_deuteronome/0430/lemma_unknown_word/535c0ce7": {
+   "book_dir": "05_deuteronome",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: INTRODUCE in “ET AD POPULUM SUUM INTRODUCE EUM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 430
+  },
+  "05_deuteronome/0430/ocr_both/6c169611": {
+   "book_dir": "05_deuteronome",
+   "kind": "ocr_both",
+   "msg": "The scan has “ut” where the text has “eut”",
+   "page": 430
   },
   "05_deuteronome/0456/ocr_italic/3d738469": {
    "book_dir": "05_deuteronome",
@@ -271,6 +1399,9 @@
   "verses": []
  },
  "status": {
+  "05_deuteronome/0071/lemma_unknown_word/38164820": "false_positive",
+  "05_deuteronome/0071/ocr_gap/a7789c1f": "false_positive",
+  "05_deuteronome/0071/ocr_word/c71a797e": "false_positive",
   "05_deuteronome/0073/footnote_writeout/0ea65c41": "resolved",
   "05_deuteronome/0073/ocr_italic/219141f4": "resolved",
   "05_deuteronome/0073/ocr_italic/264bb23f": "resolved",
@@ -279,9 +1410,14 @@
   "05_deuteronome/0073/ocr_italic/75a5902b": "resolved",
   "05_deuteronome/0073/ocr_italic/99a69166": "resolved",
   "05_deuteronome/0073/ocr_italic/9b352b15": "resolved",
+  "05_deuteronome/0074/no_translation/422be31a": "false_positive",
+  "05_deuteronome/0074/no_translation/eb43eb7a": "false_positive",
   "05_deuteronome/0074/ocr_italic/16ca65a1": "resolved",
   "05_deuteronome/0074/ocr_italic/5427a1fa": "resolved",
   "05_deuteronome/0074/ocr_italic/dfbe33c8": "resolved",
+  "05_deuteronome/0074/ocr_word/a9d183fc": "false_positive",
+  "05_deuteronome/0075/lemma_unknown_word/128dd1a8": "false_positive",
+  "05_deuteronome/0075/lemma_unknown_word/8c98bbed": "false_positive",
   "05_deuteronome/0075/ocr_italic/ba89d6d3": "resolved",
   "05_deuteronome/0075/ocr_italic/ea38ced6": "resolved",
   "05_deuteronome/0075/ocr_italic/f75eafba": "resolved",
@@ -289,18 +1425,24 @@
   "05_deuteronome/0076/ocr_italic/090c4d13": "resolved",
   "05_deuteronome/0076/ocr_italic/210c5766": "resolved",
   "05_deuteronome/0076/ocr_italic/a4946b3b": "resolved",
+  "05_deuteronome/0076/ocr_word/4afae9e2": "false_positive",
   "05_deuteronome/0076/verse_no_punct/717c9554": "resolved",
   "05_deuteronome/0077/empty_commentary/fca5e358": "resolved",
+  "05_deuteronome/0077/ocr_word/8545e229": "false_positive",
   "05_deuteronome/0078/hebrew_in_translation/f63d2367": "false_positive",
+  "05_deuteronome/0078/lemma_unknown_word/f76438bd": "false_positive",
   "05_deuteronome/0078/ocr_italic/cca13a11": "resolved",
   "05_deuteronome/0078/ref_order/f1f1f080": "resolved",
   "05_deuteronome/0080/ocr_italic/0668b065": "resolved",
+  "05_deuteronome/0080/ocr_word/f0235882": "false_positive",
   "05_deuteronome/0081/italic_seam/289a978c": "resolved",
   "05_deuteronome/0081/ocr_italic/404c00aa": "resolved",
   "05_deuteronome/0081/ocr_italic/ca50117e": "resolved",
   "05_deuteronome/0082/ocr_italic/0af22b3a": "resolved",
+  "05_deuteronome/0083/agent_sample/362936bc": "false_positive",
   "05_deuteronome/0083/ocr_italic/2d913156": "resolved",
   "05_deuteronome/0083/verse_mismatch/56b6e855": "resolved",
+  "05_deuteronome/0084/lemma_unknown_word/ac831bf7": "false_positive",
   "05_deuteronome/0084/missing_verse/78b1e83c": "resolved",
   "05_deuteronome/0084/ocr_italic/6696678b": "resolved",
   "05_deuteronome/0084/ocr_italic/80734138": "resolved",
@@ -309,11 +1451,14 @@
   "05_deuteronome/0084/stray_underscore/930f0987": "resolved",
   "05_deuteronome/0085/chapter_field/11e30665": "resolved",
   "05_deuteronome/0085/chapter_vulgate/d38df490": "resolved",
+  "05_deuteronome/0085/lemma_unknown_word/33027329": "false_positive",
   "05_deuteronome/0085/ocr_italic/48cd8ab0": "resolved",
   "05_deuteronome/0086/chapter_heading/d74da520": "resolved",
   "05_deuteronome/0086/ocr_italic/0bafada3": "resolved",
   "05_deuteronome/0086/ocr_italic/49d6340c": "resolved",
   "05_deuteronome/0087/footnote_writeout/9da6db1a": "resolved",
+  "05_deuteronome/0087/lemma_unknown_word/efa6f53c": "false_positive",
+  "05_deuteronome/0087/ocr_word/f2cce502": "false_positive",
   "05_deuteronome/0088/ocr_gap/64ca311b": "resolved",
   "05_deuteronome/0088/ocr_italic/7716b092": "resolved",
   "05_deuteronome/0088/ocr_italic/a411647c": "resolved",
@@ -323,12 +1468,18 @@
   "05_deuteronome/0089/ocr_italic/f497280c": "resolved",
   "05_deuteronome/0090/ocr_italic/55e13952": "resolved",
   "05_deuteronome/0091/hyphen_cut/90b25e7a": "resolved",
+  "05_deuteronome/0091/lemma_unknown_word/8414c824": "false_positive",
+  "05_deuteronome/0091/lemma_unknown_word/f3c427f4": "resolved",
   "05_deuteronome/0091/ocr_italic/20a98211": "resolved",
+  "05_deuteronome/0092/lemma_unknown_word/746a6d58": "false_positive",
   "05_deuteronome/0092/ocr_italic/799b2fa0": "resolved",
+  "05_deuteronome/0093/first_no_lemma/66841b82": "false_positive",
   "05_deuteronome/0093/ocr_italic/03739b6c": "resolved",
   "05_deuteronome/0093/ocr_italic/7304d39a": "resolved",
   "05_deuteronome/0093/ocr_italic/83ab8ecd": "resolved",
   "05_deuteronome/0093/ocr_italic/eb199851": "resolved",
+  "05_deuteronome/0094/agent_sample/00e30892": "false_positive",
+  "05_deuteronome/0094/agent_sample/5acb24ed": "false_positive",
   "05_deuteronome/0094/long_translation/9e1b56b7": "resolved",
   "05_deuteronome/0094/missing_verse/2f6bafc2": "resolved",
   "05_deuteronome/0094/missing_verse/5a961fdc": "resolved",
@@ -340,12 +1491,15 @@
   "05_deuteronome/0094/missing_verse/f670af4a": "resolved",
   "05_deuteronome/0094/ocr_italic/03da2a42": "resolved",
   "05_deuteronome/0094/ocr_italic/fe3fc637": "resolved",
+  "05_deuteronome/0095/agent_sample/1382cb1c": "false_positive",
   "05_deuteronome/0095/ocr_italic/d2322d0e": "resolved",
   "05_deuteronome/0095/ocr_italic/f5af426a": "resolved",
   "05_deuteronome/0095/ref_order/41cdddbf": "resolved",
   "05_deuteronome/0096/footnote_asterisk/2160dcbc": "resolved",
   "05_deuteronome/0096/ocr_italic/09f9a009": "resolved",
   "05_deuteronome/0096/ocr_italic/73d409c5": "resolved",
+  "05_deuteronome/0097/agent_sample/6995d319": "false_positive",
+  "05_deuteronome/0097/agent_sample/a689e1a3": "false_positive",
   "05_deuteronome/0097/ocr_italic/41efd24f": "resolved",
   "05_deuteronome/0098/footnote_writeout/fe04ceaa": "resolved",
   "05_deuteronome/0098/missing_verse/3526995f": "resolved",
@@ -372,6 +1526,7 @@
   "05_deuteronome/0098/ocr_italic/99dd4796": "resolved",
   "05_deuteronome/0098/ocr_italic/ad8b1031": "resolved",
   "05_deuteronome/0099/empty_commentary/6c9b39da": "resolved",
+  "05_deuteronome/0099/lemma_unknown_word/0647c6fd": "false_positive",
   "05_deuteronome/0099/ocr_italic/18e924f4": "resolved",
   "05_deuteronome/0099/ocr_italic/4b3d061d": "resolved",
   "05_deuteronome/0100/chapter_field/05bf2354": "resolved",
@@ -382,18 +1537,26 @@
   "05_deuteronome/0101/chapter_vulgate/520d14e1": "resolved",
   "05_deuteronome/0101/chapter_vulgate/9b48398a": "resolved",
   "05_deuteronome/0101/chapter_vulgate/e1278213": "resolved",
+  "05_deuteronome/0101/lemma_unknown_word/07851ac8": "false_positive",
+  "05_deuteronome/0102/agent_sample/ef333dfc": "false_positive",
   "05_deuteronome/0102/chapter_vulgate/2f19a456": "resolved",
   "05_deuteronome/0102/chapter_vulgate/c2a84f94": "resolved",
   "05_deuteronome/0102/chapter_vulgate/e02f37a3": "resolved",
+  "05_deuteronome/0102/ocr_both/c6aca432": "false_positive",
+  "05_deuteronome/0102/ocr_both/d985dae5": "false_positive",
+  "05_deuteronome/0102/ocr_gap/c1ba0abc": "false_positive",
   "05_deuteronome/0102/ocr_italic/28a38564": "resolved",
   "05_deuteronome/0102/ocr_italic/8edf3a1e": "resolved",
   "05_deuteronome/0103/chapter_vulgate/5614f690": "resolved",
   "05_deuteronome/0103/chapter_vulgate/9079652c": "resolved",
   "05_deuteronome/0103/chapter_vulgate/d28c6e52": "resolved",
   "05_deuteronome/0103/chapter_vulgate/e5daf364": "resolved",
+  "05_deuteronome/0104/agent_sample/1dbfcce0": "false_positive",
   "05_deuteronome/0104/chapter_vulgate/98e5a339": "resolved",
   "05_deuteronome/0104/chapter_vulgate/f1f0c8b9": "resolved",
   "05_deuteronome/0104/ocr_italic/765d232b": "resolved",
+  "05_deuteronome/0105/agent_sample/a669f2fe": "false_positive",
+  "05_deuteronome/0105/agent_sample/e3e1ceba": "false_positive",
   "05_deuteronome/0105/chapter_heading/24dac9f1": "resolved",
   "05_deuteronome/0105/chapter_heading/77890d05": "resolved",
   "05_deuteronome/0105/chapter_vulgate/2933b5f5": "resolved",
@@ -417,25 +1580,37 @@
   "05_deuteronome/0108/ocr_italic/65567ae3": "resolved",
   "05_deuteronome/0108/ocr_italic/6f69ca8c": "resolved",
   "05_deuteronome/0108/ocr_italic/e83156ca": "resolved",
+  "05_deuteronome/0109/agent_sample/6f763dfc": "false_positive",
   "05_deuteronome/0109/hebrew_in_translation/55790f29": "false_positive",
+  "05_deuteronome/0109/lemma_unknown_word/00448d8c": "false_positive",
   "05_deuteronome/0109/ocr_italic/00174fed": "resolved",
   "05_deuteronome/0109/ocr_italic/6d63dc46": "resolved",
   "05_deuteronome/0109/ocr_italic/ac3136ad": "resolved",
+  "05_deuteronome/0110/ocr_both/5ed399de": "false_positive",
   "05_deuteronome/0110/ocr_italic/f112de28": "resolved",
+  "05_deuteronome/0110/ocr_word/226df559": "false_positive",
+  "05_deuteronome/0111/ocr_gap/5b67829f": "false_positive",
   "05_deuteronome/0111/ocr_italic/5e4c04fe": "resolved",
   "05_deuteronome/0111/ocr_italic/7ee428a0": "resolved",
   "05_deuteronome/0111/ocr_italic/fd2fb67b": "resolved",
   "05_deuteronome/0113/hyphen_cut/c64e84d0": "resolved",
   "05_deuteronome/0113/no_translation/6dc12c87": "resolved",
+  "05_deuteronome/0115/agent_sample/553b4c12": "false_positive",
+  "05_deuteronome/0115/ocr_both/29d225c3": "resolved",
   "05_deuteronome/0115/ocr_italic/20388b73": "resolved",
   "05_deuteronome/0115/ocr_italic/69bfbb69": "resolved",
+  "05_deuteronome/0116/agent_sample/a30a5e75": "false_positive",
   "05_deuteronome/0116/verse_mismatch/34f811b2": "resolved",
+  "05_deuteronome/0117/agent_sample/54950853": "false_positive",
+  "05_deuteronome/0117/agent_sample/9c233f9a": "false_positive",
   "05_deuteronome/0117/footnote_no_period/69a67a07": "resolved",
   "05_deuteronome/0117/ocr_italic/fb96a286": "resolved",
+  "05_deuteronome/0118/agent_sample/4a55559a": "false_positive",
   "05_deuteronome/0118/ocr_italic/72c4b2e3": "resolved",
   "05_deuteronome/0118/ocr_italic/b0cd79be": "resolved",
   "05_deuteronome/0118/ocr_italic/fd96f14f": "resolved",
   "05_deuteronome/0119/hebrew_in_translation/76fbdcfb": "false_positive",
+  "05_deuteronome/0119/lemma_unknown_word/121e021e": "false_positive",
   "05_deuteronome/0119/seam_repeat/0118": "resolved",
   "05_deuteronome/0120/ocr_italic/9297565c": "resolved",
   "05_deuteronome/0120/ocr_italic/b3619b62": "false_positive",
@@ -444,31 +1619,50 @@
   "05_deuteronome/0122/ocr_italic/f1171fb6": "resolved",
   "05_deuteronome/0123/ocr_italic/1ff7ee4f": "resolved",
   "05_deuteronome/0123/ocr_italic/654cd0c6": "resolved",
+  "05_deuteronome/0124/lemma_unknown_word/26c9b66a": "false_positive",
   "05_deuteronome/0124/ocr_italic/301d6c3f": "resolved",
+  "05_deuteronome/0125/agent_differ/7a976b13": "false_positive",
+  "05_deuteronome/0125/agent_problem/56aa858e": "resolved",
   "05_deuteronome/0125/no_translation/83f7c1f8": "false_positive",
+  "05_deuteronome/0125/ocr_gap/507fe44d": "false_positive",
   "05_deuteronome/0125/ocr_italic/74b37c71": "resolved",
   "05_deuteronome/0126/ocr_italic/0fc44360": "resolved",
   "05_deuteronome/0127/ocr_italic/af0208c7": "resolved",
+  "05_deuteronome/0129/agent_sample/53cbb40c": "false_positive",
+  "05_deuteronome/0129/ocr_gap/07f01f3e": "resolved",
   "05_deuteronome/0129/seam_missing/0128": "resolved",
   "05_deuteronome/0130/ocr_italic/20d49945": "resolved",
+  "05_deuteronome/0131/ocr_gap/dba4cb73": "resolved",
+  "05_deuteronome/0133/agent_held/6c354516": "resolved",
+  "05_deuteronome/0133/agent_problem/7b8cee3b": "resolved",
+  "05_deuteronome/0133/agent_problem/7f2f91c7": "resolved",
+  "05_deuteronome/0134/agent_problem/7c0b5e4b": "resolved",
   "05_deuteronome/0134/extra_footnotes/bd67a4ef": "resolved",
   "05_deuteronome/0134/footnote_no_period/d85486c8": "resolved",
   "05_deuteronome/0134/footnote_no_period/e67371c9": "resolved",
+  "05_deuteronome/0134/ocr_both/dd99cd74": "resolved",
   "05_deuteronome/0134/ocr_italic/f004a264": "resolved",
   "05_deuteronome/0135/ref_order/931c70e9": "resolved",
   "05_deuteronome/0136/ocr_italic/0085367e": "resolved",
   "05_deuteronome/0136/ocr_italic/9aaf25b5": "resolved",
   "05_deuteronome/0137/ocr_italic/3ddb0385": "resolved",
+  "05_deuteronome/0138/agent_differ/ce3e1e48": "false_positive",
+  "05_deuteronome/0138/lemma_unknown_word/4726ea32": "resolved",
   "05_deuteronome/0138/ocr_italic/452917f7": "resolved",
   "05_deuteronome/0138/ocr_italic/4a92d10b": "resolved",
   "05_deuteronome/0138/ocr_italic/b5fe4713": "resolved",
   "05_deuteronome/0138/ocr_italic/c7265703": "resolved",
   "05_deuteronome/0138/ocr_italic/d7976f22": "resolved",
   "05_deuteronome/0138/ocr_italic/f344b971": "resolved",
+  "05_deuteronome/0138/ocr_word/08acf3fe": "false_positive",
   "05_deuteronome/0139/ocr_italic/2bffe870": "resolved",
+  "05_deuteronome/0140/agent_held/f897291e": "resolved",
   "05_deuteronome/0140/ocr_italic/244fa7f8": "resolved",
   "05_deuteronome/0140/ocr_italic/55b788c3": "resolved",
   "05_deuteronome/0140/ocr_italic/73e34323": "resolved",
+  "05_deuteronome/0141/agent_problem/00f8dd41": "resolved",
+  "05_deuteronome/0141/agent_problem/1ddf5cd2": "resolved",
+  "05_deuteronome/0141/lemma_unknown_word/efac55e9": "resolved",
   "05_deuteronome/0141/ocr_italic/5345b864": "resolved",
   "05_deuteronome/0141/ocr_italic/d904c405": "resolved",
   "05_deuteronome/0142/ocr_italic/47c5bb02": "resolved",
@@ -477,6 +1671,7 @@
   "05_deuteronome/0143/ocr_italic/8a694fc2": "resolved",
   "05_deuteronome/0144/footnote_no_period/a402bc9c": "resolved",
   "05_deuteronome/0144/footnote_writeout/65166411": "resolved",
+  "05_deuteronome/0144/ocr_word/608be96d": "false_positive",
   "05_deuteronome/0145/ocr_italic/43fb354c": "resolved",
   "05_deuteronome/0146/footnote_no_period/4b2276a0": "resolved",
   "05_deuteronome/0146/ocr_italic/7d752810": "resolved",
@@ -490,21 +1685,32 @@
   "05_deuteronome/0147/ocr_italic/64b55b5b": "resolved",
   "05_deuteronome/0147/ocr_italic/87e2f5f8": "resolved",
   "05_deuteronome/0148/ocr_italic/41983802": "resolved",
+  "05_deuteronome/0148/ocr_unscanned/2c3e9a70": "false_positive",
+  "05_deuteronome/0148/ocr_unscanned/9d9283e4": "false_positive",
   "05_deuteronome/0149/ocr_italic/881f0c1a": "resolved",
   "05_deuteronome/0149/ocr_italic/bd9839b7": "resolved",
+  "05_deuteronome/0150/agent_differ/16e1bafa": "false_positive",
   "05_deuteronome/0150/ocr_italic/1af7c57d": "false_positive",
   "05_deuteronome/0150/ocr_italic/7817e2db": "resolved",
   "05_deuteronome/0150/ocr_italic/d5d3191a": "resolved",
+  "05_deuteronome/0150/ocr_word/ad33f5bd": "false_positive",
   "05_deuteronome/0151/ocr_italic/45194597": "resolved",
   "05_deuteronome/0151/ocr_italic/597ca150": "resolved",
   "05_deuteronome/0151/ocr_italic/6c92dd10": "resolved",
   "05_deuteronome/0151/ocr_italic/d621c08f": "resolved",
+  "05_deuteronome/0152/agent_sample/41919c89": "false_positive",
+  "05_deuteronome/0152/agent_sample/57fa6830": "false_positive",
   "05_deuteronome/0152/no_translation/5de22f02": "false_positive",
   "05_deuteronome/0152/ocr_both/0a10d17b": "resolved",
   "05_deuteronome/0152/ocr_italic/7b53851a": "resolved",
   "05_deuteronome/0152/ocr_italic/b46f7b3c": "resolved",
+  "05_deuteronome/0153/agent_sample/ad84108d": "false_positive",
+  "05_deuteronome/0155/lemma_unknown_word/bda334f7": "false_positive",
   "05_deuteronome/0155/ocr_italic/7e0f8fdd": "resolved",
   "05_deuteronome/0155/ocr_italic/ae95e436": "resolved",
+  "05_deuteronome/0156/agent_differ/36b35ddc": "resolved",
+  "05_deuteronome/0156/agent_differ/93e7a95a": "resolved",
+  "05_deuteronome/0156/lemma_unknown_word/cdc96f47": "false_positive",
   "05_deuteronome/0156/ocr_italic/3f83a796": "resolved",
   "05_deuteronome/0156/ocr_italic/69b6c1d7": "resolved",
   "05_deuteronome/0156/ocr_italic/9177c4fa": "resolved",
@@ -520,20 +1726,30 @@
   "05_deuteronome/0158/ocr_italic/c31b7743": "resolved",
   "05_deuteronome/0158/ocr_italic/e19ca4dd": "resolved",
   "05_deuteronome/0158/ocr_italic/e4ad0ee8": "resolved",
+  "05_deuteronome/0159/ocr_gap/59098390": "resolved",
+  "05_deuteronome/0160/ocr_both/08403fee": "false_positive",
   "05_deuteronome/0160/ocr_italic/2d80ac7c": "resolved",
   "05_deuteronome/0160/ocr_italic/b6a4f358": "resolved",
   "05_deuteronome/0160/ocr_italic/c824b085": "resolved",
+  "05_deuteronome/0162/agent_sample/f8184471": "false_positive",
   "05_deuteronome/0162/translation_no_punct/4c8da41c": "resolved",
   "05_deuteronome/0163/no_translation/16f44e00": "false_positive",
   "05_deuteronome/0163/ocr_italic/3443f34c": "resolved",
   "05_deuteronome/0163/ocr_italic/7f2af571": "resolved",
   "05_deuteronome/0163/ocr_italic/8117a38b": "resolved",
   "05_deuteronome/0163/ocr_italic/fcbcd9a8": "resolved",
+  "05_deuteronome/0164/agent_sample/aec8cfeb": "false_positive",
   "05_deuteronome/0164/ocr_italic/3697d7b2": "resolved",
   "05_deuteronome/0164/ocr_italic/7b8a6887": "resolved",
   "05_deuteronome/0164/ocr_italic/f55166f5": "resolved",
+  "05_deuteronome/0165/ocr_word/86d6ce80": "false_positive",
+  "05_deuteronome/0166/agent_sample/9ef6f013": "false_positive",
+  "05_deuteronome/0166/lemma_unknown_word/4da7b84d": "false_positive",
   "05_deuteronome/0166/ocr_italic/64ea9ad2": "resolved",
   "05_deuteronome/0166/ocr_italic/c19ce16f": "resolved",
+  "05_deuteronome/0167/agent_differ/b9bbdf3c": "resolved",
+  "05_deuteronome/0167/agent_held/9d745361": "resolved",
+  "05_deuteronome/0167/agent_problem/db6630dd": "resolved",
   "05_deuteronome/0167/ocr_italic/539ea785": "resolved",
   "05_deuteronome/0167/ocr_italic/716bbfd6": "resolved",
   "05_deuteronome/0167/ocr_italic/8bb02b92": "resolved",
@@ -546,12 +1762,17 @@
   "05_deuteronome/0168/ocr_italic/0d5987a2": "resolved",
   "05_deuteronome/0168/ocr_italic/d2e58f4a": "resolved",
   "05_deuteronome/0168/ocr_unscanned/27f95982": "resolved",
+  "05_deuteronome/0168/ocr_word/7c7fa613": "false_positive",
+  "05_deuteronome/0168/ocr_word/d5e5b9d6": "resolved",
   "05_deuteronome/0169/ocr_italic/eb67d116": "resolved",
   "05_deuteronome/0169/seam_missing/0168": "resolved",
+  "05_deuteronome/0170/agent_problem/e0880063": "resolved",
+  "05_deuteronome/0170/agent_sample/eae0c8bd": "false_positive",
   "05_deuteronome/0170/ocr_italic/08148817": "resolved",
   "05_deuteronome/0170/ocr_italic/70d684fd": "resolved",
   "05_deuteronome/0170/ocr_italic/7487e15f": "resolved",
   "05_deuteronome/0170/ocr_italic/fa1dd0fa": "resolved",
+  "05_deuteronome/0171/first_no_lemma/e290b59d": "false_positive",
   "05_deuteronome/0171/seam_repeat/0170": "resolved",
   "05_deuteronome/0172/ocr_italic/2ea5d75c": "resolved",
   "05_deuteronome/0172/ocr_italic/8ac0fe61": "resolved",
@@ -561,9 +1782,19 @@
   "05_deuteronome/0174/ocr_italic/6aa693b5": "resolved",
   "05_deuteronome/0174/ocr_italic/a3e86733": "resolved",
   "05_deuteronome/0174/ocr_italic/db544015": "resolved",
+  "05_deuteronome/0175/lemma_unknown_word/a9a9ea5c": "false_positive",
+  "05_deuteronome/0176/agent_problem/b0cc8e39": "resolved",
+  "05_deuteronome/0176/ocr_gap/49b24e64": "false_positive",
+  "05_deuteronome/0177/ocr_both/faac99d9": "false_positive",
+  "05_deuteronome/0177/ocr_gap/31a080fd": "false_positive",
+  "05_deuteronome/0178/agent_differ/a74618eb": "false_positive",
   "05_deuteronome/0178/footnote_asterisk/a7af8929": "resolved",
   "05_deuteronome/0178/ocr_italic/0927af07": "false_positive",
+  "05_deuteronome/0180/agent_differ/67e3d2bd": "false_positive",
+  "05_deuteronome/0180/ocr_word/9f645fad": "false_positive",
+  "05_deuteronome/0181/lemma_unknown_word/252e2e22": "false_positive",
   "05_deuteronome/0181/ocr_italic/8239c4c5": "false_positive",
+  "05_deuteronome/0181/ocr_word/638787fd": "false_positive",
   "05_deuteronome/0182/italic_seam/2f7306d2": "resolved",
   "05_deuteronome/0182/ocr_italic/7469b32d": "resolved",
   "05_deuteronome/0182/ocr_italic/b56cfd32": "resolved",
@@ -578,9 +1809,11 @@
   "05_deuteronome/0185/ocr_italic/cff859da": "resolved",
   "05_deuteronome/0185/verse_no_punct/241f3beb": "resolved",
   "05_deuteronome/0186/hebrew_in_translation/ed160adf": "resolved",
+  "05_deuteronome/0186/lemma_unknown_word/028045d1": "false_positive",
   "05_deuteronome/0186/long_translation/12b9f643": "resolved",
   "05_deuteronome/0186/long_translation/84f81b9c": "resolved",
   "05_deuteronome/0186/ocr_italic/9d661f00": "resolved",
+  "05_deuteronome/0187/agent_sample/76b0076f": "false_positive",
   "05_deuteronome/0187/hebrew_in_translation/05d1dfd6": "false_positive",
   "05_deuteronome/0187/ocr_italic/37c711f8": "resolved",
   "05_deuteronome/0187/ocr_italic/7fb3fe80": "resolved",
@@ -589,6 +1822,7 @@
   "05_deuteronome/0188/ocr_italic/84fe20b0": "false_positive",
   "05_deuteronome/0189/ocr_italic/28b6f6d7": "resolved",
   "05_deuteronome/0189/ocr_italic/d60375bc": "resolved",
+  "05_deuteronome/0189/ref_context/a8bb96f7": "false_positive",
   "05_deuteronome/0190/no_translation/4d8eb273": "false_positive",
   "05_deuteronome/0190/ocr_italic/3f394db1": "resolved",
   "05_deuteronome/0192/ocr_italic/0b8f9d9d": "resolved",
@@ -597,6 +1831,7 @@
   "05_deuteronome/0194/ocr_italic/6d0a2c35": "resolved",
   "05_deuteronome/0194/seam_missing/0193": "resolved",
   "05_deuteronome/0195/hebrew_in_translation/01e9e606": "false_positive",
+  "05_deuteronome/0195/lemma_unknown_word/1872eef0": "false_positive",
   "05_deuteronome/0195/ocr_italic/fdc18e0f": "resolved",
   "05_deuteronome/0196/footnote_writeout/1c7421d9": "resolved",
   "05_deuteronome/0196/ocr_italic/0804a1ae": "resolved",
@@ -604,15 +1839,20 @@
   "05_deuteronome/0196/ocr_italic/6757cae8": "resolved",
   "05_deuteronome/0196/ocr_italic/883e0213": "resolved",
   "05_deuteronome/0196/ocr_italic/c5a600f3": "resolved",
+  "05_deuteronome/0197/agent_differ/7b76cff4": "resolved",
   "05_deuteronome/0197/hebrew_in_translation/1d03e5ce": "false_positive",
   "05_deuteronome/0197/ocr_italic/0d34566d": "resolved",
+  "05_deuteronome/0198/agent_differ/f054ed4f": "resolved",
+  "05_deuteronome/0198/first_no_lemma/f985be3b": "false_positive",
   "05_deuteronome/0198/ocr_italic/1dedacd6": "resolved",
   "05_deuteronome/0198/ocr_italic/e9ac8a95": "resolved",
   "05_deuteronome/0198/ocr_italic/f64b4e35": "resolved",
   "05_deuteronome/0199/ocr_italic/ad64abfe": "resolved",
+  "05_deuteronome/0200/agent_differ/bc53ec08": "resolved",
   "05_deuteronome/0200/ocr_italic/a4c7953b": "resolved",
   "05_deuteronome/0200/ocr_italic/bb4b5573": "resolved",
   "05_deuteronome/0200/ocr_italic/d5a47896": "resolved",
+  "05_deuteronome/0201/agent_differ/a0722746": "false_positive",
   "05_deuteronome/0201/ocr_italic/80a65a17": "resolved",
   "05_deuteronome/0201/translation_no_punct/a9cb44b6": "resolved",
   "05_deuteronome/0202/ocr_italic/32c7a4a4": "resolved",
@@ -621,133 +1861,237 @@
   "05_deuteronome/0203/footnote_writeout/5a1567de": "resolved",
   "05_deuteronome/0203/ocr_italic/4a4ba6f5": "resolved",
   "05_deuteronome/0203/ocr_italic/a7f89a49": "resolved",
+  "05_deuteronome/0203/ocr_word/755085a2": "false_positive",
+  "05_deuteronome/0204/agent_differ/401cfae1": "resolved",
+  "05_deuteronome/0204/no_translation/5ad73799": "false_positive",
   "05_deuteronome/0204/ocr_italic/18633d02": "resolved",
   "05_deuteronome/0204/ocr_italic/4b5590c1": "resolved",
   "05_deuteronome/0204/ocr_italic/6f652f40": "resolved",
   "05_deuteronome/0204/ocr_italic/74509b78": "resolved",
   "05_deuteronome/0204/ocr_italic/b97a8f59": "resolved",
+  "05_deuteronome/0205/lemma_unknown_word/c2c9110d": "false_positive",
+  "05_deuteronome/0205/no_translation/254cb46d": "false_positive",
+  "05_deuteronome/0206/agent_differ/9f161fb9": "false_positive",
+  "05_deuteronome/0206/lemma_unknown_word/a54815c3": "false_positive",
   "05_deuteronome/0206/ocr_italic/01c3ce2f": "resolved",
   "05_deuteronome/0206/ocr_italic/11a3a6aa": "resolved",
   "05_deuteronome/0206/ocr_italic/1377efff": "resolved",
   "05_deuteronome/0206/ocr_italic/7067287a": "resolved",
   "05_deuteronome/0206/ocr_italic/a59d573d": "resolved",
   "05_deuteronome/0206/translation_no_punct/6d218907": "resolved",
+  "05_deuteronome/0207/lemma_unknown_word/ce4e3d41": "false_positive",
   "05_deuteronome/0207/ocr_italic/218cec2e": "resolved",
   "05_deuteronome/0207/ocr_italic/5321d811": "resolved",
   "05_deuteronome/0207/ocr_italic/e0be94b0": "resolved",
   "05_deuteronome/0207/ocr_italic/ea68c4c6": "resolved",
   "05_deuteronome/0207/translation_no_punct/fe63c380": "resolved",
+  "05_deuteronome/0208/agent_sample/e5a1a99d": "false_positive",
   "05_deuteronome/0208/ocr_italic/a3910997": "resolved",
+  "05_deuteronome/0209/agent_differ/bbeac31a": "resolved",
   "05_deuteronome/0210/ocr_italic/24929888": "resolved",
   "05_deuteronome/0210/ocr_italic/30c30bb4": "resolved",
+  "05_deuteronome/0211/agent_sample/192aec48": "false_positive",
   "05_deuteronome/0211/ocr_italic/0fbdba99": "false_positive",
   "05_deuteronome/0211/ocr_italic/682be1c0": "resolved",
   "05_deuteronome/0211/ocr_italic/7ee9c8d4": "false_positive",
   "05_deuteronome/0211/ocr_italic/f955ee9c": "false_positive",
   "05_deuteronome/0212/long_translation/03255586": "resolved",
+  "05_deuteronome/0213/agent_differ/421edbaf": "false_positive",
+  "05_deuteronome/0213/ocr_both/ca099625": "false_positive",
+  "05_deuteronome/0213/ocr_word/a82cca94": "false_positive",
+  "05_deuteronome/0214/agent_sample/69035497": "false_positive",
   "05_deuteronome/0214/long_translation/2731a35c": "resolved",
   "05_deuteronome/0214/ocr_italic/43cd1537": "resolved",
   "05_deuteronome/0214/ocr_italic/676477e7": "resolved",
   "05_deuteronome/0214/ocr_italic/7f7a9d30": "resolved",
   "05_deuteronome/0215/etc_for_et/7a7e9aae": "resolved",
   "05_deuteronome/0215/ocr_italic/a23fee50": "resolved",
+  "05_deuteronome/0216/agent_differ/5233bbc8": "false_positive",
   "05_deuteronome/0216/ocr_italic/b975fb18": "resolved",
   "05_deuteronome/0216/ocr_italic/dc18fcfb": "resolved",
   "05_deuteronome/0217/footnote_writeout/3edd09f1": "resolved",
+  "05_deuteronome/0217/lemma_unknown_word/3648e677": "false_positive",
   "05_deuteronome/0217/ocr_italic/561c426f": "resolved",
   "05_deuteronome/0217/ocr_italic/67076afb": "resolved",
   "05_deuteronome/0217/ocr_italic/693875b7": "resolved",
   "05_deuteronome/0217/ocr_italic/724898b2": "resolved",
   "05_deuteronome/0217/ocr_italic/91e99635": "resolved",
   "05_deuteronome/0217/ocr_italic/e390c6f3": "resolved",
+  "05_deuteronome/0217/ocr_word/a73b915e": "false_positive",
+  "05_deuteronome/0218/agent_differ/4d593248": "false_positive",
+  "05_deuteronome/0218/agent_sample/335ce49f": "false_positive",
   "05_deuteronome/0218/ocr_italic/069a6ec0": "resolved",
   "05_deuteronome/0218/ocr_italic/54402e5a": "resolved",
+  "05_deuteronome/0219/lemma_unknown_word/2efde83c": "resolved",
+  "05_deuteronome/0219/ocr_gap/e03292f8": "false_positive",
   "05_deuteronome/0220/footnote_writeout/38d3d0de": "resolved",
   "05_deuteronome/0221/ocr_italic/1559700e": "resolved",
+  "05_deuteronome/0222/agent_differ/fe64eec7": "resolved",
+  "05_deuteronome/0222/agent_sample/7a519284": "false_positive",
   "05_deuteronome/0223/ocr_italic/ffbe7ac8": "resolved",
   "05_deuteronome/0225/footnote_no_period/7e7a2b6f": "resolved",
   "05_deuteronome/0225/ocr_italic/58037f43": "resolved",
+  "05_deuteronome/0226/agent_sample/62bf2f4e": "false_positive",
   "05_deuteronome/0227/ocr_italic/8bd9bbf1": "resolved",
+  "05_deuteronome/0227/ocr_unscanned/d850169a": "resolved",
   "05_deuteronome/0227/seam_repeat/0226": "resolved",
   "05_deuteronome/0228/ocr_italic/83c57a7d": "resolved",
+  "05_deuteronome/0229/ocr_gap/8ecaf8c7": "false_positive",
   "05_deuteronome/0231/ocr_italic/67db652b": "resolved",
   "05_deuteronome/0231/ocr_italic/9c26ea6f": "resolved",
   "05_deuteronome/0231/ocr_italic/eb93d9f4": "resolved",
   "05_deuteronome/0232/ocr_italic/13754fc2": "resolved",
   "05_deuteronome/0232/ocr_italic/3baf2da3": "resolved",
+  "05_deuteronome/0233/agent_sample/39cb6738": "false_positive",
   "05_deuteronome/0233/ocr_italic/a021bbbc": "resolved",
+  "05_deuteronome/0233/ocr_word/f0f0ea57": "resolved",
+  "05_deuteronome/0234/agent_differ/21909348": "false_positive",
   "05_deuteronome/0235/hebrew_in_translation/970c9200": "false_positive",
+  "05_deuteronome/0236/agent_differ/76f819ce": "resolved",
   "05_deuteronome/0237/hebrew_in_translation/836e406b": "false_positive",
   "05_deuteronome/0237/long_translation/366d4485": "resolved",
   "05_deuteronome/0237/ocr_italic/b743944f": "resolved",
   "05_deuteronome/0238/ocr_italic/9a74f787": "resolved",
+  "05_deuteronome/0240/agent_sample/faf2e548": "false_positive",
+  "05_deuteronome/0240/first_no_lemma/4ab5cfd1": "false_positive",
   "05_deuteronome/0240/ocr_italic/34c77d7c": "resolved",
   "05_deuteronome/0240/ocr_italic/78a8dc17": "resolved",
+  "05_deuteronome/0241/agent_problem/5f194a8c": "resolved",
   "05_deuteronome/0241/ocr_italic/1edde8d1": "resolved",
   "05_deuteronome/0241/ocr_italic/282c51b6": "resolved",
   "05_deuteronome/0241/ocr_italic/56506c84": "resolved",
   "05_deuteronome/0242/long_translation/341a00f5": "resolved",
+  "05_deuteronome/0243/agent_differ/12614bf1": "resolved",
+  "05_deuteronome/0243/agent_sample/fb858e30": "false_positive",
+  "05_deuteronome/0243/ocr_unscanned/9ffeaded": "false_positive",
+  "05_deuteronome/0245/ocr_gap/13f0a948": "resolved",
+  "05_deuteronome/0246/ocr_both/30a54d69": "false_positive",
   "05_deuteronome/0246/ocr_italic/7c4a5589": "resolved",
+  "05_deuteronome/0247/ocr_both/2db049ba": "false_positive",
   "05_deuteronome/0247/ocr_italic/ad827d39": "resolved",
   "05_deuteronome/0247/ocr_italic/ea4e69f4": "resolved",
   "05_deuteronome/0247/ocr_italic/f165df83": "resolved",
+  "05_deuteronome/0248/agent_differ/0ebd2b5c": "false_positive",
+  "05_deuteronome/0248/agent_sample/38eb7f59": "false_positive",
+  "05_deuteronome/0248/ocr_word/c9386f06": "false_positive",
   "05_deuteronome/0249/ocr_italic/1259e6e1": "resolved",
   "05_deuteronome/0249/ocr_italic/bcd73439": "resolved",
+  "05_deuteronome/0250/ocr_both/f73b067b": "false_positive",
   "05_deuteronome/0250/ocr_italic/0d13aeb8": "resolved",
   "05_deuteronome/0250/ocr_italic/b53c80e2": "resolved",
   "05_deuteronome/0251/footnote_asterisk/4f2ccd4d": "resolved",
+  "05_deuteronome/0252/agent_problem/47c4b595": "resolved",
+  "05_deuteronome/0252/agent_problem/e9001437": "resolved",
+  "05_deuteronome/0252/agent_sample/21878110": "false_positive",
+  "05_deuteronome/0252/agent_sample/fa26c4ef": "false_positive",
+  "05_deuteronome/0253/agent_sample/162eda95": "false_positive",
+  "05_deuteronome/0254/lemma_unknown_word/3947b3cd": "false_positive",
   "05_deuteronome/0254/ocr_italic/52538158": "resolved",
   "05_deuteronome/0255/hebrew_in_translation/f449f8ca": "false_positive",
+  "05_deuteronome/0255/ocr_gap/d2caded4": "false_positive",
   "05_deuteronome/0255/ocr_italic/57f4fd62": "resolved",
+  "05_deuteronome/0256/agent_differ/c8ef740d": "resolved",
+  "05_deuteronome/0256/agent_problem/bc3603ed": "resolved",
+  "05_deuteronome/0256/agent_sample/b8cc9a5f": "false_positive",
+  "05_deuteronome/0257/agent_differ/4119756e": "resolved",
+  "05_deuteronome/0257/agent_differ/75bb65d3": "false_positive",
+  "05_deuteronome/0257/agent_differ/bfbd5af9": "false_positive",
+  "05_deuteronome/0257/agent_differ/db8759c1": "false_positive",
   "05_deuteronome/0257/hebrew_in_translation/390d157c": "false_positive",
   "05_deuteronome/0257/hebrew_in_translation/6d14bcd0": "false_positive",
+  "05_deuteronome/0257/lemma_unknown_word/d3c67b7b": "false_positive",
   "05_deuteronome/0257/ocr_italic/b0664847": "resolved",
   "05_deuteronome/0258/hebrew_in_translation/f886ac13": "false_positive",
   "05_deuteronome/0258/ocr_italic/ba64c500": "resolved",
+  "05_deuteronome/0258/ocr_word/220bd51c": "false_positive",
+  "05_deuteronome/0259/agent_problem/06dd1846": "resolved",
   "05_deuteronome/0260/ocr_italic/04582715": "resolved",
   "05_deuteronome/0260/ocr_italic/f6f0894e": "resolved",
   "05_deuteronome/0261/ocr_italic/b3f44c7f": "resolved",
+  "05_deuteronome/0262/agent_problem/14939692": "resolved",
+  "05_deuteronome/0262/agent_problem/88838831": "resolved",
+  "05_deuteronome/0262/ocr_both/ce4558c7": "false_positive",
   "05_deuteronome/0262/ocr_italic/bb17ed49": "resolved",
+  "05_deuteronome/0263/agent_sample/d7ccce81": "false_positive",
+  "05_deuteronome/0263/agent_sample/f67abe91": "false_positive",
+  "05_deuteronome/0263/ocr_gap/b87e426e": "false_positive",
   "05_deuteronome/0264/italic_seam/da59c4e2": "resolved",
+  "05_deuteronome/0264/ocr_gap/7e8abbf9": "false_positive",
   "05_deuteronome/0264/ocr_italic/25cdc7b3": "resolved",
+  "05_deuteronome/0265/agent_sample/15a32a25": "false_positive",
+  "05_deuteronome/0265/lemma_unknown_word/1e88d13e": "false_positive",
+  "05_deuteronome/0265/ocr_word/a8e5e8a0": "resolved",
   "05_deuteronome/0266/long_translation/3024686e": "resolved",
   "05_deuteronome/0266/ocr_italic/9fa3521c": "resolved",
   "05_deuteronome/0267/ocr_italic/2b07bed9": "resolved",
   "05_deuteronome/0267/ocr_italic/e002ea0a": "resolved",
   "05_deuteronome/0268/ocr_italic/2b5bd690": "resolved",
   "05_deuteronome/0270/caps_in_commentary/739e2011": "resolved",
+  "05_deuteronome/0270/first_no_lemma/840a1230": "false_positive",
   "05_deuteronome/0270/footnote_no_period/10b77154": "resolved",
   "05_deuteronome/0270/hebrew_in_translation/dbda6a04": "false_positive",
+  "05_deuteronome/0271/agent_sample/10684fab": "false_positive",
+  "05_deuteronome/0271/lemma_unknown_word/4de9f3d7": "false_positive",
   "05_deuteronome/0271/ocr_italic/777f3e78": "resolved",
   "05_deuteronome/0272/ocr_italic/4482001f": "resolved",
   "05_deuteronome/0273/ocr_italic/c9cf0d8f": "resolved",
   "05_deuteronome/0274/ocr_italic/20eed421": "resolved",
   "05_deuteronome/0274/ocr_italic/85ec6399": "resolved",
+  "05_deuteronome/0275/agent_differ/e626ea70": "false_positive",
   "05_deuteronome/0275/ocr_italic/7ce84016": "resolved",
+  "05_deuteronome/0276/agent_differ/2c371612": "resolved",
+  "05_deuteronome/0276/agent_sample/2528fe7f": "false_positive",
+  "05_deuteronome/0276/ocr_gap/e9302988": "resolved",
   "05_deuteronome/0277/ocr_italic/fe78c4bf": "resolved",
+  "05_deuteronome/0277/ocr_word/b40b3d5a": "false_positive",
   "05_deuteronome/0278/ocr_italic/885248d2": "resolved",
+  "05_deuteronome/0278/ocr_word/8809835b": "false_positive",
+  "05_deuteronome/0279/agent_sample/f66f4789": "false_positive",
   "05_deuteronome/0279/ocr_italic/e8a723e7": "resolved",
+  "05_deuteronome/0279/ocr_word/50a7f355": "resolved",
+  "05_deuteronome/0280/first_no_lemma/71aae81f": "false_positive",
+  "05_deuteronome/0280/ocr_both/d9ce5f45": "resolved",
   "05_deuteronome/0280/ocr_italic/43c6790c": "resolved",
   "05_deuteronome/0280/ocr_italic/86ff511e": "resolved",
+  "05_deuteronome/0280/ocr_word/406972e4": "false_positive",
+  "05_deuteronome/0280/ocr_word/e6bd6b40": "resolved",
+  "05_deuteronome/0281/agent_differ/e64b3397": "false_positive",
   "05_deuteronome/0281/ocr_italic/7c430337": "resolved",
   "05_deuteronome/0281/ocr_italic/c14965a6": "resolved",
   "05_deuteronome/0281/ocr_italic/cb913b9e": "resolved",
   "05_deuteronome/0281/ocr_italic/da30d144": "resolved",
+  "05_deuteronome/0282/agent_differ/57f431cf": "false_positive",
+  "05_deuteronome/0282/lemma_unknown_word/fffabe29": "false_positive",
+  "05_deuteronome/0282/ocr_word/0bc1ed53": "false_positive",
+  "05_deuteronome/0284/ocr_both/412dc4eb": "resolved",
+  "05_deuteronome/0284/ocr_both/81090d75": "resolved",
   "05_deuteronome/0284/ocr_italic/6ffb55d3": "resolved",
   "05_deuteronome/0284/ocr_italic/799c727c": "resolved",
   "05_deuteronome/0284/ocr_italic/ec08d63d": "resolved",
+  "05_deuteronome/0285/ocr_both/14aff701": "false_positive",
+  "05_deuteronome/0287/agent_differ/3e9c66b7": "resolved",
+  "05_deuteronome/0287/agent_held/9845bde4": "resolved",
+  "05_deuteronome/0287/ocr_both/09a71bd9": "false_positive",
+  "05_deuteronome/0288/lemma_unknown_word/57cd7c4b": "false_positive",
+  "05_deuteronome/0288/ocr_both/6b4265d7": "false_positive",
+  "05_deuteronome/0288/ocr_word/7093d81e": "false_positive",
+  "05_deuteronome/0288/ocr_word/e2bff05a": "false_positive",
   "05_deuteronome/0289/ocr_italic/539d8984": "resolved",
   "05_deuteronome/0289/ocr_italic/a1efbac2": "resolved",
   "05_deuteronome/0290/ocr_italic/93c393c7": "resolved",
   "05_deuteronome/0290/ocr_italic/afeefece": "resolved",
   "05_deuteronome/0290/ocr_italic/b1ea3e42": "resolved",
   "05_deuteronome/0290/ocr_italic/ddb53866": "resolved",
+  "05_deuteronome/0291/agent_problem/27394930": "resolved",
+  "05_deuteronome/0291/lemma_unknown_word/c457d652": "false_positive",
   "05_deuteronome/0292/footnote_asterisk/2160dcbc": "resolved",
   "05_deuteronome/0292/ocr_italic/3fb39d60": "resolved",
   "05_deuteronome/0292/ocr_italic/9c317d48": "resolved",
   "05_deuteronome/0292/ocr_italic/f9fb2edf": "resolved",
+  "05_deuteronome/0293/agent_problem/b1f1150b": "resolved",
   "05_deuteronome/0293/extra_footnotes/5f74cb4c": "resolved",
   "05_deuteronome/0293/footnote_writeout/f03e0983": "resolved",
+  "05_deuteronome/0293/ocr_both/de0d18ef": "false_positive",
   "05_deuteronome/0293/ocr_italic/0680c76d": "resolved",
   "05_deuteronome/0293/ocr_italic/6fe3a707": "resolved",
   "05_deuteronome/0293/ocr_italic/7e4df4bb": "resolved",
@@ -759,19 +2103,38 @@
   "05_deuteronome/0293/ocr_italic/fb6ec5c1": "resolved",
   "05_deuteronome/0293/ocr_unscanned/14afbdf7": "resolved",
   "05_deuteronome/0294/ocr_italic/44ca4773": "resolved",
+  "05_deuteronome/0295/lemma_unknown_word/43891139": "false_positive",
+  "05_deuteronome/0296/ocr_word/82dd82db": "false_positive",
   "05_deuteronome/0297/extra_footnotes/ddf2cd3f": "resolved",
   "05_deuteronome/0297/ocr_italic/ef1e0878": "resolved",
+  "05_deuteronome/0297/ocr_word/dc77ee6f": "false_positive",
   "05_deuteronome/0298/ocr_italic/92a85ed9": "resolved",
+  "05_deuteronome/0299/agent_differ/1224521f": "resolved",
+  "05_deuteronome/0299/agent_differ/287c067b": "resolved",
+  "05_deuteronome/0299/agent_problem/67656e33": "resolved",
+  "05_deuteronome/0299/footnote_no_period/8e9579a1": "resolved",
+  "05_deuteronome/0299/ocr_word/5fc43aa2": "false_positive",
+  "05_deuteronome/0300/ocr_word/1bb6b3d8": "false_positive",
+  "05_deuteronome/0300/ocr_word/ff85b250": "false_positive",
   "05_deuteronome/0301/footnote_writeout/387eae2c": "resolved",
   "05_deuteronome/0301/ocr_italic/7a87fe72": "resolved",
+  "05_deuteronome/0302/first_no_lemma/a7d1d679": "false_positive",
   "05_deuteronome/0303/ocr_italic/898ee0c0": "resolved",
   "05_deuteronome/0303/ocr_italic/9c42accc": "resolved",
   "05_deuteronome/0304/ocr_italic/da87e7b0": "resolved",
   "05_deuteronome/0305/italic_seam/ab44c667": "resolved",
   "05_deuteronome/0305/ocr_italic/32b4aaf2": "resolved",
+  "05_deuteronome/0306/agent_differ/de0dd5be": "false_positive",
+  "05_deuteronome/0306/footnote_asterisk/b6d8c2be": "resolved",
   "05_deuteronome/0306/ocr_italic/a50f3551": "resolved",
+  "05_deuteronome/0307/agent_problem/19bde01d": "resolved",
+  "05_deuteronome/0307/agent_sample/68a73c70": "false_positive",
+  "05_deuteronome/0307/agent_sample/a04ef474": "false_positive",
+  "05_deuteronome/0308/ocr_both/b96cdca6": "false_positive",
   "05_deuteronome/0308/ocr_italic/183c042e": "resolved",
   "05_deuteronome/0308/ocr_italic/4ee08aa6": "resolved",
+  "05_deuteronome/0308/ocr_word/0ede251b": "false_positive",
+  "05_deuteronome/0309/agent_differ/1a0dca68": "false_positive",
   "05_deuteronome/0309/etc_for_et/3a8f4d30": "resolved",
   "05_deuteronome/0309/etc_for_et/cc8e409f": "resolved",
   "05_deuteronome/0309/footnote_no_period/e8aa1f68": "resolved",
@@ -780,21 +2143,36 @@
   "05_deuteronome/0309/long_translation/e5fec705": "resolved",
   "05_deuteronome/0309/ocr_italic/aa4a160b": "resolved",
   "05_deuteronome/0309/ocr_italic/cccbbd8b": "resolved",
+  "05_deuteronome/0310/agent_problem/275d1175": "resolved",
+  "05_deuteronome/0310/agent_problem/80fd46ae": "resolved",
+  "05_deuteronome/0310/ocr_unscanned/8f7cc57c": "resolved",
+  "05_deuteronome/0311/agent_differ/bb64d7c1": "resolved",
+  "05_deuteronome/0311/lemma_unknown_word/58ed6cc7": "false_positive",
+  "05_deuteronome/0311/ocr_gap/4af81d70": "false_positive",
   "05_deuteronome/0311/ocr_italic/010af8dd": "resolved",
   "05_deuteronome/0311/ocr_italic/dd51cfef": "resolved",
   "05_deuteronome/0311/seam_missing/0310": "resolved",
+  "05_deuteronome/0312/agent_problem/dbf5c5e2": "resolved",
   "05_deuteronome/0312/long_translation/8f4ae52c": "resolved",
   "05_deuteronome/0312/ocr_italic/28782b70": "resolved",
   "05_deuteronome/0312/ocr_italic/54d19d1e": "resolved",
   "05_deuteronome/0313/ocr_italic/fb43373c": "resolved",
+  "05_deuteronome/0313/ocr_word/326479fc": "false_positive",
   "05_deuteronome/0313/seam_missing/0312": "resolved",
+  "05_deuteronome/0314/agent_sample/996f639f": "false_positive",
+  "05_deuteronome/0314/ocr_word/cdeee4bb": "false_positive",
+  "05_deuteronome/0316/ocr_both/0585bf52": "resolved",
+  "05_deuteronome/0316/ocr_both/3f465d33": "resolved",
   "05_deuteronome/0316/ocr_italic/243ba396": "resolved",
   "05_deuteronome/0316/ocr_italic/3d787f29": "resolved",
+  "05_deuteronome/0316/ocr_word/a40b77c2": "false_positive",
+  "05_deuteronome/0318/agent_sample/dfa92716": "false_positive",
   "05_deuteronome/0318/hebrew_in_translation/8ab0df80": "false_positive",
   "05_deuteronome/0318/ocr_italic/96c4bf4c": "resolved",
   "05_deuteronome/0318/ocr_italic/a46fefaa": "resolved",
   "05_deuteronome/0318/ocr_italic/bc8527d0": "resolved",
   "05_deuteronome/0318/ocr_italic/c47e9d99": "resolved",
+  "05_deuteronome/0319/agent_differ/578183ac": "resolved",
   "05_deuteronome/0319/ocr_italic/7bec6a52": "resolved",
   "05_deuteronome/0322/footnote_writeout/2ebe2f36": "resolved",
   "05_deuteronome/0322/ocr_italic/c418016a": "resolved",
@@ -804,15 +2182,26 @@
   "05_deuteronome/0324/lowercase_lemma/f67bdb50": "resolved",
   "05_deuteronome/0324/ocr_italic/efa1f099": "resolved",
   "05_deuteronome/0324/ref_order/179b64fd": "resolved",
+  "05_deuteronome/0325/agent_differ/251f4d54": "resolved",
+  "05_deuteronome/0325/agent_differ/54c5cc8f": "false_positive",
   "05_deuteronome/0326/footnote_writeout/973e4cce": "resolved",
   "05_deuteronome/0326/footnote_writeout/d2987510": "resolved",
   "05_deuteronome/0326/ocr_italic/04bd1a03": "resolved",
+  "05_deuteronome/0327/agent_differ/1866134d": "resolved",
+  "05_deuteronome/0327/agent_problem/71625303": "resolved",
   "05_deuteronome/0327/ocr_italic/2c64e563": "resolved",
   "05_deuteronome/0327/ocr_italic/f6bdeb97": "resolved",
   "05_deuteronome/0329/broken_marker/986d2d53": "resolved",
+  "05_deuteronome/0329/ocr_word/89bbc1ef": "resolved",
+  "05_deuteronome/0330/agent_problem/01aa86d6": "resolved",
   "05_deuteronome/0330/lowercase_lemma/3e42cc7a": "resolved",
+  "05_deuteronome/0331/ocr_gap/2faed9d2": "false_positive",
   "05_deuteronome/0332/ocr_italic/9ca87ead": "resolved",
+  "05_deuteronome/0334/ocr_both/cb645b39": "false_positive",
   "05_deuteronome/0334/ocr_italic/cc4d4854": "resolved",
+  "05_deuteronome/0335/agent_differ/b4fd3034": "false_positive",
+  "05_deuteronome/0335/agent_problem/143ca123": "resolved",
+  "05_deuteronome/0335/agent_problem/6587e716": "resolved",
   "05_deuteronome/0335/extra_footnotes/bd67a4ef": "resolved",
   "05_deuteronome/0335/ocr_italic/072bbe72": "resolved",
   "05_deuteronome/0335/ocr_italic/5d2920eb": "resolved",
@@ -825,27 +2214,46 @@
   "05_deuteronome/0336/ocr_italic/322cd032": "resolved",
   "05_deuteronome/0336/ocr_italic/76ee3e23": "resolved",
   "05_deuteronome/0336/ocr_word/eb580d00": "resolved",
+  "05_deuteronome/0338/agent_differ/2f2fae02": "resolved",
+  "05_deuteronome/0339/agent_differ/c78b9bc1": "false_positive",
   "05_deuteronome/0339/ocr_italic/c184849a": "resolved",
   "05_deuteronome/0339/ref_order/742dccc0": "resolved",
+  "05_deuteronome/0342/agent_problem/f9eb135f": "resolved",
   "05_deuteronome/0342/long_translation/4c50d71b": "resolved",
   "05_deuteronome/0342/ocr_italic/9aa41b62": "resolved",
+  "05_deuteronome/0343/agent_problem/2f620a6f": "resolved",
   "05_deuteronome/0343/ocr_italic/d09761c0": "resolved",
   "05_deuteronome/0344/ocr_italic/c16fdbe4": "resolved",
+  "05_deuteronome/0345/agent_sample/2d9314d2": "false_positive",
   "05_deuteronome/0345/ocr_italic/70c40929": "resolved",
   "05_deuteronome/0345/ocr_italic/7ec28650": "resolved",
   "05_deuteronome/0345/ocr_italic/aff563ca": "resolved",
+  "05_deuteronome/0346/agent_sample/0c982185": "false_positive",
+  "05_deuteronome/0347/agent_problem/d5fedb56": "resolved",
   "05_deuteronome/0347/footnote_writeout/a80225c3": "resolved",
+  "05_deuteronome/0347/ocr_both/cdae87b9": "false_positive",
   "05_deuteronome/0348/ocr_italic/9433cbb2": "resolved",
   "05_deuteronome/0348/ocr_italic/a43cd7fd": "resolved",
+  "05_deuteronome/0348/ocr_word/504fa2cb": "false_positive",
+  "05_deuteronome/0349/ocr_both/be126841": "false_positive",
+  "05_deuteronome/0349/ocr_gap/7ede91c2": "false_positive",
   "05_deuteronome/0349/ocr_italic/f816042f": "resolved",
   "05_deuteronome/0350/ocr_italic/92e080d4": "resolved",
+  "05_deuteronome/0350/ocr_word/3d9988f6": "false_positive",
+  "05_deuteronome/0351/agent_differ/7613c716": "resolved",
+  "05_deuteronome/0351/agent_problem/d6c56e82": "resolved",
   "05_deuteronome/0351/ocr_italic/910bd7d1": "resolved",
   "05_deuteronome/0351/ocr_italic/e060d956": "resolved",
   "05_deuteronome/0351/verse_mismatch/6cebf4aa": "resolved",
   "05_deuteronome/0352/ocr_italic/7d01f78a": "resolved",
   "05_deuteronome/0352/ocr_italic/7f9ac6c1": "resolved",
   "05_deuteronome/0352/ref_order/884f291c": "resolved",
+  "05_deuteronome/0353/agent_differ/46446c8a": "false_positive",
+  "05_deuteronome/0353/agent_differ/58765466": "false_positive",
   "05_deuteronome/0353/italic_seam/df2259bf": "resolved",
+  "05_deuteronome/0354/agent_sample/b036b64f": "false_positive",
+  "05_deuteronome/0354/ocr_both/07e8dbd5": "resolved",
+  "05_deuteronome/0354/ocr_both/35c6a5d4": "resolved",
   "05_deuteronome/0354/ocr_gap/cb2dfee0": "resolved",
   "05_deuteronome/0354/ocr_italic/034faaff": "resolved",
   "05_deuteronome/0354/ocr_italic/4486e1f2": "resolved",
@@ -859,6 +2267,12 @@
   "05_deuteronome/0354/ocr_unscanned/49d38163": "resolved",
   "05_deuteronome/0355/ocr_italic/cf1b522e": "resolved",
   "05_deuteronome/0355/ocr_italic/d05cfa5e": "resolved",
+  "05_deuteronome/0355/ocr_word/b070f2d9": "false_positive",
+  "05_deuteronome/0356/agent_differ/b2845907": "false_positive",
+  "05_deuteronome/0356/agent_problem/1349af80": "resolved",
+  "05_deuteronome/0356/agent_problem/5f54f1d2": "resolved",
+  "05_deuteronome/0356/agent_problem/7e0bca82": "resolved",
+  "05_deuteronome/0356/ocr_gap/98e9b5ee": "false_positive",
   "05_deuteronome/0356/ocr_italic/e2b55bf9": "resolved",
   "05_deuteronome/0356/ocr_italic/fc7b8de7": "resolved",
   "05_deuteronome/0356/ref_order/ef045872": "resolved",
@@ -866,6 +2280,9 @@
   "05_deuteronome/0357/broken_marker/dd1b68a1": "resolved",
   "05_deuteronome/0357/ocr_italic/25273f6a": "resolved",
   "05_deuteronome/0357/ocr_italic/f1c31a41": "resolved",
+  "05_deuteronome/0358/agent_problem/912cd568": "resolved",
+  "05_deuteronome/0358/agent_problem/eaa0c2ba": "resolved",
+  "05_deuteronome/0358/no_translation/7e0d8819": "false_positive",
   "05_deuteronome/0358/ocr_italic/06dfc851": "resolved",
   "05_deuteronome/0358/ocr_italic/3e1e793a": "resolved",
   "05_deuteronome/0358/ocr_italic/4857f04c": "resolved",
@@ -873,13 +2290,21 @@
   "05_deuteronome/0358/ocr_italic/c2b2bfbd": "resolved",
   "05_deuteronome/0358/ocr_italic/ef1a5e1a": "resolved",
   "05_deuteronome/0359/etc_for_et/d2100a8c": "resolved",
+  "05_deuteronome/0359/ocr_both/25083c1e": "false_positive",
+  "05_deuteronome/0359/ocr_both/428327ba": "false_positive",
+  "05_deuteronome/0359/ocr_both/becad1ce": "false_positive",
   "05_deuteronome/0359/ocr_italic/ad5bf048": "resolved",
   "05_deuteronome/0359/ocr_italic/bdfc9257": "resolved",
+  "05_deuteronome/0360/agent_differ/1ce9f7df": "resolved",
+  "05_deuteronome/0361/no_translation/6a3a3b10": "false_positive",
   "05_deuteronome/0361/ocr_italic/073aca12": "resolved",
   "05_deuteronome/0361/ocr_italic/160eb211": "resolved",
   "05_deuteronome/0361/ocr_italic/21ec1849": "resolved",
   "05_deuteronome/0362/verse_mismatch/6624f1a5": "resolved",
+  "05_deuteronome/0363/agent_problem/4a5c2ac9": "resolved",
   "05_deuteronome/0363/chapter_vulgate/a5d15d56": "resolved",
+  "05_deuteronome/0364/agent_sample/c0962eba": "false_positive",
+  "05_deuteronome/0364/agent_sample/e054a384": "false_positive",
   "05_deuteronome/0364/no_translation/bfdd4e07": "resolved",
   "05_deuteronome/0364/ocr_italic/2a4cf557": "resolved",
   "05_deuteronome/0364/ocr_italic/4604254b": "resolved",
@@ -888,32 +2313,46 @@
   "05_deuteronome/0364/ocr_italic/a3264953": "resolved",
   "05_deuteronome/0364/ocr_italic/be10bafa": "resolved",
   "05_deuteronome/0364/ref_order/5e7739b5": "resolved",
+  "05_deuteronome/0365/agent_differ/430900c0": "resolved",
   "05_deuteronome/0365/ocr_italic/1f493c8c": "resolved",
   "05_deuteronome/0365/verse_mismatch/0d0833e1": "resolved",
   "05_deuteronome/0365/verse_mismatch/29043752": "resolved",
+  "05_deuteronome/0366/agent_sample/8aecccd4": "false_positive",
   "05_deuteronome/0366/ocr_italic/2a032401": "resolved",
   "05_deuteronome/0366/ocr_italic/42d3ec7e": "resolved",
   "05_deuteronome/0366/ocr_italic/9a602dd4": "resolved",
   "05_deuteronome/0366/ocr_italic/e578bc45": "resolved",
+  "05_deuteronome/0366/ocr_word/2becff60": "false_positive",
   "05_deuteronome/0366/stray_underscore/206a06cc": "resolved",
+  "05_deuteronome/0367/agent_differ/f148b41d": "false_positive",
   "05_deuteronome/0367/footnote_asterisk/a2b05bbb": "resolved",
   "05_deuteronome/0367/ocr_italic/3d51d8a6": "resolved",
+  "05_deuteronome/0368/agent_differ/cdada13d": "resolved",
   "05_deuteronome/0368/footnote_asterisk/662559ec": "resolved",
   "05_deuteronome/0368/ocr_italic/6b1a25c0": "resolved",
   "05_deuteronome/0368/ocr_italic/8431ddf1": "resolved",
   "05_deuteronome/0368/ocr_italic/a75ecb7b": "resolved",
   "05_deuteronome/0368/ocr_italic/addaa385": "resolved",
+  "05_deuteronome/0368/ocr_word/30c3f12b": "false_positive",
   "05_deuteronome/0368/translation_no_punct/471f20ae": "resolved",
+  "05_deuteronome/0369/agent_sample/1ea8fe99": "false_positive",
+  "05_deuteronome/0369/ocr_gap/f0ba131a": "resolved",
   "05_deuteronome/0370/ocr_italic/35739a5f": "resolved",
   "05_deuteronome/0370/ocr_italic/55043a7d": "resolved",
   "05_deuteronome/0370/ocr_italic/55f33e82": "resolved",
   "05_deuteronome/0370/ocr_italic/7c2241a1": "resolved",
   "05_deuteronome/0370/ocr_italic/b0fe8dfa": "resolved",
   "05_deuteronome/0370/ocr_italic/c46b19ad": "resolved",
+  "05_deuteronome/0371/agent_differ/11f9d9a0": "false_positive",
   "05_deuteronome/0371/ocr_italic/0ce2e785": "resolved",
   "05_deuteronome/0371/ocr_italic/1a0f1316": "resolved",
   "05_deuteronome/0371/ocr_italic/686bca30": "resolved",
   "05_deuteronome/0371/ocr_italic/e789ce26": "false_positive",
+  "05_deuteronome/0372/agent_sample/2323ec88": "false_positive",
+  "05_deuteronome/0372/agent_sample/3c7bf475": "false_positive",
+  "05_deuteronome/0372/first_no_lemma/92b3085b": "false_positive",
+  "05_deuteronome/0372/ocr_word/46dc74a4": "false_positive",
+  "05_deuteronome/0373/agent_sample/cee72f3c": "false_positive",
   "05_deuteronome/0373/ocr_italic/3bec46e2": "resolved",
   "05_deuteronome/0373/ocr_italic/b415497b": "resolved",
   "05_deuteronome/0373/ocr_italic/d66b66f8": "resolved",
@@ -924,14 +2363,23 @@
   "05_deuteronome/0375/ocr_italic/0bfa0350": "resolved",
   "05_deuteronome/0375/ocr_italic/75861cb0": "resolved",
   "05_deuteronome/0375/translation_no_punct/9e9379fe": "resolved",
+  "05_deuteronome/0376/agent_sample/72d631a7": "false_positive",
   "05_deuteronome/0376/ocr_italic/0542eaeb": "resolved",
   "05_deuteronome/0376/ocr_italic/642e4b52": "resolved",
+  "05_deuteronome/0377/agent_sample/14b0d3c3": "false_positive",
   "05_deuteronome/0377/no_translation/5580070e": "false_positive",
   "05_deuteronome/0377/ocr_italic/671d34ac": "resolved",
+  "05_deuteronome/0378/agent_sample/6b62ed46": "false_positive",
   "05_deuteronome/0378/ocr_italic/047de3b2": "resolved",
+  "05_deuteronome/0378/ocr_word/59b136e7": "false_positive",
+  "05_deuteronome/0378/ocr_word/76c95eb4": "resolved",
   "05_deuteronome/0379/ocr_italic/deb74057": "resolved",
   "05_deuteronome/0380/ocr_italic/1f008f78": "false_positive",
+  "05_deuteronome/0381/agent_sample/f394d7fb": "false_positive",
   "05_deuteronome/0381/long_translation/835a36bd": "resolved",
+  "05_deuteronome/0382/agent_held/dad3f8b9": "resolved",
+  "05_deuteronome/0382/agent_problem/33352b35": "resolved",
+  "05_deuteronome/0382/agent_problem/7b487979": "resolved",
   "05_deuteronome/0382/ocr_italic/086fca9f": "resolved",
   "05_deuteronome/0382/ocr_italic/a7c44aec": "resolved",
   "05_deuteronome/0382/seam_missing/0381": "resolved",
@@ -950,16 +2398,26 @@
   "05_deuteronome/0384/ocr_italic/64eeb579": "resolved",
   "05_deuteronome/0384/ocr_italic/6acdb00e": "resolved",
   "05_deuteronome/0384/ocr_italic/dadc0cd7": "false_positive",
+  "05_deuteronome/0385/agent_differ/fdb6add5": "false_positive",
+  "05_deuteronome/0385/agent_problem/9a4e81cb": "resolved",
   "05_deuteronome/0385/broken_marker/bcd15f89": "resolved",
   "05_deuteronome/0385/ocr_italic/11d139cf": "resolved",
   "05_deuteronome/0385/ocr_italic/5d7b7502": "resolved",
   "05_deuteronome/0385/ocr_italic/b2adf4fb": "resolved",
+  "05_deuteronome/0386/agent_differ/da304433": "resolved",
+  "05_deuteronome/0386/first_no_lemma/21badef8": "false_positive",
   "05_deuteronome/0386/ocr_italic/9ae9f490": "resolved",
+  "05_deuteronome/0386/ocr_word/054c178f": "resolved",
+  "05_deuteronome/0386/ocr_word/28494935": "false_positive",
+  "05_deuteronome/0386/ocr_word/b529952a": "false_positive",
+  "05_deuteronome/0387/agent_differ/d6aee440": "resolved",
   "05_deuteronome/0387/ocr_italic/d0cddedf": "resolved",
   "05_deuteronome/0387/ocr_italic/f3f674d4": "resolved",
   "05_deuteronome/0388/ocr_italic/732145aa": "resolved",
   "05_deuteronome/0389/ref_order/1b713373": "resolved",
+  "05_deuteronome/0390/agent_sample/f6de0fee": "false_positive",
   "05_deuteronome/0390/italic_seam/75ec01bf": "resolved",
+  "05_deuteronome/0390/ocr_both/d65ba01b": "false_positive",
   "05_deuteronome/0390/ocr_italic/7ad3c4b7": "resolved",
   "05_deuteronome/0390/ocr_italic/9ec9684d": "resolved",
   "05_deuteronome/0391/ocr_gap/17055467": "resolved",
@@ -970,27 +2428,46 @@
   "05_deuteronome/0391/ocr_italic/cd238540": "false_positive",
   "05_deuteronome/0391/ocr_italic/f8cb8300": "resolved",
   "05_deuteronome/0391/ref_order/f342370a": "resolved",
+  "05_deuteronome/0392/first_no_lemma/8d1ad508": "false_positive",
   "05_deuteronome/0392/footnote_asterisk/b6d8c2be": "resolved",
   "05_deuteronome/0392/ocr_italic/957bccb7": "resolved",
+  "05_deuteronome/0393/agent_differ/cb8742a9": "false_positive",
   "05_deuteronome/0393/ocr_italic/48789db5": "resolved",
   "05_deuteronome/0395/ocr_italic/08885f50": "resolved",
   "05_deuteronome/0395/ocr_italic/f30c1626": "resolved",
+  "05_deuteronome/0396/agent_problem/d4320057": "resolved",
   "05_deuteronome/0396/ocr_italic/1ed2e4f4": "resolved",
+  "05_deuteronome/0397/agent_differ/13a0ffa7": "resolved",
+  "05_deuteronome/0397/agent_sample/e34ac051": "false_positive",
   "05_deuteronome/0397/lemma_no_punct/7dde1595": "resolved",
   "05_deuteronome/0397/ocr_italic/2659256d": "resolved",
   "05_deuteronome/0397/seam_unclear/0396": "resolved",
   "05_deuteronome/0397/verse_mismatch/e5595c23": "resolved",
+  "05_deuteronome/0398/agent_sample/81708bb4": "false_positive",
   "05_deuteronome/0398/ref_order/ac960e70": "resolved",
   "05_deuteronome/0399/ocr_italic/63c4a813": "resolved",
   "05_deuteronome/0400/ocr_italic/1819bb10": "resolved",
+  "05_deuteronome/0400/ocr_word/442807d8": "false_positive",
+  "05_deuteronome/0400/ocr_word/b9496eb0": "false_positive",
+  "05_deuteronome/0401/agent_problem/299e2830": "resolved",
+  "05_deuteronome/0401/agent_problem/7911a6e5": "resolved",
   "05_deuteronome/0401/ocr_italic/e10c38e1": "resolved",
+  "05_deuteronome/0401/ocr_word/0e15bf96": "false_positive",
+  "05_deuteronome/0402/agent_problem/0fa7d946": "resolved",
+  "05_deuteronome/0402/agent_problem/8b3c0141": "resolved",
+  "05_deuteronome/0402/first_no_lemma/87ca076d": "false_positive",
   "05_deuteronome/0402/ocr_italic/316da1ef": "resolved",
   "05_deuteronome/0402/ocr_italic/793d49c3": "resolved",
   "05_deuteronome/0402/ocr_italic/a39f1fe2": "resolved",
   "05_deuteronome/0403/ocr_italic/1a7b716f": "resolved",
   "05_deuteronome/0403/ocr_italic/7bd1c4cb": "resolved",
   "05_deuteronome/0404/ocr_italic/930e3917": "false_positive",
+  "05_deuteronome/0404/ocr_unscanned/48518096": "false_positive",
+  "05_deuteronome/0404/ocr_word/ac3f57e2": "false_positive",
+  "05_deuteronome/0405/agent_problem/2db64a32": "resolved",
+  "05_deuteronome/0405/agent_sample/aea04e41": "false_positive",
   "05_deuteronome/0405/footnote_no_period/eaebe8a4": "resolved",
+  "05_deuteronome/0405/lemma_unknown_word/7fabb54d": "false_positive",
   "05_deuteronome/0405/ocr_italic/066e382f": "resolved",
   "05_deuteronome/0405/ocr_italic/0d98dac2": "resolved",
   "05_deuteronome/0405/ocr_italic/4341728a": "resolved",
@@ -998,8 +2475,10 @@
   "05_deuteronome/0405/ocr_italic/a155dddc": "resolved",
   "05_deuteronome/0405/ocr_italic/ceb5b3d3": "resolved",
   "05_deuteronome/0405/ocr_italic/f884f06a": "resolved",
+  "05_deuteronome/0406/agent_problem/1907f316": "resolved",
   "05_deuteronome/0406/ocr_italic/546de98e": "resolved",
   "05_deuteronome/0406/ocr_italic/6bb147b8": "resolved",
+  "05_deuteronome/0407/agent_differ/f7eea907": "resolved",
   "05_deuteronome/0407/ocr_italic/30ce728d": "resolved",
   "05_deuteronome/0407/ocr_italic/397fa1d8": "resolved",
   "05_deuteronome/0407/ocr_italic/54cc199b": "resolved",
@@ -1011,6 +2490,10 @@
   "05_deuteronome/0407/ocr_italic/d83d8621": "resolved",
   "05_deuteronome/0407/ocr_italic/ecb2ea4e": "resolved",
   "05_deuteronome/0407/ocr_italic/f195a7e6": "resolved",
+  "05_deuteronome/0408/agent_problem/63ff89da": "resolved",
+  "05_deuteronome/0408/agent_sample/93620ac0": "false_positive",
+  "05_deuteronome/0408/agent_sample/e87e711d": "false_positive",
+  "05_deuteronome/0409/ocr_gap/b71ee919": "false_positive",
   "05_deuteronome/0409/ocr_italic/17241abc": "resolved",
   "05_deuteronome/0409/ocr_italic/a08cda1e": "resolved",
   "05_deuteronome/0409/ocr_italic/c7ce1c64": "resolved",
@@ -1027,24 +2510,31 @@
   "05_deuteronome/0410/ocr_italic/980161c6": "resolved",
   "05_deuteronome/0411/ocr_italic/41698c4b": "resolved",
   "05_deuteronome/0411/ocr_italic/5b07df7c": "resolved",
+  "05_deuteronome/0412/agent_problem/92567b16": "resolved",
   "05_deuteronome/0412/footnote_writeout/e7bc931d": "resolved",
   "05_deuteronome/0412/ocr_italic/05e1f39c": "resolved",
   "05_deuteronome/0412/ocr_italic/da957937": "resolved",
   "05_deuteronome/0412/ocr_italic/e2a586ab": "resolved",
+  "05_deuteronome/0413/agent_differ/6bc448a8": "resolved",
   "05_deuteronome/0413/ocr_italic/07d1a8ec": "resolved",
   "05_deuteronome/0413/ocr_italic/7e32287e": "resolved",
   "05_deuteronome/0413/ocr_italic/e5c5ded2": "resolved",
   "05_deuteronome/0413/ocr_italic/f1581bbe": "resolved",
+  "05_deuteronome/0414/agent_sample/f5cd66ea": "false_positive",
   "05_deuteronome/0414/footnote_writeout/3ab31d6e": "resolved",
   "05_deuteronome/0414/ocr_italic/b8cf5d28": "resolved",
   "05_deuteronome/0414/ocr_italic/fbd3df5f": "resolved",
   "05_deuteronome/0414/ref_order/45fa0c09": "resolved",
+  "05_deuteronome/0415/agent_sample/b7068b98": "false_positive",
   "05_deuteronome/0415/etc_for_et/9ed3f737": "resolved",
   "05_deuteronome/0415/etc_for_et/fedf8212": "resolved",
   "05_deuteronome/0415/no_lemma/e766329a": "resolved",
   "05_deuteronome/0415/ocr_italic/21f079bb": "resolved",
   "05_deuteronome/0415/ocr_italic/237d0472": "resolved",
   "05_deuteronome/0415/ocr_italic/558bcec3": "resolved",
+  "05_deuteronome/0415/ocr_word/bb6b5e60": "false_positive",
+  "05_deuteronome/0416/lemma_unknown_word/cde5b934": "false_positive",
+  "05_deuteronome/0416/ocr_both/655167c1": "false_positive",
   "05_deuteronome/0416/ocr_gap/3fa03972": "resolved",
   "05_deuteronome/0416/ocr_italic/1cfc73c7": "resolved",
   "05_deuteronome/0416/ocr_italic/1efe93b3": "resolved",
@@ -1056,34 +2546,48 @@
   "05_deuteronome/0416/ocr_italic/ee2203aa": "resolved",
   "05_deuteronome/0416/ocr_italic/efe1d560": "resolved",
   "05_deuteronome/0416/ocr_word/5dd82d08": "resolved",
+  "05_deuteronome/0416/ocr_word/756f0404": "false_positive",
+  "05_deuteronome/0416/ocr_word/95a9291b": "false_positive",
   "05_deuteronome/0416/ref_order/290afc42": "resolved",
+  "05_deuteronome/0417/agent_problem/d4d43706": "resolved",
+  "05_deuteronome/0417/ocr_both/d8391854": "false_positive",
   "05_deuteronome/0417/ocr_italic/b39e7acd": "resolved",
+  "05_deuteronome/0418/ocr_gap/d6cd7445": "false_positive",
   "05_deuteronome/0418/ocr_italic/666ce198": "resolved",
   "05_deuteronome/0418/ocr_italic/b6ab5ab6": "resolved",
   "05_deuteronome/0418/ocr_italic/d7d29477": "resolved",
   "05_deuteronome/0418/ocr_italic/ee8eadac": "resolved",
+  "05_deuteronome/0418/ocr_word/5860ef32": "false_positive",
+  "05_deuteronome/0419/agent_differ/cf6b8df4": "resolved",
   "05_deuteronome/0419/ocr_italic/44f1212f": "resolved",
   "05_deuteronome/0419/ocr_italic/6af69abb": "resolved",
   "05_deuteronome/0420/ocr_italic/80d231b0": "resolved",
   "05_deuteronome/0420/ocr_italic/96aedf0b": "false_positive",
   "05_deuteronome/0420/ocr_italic/e5e9e8a3": "resolved",
   "05_deuteronome/0420/ocr_italic/efcabfcb": "resolved",
+  "05_deuteronome/0421/agent_differ/9e1db06b": "resolved",
+  "05_deuteronome/0421/agent_differ/b0cdf42b": "resolved",
   "05_deuteronome/0421/footnote_writeout/50adead0": "resolved",
   "05_deuteronome/0421/footnote_writeout/5b0ff7b6": "resolved",
   "05_deuteronome/0421/ocr_italic/bda74b2c": "resolved",
+  "05_deuteronome/0421/ocr_word/bec81edc": "false_positive",
+  "05_deuteronome/0422/first_no_lemma/e2429c14": "false_positive",
   "05_deuteronome/0422/ocr_italic/29535a09": "resolved",
   "05_deuteronome/0422/ocr_italic/704230c3": "false_positive",
   "05_deuteronome/0422/ocr_italic/8a82f7ae": "resolved",
+  "05_deuteronome/0423/agent_differ/87088978": "false_positive",
   "05_deuteronome/0423/extra_footnotes/42580f6f": "resolved",
   "05_deuteronome/0423/ocr_italic/0a65be57": "resolved",
   "05_deuteronome/0423/ocr_italic/4bf38409": "resolved",
   "05_deuteronome/0423/ocr_italic/98306ab8": "resolved",
+  "05_deuteronome/0424/agent_differ/f214aa70": "resolved",
   "05_deuteronome/0424/ocr_italic/0cd56545": "resolved",
   "05_deuteronome/0424/ocr_italic/14767d3e": "resolved",
   "05_deuteronome/0424/ocr_italic/79ad7049": "resolved",
   "05_deuteronome/0424/ocr_italic/d1403224": "resolved",
   "05_deuteronome/0425/hebrew_in_translation/f195a97c": "false_positive",
   "05_deuteronome/0425/ocr_gap/8f5af5f1": "resolved",
+  "05_deuteronome/0425/ocr_gap/b856b3ee": "false_positive",
   "05_deuteronome/0425/ocr_italic/ac6b1cbd": "resolved",
   "05_deuteronome/0425/ocr_italic/ed39d2b4": "resolved",
   "05_deuteronome/0425/verse_no_punct/3f13b6c8": "resolved",
@@ -1097,8 +2601,13 @@
   "05_deuteronome/0428/missing_verse/275d9142": "resolved",
   "05_deuteronome/0428/ocr_italic/61f378f9": "resolved",
   "05_deuteronome/0428/ocr_italic/be94f272": "resolved",
+  "05_deuteronome/0428/ocr_word/4bd060cb": "false_positive",
   "05_deuteronome/0428/period_seam/bc8cb899": "resolved",
   "05_deuteronome/0429/footnote_writeout/7f88cfb3": "resolved",
+  "05_deuteronome/0429/ref_context/955a4140": "false_positive",
+  "05_deuteronome/0430/agent_problem/0996fe4a": "resolved",
+  "05_deuteronome/0430/lemma_unknown_word/535c0ce7": "false_positive",
+  "05_deuteronome/0430/ocr_both/6c169611": "false_positive",
   "05_deuteronome/0430/ocr_gap/6dadccb6": "resolved",
   "05_deuteronome/0430/ocr_italic/bf075217": "resolved",
   "05_deuteronome/0430/ocr_italic/e964a1af": "resolved",

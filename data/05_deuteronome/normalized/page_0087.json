@@ -7,14 +7,14 @@
     {
       "verse_number": 7,
       "chapter": 2,
-      "latin": "Dominus Deus tuus benedixit tibi in omni opere manuum tuarum, novit iter tuum, quomodo transieris solitudinem hanc magnam, per quadraginta annos habitans tecum Dominus Deus tuus, et nihil tibi defuit.",
+      "latin": "Dominus Deus tuus benedixit tibi in omni opere manuum tuarum, novit iter tuum, quomodò transieris solitudinem hanc magnam, per quadraginta annos habitans tecum Dominus Deus tuus, et nihil tibi defuit.",
       "french": "Le Seigneur votre Dieu vous a bénis dans toutes les œuvres de vos mains : le Seigneur votre Dieu a eu soin de vous dans votre chemin, lorsque vous avez passé par ce grand désert : il a habité avec vous pendant quarante ans, et vous n'avez manqué de rien.",
       "annotations": null
     },
     {
       "verse_number": 8,
       "chapter": 2,
-      "latin": "Cumque transissemus fratres nostros filios Esau, qui habitabant in Seir, per viam campestrem de Elath, et de Asiongaber, venimus ad iter quod ducit in desertum Moab.",
+      "latin": "Cùmque transissemus fratres nostros filios Esau, qui habitabant in Seir, per viam campestrem de Elath, et de Asiongaber, venimus ad iter quod ducit in desertum Moab.",
       "french": "Après que nous eûmes passé les terres des enfants d'Esaü nos frères, qui habitaient en Séir, marchant par le chemin de la plaine d'Elath et d'Asiongaber, nous vînmes au chemin qui mène au désert de Moab.",
       "annotations": null
     }
@@ -69,12 +69,48 @@
     },
     {
       "marker": "(d)",
-      "text": "Psaumes 1:6 ; 16:2 ; 32:18 ; 33:16 etc.",
+      "text": "Psaumes 10:9-10 ; 16:2 ; 32:18 ; 33:16 etc.",
       "tags": [
         "verse",
         "bad-ref"
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "verset 29",
+      "book": "deuteronomy",
+      "chapter": 2,
+      "verse": 29
+    },
+    {
+      "field": "footnotes[3].text",
+      "text": "Psaumes 10:9-10",
+      "aside": "doubtful",
+      "why": "Psalm 10 has no verses 9 and 10 in this numbering. The reference to the eyes is ambiguous."
+    },
+    {
+      "field": "footnotes[3].text",
+      "text": "16:2",
+      "book": "psalms",
+      "chapter": 16,
+      "verse": 2
+    },
+    {
+      "field": "footnotes[3].text",
+      "text": "32:18",
+      "book": "psalms",
+      "chapter": 32,
+      "verse": 18
+    },
+    {
+      "field": "footnotes[3].text",
+      "text": "33:16",
+      "book": "psalms",
+      "chapter": 33,
+      "verse": 16
+    }
+  ]
 }

@@ -7,7 +7,7 @@
     {
       "verse_number": 4,
       "chapter": 16,
-      "latin": "Non apparebit fermentum in omnibus terminis tuis septem diebus, et non remanebit de carnibus ejus quod immolatum est vespere in die prima, usque mane.",
+      "latin": "Non apparebit fermentum in omnibus terminis tuis septem diebus, et non remanebit de carnibus ejus quod immolatum est vesperè in die prima, usque manè.",
       "french": "Il ne paraîtra point de levain dans toute l'étendue de votre pays, pendant sept jours, et la victime qui aura été immolée le soir du premier jour, sera _consommée_, en sorte qu'il n'en demeure rien jusqu'au matin.",
       "annotations": null
     },
@@ -34,7 +34,7 @@
       "chapter": 16,
       "latin_quote": "QUONIAM IN PAVORE EGRESSUS ES DE ÆGYPTO.",
       "french_translation": "Parce que vous êtes sortis de l'Égypte dans la crainte ;",
-      "french_commentary": "avec une précipitation mêlée de crainte : vous appréhendiez que Pharaon ne vous poursuivît, ou qu'il ne se rencontrât dans cette grande entreprise des obstacles fâcheux. On lit dans les Psaumes, ^{(d)} _que le Seigneur tira son peuple de l'Égypte dans une extrême joie._ Mais leur joie était mêlée de crainte, comme il arrive dans des bonheurs extraordinaires et inespérés. On craint de perdre, ou au moins de ne pas conserver assez longtemps, ce qu'on a beaucoup souhaité, et ce qui a beaucoup coûté à acquérir. Les Septante ^{(e)} traduisent ici l'Hébreu, par : _Vous êtes sortis de l'Égypte en grand hâte ;_ et il semble que c'est la vraie signification du Texte. ^{(f)}"
+      "french_commentary": "avec une précipitation mêlée de crainte : vous appréhendiez que Pharaon ne vous poursuivît, ou qu'il ne se rencontrât dans cette grande entreprise des obstacles fâcheux. On lit dans les Psaumes, ^{(d)} _que le Seigneur tira son peuple de l'Égypte dans une extrême joie._ Mais leur joie était mêlée de crainte, comme il arrive dans des bonheurs extraordinaires et inespérés. On craint de perdre, ou au moins de ne pas conserver assez longtemps, ce qu'on a beaucoup souhaité, et ce qui a beaucoup coûté à acquérir. Les Septante ^{(e)} traduisent ici l'Hébreu, par : _Vous êtes sortis de l'Égypte en grande hâte ;_ et il semble que c'est la vraie signification du Texte. ^{(f)}"
     },
     {
       "commentary_id": 3,
@@ -42,7 +42,7 @@
       "chapter": 16,
       "latin_quote": "NON POTERIS IMMOLARE PHASE IN QUALIBET URBIUM TUARUM.",
       "french_translation": "Vous ne pourrez pas immoler la Pâque indifféremment dans toutes vos Villes.",
-      "french_commentary": "Il n'était pas permis d'immoler la Pâque ailleurs, que dans le lieu que le Seigneur avait choisi : on n'immolait l'Agneau Paschal que dans le Parvis du Temple ; ^{(g)} c'était un vrai sacrifice, dont le sang, et peut-être les graisses, devaient être offertes sur l'Autel du Seigneur. ^{(h)} Le grand nombre de ces victimes qu'on devait immoler _entre les deux Vêpres ;_ c'est-à-dire,"
+      "french_commentary": "Il n'était pas permis d'immoler la Pâque ailleurs, que dans le lieu que le Seigneur avait choisi : on n'immolait l'Agneau Pascal que dans le Parvis du Temple ; ^{(g)} c'était un vrai sacrifice, dont le sang, et peut-être les graisses, devaient être offertes sur l'Autel du Seigneur. ^{(h)} Le grand nombre de ces victimes qu'on devait immoler _entre les deux Vêpres ;_ c'est-à-dire,"
     }
   ],
   "footnotes": [
@@ -55,7 +55,7 @@
     },
     {
       "marker": "(b)",
-      "text": "לחם עני",
+      "text": "לחם עוני",
       "tags": [
         "hebrew"
       ]
@@ -77,7 +77,7 @@
     },
     {
       "marker": "(e)",
-      "text": "בחיפזון יצאת מארץ 70. ἐν σπουδῇ ἐξελθεῖν.",
+      "text": "בחפזון יצאת 70. ἐν σπουδῇ ἐξήλθετε.",
       "tags": [
         "hebrew",
         "greek",
@@ -93,7 +93,7 @@
     },
     {
       "marker": "(g)",
-      "text": "Ménochius ;\nBonfrère ;\nBochart, De animalibus sacris, partie 2, livre 2, chapitre 50.",
+      "text": "Ménochius ;\nBonfrère ;\nBochart, De animalibus sacris, partie 1, livre 2, chapitre 50.",
       "tags": [
         "commentators",
         "title"
@@ -115,5 +115,13 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[7].text",
+      "text": "chapitre 5",
+      "aside": "other_work",
+      "why": "Citation of Ainsi l'entendent Maïmonide ; et la Misna, De Pascha."
+    }
+  ]
 }

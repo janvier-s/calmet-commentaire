@@ -1032,34 +1032,6 @@
    "by": "gemini-3.8-flash-low",
    "fix": "",
    "verdict": "unsure",
-   "why": "pas de négation double ou répétée évidente"
-  },
-  "fix": "",
-  "ref": "Proverbes 31:1",
-  "second": {
-   "by": "gemini-4-argon-medium",
-   "fix": "",
-   "verdict": "unsure",
-   "why": "Proverbes 31:1 speaks of King Lemuel, not a repeated negation"
-  },
-  "third": {
-   "by": "opus",
-   "fix": "",
-   "verdict": "unsure",
-   "why": "31:1 has no carried-over negation; maybe 31:4 (noli... noli), not certain"
-  },
-  "verdict": "unsure",
-  "where": "05_deuteronome/page_0429",
-  "why": "Proverbes 31:1 speaks of King Lemuel, not a repeated negation",
-  "written": "Proverbes 31:1"
- },
- {
-  "by": "gemini-3.8-flash-low",
-  "field": "footnotes[5].text",
-  "first": {
-   "by": "gemini-3.8-flash-low",
-   "fix": "",
-   "verdict": "unsure",
    "why": "chapitre 12 ne comporte que 6 versets"
   },
   "fix": "",
@@ -1136,6 +1108,34 @@
   "where": "05_deuteronome/page_0429",
   "why": "omne virgultum agri antequam oriretur in terra... non enim pluerat (négation sous-entendue).",
   "written": "Genèse 2:6"
+ },
+ {
+  "by": "gemini-3.8-flash-low",
+  "field": "footnotes[5].text",
+  "first": {
+   "by": "gemini-3.8-flash-low",
+   "fix": "",
+   "verdict": "unsure",
+   "why": "pas de négation double ou répétée évidente"
+  },
+  "fix": "",
+  "ref": "Proverbes 31:1",
+  "second": {
+   "by": "gemini-4-argon-medium",
+   "fix": "",
+   "verdict": "unsure",
+   "why": "Proverbes 31:1 speaks of King Lemuel, not a repeated negation"
+  },
+  "third": {
+   "by": "opus",
+   "fix": "",
+   "verdict": "unsure",
+   "why": "31:1 has no carried-over negation; maybe 31:4 (noli... noli), not certain"
+  },
+  "verdict": "unsure",
+  "where": "05_deuteronome/page_0429",
+  "why": "Proverbes 31:1 speaks of King Lemuel, not a repeated negation",
+  "written": "Proverbes 31:1"
  },
  {
   "by": "gemini-3.8-flash-low",

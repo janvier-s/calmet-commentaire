@@ -53,7 +53,7 @@ from seam_join import WORDS
 
 OUT = STUDIUM / "exports"
 DECISIONS = ("reference_decisions", "language_decisions")       # a reader's; not the page's text
-CALL = re.compile(r"\^\{(\([a-z&]\))\}")
+CALL = re.compile(r"\^\{(\([a-zſ&]\))\}")
 WORD = re.compile(r"[^\W\d_]+")
 HYPHEN = re.compile(r"([^\W\d_]+)-([^\W\d_]+)")
 
@@ -215,7 +215,7 @@ def build(key, book_pages=None):
     ids, notes, used_ids = {}, [], set()
     for pid, page, vol, part, d in book_pages:
         for i, f in enumerate(d.get("footnotes") or []):
-            base = nid = f"{pid}.{f['marker'].strip('()').replace('&', 'amp')}"
+            base = nid = f"{pid}.{f['marker'].strip('()').replace('&', 'amp').replace('ſ', 'long-s')}"
             k = 2
             while nid in used_ids:
                 nid, k = f"{base}-{k}", k + 1

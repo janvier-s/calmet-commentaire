@@ -14,7 +14,7 @@
     {
       "verse_number": 12,
       "chapter": 25,
-      "latin": "Abscides manum illius, nec flecteris super eam ulla misericordia.",
+      "latin": "Abscîdes manum illius, nec flectêris super eam ullâ misericordiâ.",
       "french": "Vous lui couperez la main, sans vous laisser fléchir d'aucune compassion pour elle.",
       "annotations": null
     },
@@ -71,19 +71,12 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "Josèphe. Antiq. l. 5 c. 11 Il faut lire, κότυλον ὡς τ' ἀτιμωτον, au lieu de τύπτειν, qu'on y lit.",
+      "text": "Josèphe, Antiquités judaïques, livre 5, chapitre 11. Il faut lire, πτύειν εἰς τὸ πρόσωπον, au lieu de τύπτειν, qu'on y lit.",
       "tags": [
         "greek",
         "rabbis",
-        "title",
-        "explanation",
-        "abbrev"
-      ],
-      "titles": [
-        {
-          "fr": "Antiq. l",
-          "original": "Antiquitates Judaicae"
-        }
+        "classical",
+        "explanation"
       ]
     },
     {
@@ -123,5 +116,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[2].french_commentary",
+      "text": "verset 11",
+      "book": "deuteronomy",
+      "chapter": 25,
+      "verse": 11
+    }
+  ]
 }

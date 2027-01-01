@@ -7,7 +7,7 @@
     {
       "verse_number": 2,
       "chapter": 33,
-      "latin": "a. Et ait : Dominus de Sinaï venit, et de Seir ortus est nobis : apparuit de monte Pharan, et cum eo Sanctorum millia. In dextera ejus ignea lex.",
+      "latin": "Et ait : Dominus de Sinaï venit, et de Seïr ortus est nobis : apparuit de monte Pharan, et cum eo Sanctorum millia. In dextera ejus ignea lex.",
       "french": "Il dit : Le Seigneur est venu de Sinaï, il s'est levé sur nous de Seïr, il a paru sur le mont Pharan, et des millions de Saints avec lui. Il portait en sa main la Loi de feu.",
       "annotations": null
     }
@@ -25,7 +25,7 @@
       "commentary_id": 2,
       "verse_ref": 2,
       "chapter": 33,
-      "latin_quote": "DOMINUS DE SINAÏ VENIT, ET DE SEIR ORTUS EST NOBIS.",
+      "latin_quote": "DOMINUS DE SINAÏ VENIT, ET DE SEÏR ORTUS EST NOBIS.",
       "french_translation": "Le Seigneur est venu de Sinaï, il s'est levé sur nous de Seïr.",
       "french_commentary": "Le Législateur met à la tête de son testament, ce qui se passa à Sinaï lorsque Dieu y donna la Loi, et qu'il fit alliance avec Israël. Il parle de _Sinaï_, de _Seïr_, et de _Pharan_, comme du lieu d'où le Seigneur se manifesta aux Hébreux ; soit que le mont Sinaï fît partie des montagnes de Seïr et de Pharan, soit qu'on veuille dire, que Dieu se manifesta aux Israélites, non seulement à Sinaï, mais aussi, dans tout le cours de leur voyage, dans les montagnes de Seïr, et de Pharan, et qu'on nous décrive sa marche depuis Sinaï, jusqu'à la terre de Canaan, comme celle d'un Héros qui vient à la tête de son Armée, remplir l'univers de la gloire de son nom, et répandre la terreur parmi ses ennemis. Habacuc dit de même : ^{(c)} _Que le Seigneur vint du côté du Midi, et de la montagne de Pharan_. Les mêmes expressions se trouvent aussi dans le Cantique de Debora, ^{(d)} et dans le Psaume soixante-sept, versets 9 et 10."
     },
@@ -52,8 +52,7 @@
       "tags": [
         "verse",
         "latin",
-        "explanation",
-        "old-ref"
+        "explanation"
       ]
     },
     {
@@ -80,5 +79,14 @@
     }
   ],
   "book_end_marker": null,
-  "chapter_title": null
+  "chapter_title": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "versets 9",
+      "book": "psalms",
+      "chapter": 67,
+      "verse": 9
+    }
+  ]
 }

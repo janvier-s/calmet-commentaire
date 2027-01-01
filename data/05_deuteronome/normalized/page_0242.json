@@ -14,14 +14,14 @@
     {
       "verse_number": 11,
       "chapter": 17,
-      "latin": "Juxta legem ejus ; sequerisque sententiam eorum, nec declinabis ad dexteram, neque ad sinistram.",
+      "latin": "Juxta legem ejus ; sequêrisque sententiam eorum, nec declinabis ad dexteram, neque ad sinistram.",
       "french": "Selon sa loi ; et vous suivrez leurs avis, sans vous détourner ni à droite, ni à gauche.",
       "annotations": null
     },
     {
       "verse_number": 12,
       "chapter": 17,
-      "latin": "Qui autem superbierit, nolens obedire sacerdotis imperio, qui eo tempore ministrat Domino Deo tuo, et decreto judicis ; morietur homo ille, et auferes malum de Israel :",
+      "latin": "Qui autem superbierit, nolens obedire sacerdotis imperio, qui eo tempore ministrat Domino Deo tuo, et decreto judicis ; morietur homo ille, et auferes malum de Israël :",
       "french": "Mais celui qui s'enflant d'orgueil, ne voudra point obéir au commandement du Pontife, qui en ce temps-là sera le ministre du Seigneur votre Dieu, ni à l'arrêt du juge, sera puni de mort ; et vous ôterez le mal du milieu d'Israël,",
       "annotations": null
     }
@@ -29,7 +29,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "9",
+      "verse_ref": 9,
       "chapter": 17,
       "latin_quote": null,
       "french_translation": null,
@@ -37,7 +37,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "10",
+      "verse_ref": 10,
       "chapter": 17,
       "latin_quote": "ET FACIES QUODCUMQUE DIXERINT.",
       "french_translation": "Et vous ferez tout ce qu'auront dit ceux qui président au lieu que le Seigneur aura choisi.",
@@ -47,7 +47,7 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "2 Paralipomènes 19:8.",
+      "text": "2 Paralipomènes 19:5.",
       "tags": [
         "verse"
       ]
@@ -74,5 +74,13 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[1].text",
+      "text": "chapitre 1",
+      "aside": "other_work",
+      "why": "Citation of Buxtorf, Synagogue judaïque."
+    }
+  ]
 }

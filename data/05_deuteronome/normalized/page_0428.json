@@ -7,7 +7,7 @@
     {
       "verse_number": 4,
       "chapter": 33,
-      "latin": "Legem præcepit nobis Moyses, hæreditatem multitudini Jacob.",
+      "latin": "Legem præcepit nobis Moyses, hæreditatem multitudinis Jacob.",
       "french": "Moïse nous a donné une Loi, pour être l'héritage de tout le peuple de Jacob.",
       "annotations": null
     },
@@ -71,14 +71,14 @@
     },
     {
       "marker": "(c)",
-      "text": "וגם הוא כל קדשיו בידך והם תכו לרגליך ישא מדברתיך תורה צוה לנו משה מורשה קהלת יעקב",
+      "text": "אף חבב עמים כל קדשיו בידך והם תכו ברגליך ישא מדברותיך תורה צוה לנו משה מורשה קהלת יעקב",
       "tags": [
         "hebrew"
       ]
     },
     {
       "marker": "(d)",
-      "text": "Psaume 118:111 Hæreditatem acquisivi testimonia tua in æternum.",
+      "text": "Psaume 118:111 Hæreditate acquisivi testimonia tua in æternum.",
       "tags": [
         "verse",
         "latin"
@@ -86,5 +86,14 @@
     }
   ],
   "book_end_marker": null,
-  "chapter_title": null
+  "chapter_title": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "versets 3",
+      "book": "deuteronomy",
+      "chapter": 33,
+      "verse": 3
+    }
+  ]
 }

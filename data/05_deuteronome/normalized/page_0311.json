@@ -15,7 +15,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "12",
+      "verse_ref": 12,
       "chapter": 22,
       "latin_quote": "FUNICULOS IN FIMBRIIS FACIES.",
       "french_translation": "Vous ferez avec de petits cordons, des franges.",
@@ -23,7 +23,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "14",
+      "verse_ref": 14,
       "chapter": 22,
       "latin_quote": "QUÆSIERITQUE OCCASIONES.",
       "french_translation": "Cherchant un prétexte pour la répudier.",
@@ -31,17 +31,17 @@
     },
     {
       "commentary_id": 3,
-      "verse_ref": "14",
+      "verse_ref": 14,
       "chapter": 22,
       "latin_quote": "NON INVENI EAM VIRGINEM.",
       "french_translation": "Je ne l'ai point trouvée vierge.",
-      "french_commentary": "Je n'ai point trouvé en elle les marques de virginité. ^{(c)} Voyez le verset suivant. Les Rabbins^{(d)} ont apporté un très grand nombre de modifications à la Loi que nous lisons ici. Ils ne veulent pas qu'une fille au dessous de douze ans, ni au dessous de douze ans et demi, puisse être accusée, pour n'avoir pas trouvé en elle les marques de virginité. De plus ils restreignent cette Loi aux seules filles Israélites, et à celles qui se sont volontairement laissées corrompre, dans le temps d'entre leurs fiançailles et leurs noces ; car ce temps était assez long, comme on l'a remarqué ailleurs. Le Tribunal où ces causes se plaidaient, était celui des vingt-trois Juges, ou Anciens de la Ville. La femme accusée, et les témoins qui déposaient en sa faveur, étaient entendus et confrontés, contre ceux que l'accusateur avait produits. Si la femme était condamnée, on la lapidait à la porte de son père ; si c'était la fille d'un Prêtre, elle était brûl-"
+      "french_commentary": "Je n'ai point trouvé en elle les marques de virginité. ^{(c)} Voyez le verset suivant. Les Rabbins^{(d)} ont apporté un très grand nombre de modifications à la Loi que nous lisons ici. Ils ne veulent pas qu'une fille au dessous de douze ans, ni au dessus de douze ans et demi, puisse être accusée, pour n'avoir pas trouvé en elle les marques de virginité. De plus ils restreignent cette Loi aux seules filles Israélites, et à celles qui se sont volontairement laissées corrompre, dans le temps d'entre leurs fiançailles et leurs noces ; car ce temps était assez long, comme on l'a remarqué ailleurs. Le Tribunal où ces causes se plaidaient, était celui des vingt-trois Juges, ou Anciens de la Ville. La femme accusée, et les témoins qui déposaient en sa faveur, étaient entendus et confrontés, contre ceux que l'accusateur avait produits. Si la femme était condamnée, on la lapidait à la porte de son père ; si c'était la fille d'un Prêtre, elle était brûl-"
     }
   ],
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "ושם לה עלילת דברים והוצא עליה שם רע _Uxor l'Hébreu, livre 3._",
+      "text": "ושם לה עלילות דברים והוצא עליה שם רע",
       "tags": [
         "hebrew",
         "versions"
@@ -49,7 +49,7 @@
     },
     {
       "marker": "(b)",
-      "text": "Maïmonide, Moré Nebochim, partie 3 ; et Selden.",
+      "text": "Maïmonide, Moré Nebochim, partie 3 ; et Selden, Uxor Hebraica, livre 3.",
       "tags": [
         "rabbis",
         "commentators",
@@ -59,12 +59,16 @@
         {
           "fr": "Moré Nebochim",
           "original": "Dalālat al-ḥāʾirīn"
+        },
+        {
+          "fr": "Uxor Hebraica",
+          "original": "De uxore Hebraica"
         }
       ]
     },
     {
       "marker": "(c)",
-      "text": "בתולים 70. παρθένια.",
+      "text": "בתולים 70. παρθενία.",
       "tags": [
         "hebrew",
         "greek",

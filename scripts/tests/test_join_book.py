@@ -8,7 +8,7 @@ import pytest
 import join_book as jb
 from paths import BOOKS, DATA
 
-FINISHED = ["genesis", "exodus", "leviticus", "numbers", "judith", "esther"]
+FINISHED = ["genesis", "exodus", "leviticus", "numbers", "deuteronomy", "judith", "esther"]
 
 
 @functools.lru_cache(None)
@@ -108,6 +108,12 @@ def test_ids_are_unique_and_stay(key):
     assert len(set(ids)) == len(ids)
     assert all(re.fullmatch(r"[a-z][\w.-]*", i) for i in ids)       # good as xml:id too
     assert jb.build(key) == book                                    # read again: the same file
+
+
+def test_long_s_and_s_call_different_notes():
+    notes = {("i4", "(ſ)"): "i4.ſ", ("i4", "(s)"): "i4.s"}
+    field = jb.Joiner(None, notes).field([("i4", 4, "mort^{(ſ)}. Saint^{(s)}.")])
+    assert [call["note"] for call in field["calls"]] == ["i4.ſ", "i4.s"]
 
 
 @pytest.mark.parametrize("key", FINISHED)

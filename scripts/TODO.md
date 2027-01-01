@@ -8,7 +8,12 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
   for reference counts, the page changes and validation.
 - [x] Numbers closed; see [the report](../docs/changes/04_nombres.md). Before the next Kraken training, refresh the
   17 training labels that `kraken_set.py audit 04_nombres` lists as changed (8 unmatched).
-- [ ] Deuteronomy next (05_deuteronome), RUNBOOK step 0.
+- [ ] Deuteronomy awaits merge, issue #5 closure and publication. Joshua is next.
+  - Paired review covered 361 pages. Manual review covered 431 and 433 to 458. See the [report](../docs/changes/05_deuteronome.md).
+  - Doubtful links left out on file 87 (d), Psaumes 10:9-10, and 317 (h), Grotius on verse 2.
+  - Printed numbers retained with corrected links on intro 41 (b), verse 20, intro 61 (h), Ecclésiastique 7:21, and file 202 (b), 1 Thessaloniciens 4:12.
+  - Before Kraken training refresh 12 changed labels on 324 (3), 338 (4), 371 (2), 400 (2) and 410 (1). Inspect unmatched labels on 116 and 443.
+  - [Reference decisions](../docs/changes/05_deuteronome_questions.md) applied. File 421 (h) uses the probable reading 1 Machabées 9:40.
 - [x] Italics checked on the scans in Genesis 10:9, 16:13, 20:16 and Exodus 12:41.
   Restored (f) after ISMÆL on Genesis 481. Both scans omit the call for note (c) on
   Genesis 716. Linked the Hebrew word for drum to the comment on the tympanum.

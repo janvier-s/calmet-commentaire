@@ -21,7 +21,7 @@
     {
       "verse_number": 46,
       "chapter": 32,
-      "latin": "Et dixit ad eos : Ponite corda vestra in omnia verba, quæ ego testificor vobis hodie : ut mandetis ea filiis vestris custodire et facere et implere universa quæ scripta sunt in legis hujus.",
+      "latin": "Et dixit ad eos : Ponite corda vestra in omnia verba, quæ ego testificor vobis hodie : ut mandetis ea filiis vestris custodire et facere et implere universa quæ scripta sunt legis hujus.",
       "french": "Il leur dit : Gravez dans votre cœur toutes les protestations que je vous fais aujourd'hui ; et recommandez à vos enfants de garder, de pratiquer et d'accomplir tout ce qui est écrit en cette Loi ;",
       "annotations": null
     },
@@ -40,7 +40,7 @@
       "chapter": 32,
       "latin_quote": null,
       "french_translation": null,
-      "french_commentary": "ce qui n'empêchera pourtant pas qu'à la fin des siècles, Dieu ne regarde encore les Juifs dans sa miséricorde, et qu'il ne les ramène à son Église, quand la plénitude des Nations y sera entrée. ^{(a)}\nLes Septante sont plus étendus que l'Hébreu de cet endroit : voici comme ils lisent : _Cieux, réjouissez-vous avec lui, et que tous les Anges de Dieu l'adorent. Nations, réjouissez-vous avec son peuple, et que tous les enfants de Dieu s'affermissent dans lui, parce qu'il vengera le sang de ses enfants, etc._ Saint Paul cite de ce passage dans l'Épître aux Romains, ^{(b)} ces paroles : _Nations réjouissez-vous avec son peuple_. Et dans l'Épître aux Hébreux, ^{(c)} il cite ces autres paroles : _Que tous les Anges du Seigneur l'adorent._ Mais ce dernier passage peut être pris du Psaume quatre-vingt-seize, verset huit, où nous lisons : _Que tous les Anges l'adorent ;_ ou, selon l'Hébreu : _Que tous les Dieux l'adorent._"
+      "french_commentary": "ce qui n'empêchera pourtant pas qu'à la fin des siècles, Dieu ne regarde encore les Juifs dans sa miséricorde, et qu'il ne les ramène à son Église, quand la plénitude des Nations y sera entrée. ^{(a)}\nLes Septante sont plus étendus que l'Hébreu de cet endroit : voici comme ils lisent : _Cieux, réjouissez-vous avec lui, et que tous les Anges de Dieu l'adorent. Nations, réjouissez-vous avec son peuple, et que tous les enfants de Dieu s'affermissent dans lui, parce qu'il vengera le sang de ses enfants, etc._ Saint Paul cite de ce passage dans l'Épître aux Romains, ^{(b)} ces paroles : _Nations réjouissez-vous avec son peuple_. Et dans l'Épître aux Hébreux, ^{(c)} il cite ces autres paroles : _Que tous les Anges du Seigneur l'adorent._ Mais ce dernier passage peut être pris du Psaume quatre-vingt-seize, verset sept, où nous lisons : _Que tous ses Anges l'adorent ;_ ou, selon l'Hébreu : _Que tous les Dieux l'adorent._"
     },
     {
       "commentary_id": 2,
@@ -96,5 +96,15 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Psaume quatre-vingt-seize, verset sept",
+      "book": "psalms",
+      "chapter": 96,
+      "verse": 7,
+      "why": "The command to the angels is in Psalm 96:7. The print gives verse eight."
+    }
+  ]
 }

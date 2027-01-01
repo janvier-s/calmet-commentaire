@@ -8,18 +8,20 @@
       "verse_number": 24,
       "chapter": 31,
       "latin": "Postquam ergo scripsit Moyses verba legis hujus in volumine, atque complevit :",
-      "french": "Après donc que Moïse eut achevé d'écrire dans un livre les ordonnances de cette Loi,"
+      "french": "Après donc que Moïse eut achevé d'écrire dans un livre les ordonnances de cette Loi,",
+      "annotations": null
     },
     {
       "verse_number": 25,
       "chapter": 31,
-      "latin": "Præcepit Levitis, qui portabant Arcam foederis Domini, dicens :",
-      "french": "Il donna cet ordre aux Lévites, qui portaient l'Arche de l'Alliance du Seigneur, et il leur dit :"
+      "latin": "Præcepit Levitis, qui portabant Arcam fœderis Domini, dicens :",
+      "french": "Il donna cet ordre aux Lévites, qui portaient l'Arche de l'Alliance du Seigneur, et il leur dit :",
+      "annotations": null
     },
     {
       "verse_number": 26,
       "chapter": 31,
-      "latin": "Tollite librum istum, et ponite in latere Arcæ foederis Domini Dei vestri, ut sit ibi contra te in testimonium.",
+      "latin": "Tollite librum istum, et ponite eum in latere Arcæ fœderis Domini Dei vestri, ut sit ibi contra te in testimonium.",
       "french": "Prenez ce Livre, et mettez-le à côté de l'Arche de l'Alliance du Seigneur votre Dieu, afin qu'il y serve de témoignage contre vous, _ô enfants d'Israël_.",
       "annotations": null
     }
@@ -27,7 +29,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": 21,
+      "verse_ref": 23,
       "chapter": 31,
       "latin_quote": null,
       "french_translation": null,
@@ -61,7 +63,7 @@
     },
     {
       "marker": "(c)",
-      "text": "3 Rois 8:9 In arca autem non erat aliud, nisi duæ tabulæ lapideæ, quas posuerat in ea Moyses.",
+      "text": "3 Rois 8:9 In arca autem non erat aliud, nisi duæ tabulæ lapideæ, quas posuerat in ea Moyses, etc.",
       "tags": [
         "verse",
         "latin"
@@ -69,19 +71,27 @@
     },
     {
       "marker": "(d)",
-      "text": "מדסיפס in capsa.",
+      "text": "בקופסא In capsa.",
       "tags": [
         "hebrew"
       ]
     },
     {
       "marker": "(e)",
-      "text": "1 Rois 6:8 Ponetis in capsellam, ad latus ejus.",
+      "text": "1 Rois 6. Ponetis in capsellam, ad latus ejus.",
       "tags": [
-        "verse",
         "latin"
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Verset 22",
+      "book": "deuteronomy",
+      "chapter": 31,
+      "verse": 22
+    }
+  ]
 }

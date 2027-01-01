@@ -7,7 +7,7 @@
     {
       "verse_number": 3,
       "chapter": 25,
-      "latin": "Ita dumtaxat, ut quadragenarium numerum non excedant : ne foede laceratus ante oculos tuos abeat frater tuus.",
+      "latin": "Ita dumtaxat, ut quadragenarium numerum non excedant : ne fœdè laceratus ante oculos tuos abeat frater tuus.",
       "french": "En sorte néanmoins qu'il ne passera point celui de quarante, de peur que votre frère ne sorte de devant vos yeux, indignement déchiré.",
       "annotations": null
     },
@@ -62,22 +62,24 @@
     },
     {
       "marker": "(b)",
-      "text": "ונקלה אחיך לעיניך",
+      "text": "ונקלה אחיך לעיניך 70. ἀσχημονήσει.",
       "tags": [
-        "hebrew"
+        "hebrew",
+        "greek",
+        "versions"
       ]
     },
     {
       "marker": "(c)",
-      "text": "Élien, Histoires variées, livre 4, chapitre 25.",
+      "text": "Élien, De la nature des animaux, livre 4, chapitre 25.",
       "tags": [
         "classical",
         "title"
       ],
       "titles": [
         {
-          "fr": "Histoires variées",
-          "original": "Varia historia"
+          "fr": "De la nature des animaux",
+          "original": "De natura animalium"
         }
       ]
     },
@@ -90,5 +92,13 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[0].text",
+      "text": "chapitre 17",
+      "aside": "other_work",
+      "why": "Citation of Maïmonide, Halach Sanhédrin."
+    }
+  ]
 }

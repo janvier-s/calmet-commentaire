@@ -7,14 +7,14 @@
     {
       "verse_number": 4,
       "chapter": 34,
-      "latin": "Dixitque Dominus ad eum : Hæc est terra, pro qua juravi Abraham, Isaac, et Jacob, dicens : Semini tuo dabo eam. Vidisti eam oculis tuis, et non transibis ad illam.",
+      "latin": "Dixítque Dominus ad eum : Hæc est terra, pro qua juravi Abraham, Isaac, et Jacob, dicens : Semini tuo dabo eam. Vidisti eam oculis tuis, et non transibis ad illam.",
       "french": "Et le Seigneur lui dit : Voilà le pays pour lequel j'ai fait serment à Abraham, à Isaac, et à Jacob, en leur disant : Je donnerai ce pays à votre postérité. Vous l'avez vu de vos yeux ; mais vous n'y entrerez point.",
       "annotations": null
     },
     {
       "verse_number": 5,
       "chapter": 34,
-      "latin": "Mortuusque est ibi Moyses servus Domini, in terra Moab, jubente Domino :",
+      "latin": "Mortuúsque est ibi Moyses servus Domini, in terra Moab, jubente Domino :",
       "french": "Moïse serviteur du Seigneur, mourut dans ce lieu de la terre de Moab, selon l'ordre du Seigneur.",
       "annotations": null
     }
@@ -22,7 +22,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "3",
+      "verse_ref": 3,
       "chapter": 34,
       "latin_quote": null,
       "french_translation": null,
@@ -30,7 +30,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "5",
+      "verse_ref": 5,
       "chapter": 34,
       "latin_quote": "MORTUUSQUE EST IBI MOYSES.",
       "french_translation": "Moïse serviteur de Dieu, mourut dans ce lieu-là.",
@@ -48,7 +48,7 @@
     },
     {
       "marker": "(b)",
-      "text": "Hilaire, sur Matthieu, Chapitre 20, no 10 Si quis conditionem et mortis, et sepulturæ et sepulchri Moysi diligenter adverterit, et secretam scripturarum, secundum Apostoli autoritatem, cognitionem adeptus sit, intelliget omnia ita esse tractata, ut Moyses potuerit jam videri.",
+      "text": "Hilaire, sur Matthieu, chapitre 20, no 10. Si quis conditionem et mortis, et sepulturæ et sepulchri Moysi diligenter adverterit, et secretam scripturarum, secundum Apostoli autoritatem, cognitionem adeptus sit, intelliget omnia ita esse tractata, ut Moyses potuerit jam videri.",
       "tags": [
         "verse",
         "fathers",
@@ -57,7 +57,7 @@
     },
     {
       "marker": "(c)",
-      "text": "Ibidem, sur Matthieu, Chapitre 17, no 2.",
+      "text": "Ibidem, sur Matthieu, chapitre 17, no 2.",
       "tags": [
         "fathers",
         "ibid"
@@ -65,14 +65,14 @@
     },
     {
       "marker": "(d)",
-      "text": "Voyez les Notes sur Saint Hilaire, page 709 et 710 de la nouvelle édition.",
+      "text": "Voyez les Notes sur Saint Hilaire, pages 709 et 710 de la nouvelle édition.",
       "tags": [
         "fathers"
       ]
     },
     {
       "marker": "(e)",
-      "text": "Ambroise, sur Caïn et Abel, livre 1, Chapitre 2, no 8 Non legimus de eo sicut de cæteris, quia deficiens mortuus est… Unde et addidit scriptura, quia nemo scit sepulturam ejus, usque in hodiernum diem, ut translationem magis, quàm interitum ejus intelligas…",
+      "text": "Ambroise, sur Caïn et Abel, livre 1, chapitre 2, no 8. Non legimus de eo sicut de cæteris, quia deficiens mortuus est… Unde et addidit scriptura, quia nemo scit sepulturam ejus, usque in hodiernum diem, ut translationem magis, quàm interitum ejus intelligas…",
       "tags": [
         "fathers",
         "title",
@@ -86,5 +86,23 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "Psaume 68",
+      "book": "psalms",
+      "chapter": 67,
+      "verse": 19,
+      "why": "The Chaldean paraphrase uses Hebrew Psalm 68. The ascent and captives quoted here are in Vulgate Psalm 67:19."
+    },
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "chapitre premier verset 5 du Cantique des Cantiques",
+      "book": "canticle-of-canticles",
+      "chapter": 1,
+      "verse": 5,
+      "why": "Calmet cites the Chaldean paraphrase on this verse."
+    }
+  ]
 }

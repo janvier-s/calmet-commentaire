@@ -7,7 +7,7 @@
     {
       "verse_number": 17,
       "chapter": 32,
-      "latin": "Immolaverunt dæmoniis, et non Deo, diis quos ignorabant : novi recentesque venerunt, quos non coluerunt patres eorum.",
+      "latin": "Immolaverunt dæmoniis, et non Deo, diis quos ignorabant : novi recentésque venerunt, quos non coluerunt patres eorum.",
       "french": "Au lieu d'offrir leurs sacrifices à Dieu, ils les ont offerts aux démons, à des dieux qui leur étaient inconnus, à des dieux nouveaux-venus, que leurs pères n'avaient jamais révérés.",
       "annotations": null
     },
@@ -21,8 +21,8 @@
     {
       "verse_number": 19,
       "chapter": 32,
-      "latin": "Vidit Dominus, et ad iracundiam concitatus est : quia provocaverunt eum filii et filiæ.",
-      "french": "Le Seigneur l'a vu, et s'est mis en colère ; parce que ce sont les propres fils et les propres filles qui l'ont irrité.",
+      "latin": "Vidit Dominus, et ad iracundiam concitatus est : quia provocaverunt eum filii sui et filiæ.",
+      "french": "Le Seigneur l'a vu, et s'est mis en colère ; parce que ce sont ses _propres_ fils et ses propres filles qui l'ont irrité.",
       "annotations": null
     }
   ],
@@ -33,7 +33,7 @@
       "chapter": 32,
       "latin_quote": null,
       "french_translation": null,
-      "french_commentary": "ce que l'Auteur de la Vulgate a voulu marquer, en mettant : _Le bien-aimé_. On trouve le même terme, d'_Ischaron_, au chapitre suivant, ^{(a)} et dans Isaïe. ^{(b)}"
+      "french_commentary": "ce que l'Auteur de la Vulgate a voulu marquer, en mettant : _Le bien-aimé_. On trouve le même terme, d'_Ischuron_, au chapitre suivant, ^{(a)} et dans Isaïe. ^{(b)}"
     },
     {
       "commentary_id": 2,
@@ -79,7 +79,7 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "Verset 5. 26 Saint Jérôme le traduit par, rectissimus.",
+      "text": "Versets 5 et 26. Saint Jérôme le traduit par, rectissimus.",
       "tags": [
         "fathers"
       ]
@@ -93,7 +93,7 @@
     },
     {
       "marker": "(c)",
-      "text": "אבית כשית תעט",
+      "text": "עבית כשית ויטש אלה",
       "tags": [
         "hebrew"
       ]
@@ -128,18 +128,27 @@
     },
     {
       "marker": "(h)",
-      "text": "Τε opinioires ou.",
+      "text": "τοῦ τρέφοντός σε.",
       "tags": [
         "greek"
       ]
     },
     {
       "marker": "(i)",
-      "text": "וינאץ מכעס בניו ובנותיו",
+      "text": "ינאץ מכעס בניו ובנותיו",
       "tags": [
         "hebrew"
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[0].text",
+      "text": "Versets 5",
+      "book": "deuteronomy",
+      "chapter": 33,
+      "verse": 5
+    }
+  ]
 }

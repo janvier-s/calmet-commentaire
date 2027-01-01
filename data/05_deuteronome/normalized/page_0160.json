@@ -7,15 +7,15 @@
     {
       "verse_number": 25,
       "chapter": 9,
-      "latin": "Et jacui coram Domino quadraginta diebus ac noctibus, quibus cum suppliciter deprecabar, ne deleret vos, ut fuerat comminatus.",
+      "latin": "Et jacui coram Domino quadraginta diebus ac noctibus, quibus eum suppliciter deprecabar, ne deleret vos, ut fuerat comminatus.",
       "french": "Je me prosternai donc devant le Seigneur quarante jours et quarante nuits, le priant et le conjurant de ne vous point perdre, selon la menace qu'il en avait faite ;",
       "annotations": null
     },
     {
       "verse_number": 26,
       "chapter": 9,
-      "latin": "Et orans dixi : Domine Deus, ne perdas populum tuum, et hæreditatem tuam, quam redemisti in magnitudine tua, quos eduxisti de Ægypto in manu forti.",
-      "french": "Et je lui dis dans ma prière : Seigneur mon Dieu, ne perdez point votre peuple et votre héritage, ne perdez point ceux que vous avez rachetés par votre grande puissance, que vous avez tirés de l'Égypte par la force de votre bras.",
+      "latin": "Et orans dixi : Domine Deus, ne disperdas populum tuum, et hæreditatem tuam, quam redemisti in magnitudine tua, quos eduxisti de Ægypto in manu forti.",
+      "french": "Et je lui dis dans ma prière : Seigneur _mon_ Dieu, ne perdez point votre peuple et votre héritage, ne perdez point ceux que vous avez rachetés par votre grande puissance, que vous avez tirés de l'Égypte par la force de votre bras.",
       "annotations": null
     },
     {
@@ -28,14 +28,14 @@
     {
       "verse_number": 28,
       "chapter": 9,
-      "latin": "Ne forte dicant habitatores terræ, de qua eduxisti nos : Non poterat Dominus introducere eos in terram, quam pollicitus eis, et oderat illos : idcirco eduxit ut interficeret eos in solitudine.",
+      "latin": "Ne fortè dicant habitatores terræ, de qua eduxisti nos : Non poterat Dominus introducere eos in terram, quam pollicitus est eis, et oderat illos : idcircò eduxit ut interficeret eos in solitudine.",
       "french": "De peur que les habitants du pays d'où vous nous avez tirés, ne disent : Le Seigneur ne pouvait les faire entrer dans le pays qu'il leur avait promis ; mais comme il les haïssait, il les a tirés _de l'Égypte_, pour les faire mourir dans le désert.",
       "annotations": null
     },
     {
       "verse_number": 29,
       "chapter": 9,
-      "latin": "Qui sunt populus tuus, et hereditas tua, quos eduxisti in fortitudine tua magna, et in brachio tuo extento.",
+      "latin": "Qui sunt populus tuus, et hæreditas tua, quos eduxisti in fortitudine tua magna, et in brachio tuo extento.",
       "french": "Cependant ils sont votre peuple et votre héritage ; et ce sont eux que vous avez fait sortir _de l'Égypte_ par votre grande puissance, et en déployant toute la force de votre bras.",
       "annotations": null
     }
@@ -88,5 +88,15 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "verset 18",
+      "book": "deuteronomy",
+      "chapter": 9,
+      "verse": 18,
+      "nth": 2
+    }
+  ]
 }

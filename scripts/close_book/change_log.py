@@ -98,12 +98,14 @@ for p in range(first, last + 1):
         raw = json.loads((DATA / "raw_json" / "commentaire" / f"page_{p:04d}.json").read_text())
     except (OSError, ValueError):
         continue
-    text = {x["marker"]: x["text"] for x in ours.get("footnotes", [])}
-    for x in raw.get("footnotes", []):
+    text = {x.get("marker"): x.get("text") for x in ours.get("footnotes") or []}
+    for x in raw.get("footnotes") or []:
+        if not x.get("marker"):
+            continue
         t = text.get(x["marker"])
         if t is None or f"{p} {x['marker']}" in seen:
             continue
-        a, b = nums(x["text"]), nums(t)
+        a, b = nums(x.get("text") or ""), nums(t)
         lost, new = a - b, b - a
         # the print's arabic 11 is read as the letters II
         n = min(len(re.findall(r"\bII\b", x["text"])), lost[2], new[11])

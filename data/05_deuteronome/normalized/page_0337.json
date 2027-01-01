@@ -7,21 +7,21 @@
     {
       "verse_number": 7,
       "chapter": 24,
-      "latin": "Si deprehensus fuerit homo sollicitans fratrem suum de filiis Israël, et vendito eo acceperit pretium, interficietur, et auferes malum de medio tui.",
+      "latin": "Si deprehensus fuerit homo solicitans fratrem suum de filiis Israël, et vendito eo acceperit pretium, interficietur, et auferes malum de medio tui.",
       "french": "Si on surprend un homme tendant des pièges à son frère Israélite, et que l'ayant vendu, il en ait reçu le prix, il sera puni de mort ; et vous ôterez le mal du milieu de vous.",
       "annotations": null
     },
     {
       "verse_number": 8,
       "chapter": 24,
-      "latin": "Observa diligenter ne incurras plagam lepræ, sed facies quæcumque docuerint te sacerdotes Levitici generis, juxta id quod præcepi eis, et imple solicitè.",
-      "french": "Évitez avec un extrême soin tout ce qui pourrait vous faire tomber dans la plaie de la lèpre ; faites pour cela tout ce que les Prêtres de la race de Lévi vous enseigneront, selon ce que je vous ai commandé, et accomplissez-le exactement.",
+      "latin": "Observa diligenter ne incurras plagam lepræ, sed facies quæcumque docuerint te sacerdotes Levitici generis, juxta id quod præcepi eis, et imple sollicitè.",
+      "french": "Évitez avec un extrême soin tout ce qui pourrait vous faire tomber dans la plaie de la lèpre ; faites pour cela tout ce que les Prêtres de la race de Lévi vous enseigneront, selon ce que je leur ai commandé, et accomplissez-le exactement.",
       "annotations": null
     },
     {
       "verse_number": 9,
       "chapter": 24,
-      "latin": "Memento quæ fecerit Dominus Deus vester Mariæ in via, cum egrederemini de Ægypto.",
+      "latin": "Mementote quæ fecerit Dominus Deus vester Mariæ in via, cùm egrederemini de Ægypto.",
       "french": "Souvenez-vous de la manière dont le Seigneur votre Dieu a traité Marie dans le chemin après votre sortie de l'Égypte.",
       "annotations": null
     }
@@ -29,7 +29,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "6",
+      "verse_ref": 6,
       "chapter": 24,
       "latin_quote": null,
       "french_translation": null,
@@ -37,15 +37,15 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "6",
+      "verse_ref": 6,
       "chapter": 24,
       "latin_quote": "ANIMAM SUAM APPOSUIT TIBI.",
       "french_translation": "Il vous engage sa propre vie.",
-      "french_commentary": "Chacun en particulier avait ses meules, et son moulin ; lui ôter l'un ou l'autre, c'était lui ôter le moyen de préparer sa nourriture, et de subsister. En général, ôter à un malheureux ce qu'il a, c'est en quelque sorte lui ôter la vie. ^{(a)}"
+      "french_commentary": "Chaque particulier avait ses meules, et son moulin ; lui ôter l'un ou l'autre, c'était lui ôter le moyen de préparer sa nourriture, et de subsister. En général, ôter à un malheureux ce qu'il a, c'est en quelque sorte lui ôter la vie. ^{(a)}"
     },
     {
       "commentary_id": 3,
-      "verse_ref": "7",
+      "verse_ref": 7,
       "chapter": 24,
       "latin_quote": "SOLLICITANS FRATREM SUUM.",
       "french_translation": "Qui tende des pièges à son frère.",
@@ -53,7 +53,7 @@
     },
     {
       "commentary_id": 4,
-      "verse_ref": "8",
+      "verse_ref": 8,
       "chapter": 24,
       "latin_quote": "NE INCURRAS PLAGAM LEPRÆ.",
       "french_translation": "Tout ce qui pourrait vous faire tomber dans la plaie de la lèpre.",
@@ -63,7 +63,7 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "Χρίματα γὰρ ψυχὴ πέλεται δειλοῖσι βροτοῖσιν. Hésiode, oper. et dies, verset 686.",
+      "text": "χρήματα γὰρ ψυχὴ πέλεται δειλοῖσι βροτοῖσι. Hésiode, oper. et dies, verset 686.",
       "tags": [
         "greek",
         "classical",
@@ -79,11 +79,19 @@
     },
     {
       "marker": "(c)",
-      "text": "Voyez Lévitique 13:14.",
+      "text": "Voyez Lévitique 13 et 14.",
       "tags": [
         "verse"
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[0].text",
+      "text": "verset 686",
+      "aside": "other_work",
+      "why": "Citation of τα γὰρ ψυχὴ πέλεται δειλοῖσι βροτοῖσι. Hésiode, oper. et dies."
+    }
+  ]
 }

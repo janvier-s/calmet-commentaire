@@ -32,7 +32,7 @@
     },
     {
       "marker": "(b)",
-      "text": "Joseph. Antiquités 2, contre Apion. ἡ γὰρ ἐπιζήτησις καὶ ἡ δικάσις, καὶ ἡ ἀμφισβητημάτων ἐπίσκεψις ἐπὶ τοῖς ἱερεῦσιν ἔκειτο.",
+      "text": "Joseph. livre 2, contre Apion. καὶ γὰρ ἐπόπται πάντων καὶ δικασταὶ τῶν ἀμφισβητημένων οἱ ἱερεῖς ἐτάχθησαν.",
       "tags": [
         "greek",
         "rabbis"
@@ -47,7 +47,7 @@
     },
     {
       "marker": "(d)",
-      "text": "Ézéchiel 44:24 Et cum fuerit controversia, stabunt in judiciis meis, et judicabunt.",
+      "text": "Ézéchiel 44:24 Et cùm fuerit controversia, stabunt in judiciis meis, et judicabunt.",
       "tags": [
         "verse",
         "latin"
@@ -61,5 +61,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "chapitre 21 verset 5",
+      "book": "deuteronomy",
+      "chapter": 21,
+      "verse": 5
+    }
+  ]
 }

@@ -7,8 +7,8 @@
     {
       "verse_number": 21,
       "chapter": 9,
-      "latin": "Peccatum autem vestrum quod feceratis, id est, vitulum, arripiens, igne combusti, et in frusta comminuens, omninoque in pulverem redigens, projeci in torrentem, qui de monte descendit.",
-      "french": "Je pris alors votre péché, c'est à dire, le veau que vous aviez fait ; et l'ayant jeté dans le feu, je le brisai en morceaux, je le réduisis en poudre, et je le jetai dans le torrent qui descend de la montagne.",
+      "latin": "Peccatum autem vestrum quod feceratis, id est, vitulum, arripiens, igne combussi, et in frusta comminuens, omninóque in pulverem redigens, projeci in torrentem, qui de monte descendit.",
+      "french": "Je pris alors votre péché, c'est-à-dire, le veau que vous aviez fait ; et l'ayant jeté dans le feu, je le brisai en morceaux, je le réduisis en poudre, et je le jetai dans le torrent qui descend de la montagne.",
       "annotations": null
     },
     {
@@ -50,7 +50,7 @@
       "chapter": 9,
       "latin_quote": "IN INCENDIO, ET IN TENTATIONE, ET IN SEPULCHRIS CONCUPISCENTIÆ.",
       "french_translation": "Dans les trois lieux, dont l'un fut nommé l'Embrasement ; l'autre, la Tentation ; et le troisième, les Sépulcres de concupiscence.",
-      "french_commentary": "L'Embrasement, en Hébreu, _Tabéera_, prit son nom du feu que Dieu alluma dans l'extrémité du camp, pour punir les murmures des Israélites, qui se plaignaient de la fatigue du chemin. ^{(d)} On croit que sous le nom de Tentation, Moïse a voulu marquer la station où les Israélites demandèrent de l'eau à Raphidim ; ^{(e)} ce qui fut suivi du miracle arrivé à Oreb, lorsque le rocher s'ouvrit pour leur donner de l'eau. Quelques-uns veulent, que le campement appelé ici, _la Tentation_, soit le même que celui qui porte le nom d'Em-"
+      "french_commentary": "L'Embrasement, en Hébreu, _Tabéera_, prit son nom du feu que Dieu alluma dans l'extrémité du camp, pour punir les murmures des Israélites, qui se plaignaient de la fatigue du chemin. ^{(d)} On croit que sous le nom de Tentation, Moïse a voulu marquer la station où les Israélites demandèrent de l'eau à Raphidim ; ^{(e)} ce qui fut suivi du miracle arrivé à Oreb, lorsque le rocher s'ouvrit pour leur donner de l'eau. Quelques-uns veulent, que le campement appelé ici, _la Tentation_, soit le même que celui qui porte le nom d'_Em-_"
     }
   ],
   "footnotes": [
@@ -63,7 +63,7 @@
     },
     {
       "marker": "(b)",
-      "text": "דק היטב עד אשר דק לעפר",
+      "text": "אכת אתו טחון היטב עד אשר דק לעפר",
       "tags": [
         "hebrew"
       ]
@@ -90,5 +90,21 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "versets 18",
+      "book": "deuteronomy",
+      "chapter": 9,
+      "verse": 18
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "verset 10 du chapitre suivant",
+      "book": "deuteronomy",
+      "chapter": 10,
+      "verse": 10
+    }
+  ]
 }

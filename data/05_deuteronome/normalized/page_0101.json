@@ -29,7 +29,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "12",
+      "verse_ref": 12,
       "chapter": 3,
       "latin_quote": null,
       "french_translation": null,
@@ -37,7 +37,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "14",
+      "verse_ref": 14,
       "chapter": 3,
       "latin_quote": "JAIR … POSSEDIT OMNEM ARGOB, USQUE AD TERMINOS GESSURI, ET MACHATI.",
       "french_translation": "Jaïr est entré en possession de tout le pays d'Argob, jusqu'aux confins de Gessuri, et de Machati.",
@@ -45,11 +45,11 @@
     },
     {
       "commentary_id": 3,
-      "verse_ref": "14",
+      "verse_ref": 14,
       "chapter": 3,
       "latin_quote": "VOCAVIT EX NOMINE SUO BASAN, AVOTH-JAIR … USQUE IN PRÆSENTEM DIEM.",
       "french_translation": "Il a donné à Basan le nom d'Avoth-Jaïr … jusqu'aujourd'hui.",
-      "french_commentary": "Voyez Nombres 32:41 On parlera encore de ces bourgs de Jaïr, si de celui qui leur a donné ce nom, sur le Livre des Juges 10:4."
+      "french_commentary": "Voyez Nombres 32:41. On parlera encore de ces bourgs de Jaïr, si de celui qui leur a donné ce nom, sur le Livre des Juges 10:4."
     }
   ],
   "footnotes": [
@@ -61,5 +61,12 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "Gessuri et de Machati",
+      "lang": null
+    }
+  ]
 }

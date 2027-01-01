@@ -15,15 +15,15 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "4",
+      "verse_ref": 4,
       "chapter": 25,
       "latin_quote": null,
       "french_translation": null,
-      "french_commentary": "tite récompensé de leurs travaux. Cette Loi est aussi une leçon d'humanité pour les hommes, qui doivent traiter leurs serviteurs, leurs ouvriers, d'une manière pleine d'indulgence et de bonté. Enfin Saint Paul nous avertit, ^{(a)} que dans cette ordonnance, Dieu avait moins d'égard aux besoins des bœufs, qu'à celui des hommes. Il entendait que chacun vécût de sa profession, et que les Ministres de l'Évangile tiraient de ceux qu'ils instruisaient, les secours nécessaires à leur subsistance. Quelques-uns ^{(b)} prennent cette Loi à la lettre, contre ceux qui accablaient de travail, les bœufs qu'ils avaient loués, pour fouler leurs grains. On doit entendre ceci de toute sorte d'animaux, qui travaillent dans des ouvrages pareils. On peut voir Bochart, pour une plus ample explication de tout cet endroit. ^{(c)}"
+      "french_commentary": "tite récompense de leurs travaux. Cette Loi est aussi une leçon d'humanité pour les hommes, qui doivent traiter leurs serviteurs, leurs ouvriers, d'une manière pleine d'indulgence et de bonté. Enfin Saint Paul nous avertit, ^{(a)} que dans cette ordonnance, Dieu avait moins d'égard aux besoins des bœufs, qu'à celui des hommes. Il entendait que chacun vécût de sa profession, et que les Ministres de l'Évangile tirassent de ceux qu'ils instruisaient, les secours nécessaires à leur subsistance. Quelques-uns ^{(b)} prennent cette Loi à la lettre, contre ceux qui accablaient de travail, les bœufs qu'ils avaient loués, pour fouler leurs grains. On doit entendre ceci de toute sorte d'animaux, qui travaillent dans des ouvrages pareils. On peut voir Bochart, pour une plus ample explication de tout cet endroit. ^{(c)}"
     },
     {
       "commentary_id": 2,
-      "verse_ref": "5",
+      "verse_ref": 5,
       "chapter": 25,
       "latin_quote": "QUANDO HABITAVERINT FRATRES SIMUL.",
       "french_translation": "Lorsque deux frères demeureront ensemble.",
@@ -68,7 +68,7 @@
     },
     {
       "marker": "(e)",
-      "text": "Code de Justinien, livre 5, titre 6, loi 8.",
+      "text": "Code de Justinien, livre 5, titre 5, loi 8.",
       "tags": [
         "classical",
         "title"
@@ -103,5 +103,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[6].text",
+      "text": "chapitre 14",
+      "aside": "other_work",
+      "why": "Citation of Voir Selden, De successione in bona.",
+      "nth": 1
+    }
+  ]
 }

@@ -7,7 +7,7 @@
     {
       "verse_number": 9,
       "chapter": 15,
-      "latin": "Cave ne forte subrepat tibi impia cogitatio, et dicas in corde tuo : Appropinquat septimus annus remissionis : et avertas oculos à paupere fratre tuo, nolens ei quod postulat mutuum commodare : ne clamet contra te ad Dominum, et fiat tibi in peccatum.",
+      "latin": "Cave ne fortè subrepat tibi impia cogitatio, et dicas in corde tuo : Appropinquat septimus annus remissionis : et avertas oculos à paupere fratre tuo, nolens ei quod postulat mutuum commodare : ne clamet contra te ad Dominum, et fiat tibi in peccatum.",
       "french": "Prenez garde de ne vous point laisser surprendre à cette pensée impie, et de ne pas dire dans votre cœur : La septième année, qui est l'année de la rémission, est proche ; gardez-vous bien de détourner vos yeux de votre frère qui est pauvre, et de refuser de lui prêter ce qu'il vous demande ; de peur qu'il ne crie contre vous vers le Seigneur, et que vous ne vous rendiez coupable d'un très grand péché.",
       "annotations": null
     }
@@ -19,7 +19,7 @@
       "chapter": 15,
       "latin_quote": null,
       "french_translation": null,
-      "french_commentary": "ne lui suffisent pas pour ses nécessités. Il y a même quelques Auteurs^{(a)} qui assurent que les vrais Juifs ne mendiaient jamais, et qu'encore aujourd'hui, ils ne mendient point auprès de ceux qui ne sont point de leur Religion ; et il est vrai qu'on ne les voit que très rarement mendier, et qu'ils exercent entre eux une très belle discipline pour les aumônes. Mais il est certain aussi, qu'il n'y a parmi eux ni Loi, ni Coutume, qui leur interdise la mendicité ; et que les riches ne sont obligés par aucune ordonnance particulière, que par celle de la charité et de l'humanité, à donner l'aumône. Il y a dans la Loi quelques préceptes en faveur des pauvres ; mais cela ne suffit pas pour les mettre entièrement hors de besoin. Les Satiriques parlent souvent des Juifs qui mendiaient à Rome. Juvénal, ^{(b)}\n_Cophino foenoque relicto, Arcanam Judæa tremens mendicat in aurem._"
+      "french_commentary": "ne lui suffisent pas pour ses nécessités. Il y a même quelques Auteurs^{(a)} qui assurent que les vrais Juifs ne mendiaient jamais, et qu'encore aujourd'hui, ils ne mendient point auprès de ceux qui ne sont point de leur Religion ; et il est vrai qu'on ne les voit que très rarement mendier, et qu'ils exercent entre eux une très belle discipline pour les aumônes. Mais il est certain aussi, qu'il n'y a parmi eux ni Loi, ni Coutume, qui leur interdise la mendicité ; et que les riches ne sont obligés par aucune ordonnance particulière, que par celle de la charité et de l'humanité, à donner l'aumône. Il y a dans la Loi quelques préceptes en faveur des pauvres ; mais cela ne suffit pas pour les mettre entièrement hors de besoin. Les Satiriques parlent souvent des Juifs qui mendiaient à Rome. Juvénal, ^{(b)}\n_Cophino fœnoque relicto, Arcanam Judæa tremens mendicat in aurem._"
     },
     {
       "commentary_id": 2,
@@ -33,24 +33,16 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "Scaliger, in Elench. trihær. l. 18 Veri Judæi non mendicabant, neque mendicant hodie, propter φιλανλίαν eorum, etc. Vatab. Voyez Buxtorf. Synag. Jud. c. 7 et 38.",
+      "text": "Scaliger, dans Elenchus trihæresii, livre 28. Veri Judæi non mendicabant, neque mendicant hodie, propter φιλάλληλον eorum, etc. Vatable. Voyez Buxtorf, Synagogue juive, chapitres 7 et 32.",
       "tags": [
         "greek",
         "commentators",
-        "title",
-        "latin",
-        "abbrev"
-      ],
-      "titles": [
-        {
-          "fr": "Synag",
-          "original": "Synagoga Judaica"
-        }
+        "latin"
       ]
     },
     {
       "marker": "(b)",
-      "text": "Juvénal, Satire 6, vers 541 ; Martial, livre 1, épigramme 57.\nNec turba cessat Entheata Bellona,\nA matre doctus nec rogare Judæus.",
+      "text": "Juvénal, Satire 6, vers 541 ; Martial, livre 12, épigramme 57.\nNec turba cessat Entheata Bellona,\n…\nA matre doctus nec rogare Judæus.",
       "tags": [
         "classical",
         "latin"
@@ -58,7 +50,7 @@
     },
     {
       "marker": "(c)",
-      "text": "ורעה עינך באחיך 70. ἐκπονηρεύηται ὁ ὀφθαλμός σου τῷ ἀδελφῷ σου.",
+      "text": "ורעה עינך באחיך 70. καὶ πονηρεύσηται ὁ ὀφθαλμός σου τῷ ἀδελφῷ σου.",
       "tags": [
         "hebrew",
         "greek",
@@ -80,5 +72,13 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[0].text",
+      "text": "chapitres 7",
+      "aside": "other_work",
+      "why": "Citation of ιλάλληλον eorum, etc. Vatable. Voyez Buxtorf, Synagogue juive."
+    }
+  ]
 }

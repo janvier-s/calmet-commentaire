@@ -8,13 +8,13 @@
       "verse_number": 4,
       "chapter": 17,
       "latin": "Et hoc tibi fuerit nuntiatum, audiensque inquisieris diligenter, et verum esse repereris, et abominatio facta est in Israel :",
-      "french": "Et que l'on vous en aura fait rapport ; si après vous être informé exactement de la vérité de ce rapport, vous reconnaîtrez que la chose est véritable, et que cette abomination a été commise dans Israël ;",
+      "french": "Et que l'on vous en aura fait rapport ; si après vous être informé exactement de la vérité de ce rapport, vous reconnaissez que la chose est véritable, et que cette abomination a été commise dans Israël ;",
       "annotations": null
     },
     {
       "verse_number": 5,
       "chapter": 17,
-      "latin": "Educes virum ac mulierem, qui sceleratissimum perpetrarunt, ad portas civitatis tuæ, et lapidibus obruentur.",
+      "latin": "Educes virum ac mulierem, qui rem sceleratissimam perpetrarunt, ad portas civitatis tuæ, et lapidibus obruentur.",
       "french": "Vous amènerez à la porte de votre ville l'homme ou la femme, qui auront fait une chose si détestable, et ils y seront lapidés.",
       "annotations": null
     }
@@ -22,7 +22,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "3",
+      "verse_ref": 3,
       "chapter": 17,
       "latin_quote": null,
       "french_translation": "et la Lune, et toute l'armée du Ciel.",
@@ -30,7 +30,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "5",
+      "verse_ref": 5,
       "chapter": 17,
       "latin_quote": "AD PORTAS CIVITATIS TUÆ, ET LAPIDIBUS OBRUENTUR.",
       "french_translation": "À la porte de votre Ville, et ils y seront lapidés.",
@@ -47,9 +47,8 @@
     },
     {
       "marker": "(b)",
-      "text": "Banfr. _Menach._",
+      "text": "Bonfrère ; Ménochius.",
       "tags": [
-        "rabbis",
         "commentators"
       ]
     },
@@ -96,5 +95,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "verset 18 du chapitre précédent",
+      "book": "deuteronomy",
+      "chapter": 16,
+      "verse": 18
+    }
+  ]
 }
