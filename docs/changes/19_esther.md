@@ -65,6 +65,10 @@ All 130 pages match at offset 550 with 0 exceptions in `book.py check`.
 - **Publishing:** not done.
 - **Intro / dissertations** and full collation of non-Bible sources: outside this pass.
 
+## Later rules (January 2027)
+
+17 print slips are now in `errata.json`. The 8 open cards were already applied. Text unchanged.
+
 ## Field changes by commit
 
 ## 4c742400c esther: add to volumes.json and fix 13 flagged footnotes from scans
