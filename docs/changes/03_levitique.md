@@ -37,6 +37,10 @@ numbers in the notes of the 100 pages where the scans' readings differed from ou
 - 230 (b): first Greek words unreadable. 139 (c) and (d): Hebrew names of the birds not certain.
 - Latin accents (`quòd`, `cùm`) follow the print only where a reader restored them, as in Exodus.
 
+## Later rules (January 2027)
+
+The 12 open cards are closed: 5 were already applied, 7 kept (old Latin accents, 284 (b), 355).
+
 ## Field changes by commit
 
 ## a66c45a27 Restore Greek, Hebrew and Latin notes against the print on Leviticus 33 to 74
