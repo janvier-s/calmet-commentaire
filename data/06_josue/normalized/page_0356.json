@@ -7,7 +7,7 @@
     {
       "verse_number": 1,
       "chapter": 21,
-      "latin": "Accesserúntque principes familiarum Levi ad Eleazarum Sacerdotem, et Josue filium Nun, et duces cognationum per singulas tribus filiorum Israël.",
+      "latin": "Accesserúntque principes familiarum Levi ad Eleazarum Sacerdotem, et Josue filium Nun, et ad duces cognationum per singulas tribus filiorum Israël.",
       "french": "Alors les princes des familles de Lévi vinrent trouver Éléazar grand prêtre, Josué fils de Nun, et les chefs des familles de chaque tribu des enfants d'Israël :",
       "annotations": null
     }
@@ -33,7 +33,7 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "ראשי אבות הלוים 70. ἀρχιφύλου τῶν υἱῶν Λευὶ",
+      "text": "ראשי אבות הלוים 70. ἀρχιπατριῶται τῶν υἱῶν Λευὶ",
       "tags": [
         "hebrew",
         "greek",
@@ -41,5 +41,12 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "Caath, Gerson, et Mérari",
+      "lang": null
+    }
+  ]
 }

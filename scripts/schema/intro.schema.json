@@ -62,6 +62,8 @@
       "additionalProperties": false,
       "required": ["title", "subtitle", "entries"],
       "properties": {
+        "language_decisions": { "type": "array", "items": { "$ref": "#/$defs/language_decision" } },
+        "reference_decisions": { "type": "array", "items": { "$ref": "#/$defs/reference_decision" } },
         "title": { "$ref": "#/$defs/text" },
         "subtitle": { "$ref": "#/$defs/text_or_null" },
         "entries": {

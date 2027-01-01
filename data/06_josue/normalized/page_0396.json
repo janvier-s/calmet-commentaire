@@ -40,8 +40,9 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "Philon, _de laudibus et clarissimis livre de Præmiis et pœnis._",
+      "text": "Philon, περὶ ἀποικίας _et clarissimè livre de Præmiis et pœnis._",
       "tags": [
+        "greek",
         "rabbis",
         "latin"
       ]
@@ -76,7 +77,7 @@
     },
     {
       "marker": "(d)",
-      "text": "_Voyez Maïmonide et Talmud, in Seder, sur ce passage, question_ 2.",
+      "text": "_Voyez Maïmonide et Talmud, dans Serarius, sur ce passage, question_ 2.",
       "tags": [
         "rabbis"
       ]
@@ -96,5 +97,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[5].text",
+      "text": "versets 8",
+      "book": "ezechiel",
+      "chapter": 23,
+      "verse": 8
+    }
+  ]
 }

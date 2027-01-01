@@ -7,8 +7,8 @@
     {
       "verse_number": 19,
       "chapter": 18,
-      "latin": "Et prætergreditur contra aquilonem Beth-hagla : iúnque exitus ejus contra linguam maris salsissimi, ab aquilone in fine Jordanis ad australem plagam :",
-      "french": "Elle s'étend vers le septentrion, au-dessus de Beth-hagla, et elle se termine à la pointe de la mer salée, vers le septentrion au bout du Jourdain, qui regarde le midi.",
+      "latin": "Et prætergreditur contra aquilonem Beth-hagla : súntque exitus ejus contra linguam maris salsissimi, ab aquilone in fine Jordanis ad australem plagam :",
+      "french": "Elle s'étend vers le septentrion, au-delà de Beth-hagla, et elle se termine à la pointe de la mer salée, vers le septentrion au bout du Jourdain, qui regarde le midi,",
       "annotations": "An.2560"
     },
     {
@@ -86,9 +86,9 @@
       "commentary_id": 7,
       "verse_ref": 22,
       "chapter": 18,
-      "latin_quote": "SAMARIM.",
+      "latin_quote": "SAMARAÏM.",
       "french_translation": null,
-      "french_commentary": "L'Hébreu, _Zemaraim_ ; nous n'en connaissons que le nom."
+      "french_commentary": "L'Hébreu, _Zemaraïm_ ; nous n'en connaissons que le nom."
     },
     {
       "commentary_id": 8,
@@ -115,5 +115,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "℣. 5",
+      "book": "josue",
+      "chapter": 15,
+      "verse": 5
+    }
+  ]
 }

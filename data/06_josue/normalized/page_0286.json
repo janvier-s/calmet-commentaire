@@ -22,14 +22,14 @@
       "verse_number": 38,
       "chapter": 15,
       "latin": "Delean et Masepha et Jecthel,",
-      "french": "Delean, Masépha, Jecthrel,",
+      "french": "Delean, Masépha, Jecthel,",
       "annotations": null
     },
     {
       "verse_number": 39,
       "chapter": 15,
       "latin": "Lachis et Bascath et Eglon,",
-      "french": "Lachis, Baschat, Eglon,",
+      "french": "Lachis, Bascath, Eglon,",
       "annotations": null
     },
     {
@@ -55,7 +55,7 @@
       "chapter": 15,
       "latin_quote": "SARAIM,",
       "french_translation": null,
-      "french_commentary": "ou _Saarim._ Elle est attribuée à Juda et à Simeon. On croit qu'il y avait deux villes de ce nom ; l'une dans la tribu de Siméon, et l'autre dans celle de Dan.^{(a)}"
+      "french_commentary": "ou _Saarim._ Elle est attribuée à Juda et à Siméon. On croit qu'il y avait deux villes de ce nom ; l'une dans la tribu de Siméon, et l'autre dans celle de Dan.^{(a)}"
     },
     {
       "commentary_id": 3,
@@ -71,7 +71,7 @@
       "chapter": 15,
       "latin_quote": "GEDERA, GEDEROTHAIM,",
       "french_translation": null,
-      "french_commentary": "ou _Gador_ et _Gaderot_, et _Gader_, ou _Gaddera._ On a parlé ci-devant du roi de Gader ; Josué 12:13. C'est apparemment le même que Gazer, ou Gazera. Les Septante ne lisent que deux villes dans ce verset, à savoir _Sacarim et Gadera_."
+      "french_commentary": "ou _Gador_ et _Gaderot_, et _Gader_, ou _Gaddera._ On a parlé ci-devant du roi de Gader ; Josué 12:13. C'est apparemment le même que Gazer, ou Gazera. Les Septante ne lisent que deux villes dans ce verset, savoir _Sacarim et Gadera_."
     },
     {
       "commentary_id": 5,
@@ -95,7 +95,7 @@
       "chapter": 15,
       "latin_quote": "JECTEL,",
       "french_translation": null,
-      "french_commentary": "fort différente de Jectaël, autrement _Pétré_ en Arabie ; ce fut Amasias roi de Juda qui donna le nom de Jactaël à cette dernière.^{(b)} Les Septante et un ancien interprète lisent _Jachariël_."
+      "french_commentary": "fort différente de Jectaël, autrement _Pétra_ en Arabie ; ce fut Amasias roi de Juda qui donna le nom de Jectaël à cette dernière.^{(b)} Les Septante et un ancien interprète lisent _Jachariël_."
     },
     {
       "commentary_id": 8,
@@ -119,7 +119,7 @@
       "chapter": 15,
       "latin_quote": "CHEBBON, LEHEMAN, CETHLIS.",
       "french_translation": null,
-      "french_commentary": "Les Septante : _Chabra, Maches, Machos_. Un autre interprète grec : _Chabba, Chamas, Chaslos_. Voyez la nouvelle édition des Hexaples."
+      "french_commentary": "Les Septante : _Chabra, Maches, Machos_. Un autre interprète grec : _Chabba, Chamas, Chatlos_. Voyez la nouvelle édition des Hexaples."
     },
     {
       "commentary_id": 11,
@@ -147,5 +147,22 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[8].french_commentary",
+      "text": "Bosedoth et Ideadalea",
+      "lang": null
+    },
+    {
+      "field": "commentary[9].french_commentary",
+      "text": "Chabra, Maches, Machos",
+      "lang": null
+    },
+    {
+      "field": "commentary[9].french_commentary",
+      "text": "Chabba, Chamas, Chatlos",
+      "lang": null
+    }
+  ]
 }

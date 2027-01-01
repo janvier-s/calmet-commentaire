@@ -58,7 +58,7 @@
       "chapter": 15,
       "latin_quote": "ENAIM.",
       "french_translation": null,
-      "french_commentary": "Eusèbe croit que c'est la même que Béthenion auprès du Térébinthe. On voit par Joseph,^{(f)} par Sozomène et par l'Itinéraire écrit du temps de Théodose, que l'on montrait un Térébinthe à quelques stades d'Hébron, où l'on croyait qu'Abraham avait donné à manger aux trois _Anges_. À l'égard d'Enaïm, ne serait-ce point lui qui serait marqué dans la Genèse, où il est dit que Juda s'approcha de Thamar, _à la porte d'Enaim_, sur le chemin de Thamna.^{(g)} Ce ℣. 34. est assez différent de la Vulgate et de l'Hébreu, dans les Septante : _Thano, Ilathot, et Meani_. Un autre Interprète, _Zano, Adiathaïm et Enaim_."
+      "french_commentary": "Eusèbe croit que c'est la même que Béthenion auprès du Térébinthe. On voit par Josèphe,^{(f)} par Sozomène et par l'Itinéraire écrit du temps de Théodose, que l'on montrait un Térébinthe à quelques stades d'Hébron, où l'on croyait qu'Abraham avait donné à manger aux trois _Anges_. À l'égard d'Enaïm, ne serait-ce point lui qui serait marqué dans la Genèse, où il est dit que Juda s'approcha de Thamar, _à la porte d'Enaïm_, sur le chemin de Thamna.^{(g)} Ce ℣. 34. est assez différent de la Vulgate et de l'Hébreu, dans les Septante : _Thano, Iluthot, et Mæani_. Un autre Interprète, _Zano, Adiathaïm et Enaïm_."
     },
     {
       "commentary_id": 6,
@@ -80,7 +80,7 @@
       "commentary_id": 8,
       "verse_ref": 35,
       "chapter": 15,
-      "latin_quote": "SOCHO, & AZECA,",
+      "latin_quote": "SOCHO, et AZECA,",
       "french_translation": null,
       "french_commentary": "sur le chemin de Jérusalem à Eleutéropolis. C'est auprès de Socho que se fit le fameux combat entre David et Goliath.^{(h)}"
     }
@@ -158,5 +158,26 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[4].french_commentary",
+      "text": "℣. 34",
+      "book": "josue",
+      "chapter": 15,
+      "verse": 34
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "commentary[4].french_commentary",
+      "text": "Thano, Iluthot, et Mæani",
+      "lang": null
+    },
+    {
+      "field": "commentary[4].french_commentary",
+      "text": "Zano, Adiathaïm et Enaïm",
+      "lang": null
+    }
+  ]
 }

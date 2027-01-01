@@ -35,7 +35,7 @@
       "chapter": 10,
       "latin_quote": "AD OHAM REGEM HEBRON.",
       "french_translation": "À Oham roi d'Hébron.",
-      "french_commentary": "Les Septante : _À Elam, roi d'Hébron._ Hébron était dans les montagnes au midi du pays de Canaan. Elle échut à la tribu de Juda, et était éloignée d'environ huit ou dix lieues ^{(e)} de Jérusalem.\nJérimoth ; il y avait deux villes de ce nom, l'une dans la tribu de Juda, et l'autre dans celle d'Issachar. ^{(f)} La première était à quatre milles d'Éleuthéropolis, ^{(g)} et à environ six lieues de Jérusalem."
+      "french_commentary": "Les Septante : _À Élam, roi d'Hébron._ Hébron était dans les montagnes au midi du pays de Canaan. Elle échut à la tribu de Juda, et était éloignée d'environ huit ou dix lieues ^{(e)} de Jérusalem.\nJérimoth ; il y avait deux villes de ce nom, l'une dans la tribu de Juda, et l'autre dans celle d'Issachar. ^{(f)} La première était à quatre milles d'Éleuthéropolis, ^{(g)} et environ à six lieues de Jérusalem."
     },
     {
       "commentary_id": 4,
@@ -43,7 +43,7 @@
       "chapter": 10,
       "latin_quote": "LACHIS,",
       "french_translation": null,
-      "french_commentary": "était à sept milles, ou à trois lieues d'Éleuthéropolis, vers le midi. ^{(h)} Cette ville est fort connue dans l'Écriture ; c'est là qu'Amasias, roi de Juda, fut mis à mort par des rebelles ; ^{(i)} Sennachérib l'assiégea, ^{(k)} et l'armée de Nabuchodonosor y fut quelque temps, ^{(l)} pour la réduire."
+      "french_commentary": "était à sept milles, ou à trois lieues d'Éleuthéropolis, vers le midi. ^{(h)} Cette ville est fort connue dans l'Écriture ; c'est là où Amasias, roi de Juda, fut mis à mort par des rebelles ; ^{(i)} Sennachérib l'assiégea, ^{(k)} et l'armée de Nabuchodonosor y fut quelque temps, ^{(l)} pour la réduire."
     },
     {
       "commentary_id": 5,
@@ -51,22 +51,22 @@
       "chapter": 10,
       "latin_quote": "DABIR REGEM EGLON.",
       "french_translation": "Dabir roi d'Églon.",
-      "french_commentary": "Les Septante : _Dabir Roi d'Odollam._ Eusèbe dit qu'Eglon se nommait aussi _Odollam_, et que c'était de son temps un grand lieu à douze milles d'Éleuthéropole, vers l'orient. Or la ville d'Éleuthéropole, dont on sera obligé de parler souvent, parce qu'Eusèbe et saint Jérôme la mettent comme le point"
+      "french_commentary": "Les Septante : _Dabir Roi d'Odollam._ Eusèbe dit qu'Églon se nommait aussi _Odollam_, et que c'était de son temps un grand lieu à douze milles d'Éleuthéropole, vers l'orient. Or la ville d'Éleuthéropole, dont on sera obligé de parler souvent, parce qu'Eusèbe et saint Jérôme la mettent comme le point"
     }
   ],
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "Josue IX. II.",
+      "text": "Josué 9:11.",
       "tags": []
     },
     {
       "marker": "(b)",
-      "text": "וְהִיא עִיר גְדוֹלָה כְּאַחַת עָרֵי הַמַּמְלָכָה 70. Sed et ipsa erat civitas regalis inter civitates regias.",
+      "text": "כאחת ערי הממלכה. Les Septante : ὡσεὶ καὶ μία τῶν μητροπόλεων τῶν βασιλέων.",
       "tags": [
         "hebrew",
-        "versions",
-        "latin"
+        "greek",
+        "versions"
       ]
     },
     {
@@ -85,18 +85,21 @@
     },
     {
       "marker": "(e)",
-      "text": "Saint Jérôme et Eusèbe la mettent à 22. milles de Jérusalem Sozomène à 32. milles. L'Itinéraire de Bordeaux 32. milles. Voyez Cellarius, livre 3, chapitre 17, page 347 et Bonfrère *",
+      "text": "Saint Jérôme et Eusèbe la mettent à 22. milles de Jérusalem. Sozomène à 31. milles. L'Itinéraire de Bordeaux 32. milles. Voyez Cellarius, livre 3, chapitre 17, page 347 et Bonfrère, Onomasticon.",
       "tags": [
         "fathers",
         "rabbis",
         "commentators",
-        "title",
-        "explanation"
+        "title"
       ],
       "titles": [
         {
           "fr": "Itinéraire",
           "original": "Itinerarium"
+        },
+        {
+          "fr": "Onomasticon",
+          "original": "Onomasticon"
         }
       ]
     },
@@ -109,10 +112,16 @@
     },
     {
       "marker": "(g)",
-      "text": "Ieronym. in locis.",
+      "text": "Saint Jérôme, Des lieux hébreux.",
       "tags": [
         "fathers",
-        "latin"
+        "title"
+      ],
+      "titles": [
+        {
+          "fr": "Des lieux hébreux",
+          "original": "De locis Hebraicis"
+        }
       ]
     },
     {
@@ -144,5 +153,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[3].text",
+      "text": "chapitre 9:3",
+      "book": "josue",
+      "chapter": 9,
+      "verse": 3
+    }
+  ]
 }

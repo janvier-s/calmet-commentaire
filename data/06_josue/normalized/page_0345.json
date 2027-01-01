@@ -7,7 +7,7 @@
     {
       "verse_number": 37,
       "chapter": 19,
-      "latin": "Et Cedes et Edrai, En hasor.",
+      "latin": "Et Cedes et Edrai, En-hasor.",
       "french": "Cedés, Edraï, En-hasor,",
       "annotations": null
     },
@@ -15,13 +15,13 @@
       "verse_number": 38,
       "chapter": 19,
       "latin": "Et Jeron et Magdalel, Horem et Bethanath et Bethsames : civitates decem et novem, et villæ earum.",
-      "french": "Jéron, Magdalel, Horem, Bethanath, et Bersamés, qui sont en tout dix-neuf villes avec leurs villages.",
+      "french": "Jéron, Magdalel, Horem, Bethanath, et Betsamés, qui sont en tout dix-neuf villes avec leurs villages.",
       "annotations": null
     },
     {
       "verse_number": 39,
       "chapter": 19,
-      "latin": "Hæc est possessio tribus filiorum Nephthali per cognationes suas, urbes et viculi earum.",
+      "latin": "Hæc est possessio tribus filiorum Nephtali per cognationes suas, urbes et viculi earum.",
       "french": "C'est là l'héritage de la tribu des enfants de Nephtali, distingués par leurs familles, avec leurs villes et leurs villages.",
       "annotations": null
     },
@@ -122,12 +122,19 @@
     },
     {
       "marker": "(e)",
-      "text": "Josèphe, Guerre des Juifs, livre 4.",
+      "text": "Josèphe, Guerre des Juifs, livre 4, au commencement.",
       "tags": [
         "rabbis",
         "classical"
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "et Hasor",
+      "lang": null
+    }
+  ]
 }

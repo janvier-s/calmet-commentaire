@@ -7,8 +7,8 @@
     {
       "verse_number": 4,
       "chapter": 15,
-      "latin": "Atque inde pertransiens in Asemona, et perveniens ad torrentem Ægypti : eruntque termini ejus mare magnum. Hic erit finis meridianæ plagæ.",
-      "french": "Et passant de là jusqu'à Assemona, ils arrivent jusqu'au torrent d'Égypte, et se terminent à la grande mer. Ce sont là leurs limites du côté du midi.",
+      "latin": "Atque inde pertransiens in Asemona, et perveniens ad torrentem Ægypti : erúntque termini ejus mare magnum. Hic erit finis meridianæ plagæ.",
+      "french": "Et passant de là jusqu'à Asémona, ils arrivent jusqu'au torrent d'Égypte, et se terminent à la grande mer. Ce sont là leurs limites du côté du midi.",
       "annotations": "An. 2555 ?"
     },
     {
@@ -40,7 +40,7 @@
       "verse_ref": 4,
       "chapter": 15,
       "latin_quote": "ASEMONAH.",
-      "french_translation": "",
+      "french_translation": null,
       "french_commentary": "C'est la dernière ville de Juda du côté de l'Égypte ; Voyez Nombres 34:4."
     },
     {
@@ -86,5 +86,12 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "footnotes[0].text",
+      "text": "Eusèbe, In Carca, quod malè confundit cum Carcar Juges 8",
+      "lang": "la"
+    }
+  ]
 }

@@ -7,7 +7,7 @@
     {
       "verse_number": 15,
       "chapter": 5,
-      "latin": "Cecidit Josue pronus in terram, Et adorans ait : Quid Dominus meus loquitur ad servum suum ?",
+      "latin": "Cecidit Josue pronus in terram. Et adorans ait : Quid Dominus meus loquitur ad servum suum ?",
       "french": "Josué se jetant le visage contre terre ; et en l'adorant il dit : Que dit mon Seigneur à son serviteur ?",
       "annotations": "An. 2553."
     },
@@ -48,7 +48,7 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "Actes 7:30, 38, 53 ;\net Galates 3:19. Saint Fulgence, À Monime, livre 2, chapitre 3 ;\nSaint Jérôme, sur le chapitre 3 de la Lettre aux Galates, etc.",
+      "text": "Actes 7:30, 38, 53 ;\net Galates 3:19.",
       "tags": [
         "verse",
         "fathers",
@@ -63,7 +63,7 @@
     },
     {
       "marker": "(b)",
-      "text": "Saint Augustin, Contre Maximin ; et La Cité de Dieu, livre 11, chapitre 13 ; et livre 15, chapitre 7 ; et De la Trinité, livre 2, chapitre 13.",
+      "text": "Saint Augustin, Contre Maximin ; et La Cité de Dieu, livre 11, chapitre 13 ; et livre 15, chapitre 7 ; et De la Trinité, livre 2, chapitre 13. Saint Fulgence, À Monime, livre 2, chapitre 3 ;\nSaint Jérôme, sur le chapitre 3 de la Lettre aux Galates, etc.",
       "tags": [
         "fathers",
         "commentators",
@@ -85,5 +85,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "℣. 2. du chapitre suivant",
+      "book": "josue",
+      "chapter": 6,
+      "verse": 2
+    }
+  ]
 }

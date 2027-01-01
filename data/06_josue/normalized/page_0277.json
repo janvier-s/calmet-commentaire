@@ -22,7 +22,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "16",
+      "verse_ref": 16,
       "chapter": 15,
       "latin_quote": "FILIAM MEAM UXOREM.",
       "french_translation": "Je donnerai ma fille Axa en mariage, à quiconque prendra Cariath-Sepher.",
@@ -30,7 +30,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "17",
+      "verse_ref": 17,
       "chapter": 15,
       "latin_quote": "CEPIT EAM OTHONIEL FILIUS CENEZ FRATER CALEB JUNIOR.",
       "french_translation": "Othoniel fils de Cenez, jeune frère de Caleb, la prit.",
@@ -62,7 +62,7 @@
     },
     {
       "marker": "(d)",
-      "text": "קְנַז בֶּן אֲחִי כָלֵב",
+      "text": "עתניאל בן קנז אחי כלב",
       "tags": [
         "hebrew"
       ]
@@ -84,5 +84,21 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "℣. 13",
+      "book": "judges",
+      "chapter": 1,
+      "verse": 13
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "Nil agit exemplum litem quod lite resolvit",
+      "lang": "la"
+    }
+  ]
 }

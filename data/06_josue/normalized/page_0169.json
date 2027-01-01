@@ -22,7 +22,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "13",
+      "verse_ref": 13,
       "chapter": 8,
       "latin_quote": "ITA UT NOVISSIMI MULTITUDINIS OCCIDENTALEM PLAGAM URBIS ATTINGERENT.",
       "french_translation": "En sorte que les derniers de la multitude s'étendaient jusqu'à l'occident de la ville.",
@@ -30,7 +30,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "13",
+      "verse_ref": 13,
       "chapter": 8,
       "latin_quote": "ABIIT NOCTE ILLA.",
       "french_translation": "Il marcha cette nuit-là.",
@@ -38,7 +38,7 @@
     },
     {
       "commentary_id": 3,
-      "verse_ref": "14",
+      "verse_ref": 14,
       "chapter": 8,
       "latin_quote": "EGRESSUS EST CUM OMNI EXERCITU CIVITATIS.",
       "french_translation": "Il sortit avec toute l'armée qui était dans la ville.",
@@ -48,7 +48,7 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "ואת עקבו מן לעיר",
+      "text": "ואת עקבו מים לעיר",
       "tags": [
         "hebrew"
       ]
@@ -90,5 +90,14 @@
       ]
     }
   ],
-  "book_end_marker": "JOSUE."
+  "book_end_marker": "JOSUE.",
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "℣. 10",
+      "book": "josue",
+      "chapter": 8,
+      "verse": 10
+    }
+  ]
 }

@@ -8,7 +8,7 @@
       "verse_number": 20,
       "chapter": 15,
       "latin": "Hæc est possessio tribûs filiorum Juda per cognationes suas.",
-      "french": "C'est là l'héritage de la tribu des enfants de Juda, divisé selon les familles.",
+      "french": "C'est là l'héritage de la tribu des enfants de Juda, divisé selon ses familles.",
       "annotations": "An. 2559."
     },
     {
@@ -41,7 +41,7 @@
       "chapter": 15,
       "latin_quote": "TERRAM AUSTRALEM ET ARENTEM DEDISTI MIHI, JUNGE ET IRRIGUAM.",
       "french_translation": "Vous m'avez donné une terre exposée au midi et toute desséchée, joignez-y-en une autre qui soit arrosée.",
-      "french_commentary": "Pour expliquer ce passage comme il faut, il serait nécessaire de connaître la situation des lieux, et l'exposition du terrain qui avait été donné pour partage à Axa. Il semble que Caleb lui avait donné toute la partie aride et desséchée d'une campagne, et qu'il s'était réservé dans la même campagne un canton fertile et arrosé. _Joignez-y le terrain arrosé_, dit Axa ; cela insinue que ce terrain arrosé était joignant le sien ; l'Hébreu à la lettre : ^{(c)} _Vous m'avez donné la terre du midi, et donnez-moi des sources d'eaux._ La terre du midi est mise pour une terre stérile, brûlée, desséchée. Dans ces pays où les chaleurs sont grandes, et où les vents du midi sont brûlants, les expositions du midi sont desséchées et stériles. Les Septante ^{(d)} l'ont pris autrement : _Vous m'avez mariée dans le pays de Nageb_ (ou du midi,) _donnez-moi Golatmaïm_, c'est-à-dire, des sources d'eaux. L'Interprète d'Origène : _In terra austri nuptum me tradidisti, et accepit Gonetlam superiorem, et Gonetlam inferiorem._ Ce qui ne donne aucun sens. Aquila : _Golgot superiorem, et Golgot inferiorem._ Symmaque ^{(e)} sur le premier des Juges ℣. _Une possession, (un champ) en haut, et un champ en bas._"
+      "french_commentary": "Pour expliquer ce passage comme il faut, il serait nécessaire de connaître la situation des lieux, et l'exposition du terrain qui avait été donné pour partage à Axa. Il semble que Caleb lui avait donné toute la partie aride et desséchée d'une campagne, et qu'il s'était réservé dans la même campagne un canton fertile et arrosé. _Joignez-y le terrain arrosé_, dit Axa ; cela insinue que ce terrain arrosé était joignant le sien ; l'Hébreu à la lettre : ^{(c)} _Vous m'avez donné la terre du midi, et donnez-moi des sources d'eaux._ La terre du midi est mise pour une terre stérile, brûlée, desséchée. Dans ces pays où les chaleurs sont grandes, et où les vents du midi sont brûlants, les expositions du midi sont desséchées et stériles. Les Septante ^{(d)} l'ont pris autrement : _Vous m'avez mariée dans le pays de Nageb_ (ou du midi,) _donnez-moi Golatmaïm_, c'est-à-dire, des sources d'eaux. L'Interprète d'Origène : _In terra austri nuptum me tradidisti, et accepit Gonetlam superiorem, et Gonetlam inferiorem._ Ce qui ne donne aucun sens. Aquila : _Golgot superiorem, et Golgot inferiorem._ Symmaque ^{(e)} sur le premier des Juges ℣. 15. _Une possession, (un champ) en haut, et un champ en bas._"
     },
     {
       "commentary_id": 3,
@@ -69,26 +69,42 @@
     },
     {
       "marker": "(c)",
-      "text": "ארץ הנגב נתתני ונתתה לי גלות מים",
+      "text": "כי ארץ נגב נתתני ונתתה לי גלות מים",
       "tags": [
         "hebrew"
       ]
     },
     {
       "marker": "(d)",
-      "text": "ὅτι εἰς γῆν ναγὲβ δεδώκας μὲ ; δός μοι τὼ γολαθμαῒν",
+      "text": "εἰς γῆν ναγὲβ δεδώκας μέ ; δὸς μοι τὴν γωλαθμαΐν",
       "tags": [
         "greek"
       ]
     },
     {
       "marker": "(e)",
-      "text": "Symmaque : κτᾶσιν ἐν ὑψηλοτέροις, καὶ κτᾶσιν κατωτέροις.",
+      "text": "Symmaque : κτῆσιν ἐν ὑψηλοτέροις, καὶ κτῆσιν ἐν κοιλοτέροις.",
       "tags": [
         "greek",
         "versions"
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "Golgot superiorem, et Golgot inferiorem",
+      "lang": "la"
+    }
+  ],
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "℣. 15",
+      "book": "judges",
+      "chapter": 1,
+      "verse": 15
+    }
+  ]
 }

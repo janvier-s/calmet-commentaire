@@ -72,7 +72,7 @@
     },
     {
       "marker": "(b)",
-      "text": "וַתַּצְפְּנוֹ _Abscondit eum._",
+      "text": "תצפנו _Abscondit eum._",
       "tags": [
         "hebrew",
         "latin"
@@ -80,9 +80,16 @@
     },
     {
       "marker": "(c)",
-      "text": "_Voyez_ SOTR., question 1.",
+      "text": "_Voyez_ Serarius, question 1.",
       "tags": []
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "footnotes[0].text",
+      "text": "Volens eripere eum, etc",
+      "lang": "la"
+    }
+  ]
 }

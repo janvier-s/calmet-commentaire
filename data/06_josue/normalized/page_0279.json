@@ -27,7 +27,7 @@
       "chapter": 15,
       "latin_quote": "SUSPIRAVITQUE UT SEDEBAT IN ASINO.",
       "french_translation": "Axa étant donc montée sur son âne, se mit à soupirer.",
-      "french_commentary": "Le terme Hébreu ^{(b)} qui est traduit ici par, _elle soupira_, ne se trouve qu'en cet endroit, et au premier chapitre des Juges ℣. 14. où cette histoire est répétée, et dans l'histoire de la défaite de Sizara, où il est dit que Jaël lui _enfonça_ un clou dans la tête ; ^{(c)} il est visible qu'on ne peut guère tirer de lumière de ce dernier passage, pour l'explication de celui que nous examinons. Quelques Interprètes traduisent ici : ^{(d)} _Elle se jeta à bas de son âne_ ; ou elle descendit de son âne. D'autres, ^{(e)} _Elle demeura attachée sans branler de dessus son âne_ ; elle n'en voulut pas descendre que Caleb son père ne lui eût accordé ce qu'elle demandait. D'autres, ^{(f)} _Elle attendait étant montée sur son âne_. les Septante, ^{(g)} _Elle s'écria de dessus son ânesse_, ce qui a du rapport à la version de la Vulgate. De toutes ces variétés, il résulte que l'on ignore le vrai sens du texte Hébreu de ce passage."
+      "french_commentary": "Le terme Hébreu ^{(b)} qui est traduit ici par, _elle soupira_, ne se trouve qu'en cet endroit, et au premier chapitre des Juges ℣. 14. où cette histoire est répétée, et dans l'histoire de la défaite de Sizara, où il est dit que Jaël lui _enfonça_ un clou dans la tête ; ^{(c)} il est visible qu'on ne peut guère tirer de lumière de ce dernier passage, pour l'explication de celui que nous examinons. Quelques Interprètes traduisent ici : ^{(d)} _Elle se jeta à bas de son âne_ ; ou elle descendit de son âne. D'autres, ^{(e)} _Elle demeura attachée sans branler de dessus son âne_ ; elle n'en voulut pas descendre que Caleb son père ne lui eût accordé ce qu'elle demandait. D'autres, ^{(f)} _Elle attendit étant montée sur son âne_, les Septante, ^{(g)} _Elle s'écria de dessus son ânesse_, ce qui a du rapport à la version de la Vulgate. De toutes ces variétés, il résulte que l'on ignore le vrai sens du texte Hébreu de ce passage."
     }
   ],
   "footnotes": [
@@ -48,7 +48,7 @@
     },
     {
       "marker": "(c)",
-      "text": "Juges 4:21. ותצנח בארץ",
+      "text": "Juges 4:21. תצנח בארץ",
       "tags": [
         "hebrew",
         "verse"
@@ -56,7 +56,7 @@
     },
     {
       "marker": "(d)",
-      "text": "Jonathan ;\nMunster ;\nVatable ;\nDrusius ;\nPagnin ;\nGrotius ;\nMajus.",
+      "text": "Jonathan ;\nMunster ;\nVatable ;\nDrusius ;\nPagnin ;\nGrotius ;\nMasius.",
       "tags": [
         "versions",
         "commentators"
@@ -80,16 +80,30 @@
     },
     {
       "marker": "(g)",
-      "text": "Καὶ ἐβόησεν ἀπὸ τῆς ὄνου. Ils ont apparemment lu ותצעק, ingemuit, de même que Saint Jérôme, au lieu de ותצנח. Le Traducteur d'Origène lit : Exclamavit de monte, ἀπὸ τῆς ὄρους.",
+      "text": "Καὶ ἐβόησεν ἀπὸ τῆς ὄνου. Ils ont apparemment lu ותאנח, ingemuit, de même que Saint Jérôme, au lieu de ותצנח. Le Traducteur d'Origène lit : Exclamavit de monte, ἀπὸ τοῦ ὄρους.",
       "tags": [
         "hebrew",
         "greek",
         "fathers",
-        "versions",
-        "latin",
-        "explanation"
+        "latin"
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "℣. 14",
+      "book": "judges",
+      "chapter": 1,
+      "verse": 14
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "footnotes[4].text",
+      "text": "Confixit se super asinum",
+      "lang": "la"
+    }
+  ]
 }

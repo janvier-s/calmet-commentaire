@@ -136,21 +136,21 @@
     },
     {
       "marker": "(i)",
-      "text": "Josué 19:4.",
+      "text": "Josué 19:2, 4.",
       "tags": [
         "verse"
       ]
     },
     {
       "marker": "(k)",
-      "text": "Voyez Nombres 33:24.",
+      "text": "Voyez ce qu'on a dit Nombres 33:24.",
       "tags": [
         "verse"
       ]
     },
     {
       "marker": "(l)",
-      "text": "Josué 15:15, 35.",
+      "text": "Josué 15:35, 15.",
       "tags": [
         "verse"
       ]
@@ -170,5 +170,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[2].french_commentary",
+      "text": "chapitre 19:4",
+      "book": "josue",
+      "chapter": 19,
+      "verse": 4
+    }
+  ]
 }

@@ -106,10 +106,16 @@
     },
     {
       "marker": "(b)",
-      "text": "Saint Jérôme, in lo is.",
+      "text": "Saint Jérôme, Des lieux hébreux.",
       "tags": [
         "fathers",
-        "abbrev"
+        "title"
+      ],
+      "titles": [
+        {
+          "fr": "Des lieux hébreux",
+          "original": "De locis Hebraicis"
+        }
       ]
     },
     {
@@ -127,5 +133,12 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[4].french_commentary",
+      "text": "Asa et Tany",
+      "lang": null
+    }
+  ]
 }

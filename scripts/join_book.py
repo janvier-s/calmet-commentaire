@@ -245,8 +245,8 @@ def build(key, book_pages=None):
             x["title"] = x["title"] or " ".join(head)
             x["titles"] += [{"page": page, "page_id": pid, "text": t} for t in head]
             x["body"].append((pid, page, d.get("body_text"), "body_text"))
-            for e in d.get("entries") or []:
-                x["entries"].append({"page": page, "year": e["year"], "text": joiner.field([(pid, page, e["text"])])})
+            for i, e in enumerate(d.get("entries") or []):
+                x["entries"].append({"page": page, "year": e["year"], "text": joiner.field([(pid, page, e["text"], f"entries[{i}].text")])})
             continue
         if d["book_title"]:
             out["title"] = d["book_title"] if out["title"] is None else f"{out['title']}\n{d['book_title']}"

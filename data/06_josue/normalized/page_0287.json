@@ -8,7 +8,7 @@
       "verse_number": 41,
       "chapter": 15,
       "latin": "Et Gideroth et Bethdagon et Naama et Maceda ; civitates sedecim, et villæ earum.",
-      "french": "Gideroth, Bethdagon, Naama et Maceda, qui toutes font seize villes avec leurs villages.",
+      "french": "Gideroth, Bethdagon, Naama et Macéda, qui toutes font seize villes avec leurs villages.",
       "annotations": "An.2559."
     },
     {
@@ -28,7 +28,7 @@
     {
       "verse_number": 44,
       "chapter": 15,
-      "latin": "Et Ceila et Achzib et Maresa : civitates novem, et villæ earum.",
+      "latin": "Et Ceïla et Achzib et Maresa : civitates novem, et villæ earum.",
       "french": "Ceila, Achzib, Marésa, qui toutes font neuf villes avec leurs villages.",
       "annotations": null
     }
@@ -64,7 +64,7 @@
       "chapter": 15,
       "latin_quote": "ETHER, ou ATHAR.",
       "french_translation": null,
-      "french_commentary": "Elle fut d'abord à la tribu de Juda, puis elle passa à celle de Simon.^{(b)} Eusèbe nous apprend qu'il y avait dans l'intérieur du canton de Daroma, qui est le plus méridional du pays, un grand lieu nommé Éthera, ou Jéthira, près de la ville de Malata. Voyez ce qu'on a dit dans les Nombres sur _Macelot_, et ce qu'on a dit sur Jéther, qui est la même qu'Éther, dans le Commentaire sur le premier Livre des Rois chapitre xxx. ℣. 27."
+      "french_commentary": "Elle fut d'abord à la tribu de Juda, puis elle passa à celle de Siméon.^{(b)} Eusèbe nous apprend qu'il y avait dans l'intérieur du canton de Daroma, qui est le plus méridional du pays, un grand lieu nommé Éthera, ou Jéthira, près de la ville de Malata. Voyez ce qu'on a dit dans les Nombres sur _Macelot_, et ce qu'on a dit sur Jéther, qui est la même qu'Éther, dans le Commentaire sur le premier Livre des Rois chapitre xxx. ℣. 27."
     },
     {
       "commentary_id": 5,
@@ -88,7 +88,7 @@
       "chapter": 15,
       "latin_quote": "CEILA, ACSIB, MAREZA.",
       "french_translation": null,
-      "french_commentary": "Les Septante : _Ceila, Aciezi, Cesib, Bathesan, Alem_. Un autre interprète grec ancien : _Cela, Amesai, Zen, _(à la marge _Aczib ;_) _Mareza, Edom_.^{(c)}"
+      "french_commentary": "Les Septante : _Ceila, Aciezi, Cesib, Bathesan, Alem_. Un autre interprète grec ancien : _Céla, Amesai, Zen, _(à la marge _Aczib ;_) _Mareza, Edom_.^{(c)}"
     },
     {
       "commentary_id": 8,
@@ -96,7 +96,7 @@
       "chapter": 15,
       "latin_quote": "CEILA.",
       "french_translation": null,
-      "french_commentary": "Cette ville est célèbre par l'histoire de David. Il la délivra des Philistins qui l'assiégeaient ; ensuite étant poursuivi par Saül, il faillit être livré à ce Prince par les habitants de Ceila, à qui il venait de rendre un si grand service.^{(d)} Eusèbe met Ceila sur le chemin d'Éleutéropolis à Hébron, à dix-sept milles, ou selon saint Jérôme, à huit milles de la première de ces deux villes. On y montrait le tombeau du Prophète Abacuc."
+      "french_commentary": "Cette ville est célèbre par l'histoire de David. Il la délivra des Philistins qui l'assiégeaient ; ensuite étant poursuivi par Saül, il faillit à être livré à ce Prince par les habitants de Ceila, à qui il venait de rendre un si grand service.^{(d)} Eusèbe met Ceila sur le chemin d'Éleutéropolis à Hébron, à dix-sept milles, ou selon saint Jérôme, à huit milles de la première de ces deux villes. On y montrait le tombeau du Prophète Abacuc."
     }
   ],
   "footnotes": [
@@ -125,10 +125,26 @@
       "marker": "(d)",
       "text": "Voyez 1 Rois 23:5.",
       "tags": [
-        "verse",
-        "bad-ref"
+        "verse"
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[5].french_commentary",
+      "text": "Jana, et Nasib",
+      "lang": null
+    },
+    {
+      "field": "commentary[6].french_commentary",
+      "text": "Ceila, Aciezi, Cesib, Bathesan, Alem",
+      "lang": null
+    },
+    {
+      "field": "commentary[6].french_commentary",
+      "text": "Mareza, Edom",
+      "lang": null
+    }
+  ]
 }

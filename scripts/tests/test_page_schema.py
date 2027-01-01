@@ -10,7 +10,7 @@ import check_pages as cp
 import migrate_pages as mp
 from paths import DATA
 
-FINISHED = ["01_genese", "02_exode", "03_levitique", "04_nombres", "05_deuteronome", "18_judith", "19_esther"]
+FINISHED = ["01_genese", "02_exode", "03_levitique", "04_nombres", "05_deuteronome", "06_josue", "18_judith", "19_esther"]
 
 
 @pytest.mark.parametrize("volume", FINISHED)

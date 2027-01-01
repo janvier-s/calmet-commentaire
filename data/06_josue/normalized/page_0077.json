@@ -7,7 +7,7 @@
     {
       "verse_number": 1,
       "chapter": 2,
-      "latin": "Misit igitur Josue filius Nun de Setim duos viros exploratores in abscondito, et dixit eis : Ite, et considerate terram urbemque Jericho. Qui per gentes ingressi sunt domum mulieris meretricis, nomine Rahab, et quieverunt apud eam.",
+      "latin": "Misit igitur Josue filius Nun de Setim duos viros exploratores in abscondito, et dixit eis : Ite, et considerate terram urbemque Jericho. Qui pergentes ingressi sunt domum mulieris meretricis, nomine Rahab, et quieverunt apud eam.",
       "french": "Josué fils de Nun envoya donc secrètement de Setim deux espions, et il leur dit : Allez, et reconnaissez bien le pays et la ville de Jéricho. Ils partirent, et ils entrèrent dans la maison d'une femme débauchée nommée Rahab, et se reposèrent chez elle.",
       "annotations": null
     }
@@ -15,7 +15,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "1",
+      "verse_ref": 1,
       "chapter": 2,
       "latin_quote": "MISIT IGITUR JOSUE.",
       "french_translation": "Josué envoya donc.",
@@ -23,15 +23,15 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "1",
+      "verse_ref": 1,
       "chapter": 2,
       "latin_quote": "DE SETIM.",
       "french_translation": "De Setim.",
-      "french_commentary": "Le peuple d'Israël passa tout le temps du deuil de Moïse dans la plaine de Setim, nommée autrement les campagnes de Moab ; c'est dans cette plaine qu'était la ville d'Abila, ou _Abel-satim_, ainsi que l'appelle Moïse. ^{(b)} Cette ville était à 60 stades du Jourdain, dit Josèphe, ^{(c)} et le camp d'Israël était au pied de la montagne de Phogor, selon Eusèbe et saint Jérôme. ^{(d)} Josèphe dit que la plaine de Setim était remplie de palmiers, ^{(e)} saint Jérôme semble dire qu'elle prenait son nom ^{(f)} des arbres de Setim, dont il est si souvent parlé dans l'Écriture ; il place Setim à six milles de la ville de Livias, au-delà de la mer Morte. ^{(g)}"
+      "french_commentary": "Le peuple d'Israël passa tout le temps du deuil de Moïse dans la plaine de Setim, nommée autrement les campagnes de Moab ; c'est dans cette plaine où était la ville d'Abila, ou _Abel-satim_, ainsi que l'appelle Moïse. ^{(b)} Cette ville était à 60 stades du Jourdain, dit Josèphe, ^{(c)} et le camp d'Israël était au pied de la montagne de Phogor, selon Eusèbe et saint Jérôme. ^{(d)} Josèphe dit que la plaine de Setim était remplie de palmiers, ^{(e)} saint Jérôme semble dire qu'elle prenait son nom ^{(f)} des arbres de Setim, dont il est si souvent parlé dans l'Écriture ; il place Setim à six milles de la ville de Livias, au-delà de la mer Morte. ^{(g)}"
     },
     {
       "commentary_id": 3,
-      "verse_ref": "1",
+      "verse_ref": 1,
       "chapter": 2,
       "latin_quote": "DUOS VIROS.",
       "french_translation": "Deux hommes.",
@@ -41,7 +41,7 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "Vatable ; manuscrits ; Bonfrère ; Grotius.",
+      "text": "Vatable ; Masius ; Bonfrère ; Grotius.",
       "tags": [
         "commentators"
       ]
@@ -63,9 +63,16 @@
     },
     {
       "marker": "(d)",
-      "text": "in locis ad Setim.",
+      "text": "Des lieux hébreux ad Setim.",
       "tags": [
-        "latin"
+        "fathers",
+        "title"
+      ],
+      "titles": [
+        {
+          "fr": "Des lieux hébreux",
+          "original": "De locis Hebraicis"
+        }
       ]
     },
     {

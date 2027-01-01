@@ -63,7 +63,7 @@
     },
     {
       "marker": "(e)",
-      "text": "Traditions hébraïques, Des lieux hébreux, Paula.",
+      "text": "Saint Jérôme, Épitaphe de Paule.",
       "tags": [
         "fathers",
         "rabbis",
@@ -96,11 +96,18 @@
     },
     {
       "marker": "(g)",
-      "text": "Villalpand, livre 3, chapitre 3.",
+      "text": "Villamont, livre 3, chapitre 3.",
       "tags": [
         "commentators"
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "mons Testaceus",
+      "lang": "la"
+    }
+  ]
 }

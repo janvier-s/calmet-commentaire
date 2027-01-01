@@ -29,7 +29,7 @@
       "verse_number": 21,
       "chapter": 21,
       "latin": "De tribu Ephraim urbes confugii, Sichem cum suburbanis suis in monte Ephraim, et Gazer,",
-      "french": "Ils eurent de la tribu d'Éphraïm pour villes de refuge ces quatre villes, Sichem, avec ses faubourgs sur la montagne d'Éphraïm, Gazer.",
+      "french": "Ils eurent de la tribu d'Éphraïm pour villes de refuge ces quatre villes, Sichem, avec ses faubourgs sur la montagne d'Éphraïm, Gazer,",
       "annotations": null
     }
   ],
@@ -121,5 +121,12 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[2].french_commentary",
+      "text": "et Bahurim",
+      "lang": null
+    }
+  ]
 }

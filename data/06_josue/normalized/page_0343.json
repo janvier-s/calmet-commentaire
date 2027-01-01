@@ -24,9 +24,9 @@
       "commentary_id": 1,
       "verse_ref": 30,
       "chapter": 19,
-      "latin_quote": "",
-      "french_translation": "",
-      "french_commentary": "Venus _Architis_, dans l'Assyrie, ou plutôt dans la Syrie, qui était possédée par les Phéniciens. Cette Déesse était représentée la tête couverte, avec un air triste, et soutenant sa tête avec sa main gauche cachée sous son voile. Les peuples superstitieux s'imaginaient voir couler les larmes de ses yeux."
+      "latin_quote": null,
+      "french_translation": null,
+      "french_commentary": "Vénus _Architis_, dans l'Assyrie, ou plutôt dans la Syrie, qui était possédée par les Phéniciens. Cette Déesse était représentée la tête couverte, avec un air triste, et soutenant sa tête avec sa main gauche cachée sous son voile. Les peuples superstitieux s'imaginaient voir couler les larmes de ses yeux."
     },
     {
       "commentary_id": 2,
@@ -34,7 +34,7 @@
       "chapter": 19,
       "latin_quote": "CIVITATES VIGINTI DUÆ.",
       "french_translation": "Vingt-deux villes.",
-      "french_commentary": "En comptant toutes les villes qui sont marquées dans les cinq versets précédents, il s'en trouve jusqu'à vingt-huit, et quand on en ôterait Carmel, et la vallée de Jestaël, il en restera encore vingt-six. Enfin quand on en exclura Sidon et Tyr, il y en aura encore trop. On peut employer en cet endroit la solution que nous avons apportée sur le chapitre xv. après le ℣. 62. Ces dénombrements ne sont pas tout à fait précis ; on suit simplement les frontières du pays, sans s'engager à donner une liste exacte de toutes les villes ; on en trouve dans d'autres endroits quelques-unes qui ne sont pas ici ; par exemple la ville d'_Abdon_, qui fut donnée aux Lévites. Enfin il y en a ici qui sont simplement sur les limites d'Aser, mais qui ne sont pas à la tribu."
+      "french_commentary": "En comptant toutes les villes qui sont marquées dans les cinq versets précédents, il s'en trouve jusqu'à vingt-huit, et quand on en ôterait Carmel, et la vallée de Jephtahel, il en restera encore vingt-six. Enfin quand on en exclura Sidon et Tyr, il y en aura encore trop. On peut employer en cet endroit la solution que nous avons apportée sur le chapitre xv. après le ℣. 62. Ces dénombrements ne sont pas tout à fait précis ; on suit simplement les frontières du pays, sans s'engager à donner une liste exacte de toutes les villes ; on en trouve dans d'autres endroits quelques-unes qui ne sont pas ici ; par exemple la ville d'_Abdon_, qui fut donnée aux Lévites. Enfin il y en a ici qui sont simplement sur les limites d'Aser, mais qui ne sont pas à la tribu."
     },
     {
       "commentary_id": 3,
@@ -58,21 +58,21 @@
       "chapter": 19,
       "latin_quote": "ADAMI QUÆ EST NECEB.",
       "french_translation": "Adami qui est aussi nommée Neceb.",
-      "french_commentary": "D'autres traduisent l'hébreu, ^{(b)} _Adami de Neceb_, ou _Adami de la fosse_ ou, du fossé, ou Adami la percée."
+      "french_commentary": "D'autres traduisent l'hébreu, ^{(b)} _Adami de Neceb_, ou _Adami de la fosse_, ou du fossé, ou Adami la percée."
     },
     {
       "commentary_id": 6,
       "verse_ref": 34,
       "chapter": 19,
       "latin_quote": "AZANOTH-THABOR,",
-      "french_translation": "",
+      "french_translation": null,
       "french_commentary": "ou simplement _Azanoth_. C'était une ville dans la campagne voisine de Diocésarée, ou de Séphoris."
     }
   ],
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "מאֵלון בצעננים",
+      "text": "מאלון בצעננים",
       "tags": [
         "hebrew"
       ]
@@ -85,5 +85,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "℣. 62",
+      "book": "josue",
+      "chapter": 15,
+      "verse": 62
+    }
+  ]
 }

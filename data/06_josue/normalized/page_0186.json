@@ -14,7 +14,7 @@
     {
       "verse_number": 7,
       "chapter": 9,
-      "latin": "Ne fortè in terrâ, quæ nobis sorte debetur, habitetis, et non possimus fœdus inire vobiscum.",
+      "latin": "Ne fortè in terra, quæ nobis sorte debetur, habitetis, et non possimus fœdus inire vobiscum.",
       "french": "Peut-être demeurez-vous dans ce pays-ci, qui nous a été réservé comme notre partage, et en ce cas nous ne pourrions faire alliance avec vous.",
       "annotations": null
     },
@@ -29,7 +29,7 @@
   "commentary": [
     {
       "commentary_id": 1,
-      "verse_ref": "6",
+      "verse_ref": 6,
       "chapter": 9,
       "latin_quote": null,
       "french_translation": null,
@@ -37,7 +37,7 @@
     },
     {
       "commentary_id": 2,
-      "verse_ref": "7",
+      "verse_ref": 7,
       "chapter": 9,
       "latin_quote": "NE FORTE IN TERRA QUÆ NOBIS SORTE DEBETUR HABITETIS, ET NON POSSIMUS FOEDUS INIRE VOBISCUM.",
       "french_translation": "Peut-être demeurez-vous dans ce pays-ci, qui nous a été réservé comme notre partage, et en ce cas nous ne pourrions faire alliance avec vous.",
@@ -45,7 +45,7 @@
     },
     {
       "commentary_id": 3,
-      "verse_ref": "8",
+      "verse_ref": 8,
       "chapter": 9,
       "latin_quote": "SERVI TUI SUMUS.",
       "french_translation": "Nous sommes vos serviteurs.",
@@ -53,7 +53,7 @@
     },
     {
       "commentary_id": 4,
-      "verse_ref": "9",
+      "verse_ref": 9,
       "chapter": 9,
       "latin_quote": "VENERUNT SERVI TUI IN NOMINE DOMINI.",
       "french_translation": "Vos serviteurs sont venus au nom du Seigneur.",
@@ -63,7 +63,7 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "Exode 23:32 ; Exode 34:15 ; Deutéronome 7:2. Percuties eos usque ad internecionem, non inibis cum eis fœdus, nec misereberis earum.",
+      "text": "Exode 23:32 ; Exode 34:15 ; Deutéronome 7:2. Percuties eas usque ad internecionem, non inibis cum eis fœdus, nec misereberis earum.",
       "tags": [
         "verse",
         "latin"
@@ -78,5 +78,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "℣. 7",
+      "book": "josue",
+      "chapter": 9,
+      "verse": 7
+    }
+  ]
 }

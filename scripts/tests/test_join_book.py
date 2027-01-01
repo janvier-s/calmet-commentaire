@@ -8,7 +8,7 @@ import pytest
 import join_book as jb
 from paths import BOOKS, DATA
 
-FINISHED = ["genesis", "exodus", "leviticus", "numbers", "deuteronomy", "judith", "esther"]
+FINISHED = ["genesis", "exodus", "leviticus", "numbers", "deuteronomy", "josue", "judith", "esther"]
 
 
 @functools.lru_cache(None)

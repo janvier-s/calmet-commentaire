@@ -6,17 +6,113 @@
    "msg": "The scan prints “Josué” in italics; the text has it in roman",
    "page": 65
   },
+  "06_josue/0067/ocr_gap/5b5f5b8e": {
+   "book_dir": "06_josue",
+   "kind": "ocr_gap",
+   "msg": "The scan has “teurs sacrez. Comme ils écrivoient des choses tres-connuẽs de leurs temps, ils n’avoient pas la même exactitude à remarquer précisément les menuës circonstances, qu’auroient eu des Autheurs plus éloignez, & plus nouveaux.” after “…donnerai aux enfants d'Israël.”",
+   "page": 67
+  },
+  "06_josue/0069/lemma_unknown_word/2caf0ebd": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: EUPHRATEM in “A DESERTO ET LIBANO, USQUE AD FLUVIUM MAGNUM EUPHRATEM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 69
+  },
+  "06_josue/0078/ocr_both/88c14178": {
+   "book_dir": "06_josue",
+   "kind": "ocr_both",
+   "msg": "The scan has “lieux” where the text has “lieues”",
+   "page": 78
+  },
   "06_josue/0078/ocr_italic/bc0e61c7": {
    "book_dir": "06_josue",
    "kind": "ocr_italic",
    "msg": "The scan prints “Israël” in italics; the text has it in roman",
    "page": 78
   },
+  "06_josue/0078/ocr_word/1498912f": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “espere” where the text has “espèce”",
+   "page": 78
+  },
+  "06_josue/0078/ocr_word/a3f4b1de": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “Massons” where the text has “Maçons”",
+   "page": 78
+  },
+  "06_josue/0081/footnote_asterisk/662559ec": {
+   "book_dir": "06_josue",
+   "kind": "footnote_asterisk",
+   "msg": "Footnote (a): words marked * were guessed: check them against the scan, then remove the asterisks",
+   "page": 81
+  },
+  "06_josue/0087/ocr_word/1d8e3603": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “SS” where the text has “saints”",
+   "page": 87
+  },
+  "06_josue/0091/lemma_unknown_word/3c269086": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: DETISQUE in “DETISQUE MIHI SIGNUM VERUM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 91
+  },
+  "06_josue/0095/ocr_gap/f28d5cb4": {
+   "book_dir": "06_josue",
+   "kind": "ocr_gap",
+   "msg": "The scan has “uini pracedentes.” after “…décampez et marchez après eux.”",
+   "page": 95
+  },
   "06_josue/0098/ocr_italic/15bc1397": {
    "book_dir": "06_josue",
    "kind": "ocr_italic",
    "msg": "The scan prints “s'avancer” in italics; the text has it in roman",
    "page": 98
+  },
+  "06_josue/0105/first_no_lemma/9561811b": {
+   "book_dir": "06_josue",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Les causes naturelles de l'inondation du Jourdain …”) has no latin_quote or french_translation, but the page before ends a sentence (…pieds plus haut que la surface de l'eau.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 105
+  },
+  "06_josue/0108/ocr_word/1148e7b8": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “Prés” where the text has “les”",
+   "page": 108
+  },
+  "06_josue/0110/ocr_word/3a0a842c": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “hii” where the text has “hui”",
+   "page": 110
+  },
+  "06_josue/0111/lemma_unknown_word/d4f68f24": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: FESTINAVITQUE in “FESTINAVITQUE POPULUS ET TRANSIIT.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 111
+  },
+  "06_josue/0116/lemma_unknown_word/57d801eb": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CANAAN in “CUNCTI REGES CANAAN.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 116
+  },
+  "06_josue/0116/ocr_word/b808c13f": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “naan” where the text has “Canaan”",
+   "page": 116
+  },
+  "06_josue/0118/ocr_gap/04cb9f31": {
+   "book_dir": "06_josue",
+   "kind": "ocr_gap",
+   "msg": "The scan has “ne résolution, ni de se déterminer à aucun parti.” after “…oncision aux enfants d'Israël.”",
+   "page": 118
   },
   "06_josue/0122/verse_no_punct/97d51c7c": {
    "book_dir": "06_josue",
@@ -42,6 +138,12 @@
    "msg": "Verse 5:12: french does not end with punctuation: “…de la terre, la manne cessa, et les enfants” (a word lost, or the verse runs on overleaf?)",
    "page": 127
   },
+  "06_josue/0128/lemma_unknown_word/e2c61b6b": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CANAAN in “DE FRUGIBUS PRÆSENTIS ANNI TERRÆ CANAAN.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 128
+  },
   "06_josue/0130/verse_no_punct/6385be06": {
    "book_dir": "06_josue",
    "kind": "verse_no_punct",
@@ -54,11 +156,71 @@
    "msg": "The scan prints “Josué fit” in italics; the text has it in roman",
    "page": 131
   },
+  "06_josue/0132/ocr_gap/b76f721f": {
+   "book_dir": "06_josue",
+   "kind": "ocr_gap",
+   "msg": "The scan has “Bonfr. Cornel. Gret. Drus.” after “…L'”",
+   "page": 132
+  },
+  "06_josue/0134/lemma_unknown_word/b1d8fe04": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: JUBILEO in “JUBILEO.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 134
+  },
+  "06_josue/0136/first_no_lemma/063cd7e7": {
+   "book_dir": "06_josue",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Le Chaldéen ; le mur tombera, et sera englouti sou…”) has no latin_quote or french_translation, but the page before ends a sentence (…^{(i)} _les murs tomberont d'eux-mêmes._): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 136
+  },
+  "06_josue/0138/ocr_word/70228565": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “retourne” where the text has “retourna”",
+   "page": 138
+  },
+  "06_josue/0142/ocr_word/e10f7f88": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “laissa” where the text has “laissât”",
+   "page": 142
+  },
+  "06_josue/0146/lemma_unknown_word/ff8cc0f9": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: IRATUSQUE in “FILII AUTEM ISRAEL PRÆVARICATI SUNT… IRATUSQUE EST DOMINUS C”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 146
+  },
+  "06_josue/0147/lemma_unknown_word/a819fa26": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: IRATUSQUE in “IRATUSQUE EST DOMINUS CONTRA FILIOS ISRAEL.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 147
+  },
+  "06_josue/0148/ocr_word/4c84b318": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “Quand” where the text has “Quant”",
+   "page": 148
+  },
+  "06_josue/0150/ocr_word/501aa8d4": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “soin” where the text has “soir”",
+   "page": 150
+  },
   "06_josue/0153/ocr_italic/fd01ec28": {
    "book_dir": "06_josue",
    "kind": "ocr_italic",
    "msg": "The scan prints “Israël” in italics; the text has it in roman",
    "page": 153
+  },
+  "06_josue/0155/ocr_word/964d53f9": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “differens” where the text has “différends”",
+   "page": 155
   },
   "06_josue/0157/ocr_italic/ba3dbabb": {
    "book_dir": "06_josue",
@@ -66,17 +228,47 @@
    "msg": "The scan prints “Israël” in italics; the text has it in roman",
    "page": 157
   },
+  "06_josue/0159/ocr_word/a4997557": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “An” where the text has “la”",
+   "page": 159
+  },
   "06_josue/0159/verse_no_punct/077b6a62": {
    "book_dir": "06_josue",
    "kind": "verse_no_punct",
    "msg": "Verse 7:24: latin does not end with punctuation: “…e Achan filium Zare, argentumque et pallium et au-” (a word lost, or the verse runs on overleaf?)",
    "page": 159
   },
+  "06_josue/0166/ocr_word/612b3b8d": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “derniere” where the text has “derrière”",
+   "page": 166
+  },
   "06_josue/0168/ocr_italic/410a4261": {
    "book_dir": "06_josue",
    "kind": "ocr_italic",
    "msg": "The scan prints “Haï” in italics; the text has it in roman",
    "page": 168
+  },
+  "06_josue/0170/first_no_lemma/d4ecef79": {
+   "book_dir": "06_josue",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Ils sortirent aussitôt qu'ils eurent aperçu les Is…”) has no latin_quote or french_translation, but the page before ends a sentence (…ui peut recevoir plusieurs explications.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 170
+  },
+  "06_josue/0173/lemma_unknown_word/4644fd0b": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: DIFFU in “NON POTUERUNT ULTRA HUC ILLUCQUE DIFFU-”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 173
+  },
+  "06_josue/0173/ocr_word/11ec72ec": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “voient” where the text has “ayant”",
+   "page": 173
   },
   "06_josue/0173/verse_no_punct/381d8870": {
    "book_dir": "06_josue",
@@ -90,6 +282,12 @@
    "msg": "Verse 8:20: latin does not end with punctuation: “…persequebantur Josué, respicientes et videntes fu-” (a word lost, or the verse runs on overleaf?)",
    "page": 173
   },
+  "06_josue/0174/lemma_unknown_word/cefd5a04": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: GERE in “GERE.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 174
+  },
   "06_josue/0175/verse_no_punct/4aecc646": {
    "book_dir": "06_josue",
    "kind": "verse_no_punct",
@@ -102,17 +300,113 @@
    "msg": "Verse 8:29: french does not end with punctuation: “…e Roi de Haï, qui y demeura jusqu'au soir, et jus-” (a word lost, or the verse runs on overleaf?)",
    "page": 175
   },
+  "06_josue/0176/ocr_word/dd5c68bd": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “Ile” where the text has “le”",
+   "page": 176
+  },
+  "06_josue/0178/first_no_lemma/05982760": {
+   "book_dir": "06_josue",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“An. 2553. entre Dieu et Israël. Les Bersamites imm…”) has no latin_quote or french_translation, but the page before ends a sentence (…rémonie du renouvellement de l'alliance.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 178
+  },
+  "06_josue/0178/ocr_word/9304d709": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “Sil” where the text has “il”",
+   "page": 178
+  },
+  "06_josue/0179/first_no_lemma/a9881cdb": {
+   "book_dir": "06_josue",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Mais après que l'Arche fut ôtée de Silo, et qu'ell…”) has no latin_quote or french_translation, but the page before ends a sentence (…es sacrifices recommença pour le peuple.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 179
+  },
+  "06_josue/0179/ocr_unscanned/4793d18a": {
+   "book_dir": "06_josue",
+   "kind": "ocr_unscanned",
+   "msg": "The scan does not have “Moïse, que Moïse avait exposée devant”",
+   "page": 179
+  },
+  "06_josue/0182/ocr_word/04abda51": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “là” where the text has “à”",
+   "page": 182
+  },
+  "06_josue/0183/lemma_unknown_word/3a745201": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: RIA in “CALLIDE COGITANTES, TULERUNT SIBI CIBA-RIA.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 183
+  },
+  "06_josue/0184/footnote_no_period/e4f7d325": {
+   "book_dir": "06_josue",
+   "kind": "footnote_no_period",
+   "msg": "Footnote (d) does not end with a full stop: “…ἄρτος ἐν εὐρῶτι, et βεβρωμένος. A. ἔυχμος et”",
+   "page": 184
+  },
+  "06_josue/0186/ocr_word/79c9f38a": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “eux” where the text has “aux”",
+   "page": 186
+  },
+  "06_josue/0191/ocr_word/f50ed03a": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “lieux” where the text has “lieues”",
+   "page": 191
+  },
+  "06_josue/0193/lemma_unknown_word/5e91f6ae": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: MULTITUDI in “SIC VIVANT, UT IN USUS UNIVERSÆ MULTITUDI-”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 193
+  },
+  "06_josue/0194/lemma_unknown_word/64f30615": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: NIS in “NIS LIGNA CÆDANT AQUASQUE COMPORTENT.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 194
+  },
   "06_josue/0197/ocr_italic/d52aa4d8": {
    "book_dir": "06_josue",
    "kind": "ocr_italic",
    "msg": "The scan prints “Jérusalem” in italics; the text has it in roman",
    "page": 197
   },
+  "06_josue/0199/footnote_no_period/059e737b": {
+   "book_dir": "06_josue",
+   "kind": "footnote_no_period",
+   "msg": "Footnote (e) does not end with a full stop: “… Voyez Cellarius, livre 3, chapitre 17, page 347 et Bonfrère”",
+   "page": 199
+  },
   "06_josue/0200/ocr_italic/2a665efc": {
    "book_dir": "06_josue",
    "kind": "ocr_italic",
    "msg": "The scan prints “Josué” in italics; the text has it in roman",
    "page": 200
+  },
+  "06_josue/0204/ocr_gap/77b09dfc": {
+   "book_dir": "06_josue",
+   "kind": "ocr_gap",
+   "msg": "The scan has “second des” after “… se trouve encore cité dans le”",
+   "page": 204
+  },
+  "06_josue/0207/ocr_gap/30c3542a": {
+   "book_dir": "06_josue",
+   "kind": "ocr_gap",
+   "msg": "The scan has “Caldéen traduit: En sorte que l’oraison d’un homme fut receue devant le Seigneur.” after “…caverne de la ville de Macéda.”",
+   "page": 207
+  },
+  "06_josue/0210/ocr_gap/7854a8c5": {
+   "book_dir": "06_josue",
+   "kind": "ocr_gap",
+   "msg": "The scan has “pugnb tra cam:” after “…a avec tout Israël à Lebna, et”",
+   "page": 210
   },
   "06_josue/0211/ocr_italic/c564ba3f": {
    "book_dir": "06_josue",
@@ -126,11 +420,65 @@
    "msg": "The scan prints “Israël” in italics; the text has it in roman",
    "page": 213
   },
+  "06_josue/0214/no_translation/9257de23": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 40): latin_quote “ASEDOTH,” has no french_translation; the comment starts “signifie des plaines et des lieux humides et arrosés, ou des…”: a name Calmet leaves untranslated?",
+   "page": 214
+  },
+  "06_josue/0217/no_translation/a3cc2833": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 1): latin_quote “MADON.” has no french_translation; the comment starts “L'Écriture ne parle de cette ville de Madon qu'en cet endroi…”: a name Calmet leaves untranslated?",
+   "page": 217
+  },
+  "06_josue/0217/ocr_word/e5053cd3": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “sain” where the text has “zaïn”",
+   "page": 217
+  },
+  "06_josue/0219/lemma_unknown_word/dbdad162": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: POPU in “EGRESSI SUNT OMNES CUM TURMIS SUIS POPU-”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 219
+  },
+  "06_josue/0220/lemma_unknown_word/cf4294f3": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: LUS in “LUS MULTUS NIMIS SICUT ARENA, ETC.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 220
+  },
+  "06_josue/0222/lemma_unknown_word/c083a770": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: MASEREPHOT in “USQUE AD SIDONEM MAGNAM, ET AQUAS MASEREPHOT, CAMPUMQUE MASP”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 222
+  },
+  "06_josue/0224/lemma_unknown_word/8dd2b041": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CÆTERAS in “ABSQUE URBIBUS QUÆ ERANT IN COLLIBUS ET IN TUMULIS SITÆ, CÆT”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 224
+  },
+  "06_josue/0226/lemma_unknown_word/3328dc7b": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: SEHIR in “PARTEM MONTIS QUÆ ASCENDIT SEHIR, USQUE BAALGAD.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 226
+  },
   "06_josue/0226/translation_no_punct/4272d78f": {
    "book_dir": "06_josue",
    "kind": "translation_no_punct",
    "msg": "Note 3 (℣ 16): french_translation does not end with punctuation: “La plaine”",
    "page": 226
+  },
+  "06_josue/0227/ocr_gap/c0bc685f": {
+   "book_dir": "06_josue",
+   "kind": "ocr_gap",
+   "msg": "The scan has “qui dequando” after “…nts d'Israël, hors les Hévéens”",
+   "page": 227
   },
   "06_josue/0227/ocr_italic/0175223e": {
    "book_dir": "06_josue",
@@ -150,11 +498,23 @@
    "msg": "The scan prints “guerre” in italics; the text has it in roman",
    "page": 227
   },
+  "06_josue/0228/lemma_unknown_word/505c0683": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: ENACHIM in “IN TEMPORE ILLO VENIT JOSUE, ET INTERFECIT ENACHIM DE MONTAN”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 228
+  },
   "06_josue/0228/ocr_italic/22a7bc73": {
    "book_dir": "06_josue",
    "kind": "ocr_italic",
    "msg": "The scan prints “Enacim des montagnes, les tua, et les extermina d'Hébron, de Dabir, d'Anab, et de” in italics; the text has it in roman",
    "page": 228
+  },
+  "06_josue/0229/no_translation/36fdd385": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 21): latin_quote “ANAB.” has no french_translation; the comment starts “Cette ville était à quatre milles de Diospolis, selon saint …”: a name Calmet leaves untranslated?",
+   "page": 229
   },
   "06_josue/0229/ocr_italic/2e982d0f": {
    "book_dir": "06_josue",
@@ -168,6 +528,12 @@
    "msg": "The scan prints “Geth” in italics; the text has it in roman",
    "page": 229
   },
+  "06_josue/0230/lemma_unknown_word/badba7ac": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: HASA in “GAZA, ou HASA,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 230
+  },
   "06_josue/0230/lowercase_lemma/9d4e9e4a": {
    "book_dir": "06_josue",
    "kind": "lowercase_lemma",
@@ -180,11 +546,65 @@
    "msg": "Note 2 (℣ 22): latin_quote “GAZA, ou HASA,” has no french_translation; the comment starts “comme elle est écrite dans la langue originale, ^{(c)} et co…”: a translation lost?",
    "page": 230
   },
+  "06_josue/0231/lemma_unknown_word/19b09b93": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: AZOT, ASDOD in “AZOT, ou ASDOD,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 231
+  },
   "06_josue/0231/no_translation/1a3ff667": {
    "book_dir": "06_josue",
    "kind": "no_translation",
    "msg": "Note 3 (℣ 22): latin_quote “AZOT, ou ASDOD,” has no french_translation; the comment starts “comme l'écrivent les Hébreux, était entre Ascalon et Jamnia,…”: the translation run into the commentary?",
    "page": 231
+  },
+  "06_josue/0231/no_translation/e1cbeb21": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 22): latin_quote “GETH” has no french_translation; the comment starts “était à cinq milles, ou une lieue et demie d'Éleuthéropolis,…”: a name Calmet leaves untranslated?",
+   "page": 231
+  },
+  "06_josue/0232/ocr_gap/b1db0331": {
+   "book_dir": "06_josue",
+   "kind": "ocr_gap",
+   "msg": "The scan has “plagaml mon,” after “… d'Arnon jusqu'au mont Hermon,”",
+   "page": 232
+  },
+  "06_josue/0232/ocr_word/cc4bbf42": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “puis” where the text has “depuis”",
+   "page": 232
+  },
+  "06_josue/0233/lemma_unknown_word/038f6f5c": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CENEROT in “ET A SOLITUDINE USQUE AD MARE CENEROT, CONTRA ORIENTEM, ET U”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 233
+  },
+  "06_josue/0234/lemma_unknown_word/9ba3880b": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: BETSIMOTH in “PER VIAM QUÆ DUCIT BETSIMOTH.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 234
+  },
+  "06_josue/0234/lemma_unknown_word/dc7f4e4b": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: ASEDOT in “AB AUSTRALI PARTE QUÆ SUBJACET ASEDOT, USQUE PHASGA.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 234
+  },
+  "06_josue/0235/lemma_unknown_word/7368f147": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: SALECA in “IN SALECA.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 235
+  },
+  "06_josue/0235/ocr_gap/37eb9a76": {
+   "book_dir": "06_josue",
+   "kind": "ocr_gap",
+   "msg": "The scan has “sthus, COMMENTAIRE, au” after “…ossédât la part qui lui serait”",
+   "page": 235
   },
   "06_josue/0235/verse_no_punct/815ec25c": {
    "book_dir": "06_josue",
@@ -192,11 +612,77 @@
    "msg": "Verse 12:4: french does not end with punctuation: “…ait tout le territoire de Basan, jusqu'aux confins” (a word lost, or the verse runs on overleaf?)",
    "page": 235
   },
+  "06_josue/0236/lemma_unknown_word/153e7b42": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: SEHIR in “A BAALGAD IN CAMPO LIBANI, USQUE AD MONTEM CUJUS PARS ASCEND”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 236
+  },
+  "06_josue/0236/lemma_unknown_word/795c7d18": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: ASEDOT in “IN ASEDOT.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 236
+  },
   "06_josue/0236/ocr_italic/c4777746": {
    "book_dir": "06_josue",
    "kind": "ocr_italic",
    "msg": "The scan prints “Eglon, un Roi de Gazer” in italics; the text has it in roman",
    "page": 236
+  },
+  "06_josue/0237/no_translation/043c7d3c": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 5 (℣ 15): latin_quote “ODULLAM,” has no french_translation; the comment starts “ou Odollam, ou Odolla, ville de la tribu de Juda,^{(l)} à di…”: the translation run into the commentary?",
+   "page": 237
+  },
+  "06_josue/0237/no_translation/da352617": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 4 (℣ 14): latin_quote “ARAD,” has no french_translation; the comment starts “ou _Ered_, ou _Adar_, ou _Arada_,^{(k)} était à vingt milles…”: the translation run into the commentary?",
+   "page": 237
+  },
+  "06_josue/0237/no_translation/f3f683d9": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 14): latin_quote “HERMA,” has no french_translation; the comment starts “ou _Horma_ et _Harma_. Ce nom signifie _anathème_. Il y en a…”: a name Calmet leaves untranslated?",
+   "page": 237
+  },
+  "06_josue/0237/no_translation/f83dad61": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 13): latin_quote “GADER,” has no french_translation; the comment starts “dans la tribu de Juda ; c'est la même que _Gador_, marquée d…”: a name Calmet leaves untranslated?",
+   "page": 237
+  },
+  "06_josue/0237/ocr_gap/cbb2ee8a": {
+   "book_dir": "06_josue",
+   "kind": "ocr_gap",
+   "msg": "The scan has “Béanus, Ithel,” after “…Un Roi de Macéda, un Roi de”",
+   "page": 237
+  },
+  "06_josue/0238/no_translation/24d3b853": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 17): latin_quote “OPHER.” has no french_translation; the comment starts “Je pense que c'est la même qu'Ophera dans la tribu de Benjam…”: a name Calmet leaves untranslated?",
+   "page": 238
+  },
+  "06_josue/0238/no_translation/81910232": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 17): latin_quote “TAPHUA,” has no french_translation; the comment starts “dans la tribu de Juda. On ne nous apprend point la situation…”: the translation run into the commentary?",
+   "page": 238
+  },
+  "06_josue/0238/no_translation/95226968": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 5 (℣ 18): latin_quote “SARON,” has no french_translation; the comment starts “ou Lasaron,^{(g)} comme portent l'Hébreu, le Chaldéen et les…”: the translation run into the commentary?",
+   "page": 238
+  },
+  "06_josue/0238/no_translation/a6a5991f": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 4 (℣ 18): latin_quote “APHEC,” has no french_translation; the comment starts “ou Apheca. Il y a plusieurs villes de ce nom. L'une dans la …”: the translation run into the commentary?",
+   "page": 238
   },
   "06_josue/0238/ocr_italic/d1172949": {
    "book_dir": "06_josue",
@@ -204,10 +690,100 @@
    "msg": "The scan prints “Actes” in italics; the text has it in roman",
    "page": 238
   },
+  "06_josue/0239/no_translation/27b82729": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 4 (℣ 22): latin_quote “CEDES,” has no french_translation; the comment starts “ou Cadés, dans la tribu de Nephtalim dans la Galilée, fut un…”: the translation run into the commentary?",
+   "page": 239
+  },
+  "06_josue/0239/no_translation/28230620": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 21): latin_quote “MAGEDDO.” has no french_translation; the comment starts “Cette ville était aux environs du torrent de Cisson, où Sisa…”: a name Calmet leaves untranslated?",
+   "page": 239
+  },
+  "06_josue/0239/no_translation/76b6e250": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 1 (℣ 19): latin_quote “MADON.” has no french_translation; the comment starts “On a déjà parlé de cette ville ci-devant, chapitre 11:1.…”: a name Calmet leaves untranslated?",
+   "page": 239
+  },
+  "06_josue/0239/no_translation/7d401a1f": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 21): latin_quote “THENAC.” has no french_translation; the comment starts “ou Thanac, dans la demi-tribu de Manassé en deçà du Jourdain…”: the translation run into the commentary?",
+   "page": 239
+  },
+  "06_josue/0241/no_translation/f7b7a334": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 24): latin_quote “THERSA.” has no french_translation; the comment starts “Cette ville a été assez longtemps Capitale du Royaume d'Isra…”: a name Calmet leaves untranslated?",
+   "page": 241
+  },
+  "06_josue/0243/lemma_unknown_word/b4506f59": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: PHILISTIIM in “OMNIS GALILÆA, PHILISTIIM, ET UNIVERSA GESSURI.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 243
+  },
+  "06_josue/0247/first_no_lemma/d2ba50fd": {
+   "book_dir": "06_josue",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Et Claudien ^{(a)} en parlant du Rhône ;\n_Aspice m…”) has no latin_quote or french_translation, but the page before ends a sentence (…que alii Reges Nilo torrente natabunt ?_): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 247
+  },
+  "06_josue/0247/footnote_asterisk/7ab504db": {
+   "book_dir": "06_josue",
+   "kind": "footnote_asterisk",
+   "msg": "Footnote (h): words marked * were guessed: check them against the scan, then remove the asterisks",
+   "page": 247
+  },
+  "06_josue/0247/lemma_unknown_word/182dc807": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CANAAN, PHILISTINORUM in “TERRA CANAAN, QUÆ IN QUINQUE REGULOS PHILISTINORUM DIVIDITUR”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 247
+  },
+  "06_josue/0248/lemma_unknown_word/0a4528d0": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CANAAN in “OMNIS TERRA CANAAN, ET MAARA SIDONIORUM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 248
+  },
+  "06_josue/0248/lemma_unknown_word/63a29997": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: EVÆI in “AD MERIDIEM VERO SUNT EVÆI.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 248
+  },
+  "06_josue/0249/first_no_lemma/4fed3011": {
+   "book_dir": "06_josue",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Les Septante au lieu de Magora, ont lu _Mégaza_. L…”) has no latin_quote or french_translation, but the page before ends a sentence (…ar exemple, dans Gomorrhe, et dans Gaza.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 249
+  },
+  "06_josue/0250/lemma_unknown_word/db626d96": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: MASEREPHOT in “A LIBANO USQUE AD AQUAS MASEREPHOT.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 250
+  },
+  "06_josue/0251/lemma_unknown_word/61ba6d81": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: BAMOT in “BAMOT-BAAL.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 251
+  },
   "06_josue/0251/no_translation/0ff624a1": {
    "book_dir": "06_josue",
    "kind": "no_translation",
    "msg": "Note 4 (℣ 17): latin_quote “BAMOT-BAAL.” has no french_translation; the comment starts “C'est peut-être la même que Bamot-Arnon, sur le fleuve de mê…”: a translation lost?",
+   "page": 251
+  },
+  "06_josue/0251/no_translation/3dbf1817": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 17): latin_quote “DIBON.” has no french_translation; the comment starts “Cette ville est attribuée à la tribu de Gad dans le Livre de…”: a name Calmet leaves untranslated?",
    "page": 251
   },
   "06_josue/0251/no_translation/e38e8faa": {
@@ -216,10 +792,112 @@
    "msg": "Note 5 (℣ 17): latin_quote “BAAL-MAON,” has no french_translation; the comment starts “ou _Beel meon_, à neuf mille d'Hésebon, selon Eusèbe ; il y …”: the translation run into the commentary?",
    "page": 251
   },
+  "06_josue/0251/ocr_gap/5859e591": {
+   "book_dir": "06_josue",
+   "kind": "ocr_gap",
+   "msg": "The scan has “oppidun Basl-maox.” after “… la plaine, Dibon, Bamot-baal,”",
+   "page": 251
+  },
+  "06_josue/0252/lemma_unknown_word/252adb85": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: MEPHET in “MEPHET,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 252
+  },
+  "06_josue/0252/lemma_unknown_word/39aa1a03": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: JESSA in “JESSA,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 252
+  },
+  "06_josue/0252/lemma_unknown_word/56c9239d": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CEDIMOT in “CEDIMOT,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 252
+  },
+  "06_josue/0252/lemma_unknown_word/91169f4c": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: SARATASAR in “SARATASAR IN MONTE CONVALLIS.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 252
+  },
+  "06_josue/0252/lemma_unknown_word/adf40f15": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: PRIN in “SEHON… QUEM PERCUSSIT MOYSES CUM PRIN-”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 252
+  },
+  "06_josue/0252/lemma_unknown_word/cc339719": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: BETPHOGOR in “BETPHOGOR,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 252
+  },
+  "06_josue/0252/no_translation/146f1def": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 4 (℣ 19): latin_quote “CARIATHAÏM,” has no french_translation; the comment starts “à neuf milles de Médaba vers le couchant, dit Eusèbe. Cette …”: a name Calmet leaves untranslated?",
+   "page": 252
+  },
+  "06_josue/0252/no_translation/2df147ed": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 1 (℣ 18): latin_quote “JESSA,” has no french_translation; the comment starts “ou _Jassa_, ou Debus, ou Dibon, elle fut donnée aux Lévites.…”: the translation run into the commentary?",
+   "page": 252
+  },
+  "06_josue/0252/no_translation/8967d39b": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 5 (℣ 19): latin_quote “SABAMA” has no french_translation; the comment starts “ou _Sébama_, ville de la tribu de Ruben, recommandable par s…”: the translation run into the commentary?",
+   "page": 252
+  },
+  "06_josue/0252/no_translation/a5c613b9": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 7 (℣ 20): latin_quote “BETPHOGOR,” has no french_translation; the comment starts “c'est-à-dire la maison, ou le temple de Phogor, divinité des…”: the translation run into the commentary?",
+   "page": 252
+  },
+  "06_josue/0252/no_translation/c3d0f8f9": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 18): latin_quote “CEDIMOT,” has no french_translation; the comment starts “ou _Cademot_, était apparemment située au-delà de l'Arnon, e…”: the translation run into the commentary?",
+   "page": 252
+  },
+  "06_josue/0252/no_translation/f52c2381": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 18): latin_quote “MEPHET,” has no french_translation; the comment starts “ou _Maphat_, était sur les frontières du pays de Moab, vers …”: the translation run into the commentary?",
+   "page": 252
+  },
+  "06_josue/0253/lemma_unknown_word/56c17476": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CIPIBUS in “CIPIBUS MADIAN, HEVÆUM, ET RECEM, ET SUR, ET UR, ET REBE DUC”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 253
+  },
+  "06_josue/0255/lemma_unknown_word/d0204562": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: RAMOT in “RAMOTH, ou RAMOT DE GALAAD,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 255
+  },
   "06_josue/0255/lowercase_lemma/670cf6c9": {
    "book_dir": "06_josue",
    "kind": "lowercase_lemma",
    "msg": "Lower case in latin_quote “RAMOTH, ou RAMOT DE GALAAD,”: French or commentary in the lemma field?",
+   "page": 255
+  },
+  "06_josue/0255/no_translation/0cdf549c": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 26): latin_quote “MASPHE.” has no french_translation; the comment starts “C'est le même lieu, ou la même ville que _Maspha de Galaad_ …”: the translation run into the commentary?",
+   "page": 255
+  },
+  "06_josue/0255/no_translation/4209e632": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 6 (℣ 26): latin_quote “DABIR,” has no french_translation; the comment starts “dont on parle ici, est différente d'une autre ville de même …”: the translation run into the commentary?",
    "page": 255
   },
   "06_josue/0255/no_translation/b41565ad": {
@@ -228,11 +906,47 @@
    "msg": "Note 2 (℣ 26): latin_quote “RAMOTH, ou RAMOT DE GALAAD,” has no french_translation; the comment starts “était à quinze milles de Philadelphie en tirant vers l'orien…”: the translation run into the commentary?",
    "page": 255
   },
+  "06_josue/0255/no_translation/e6fb149d": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 4 (℣ 26): latin_quote “BETONIM.” has no french_translation; the comment starts “On n'en peut assigner la vraie situation ; ni Eusèbe, ni sai…”: a name Calmet leaves untranslated?",
+   "page": 255
+  },
+  "06_josue/0256/lemma_unknown_word/f2a9d0f8": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: BETNEMRA in “BETNEMRA.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 256
+  },
+  "06_josue/0256/no_translation/4064c046": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 27): latin_quote “BETNEMRA.” has no french_translation; the comment starts “Elle était de la tribu de Gad, située sur le Jourdain. On tr…”: a name Calmet leaves untranslated?",
+   "page": 256
+  },
+  "06_josue/0256/no_translation/442cfc79": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 27): latin_quote “SOCOTH.” has no french_translation; the comment starts “C'est la ville de ce nom entre le Jaboc et le Jourdain, où J…”: a name Calmet leaves untranslated?",
+   "page": 256
+  },
   "06_josue/0257/ocr_italic/87cf1805": {
    "book_dir": "06_josue",
    "kind": "ocr_italic",
    "msg": "The scan prints “tout cela, dis-je, fut donné” in italics; the text has it in roman",
    "page": 257
+  },
+  "06_josue/0258/ocr_word/36ee847c": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “font” where the text has “sort”",
+   "page": 258
+  },
+  "06_josue/0262/lemma_unknown_word/ab6fe133": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: NUNCIAVIQUE in “NUNCIAVIQUE EI QUOD MIHI VERUM VIDEBATUR.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 262
   },
   "06_josue/0264/ocr_italic/21fdd4aa": {
    "book_dir": "06_josue",
@@ -240,11 +954,53 @@
    "msg": "The scan prints “Hébron” in italics; the text has it in roman",
    "page": 264
   },
+  "06_josue/0265/first_no_lemma/afe93ebb": {
+   "book_dir": "06_josue",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Nous ne voyons pas de nécessité de recourir à cett…”) has no latin_quote or french_translation, but the page before ends a sentence (…lica fides publicis opibus liberaretur_.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 265
+  },
+  "06_josue/0266/lemma_unknown_word/d16e91c9": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CARIAT in “NOMEN HEBRON ANTE VOCABATUR CARIAT-ARBE.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 266
+  },
+  "06_josue/0266/ocr_word/98c34f7b": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “quarrée” where the text has “carrée”",
+   "page": 266
+  },
   "06_josue/0270/ocr_italic/1d6a0e3d": {
    "book_dir": "06_josue",
    "kind": "ocr_italic",
    "msg": "The scan prints “Addar ; et tournent vers Carcaa” in italics; the text has it in roman",
    "page": 270
+  },
+  "06_josue/0271/lemma_unknown_word/e21c3433": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: BETHAGLA in “ASCENDIT TERMINUS IN BETHAGLA.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 271
+  },
+  "06_josue/0271/lemma_unknown_word/fb23ea1c": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: ASEMONAH in “ASEMONAH.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 271
+  },
+  "06_josue/0271/no_translation/c972c184": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 4): latin_quote “ASEMONAH.” has no french_translation; the comment starts “C'est la dernière ville de Juda du côté de l'Égypte ; Voyez …”: a name Calmet leaves untranslated?",
+   "page": 271
+  },
+  "06_josue/0273/ocr_gap/7253287b": {
+   "book_dir": "06_josue",
+   "kind": "ocr_gap",
+   "msg": "The scan has “ou la fontaine du Foulon,” after “…La fontaine de Rogel,”",
+   "page": 273
   },
   "06_josue/0274/ocr_italic/2dc5bebb": {
    "book_dir": "06_josue",
@@ -257,6 +1013,36 @@
    "kind": "ocr_italic",
    "msg": "The scan prints “Séïr ; passe au côté du mont Jarim” in italics; the text has it in roman",
    "page": 274
+  },
+  "06_josue/0275/lemma_unknown_word/4595bc7e": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: BETSAMES in “DESCENDIT IN BETSAMES, TRANSITQUE IN THAMNA.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 275
+  },
+  "06_josue/0275/lemma_unknown_word/a2ff3482": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: INCLINATURQUE, SECRONA in “PERVENIT CONTRA AQUILONEM PARTIS ACCARON EX LATERE, INCLINAT”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 275
+  },
+  "06_josue/0275/ocr_word/7458b75d": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “de” where the text has “du”",
+   "page": 275
+  },
+  "06_josue/0276/lemma_unknown_word/53e1e3e0": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CARIAT in “CARIAT-ARBE PATRIS ENAC.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 276
+  },
+  "06_josue/0276/lemma_unknown_word/ce8f2302": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CARIAT in “QUI PERCUSSERIT CARIAT-SEPHER, DABO EI AXAM”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 276
   },
   "06_josue/0276/no_translation/75b381c1": {
    "book_dir": "06_josue",
@@ -276,11 +1062,131 @@
    "msg": "Note 4 (℣ 15): latin_quote “DABIR, QUÆ ANTEA VOCABATUR CIVITAS SEPHER.” has no french_translation; the comment starts “Dabir, qui s'appelait auparavant _Cariat-Sépher_. On a parlé…”: a translation lost?",
    "page": 276
   },
+  "06_josue/0277/ocr_word/9bba560e": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “different” where the text has “différend”",
+   "page": 277
+  },
+  "06_josue/0279/lemma_unknown_word/0a08d5e3": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: SUSPIRAVITQUE in “SUSPIRAVITQUE UT SEDEBAT IN ASINO.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 279
+  },
+  "06_josue/0279/ocr_word/1ec2b630": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “une” where the text has “que”",
+   "page": 279
+  },
+  "06_josue/0280/lemma_unknown_word/7af3382a": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: JUNGE in “TERRAM AUSTRALEM ET ARENTEM DEDISTI MIHI, JUNGE ET IRRIGUAM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 280
+  },
+  "06_josue/0280/ocr_gap/4a947db6": {
+   "book_dir": "06_josue",
+   "kind": "ocr_gap",
+   "msg": "The scan has “il résulte que l’on ignore le vrai sens du texte Hébreu de ce passage.” after “…Cina, Dimona, Adada”",
+   "page": 280
+  },
+  "06_josue/0280/ocr_word/b775f6aa": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “ides” where the text has “des”",
+   "page": 280
+  },
+  "06_josue/0281/no_translation/a0e6851a": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 24): latin_quote “ZIPH,” has no french_translation; the comment starts “Lieu connu par la retraite de David dans le désert de Ziph. …”: a name Calmet leaves untranslated?",
+   "page": 281
+  },
+  "06_josue/0281/no_translation/e5e10f9f": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 23): latin_quote “JETHNAM,” has no french_translation; the comment starts “ou Jota, et Jéta. C'est une ville sacerdotale. Bonfrerius ^{…”: the translation run into the commentary?",
+   "page": 281
+  },
+  "06_josue/0281/ocr_gap/fb896d87": {
+   "book_dir": "06_josue",
+   "kind": "ocr_gap",
+   "msg": "The scan has “premier des” after “…_, dans Josué 19:7. et dans le”",
+   "page": 281
+  },
+  "06_josue/0282/lemma_unknown_word/22c0694b": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: ASSEMON in “ASSEMON.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 282
+  },
+  "06_josue/0282/no_translation/06ebd254": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 27): latin_quote “ASSEMON.” has no french_translation; the comment starts “Je pense que c'est la même qu'Assemona, où les Israélites ca…”: a name Calmet leaves untranslated?",
+   "page": 282
+  },
+  "06_josue/0282/no_translation/2f049939": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 1 (℣ 26): latin_quote “MOLADA,” has no french_translation; the comment starts “ou Moladah. Elle fut d'abord donnée à la tribu de Juda, comm…”: the translation run into the commentary?",
+   "page": 282
+  },
   "06_josue/0282/no_translation/81ae1380": {
    "book_dir": "06_josue",
    "kind": "no_translation",
    "msg": "Note 4 (℣ 28): latin_quote “ASER-SUAL ;” has no french_translation; the comment starts “C'est-à-dire, _le Parvis de Sual_, ou la demeure du Renard. …”: the translation run into the commentary?",
    "page": 282
+  },
+  "06_josue/0282/no_translation/81dd8e03": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 27): latin_quote “BETHPHELET,” has no french_translation; the comment starts “ou Berphalet, c'est-à-dire, _la maison de l'échappé_, ou de …”: the translation run into the commentary?",
+   "page": 282
+  },
+  "06_josue/0282/no_translation/c522e8d6": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 5 (℣ 28): latin_quote “BERSABEE,” has no french_translation; the comment starts “est fort connue par la demeure que les Patriarches Abraham e…”: a name Calmet leaves untranslated?",
+   "page": 282
+  },
+  "06_josue/0283/no_translation/5d234aff": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 29): latin_quote “JIM.” has no french_translation; the comment starts “Les Septante, _Bacoc._ Un autre Interprète Grec, _Arim._…”: the translation run into the commentary?",
+   "page": 283
+  },
+  "06_josue/0283/no_translation/6140f62a": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 5 (℣ 31): latin_quote “SICELEG.” has no french_translation; the comment starts “Cette ville passa de Juda à Siméon, de même que la précédent…”: a name Calmet leaves untranslated?",
+   "page": 283
+  },
+  "06_josue/0283/no_translation/76c16829": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 29): latin_quote “BAALA.” has no french_translation; the comment starts “On a parlé ci-devant au ℣. 11. de la montagne de Bala, et on…”: a name Calmet leaves untranslated?",
+   "page": 283
+  },
+  "06_josue/0283/no_translation/8058ca6a": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 4 (℣ 30): latin_quote “HARMA,” has no french_translation; the comment starts “autrement _Herma_, ^{(b)} ou _Horma_, ^{(c)} c'est-à-dire an…”: the translation run into the commentary?",
+   "page": 283
+  },
+  "06_josue/0283/no_translation/c7f66edb": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 1 (℣ 28): latin_quote “BAZIOTHIA.” has no french_translation; the comment starts “Ce nom ne se lit ni dans les Septante, ni dans un autre anci…”: a name Calmet leaves untranslated?",
+   "page": 283
+  },
+  "06_josue/0284/lemma_unknown_word/75fac415": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: LEBAOTH in “LEBAOTH,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 284
   },
   "06_josue/0284/no_translation/2497bbba": {
    "book_dir": "06_josue",
@@ -288,16 +1194,88 @@
    "msg": "Note 3 (℣ 32): latin_quote “ÆNET REMON.” has no french_translation; the comment starts “Ces deux villes sont jointes dans quelques Exemplaires Latin…”: a translation lost?",
    "page": 284
   },
+  "06_josue/0284/no_translation/3bf97d8b": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 32): latin_quote “LEBAOTH,” has no french_translation; the comment starts “ou _Labaoth._ Elle se trouve parmi les villes de Siméon sous…”: the translation run into the commentary?",
+   "page": 284
+  },
+  "06_josue/0285/no_translation/082f44c1": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 34): latin_quote “ENGANNIM.” has no french_translation; the comment starts “On met une ville de ce nom près de Bethel, mais on doute que…”: a name Calmet leaves untranslated?",
+   "page": 285
+  },
   "06_josue/0285/no_translation/3dbb2732": {
    "book_dir": "06_josue",
    "kind": "no_translation",
    "msg": "Note 8 (℣ 35): latin_quote “SOCHO, & AZECA,” has no french_translation; the comment starts “sur le chemin de Jérusalem à Eleutéropolis. C'est auprès de …”: the translation run into the commentary?",
    "page": 285
   },
+  "06_josue/0285/no_translation/42a4ad85": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 5 (℣ 34): latin_quote “ENAIM.” has no french_translation; the comment starts “Eusèbe croit que c'est la même que Béthenion auprès du Téréb…”: a name Calmet leaves untranslated?",
+   "page": 285
+  },
+  "06_josue/0285/no_translation/4db5fad1": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 34): latin_quote “ZANOE,” has no french_translation; the comment starts “ou _Zanoa_, sur le chemin d'Eleutéropolis à Jérusalem, dit E…”: the translation run into the commentary?",
+   "page": 285
+  },
+  "06_josue/0285/no_translation/86776528": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 4 (℣ 34): latin_quote “TAPHUA.” has no french_translation; the comment starts “On n'en sait pas la situation, quoique ce fût une ville Roya…”: a name Calmet leaves untranslated?",
+   "page": 285
+  },
+  "06_josue/0285/no_translation/bbf33102": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 6 (℣ 35): latin_quote “JERIMOTH.” has no french_translation; the comment starts “À quatre milles d'Eleutéropolis ; ci-devant chapitre 10:3.…”: a name Calmet leaves untranslated?",
+   "page": 285
+  },
+  "06_josue/0285/no_translation/d140e9d2": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 7 (℣ 35): latin_quote “ADULLAM,” has no french_translation; the comment starts “ou _Adollam_, et _Odollam_. ci-devant chapitre 12:15.…”: the translation run into the commentary?",
+   "page": 285
+  },
+  "06_josue/0286/first_no_lemma/4666d4b1": {
+   "book_dir": "06_josue",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Les Septante et un autre interprète grec ajoutent …”) has no latin_quote or french_translation, but the page before ends a sentence (…eux combat entre David et Goliath.^{(h)}): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 286
+  },
+  "06_josue/0286/lemma_unknown_word/007496e0": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: JECTEL in “JECTEL,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 286
+  },
+  "06_josue/0286/lemma_unknown_word/4aa06078": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CHEBBON in “CHEBBON, LEHEMAN, CETHLIS.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 286
+  },
   "06_josue/0286/no_translation/0d1722c0": {
    "book_dir": "06_josue",
    "kind": "no_translation",
    "msg": "Note 11 (℣ 41): latin_quote “BETH-DAGON.” has no french_translation; the comment starts “C'est-à-dire, le temple, ou la maison de Dagon. On sait que …”: the translation run into the commentary?",
+   "page": 286
+  },
+  "06_josue/0286/no_translation/12a266e6": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 6 (℣ 38): latin_quote “MASEPHA.” has no french_translation; the comment starts “Eusèbe met une ville de ce nom au nord d'Éleutéropolis en al…”: a name Calmet leaves untranslated?",
+   "page": 286
+  },
+  "06_josue/0286/no_translation/31ebaf11": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 9 (℣ 39): latin_quote “EGLON.” has no french_translation; the comment starts “Voyez le chapitre 10:3. Les Septante ne lisent ici que _Bose…”: a name Calmet leaves untranslated?",
    "page": 286
   },
   "06_josue/0286/no_translation/521c9442": {
@@ -306,11 +1284,59 @@
    "msg": "Note 10 (℣ 40): latin_quote “CHEBBON, LEHEMAN, CETHLIS.” has no french_translation; the comment starts “Les Septante : _Chabra, Maches, Machos_. Un autre interprète…”: the translation run into the commentary?",
    "page": 286
   },
+  "06_josue/0286/no_translation/65c08c51": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 8 (℣ 39): latin_quote “LACHIS.” has no french_translation; the comment starts “Ci-devant, Josué 10:3.…”: the translation run into the commentary?",
+   "page": 286
+  },
+  "06_josue/0286/no_translation/84319bc7": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 36): latin_quote “SARAIM,” has no french_translation; the comment starts “ou _Saarim._ On croit qu'il y avait deux villes de ce nom ; …”: the translation run into the commentary?",
+   "page": 286
+  },
+  "06_josue/0286/no_translation/a809288a": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 36): latin_quote “ADITHAIM.” has no french_translation; the comment starts “On connaît un bourg d'Adatha aux environs de Gaza, et un aut…”: a name Calmet leaves untranslated?",
+   "page": 286
+  },
   "06_josue/0286/no_translation/d0d1b843": {
    "book_dir": "06_josue",
    "kind": "no_translation",
    "msg": "Note 4 (℣ 36): latin_quote “GEDERA, GEDEROTHAIM,” has no french_translation; the comment starts “ou _Gador_ et _Gaderot_, et _Gader_, ou _Gaddera._ On a parl…”: the translation run into the commentary?",
    "page": 286
+  },
+  "06_josue/0286/no_translation/d195563b": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 7 (℣ 38): latin_quote “JECTEL,” has no french_translation; the comment starts “fort différente de Jectaël, autrement _Pétré_ en Arabie ; ce…”: a name Calmet leaves untranslated?",
+   "page": 286
+  },
+  "06_josue/0287/lemma_unknown_word/5b94f2c3": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: ACSIB, MAREZA in “CEILA, ACSIB, MAREZA.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 287
+  },
+  "06_josue/0287/lemma_unknown_word/ac4226f4": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: LABANA in “LABANA.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 287
+  },
+  "06_josue/0287/lemma_unknown_word/d72fa196": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: JEPHTA in “JEPHTA, ESNA, NESIB.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 287
+  },
+  "06_josue/0287/no_translation/0e9a1e98": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 42): latin_quote “LABANA.” has no french_translation; the comment starts “C'est apparemment la même que Lebna, ou Lobna. Josué 10:29.…”: a name Calmet leaves untranslated?",
+   "page": 287
   },
   "06_josue/0287/no_translation/3864d9b3": {
    "book_dir": "06_josue",
@@ -324,17 +1350,107 @@
    "msg": "Note 6 (℣ 43): latin_quote “JEPHTA, ESNA, NESIB.” has no french_translation; the comment starts “Les Septante, _Jana, et Nasib_. Un autre Interprète Grec ; _…”: the translation run into the commentary?",
    "page": 287
   },
+  "06_josue/0287/no_translation/b139c15e": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 8 (℣ 44): latin_quote “CEILA.” has no french_translation; the comment starts “Cette ville est célèbre par l'histoire de David. Il la déliv…”: a name Calmet leaves untranslated?",
+   "page": 287
+  },
   "06_josue/0287/no_translation/ba2626a7": {
    "book_dir": "06_josue",
    "kind": "no_translation",
    "msg": "Note 4 (℣ 42): latin_quote “ETHER, ou ATHAR.” has no french_translation; the comment starts “Elle fut d'abord à la tribu de Juda, puis elle passa à celle…”: the translation run into the commentary?",
    "page": 287
   },
+  "06_josue/0287/no_translation/c4824130": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 41): latin_quote “MACEDA.” has no french_translation; the comment starts “Voyez ci-devant Chap. x. 17.…”: the translation run into the commentary?",
+   "page": 287
+  },
+  "06_josue/0287/no_translation/da9bcd6c": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 5 (℣ 42): latin_quote “ASAN.” has no french_translation; the comment starts “Est-ce la même que Jeta ? Voyez ci-dessus ℣. 23. Il y a appa…”: a name Calmet leaves untranslated?",
+   "page": 287
+  },
+  "06_josue/0288/lemma_unknown_word/1115f5f9": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: ACZIB in “ACZIB.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 288
+  },
+  "06_josue/0288/lemma_unknown_word/9f595fae": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: AZOT in “AZOT.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 288
+  },
+  "06_josue/0288/lemma_unknown_word/c6d2d5a2": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CARIAT in “CARIAT-SENNA,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 288
+  },
+  "06_josue/0288/no_translation/530e6d76": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 4 (℣ 47): latin_quote “AZOT.” has no french_translation; the comment starts “Voyez Josué 11:22.…”: the translation run into the commentary?",
+   "page": 288
+  },
+  "06_josue/0288/no_translation/859b7783": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 1 (℣ 44): latin_quote “ACZIB.” has no french_translation; the comment starts “C'est apparemment Cazbi, dont il est parlé Genèse 38:5. On c…”: a name Calmet leaves untranslated?",
+   "page": 288
+  },
+  "06_josue/0288/no_translation/8c5a60d9": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 45): latin_quote “ACCARON.” has no french_translation; the comment starts “Voyez ci-devant Josué 13:3.…”: the translation run into the commentary?",
+   "page": 288
+  },
+  "06_josue/0288/no_translation/9ffabb3f": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 44): latin_quote “MARESA.” has no french_translation; the comment starts “Cette ville est assez fameuse dans l'Écriture, mais sa situa…”: a name Calmet leaves untranslated?",
+   "page": 288
+  },
+  "06_josue/0288/no_translation/ab568ff7": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 6 (℣ 48): latin_quote “SOCOTH.” has no french_translation; the comment starts “L'Hébreu et les Septante : _Soco_. On a déjà une ville de ce…”: a name Calmet leaves untranslated?",
+   "page": 288
+  },
+  "06_josue/0288/no_translation/b64cd5c8": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 5 (℣ 48): latin_quote “JETHER.” has no french_translation; the comment starts “Elle était située près de Malata, dans la partie la plus mér…”: a name Calmet leaves untranslated?",
+   "page": 288
+  },
   "06_josue/0288/no_translation/bc2236fc": {
    "book_dir": "06_josue",
    "kind": "no_translation",
    "msg": "Note 7 (℣ 48): latin_quote “CARIAT-SENNA,” has no french_translation; the comment starts “ou Dabir. Voyez le ℣. 15.…”: the translation run into the commentary?",
    "page": 288
+  },
+  "06_josue/0289/lemma_unknown_word/90ce9246": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: THAPHUA in “BETH-THAPHUA.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 289
+  },
+  "06_josue/0289/lemma_unknown_word/fc23ad2f": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: GILON in “GILO, ou GILON ;”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 289
+  },
+  "06_josue/0289/no_translation/0de0b4bb": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 9 (℣ 55): latin_quote “CARMEL.” has no french_translation; the comment starts “Ce n'est pas le mont Carmel, fameux par les miracles du Prop…”: a name Calmet leaves untranslated?",
+   "page": 289
   },
   "06_josue/0289/no_translation/5a533319": {
    "book_dir": "06_josue",
@@ -348,16 +1464,124 @@
    "msg": "Note 5 (℣ 51): latin_quote “GILO, ou GILON ;” has no french_translation; the comment starts “c'est la patrie du traître Achitophel, qui est pour cela sur…”: the translation run into the commentary?",
    "page": 289
   },
+  "06_josue/0289/no_translation/62dd914d": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 4 (℣ 51): latin_quote “GOSEN.” has no french_translation; the comment starts “Voyez Josué ch. x. ℣. 41. et chapitre 11:16.…”: the translation run into the commentary?",
+   "page": 289
+  },
+  "06_josue/0289/no_translation/765ad9b3": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 8 (℣ 55): latin_quote “MAON.” has no french_translation; the comment starts “Ce nom est connu dans l'Écriture par la retraite de David da…”: a name Calmet leaves untranslated?",
+   "page": 289
+  },
+  "06_josue/0289/no_translation/cb2ff2fc": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 7 (℣ 53): latin_quote “APHECA.” has no french_translation; the comment starts “Voyez ci-devant chapitre 12:18.…”: a name Calmet leaves untranslated?",
+   "page": 289
+  },
+  "06_josue/0289/no_translation/dac3b8a8": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 50): latin_quote “ISTEMO,” has no french_translation; the comment starts “ou Esthamo, ou Esthemo. On trouve une ville sacerdotale de c…”: the translation run into the commentary?",
+   "page": 289
+  },
+  "06_josue/0289/no_translation/ec952beb": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 50): latin_quote “OLON.” has no french_translation; the comment starts “Heb. _Cholon_. La même que Holon. Josué 21:15. Et Helon 1 Pa…”: the translation run into the commentary?",
+   "page": 289
+  },
+  "06_josue/0289/no_translation/f67b6ad9": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 1 (℣ 50): latin_quote “ANAB.” has no french_translation; the comment starts “Dans le canton d'Éleuthéropolis, dit Eusèbe.…”: a name Calmet leaves untranslated?",
+   "page": 289
+  },
+  "06_josue/0290/lemma_unknown_word/51f8ce01": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: BESSUR in “BESSUR,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 290
+  },
+  "06_josue/0290/no_translation/0cff7b7f": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 4 (℣ 56): latin_quote “JEZRAEL.” has no french_translation; the comment starts “On ne sait pas sa situation ; elle est fort différente d'une…”: a name Calmet leaves untranslated?",
+   "page": 290
+  },
+  "06_josue/0290/no_translation/0f1d670f": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 7 (℣ 58): latin_quote “BESSUR,” has no french_translation; the comment starts “ou _Beth-Sur_, comme elle est appelée dans l'Hébreu, et dans…”: the translation run into the commentary?",
+   "page": 290
+  },
+  "06_josue/0290/no_translation/0f2fdc6b": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 55): latin_quote “ZIPH.” has no french_translation; the comment starts “Voyez ci-devant ℣. 24.…”: a name Calmet leaves untranslated?",
+   "page": 290
+  },
+  "06_josue/0290/no_translation/72e0bb88": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 5 (℣ 57): latin_quote “GABAA ;” has no french_translation; the comment starts “Cette ville est différente de Gabaa de la tribu de Benjamin,…”: a name Calmet leaves untranslated?",
+   "page": 290
+  },
+  "06_josue/0290/no_translation/cfb9f87a": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 55): latin_quote “JOTA,” has no french_translation; the comment starts “c'est apparemment la même que Jeta, ℣. 23.…”: a name Calmet leaves untranslated?",
+   "page": 290
+  },
+  "06_josue/0290/ocr_gap/7e389ef9": {
+   "book_dir": "06_josue",
+   "kind": "ocr_gap",
+   "msg": "The scan has “Halhul, Bessur, Gedor,” after “…ix villes avec leurs villages.”",
+   "page": 290
+  },
   "06_josue/0290/ocr_italic/43558919": {
    "book_dir": "06_josue",
    "kind": "ocr_italic",
    "msg": "The scan prints “Halhul, Bethsur, Gédor” in italics; the text has it in roman",
    "page": 290
   },
+  "06_josue/0291/extra_footnotes/fcf4ac9b": {
+   "book_dir": "06_josue",
+   "kind": "extra_footnotes",
+   "msg": "9 footnotes for 8 calls in the text: nothing calls (a) (footnote from another page, a call lost, or a duplicate?)",
+   "page": 291
+  },
+  "06_josue/0291/lemma_unknown_word/e36fee34": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CARIAT in “CARIAT-BAAL.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 291
+  },
+  "06_josue/0291/no_translation/29ff6db4": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 59): latin_quote “ELTECON,” has no french_translation; the comment starts “ou _Eltécé_, fut ensuite donnée à la tribu de Dan,^{(g)} et …”: the translation run into the commentary?",
+   "page": 291
+  },
+  "06_josue/0291/no_translation/a5ed1cca": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 5 (℣ 60): latin_quote “AREBBA.” has no french_translation; the comment starts “On pourrait lire simplement _Rabba_ ; c'est-à-dire la grande…”: a name Calmet leaves untranslated?",
+   "page": 291
+  },
   "06_josue/0291/no_translation/a7d8aa6e": {
    "book_dir": "06_josue",
    "kind": "no_translation",
    "msg": "Note 4 (℣ 60): latin_quote “CARIAT-BAAL.” has no french_translation; the comment starts “Voyez ci-devant, _Cariath-iarim_, ℣. 9.…”: the translation run into the commentary?",
+   "page": 291
+  },
+  "06_josue/0291/no_translation/d1be29f3": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 58): latin_quote “GEDOR.” has no french_translation; the comment starts “Voyez ce qu'on a dit de Gadera ℣. 36. et de Gader chapitre 1…”: a name Calmet leaves untranslated?",
    "page": 291
   },
   "06_josue/0292/no_translation/a94873e6": {
@@ -366,11 +1590,143 @@
    "msg": "Note 3 (℣ 62): latin_quote “EN-GADDI,” has no french_translation; the comment starts “lieux fameux dans l'Écriture, et même dans les profanes. Eus…”: a translation lost?",
    "page": 292
   },
+  "06_josue/0292/ocr_gap/f00134e9": {
+   "book_dir": "06_josue",
+   "kind": "ocr_gap",
+   "msg": "The scan has “villa carum.” after “…el, et En-gaddi, six villes et”",
+   "page": 292
+  },
+  "06_josue/0293/first_no_lemma/984cc219": {
+   "book_dir": "06_josue",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Après avoir examiné la situation des lieux dont il…”) has no latin_quote or french_translation, but the page before ends a sentence (…de distinguer fort bien ces deux villes.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 293
+  },
   "06_josue/0295/ocr_italic/45067d26": {
    "book_dir": "06_josue",
    "kind": "ocr_italic",
    "msg": "The scan prints “Jérusalem” in italics; the text has it in roman",
    "page": 295
+  },
+  "06_josue/0298/lemma_unknown_word/b74b4dbd": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: ATHAROTH in “TRANSITQUE TERMINUM ARCHI, ATHAROTH.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 298
+  },
+  "06_josue/0299/lemma_unknown_word/29001c76": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: ATHAROTH in “CONTRA ORIENTEM ATHAROTH-ADDAR, USQUE AD BETHORON SUPERIOREM”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 299
+  },
+  "06_josue/0299/ocr_word/0682f141": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “avent” where the text has “aient”",
+   "page": 299
+  },
+  "06_josue/0300/lemma_unknown_word/06e376ba": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: ATHAROTH in “DESCENDIT DE JANOE IN ATHAROTH, ET NAARATHA.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 300
+  },
+  "06_josue/0308/first_no_lemma/27162e31": {
+   "book_dir": "06_josue",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Le terme Hébreu ^{(a)} qu'on a traduit par, _ils s…”) has no latin_quote or french_translation, but the page before ends a sentence (…res qui leur étaient échues en partage ?): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 308
+  },
+  "06_josue/0308/lemma_unknown_word/b30581b2": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: BETSAN in “BETSAN.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 308
+  },
+  "06_josue/0308/no_translation/b511dacb": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 11): latin_quote “BETSAN.” has no french_translation; the comment starts “Ville célèbre qui fut occupée par les enfants de Manassé, qu…”: a name Calmet leaves untranslated?",
+   "page": 308
+  },
+  "06_josue/0309/no_translation/0f5260c3": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 6 (℣ 11): latin_quote “MAGEDDO,” has no french_translation; the comment starts “vers le même torrent. Voyez ci-devant. Josué 12:21.…”: the translation run into the commentary?",
+   "page": 309
+  },
+  "06_josue/0309/no_translation/15704543": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 4 (℣ 11): latin_quote “ENDOR,” has no french_translation; the comment starts “ou la fontaine de Dor. C'est en cet endroit que Saül consult…”: a name Calmet leaves untranslated?",
+   "page": 309
+  },
+  "06_josue/0309/no_translation/7a01c2b0": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 5 (℣ 11): latin_quote “THANAO.” has no french_translation; the comment starts “Lieu fameux par la défaite de l'armée de Sisara par Débora e…”: a name Calmet leaves untranslated?",
+   "page": 309
+  },
+  "06_josue/0309/no_translation/c50a751b": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 11): latin_quote “JELLAAM” has no french_translation; the comment starts “est apparemment la même que Balaam. 1 Paralipomènes 6:70. qu…”: a name Calmet leaves untranslated?",
+   "page": 309
+  },
+  "06_josue/0309/no_translation/f04701d5": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 11): latin_quote “DOR.” has no french_translation; the comment starts “Sur la Méditerranée ; Josèphe et Ptolémée la comptent parmi …”: a name Calmet leaves untranslated?",
+   "page": 309
+  },
+  "06_josue/0312/lemma_unknown_word/f6bc8d89": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CANANÆI in “NON POTERIMUS AD MONTANA CONSCENDERE, CUM FERREIS CURRIBUS U”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 312
+  },
+  "06_josue/0314/first_no_lemma/5ee352cb": {
+   "book_dir": "06_josue",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Quant aux chariots de fer, ou armés de fer, nous e…”) has no latin_quote or french_translation, but the page before ends a sentence (… des ennemis redoutables et invincibles.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 314
+  },
+  "06_josue/0315/ocr_word/2c334def": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “détrait” where the text has “détruit”",
+   "page": 315
+  },
+  "06_josue/0316/lemma_unknown_word/d8740a43": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CONGREGATIQUE in “CONGREGATIQUE SUNT OMNES FILII ISRAEL IN SILO.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 316
+  },
+  "06_josue/0316/ocr_word/1ca097de": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “bernacle” where the text has “Tabernacle”",
+   "page": 316
+  },
+  "06_josue/0316/ocr_word/23f0a930": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “demie-tribu” where the text has “demi-tribu”",
+   "page": 316
+  },
+  "06_josue/0319/ocr_word/d77c2262": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “sent” where the text has “sept”",
+   "page": 319
+  },
+  "06_josue/0320/first_no_lemma/d961193a": {
+   "book_dir": "06_josue",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Mais comme les tribus n'étaient pas égales pour le…”) has no latin_quote or french_translation, but the page before ends a sentence (…sort à qui chaque canton appartiendrait.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 320
   },
   "06_josue/0321/ocr_italic/c7eeeb33": {
    "book_dir": "06_josue",
@@ -378,10 +1734,28 @@
    "msg": "The scan prints “Cariath-baal, qui s'appelle aussi Cariath-iarim, ville des enfants de Juda. C'est” in italics; the text has it in roman",
    "page": 321
   },
+  "06_josue/0322/no_translation/e9349b89": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 1 (℣ 12): latin_quote “BETHAVEN.” has no french_translation; the comment starts “La même que Béthel. On lui donna le nom de Béthaven, _maison…”: the translation run into the commentary?",
+   "page": 322
+  },
   "06_josue/0323/no_translation/058735cc": {
    "book_dir": "06_josue",
    "kind": "no_translation",
    "msg": "Note 8 (℣ 23): latin_quote “AVIM.” has no french_translation; the next page starts “Saint Jérôme dit qu'on voyait un village de ce nom à cinq mi…”: a translation lost?",
+   "page": 323
+  },
+  "06_josue/0323/no_translation/3756b491": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 7 (℣ 22): latin_quote “SAMARIM.” has no french_translation; the comment starts “L'Hébreu, _Zemaraim_ ; nous n'en connaissons que le nom.…”: the translation run into the commentary?",
+   "page": 323
+  },
+  "06_josue/0323/no_translation/b7aff915": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 4 (℣ 21): latin_quote “JERICHO.” has no french_translation; the comment starts “Voyez le chapitre 2:1.…”: the translation run into the commentary?",
    "page": 323
   },
   "06_josue/0323/no_translation/e2dc9d2c": {
@@ -390,11 +1764,59 @@
    "msg": "Note 5 (℣ 21): latin_quote “BETH-HAGLA.” has no french_translation; the comment starts “Chap. xv. 6.…”: a translation lost?",
    "page": 323
   },
+  "06_josue/0324/no_translation/0ea386bf": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 23): latin_quote “OPHNI.” has no french_translation; the comment starts “C'est apparemment la même que _Gophna_, ^{(a)} qui fut célèb…”: a name Calmet leaves untranslated?",
+   "page": 324
+  },
+  "06_josue/0324/no_translation/100470e6": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 7 (℣ 25): latin_quote “BEROTH.” has no french_translation; the comment starts “Ce nom signifie _des puits_. C'est une des quatre villes qui…”: a name Calmet leaves untranslated?",
+   "page": 324
+  },
+  "06_josue/0324/no_translation/10376abe": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 4 (℣ 23): latin_quote “GABÉE ;” has no french_translation; the comment starts “ou _Gabé_, ou _Gabaa_, ou _Géba_, ou _Gibea_. C'est la ville…”: the translation run into the commentary?",
+   "page": 324
+  },
+  "06_josue/0324/no_translation/4f4c1a2c": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 6 (℣ 25): latin_quote “RAMA.” has no french_translation; the comment starts “au septentrion de Jérusalem, environ à six milles, ou trois …”: a name Calmet leaves untranslated?",
+   "page": 324
+  },
   "06_josue/0324/no_translation/bd6ac66a": {
    "book_dir": "06_josue",
    "kind": "no_translation",
    "msg": "Note 2 (℣ 23): latin_quote “OPHERA, EMONA.” has no french_translation; the comment starts “On ne connaît point ces villes.…”: the translation run into the commentary?",
    "page": 324
+  },
+  "06_josue/0324/no_translation/ebecce0d": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 5 (℣ 25): latin_quote “GABAON.” has no french_translation; the comment starts “C'est celle qui fut assiégée par cinq Rois, dont nous avons …”: a name Calmet leaves untranslated?",
+   "page": 324
+  },
+  "06_josue/0325/no_translation/728285c6": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 26): latin_quote “MESPHE.” has no french_translation; the comment starts “C'est apparemment la même que la ville de Maspha dans la tri…”: a name Calmet leaves untranslated?",
+   "page": 325
+  },
+  "06_josue/0325/no_translation/8e3588c1": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 28): latin_quote “AMOSA.” has no french_translation; the comment starts “Je ne trouve rien sur cette ville, non plus que sur les troi…”: a name Calmet leaves untranslated?",
+   "page": 325
+  },
+  "06_josue/0325/no_translation/b5856553": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 4 (℣ 28): latin_quote “SELA.” has no french_translation; the comment starts “C'est le lieu de la sépulture de Saül, de Jonathas, et de la…”: a name Calmet leaves untranslated?",
+   "page": 325
   },
   "06_josue/0325/ocr_italic/58c54e70": {
    "book_dir": "06_josue",
@@ -402,11 +1824,47 @@
    "msg": "The scan prints “Jérusalem, Gabaath et Cariath” in italics; the text has it in roman",
    "page": 325
   },
+  "06_josue/0326/lemma_unknown_word/c2611aea": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: GABAAT in “GABAAT.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 326
+  },
+  "06_josue/0326/no_translation/58f5fa5a": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 28): latin_quote “GABAAT.” has no french_translation; the comment starts “C'est, dit-on, dans cette ville que le grand-prêtre Eléazar …”: the translation run into the commentary?",
+   "page": 326
+  },
+  "06_josue/0326/no_translation/e5f7241a": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 28): latin_quote “CARIATH.” has no french_translation; the comment starts “Elle était de la dépendance de Gabaat, dit Eusèbe.…”: a name Calmet leaves untranslated?",
+   "page": 326
+  },
   "06_josue/0327/verse_no_punct/ab30b6ca": {
    "book_dir": "06_josue",
    "kind": "verse_no_punct",
    "msg": "Verse 19:1: latin does not end with punctuation: “…um Simeon per cognationes suas ; fuitque hæreditas” (a word lost, or the verse runs on overleaf?)",
    "page": 327
+  },
+  "06_josue/0328/lemma_unknown_word/374723b2": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: HASER in “HASER SUAL.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 328
+  },
+  "06_josue/0328/no_translation/74d787ca": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 1): latin_quote “BERSABÉE.” has no french_translation; the comment starts “Voyez ci-devant chap. xv. 27. C'est la même qui est nommée _…”: the translation run into the commentary?",
+   "page": 328
+  },
+  "06_josue/0328/no_translation/d42b3a77": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 1): latin_quote “MOLADA.” has no french_translation; the comment starts “Voyez Josué 15:25.…”: the translation run into the commentary?",
+   "page": 328
   },
   "06_josue/0328/no_translation/e0043841": {
    "book_dir": "06_josue",
@@ -420,10 +1878,46 @@
    "msg": "The scan prints “Haser-sual, Bala, Asem” in italics; the text has it in roman",
    "page": 328
   },
+  "06_josue/0329/lemma_unknown_word/dd993f1e": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: MARCHABOTH in “BETH-MARCHABOTH.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 329
+  },
+  "06_josue/0329/lemma_unknown_word/f0339fb9": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: LEBAOTH in “BETH-LEBAOTH.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 329
+  },
+  "06_josue/0329/no_translation/2a4f1aed": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 4 (℣ 4): latin_quote “HARMA.” has no french_translation; the comment starts “C'est la même que Horma, dont on a parlé ci-devant, Josué 15…”: a name Calmet leaves untranslated?",
+   "page": 329
+  },
   "06_josue/0329/no_translation/2d1d038e": {
    "book_dir": "06_josue",
    "kind": "no_translation",
    "msg": "Note 6 (℣ 5): latin_quote “BETH-MARCHABOTH.” has no french_translation; the comment starts “Ou plutôt _Beth-hammarchaboth_, la ville des Chariots ; on n…”: the translation run into the commentary?",
+   "page": 329
+  },
+  "06_josue/0329/no_translation/5502fc5a": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 10 (℣ 6): latin_quote “ATHAR.” has no french_translation; the comment starts “Elle est nommée Ether, Josué 15:42.…”: a name Calmet leaves untranslated?",
+   "page": 329
+  },
+  "06_josue/0329/no_translation/6539182a": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 1 (℣ 3): latin_quote “ASEM.” has no french_translation; the comment starts “Nous croyons que c'est la même qu'Asemona, Josué 15:4. et No…”: a name Calmet leaves untranslated?",
+   "page": 329
+  },
+  "06_josue/0329/no_translation/718b37bd": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 11 (℣ 6): latin_quote “ASAN.” has no french_translation; the comment starts “Voyez le même endroit de Josué.…”: a name Calmet leaves untranslated?",
    "page": 329
   },
   "06_josue/0329/no_translation/8ae34d16": {
@@ -444,11 +1938,53 @@
    "msg": "Note 7 (℣ 5): latin_quote “ASER-SUSA.” has no french_translation; the comment starts “Elle est nommée dans les Paralipomènes, ^{(c)} _Hasersusim_,…”: a translation lost?",
    "page": 329
   },
+  "06_josue/0329/no_translation/b5de3fbb": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 5 (℣ 5): latin_quote “SICELEG.” has no french_translation; the comment starts “Voyez Josué 15:31. parmi les villes de Juda.…”: the translation run into the commentary?",
+   "page": 329
+  },
+  "06_josue/0329/no_translation/cc7f37bf": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 4): latin_quote “BETHUL.” has no french_translation; the comment starts “Elle est nommée Bathuël, 1 Paralipomènes 4:3. On examinera a…”: a name Calmet leaves untranslated?",
+   "page": 329
+  },
+  "06_josue/0329/no_translation/f5636528": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 4): latin_quote “ELTHOLAD,” has no french_translation; the comment starts “nommée Tholad dans les Paralipomènes. Voyez Josué 15:30.…”: a name Calmet leaves untranslated?",
+   "page": 329
+  },
+  "06_josue/0329/ocr_word/3643a8e4": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “31” where the text has “15”",
+   "page": 329
+  },
   "06_josue/0330/no_translation/5bacc692": {
    "book_dir": "06_josue",
    "kind": "no_translation",
    "msg": "Note 3 (℣ 8): latin_quote “BAALATH-BEER-RAMATH.” has no french_translation; the comment starts “Elle est simplement nommée Baloth dans Josué, ^{(c)} et Baal…”: the translation run into the commentary?",
    "page": 330
+  },
+  "06_josue/0330/ocr_word/ec50b70d": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “orignal” where the text has “original”",
+   "page": 330
+  },
+  "06_josue/0331/lemma_unknown_word/2922b08b": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CESELETH in “DE SARED CONTRA ORIENTEM IN FINES CESELETH-THABOR.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 331
+  },
+  "06_josue/0331/no_translation/4e94d86a": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 12): latin_quote “DABERETH.” has no french_translation; the comment starts “Cette ville n'était pas dans la tribu de Zabulon, mais dans …”: a name Calmet leaves untranslated?",
+   "page": 331
   },
   "06_josue/0331/no_translation/68be3b55": {
    "book_dir": "06_josue",
@@ -462,6 +1998,60 @@
    "msg": "Note 6 (℣ 13): latin_quote “REMMON, AMTHAR, NOA,” has no french_translation; the comment starts “ou _Anoa_, comme lisent les Sep-…”: a translation lost?",
    "page": 331
   },
+  "06_josue/0331/no_translation/e7114c0d": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 12): latin_quote “JAPHIE.” has no french_translation; the comment starts “Josèphe^{(c)} parle d'une ville très forte de Galilée nommée…”: a name Calmet leaves untranslated?",
+   "page": 331
+  },
+  "06_josue/0331/no_translation/f685d135": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 5 (℣ 13): latin_quote “THACASIN.” has no french_translation; the comment starts “Cette ville ne devait pas être éloignée de la mer de Tibéria…”: a name Calmet leaves untranslated?",
+   "page": 331
+  },
+  "06_josue/0332/no_translation/28a9df93": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 15): latin_quote “SEMERON.” has no french_translation; the comment starts “Ce n'est pas la ville de Samarie ; qui est aussi nommée Sémé…”: a name Calmet leaves untranslated?",
+   "page": 332
+  },
+  "06_josue/0332/no_translation/9c1aa372": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 15): latin_quote “BETHLEHEM.” has no french_translation; the comment starts “Fort différente de celle de Juda, si connue par la naissance…”: a name Calmet leaves untranslated?",
+   "page": 332
+  },
+  "06_josue/0333/lemma_unknown_word/42196e27": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: RAMET in “RAMET,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 333
+  },
+  "06_josue/0333/lemma_unknown_word/6d54a414": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: GANNIM in “EN-GANNIM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 333
+  },
+  "06_josue/0333/lemma_unknown_word/b2fd1376": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: ADDA in “EN-ADDA.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 333
+  },
+  "06_josue/0333/no_translation/1b765cf4": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 6 (℣ 19): latin_quote “SEON,” has no french_translation; the comment starts “près du mont Thabor.…”: a name Calmet leaves untranslated?",
+   "page": 333
+  },
+  "06_josue/0333/no_translation/216a9db7": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 18): latin_quote “JEZRAEL,” has no french_translation; the comment starts “était située dans une grande campagne entre la ville de Légi…”: a name Calmet leaves untranslated?",
+   "page": 333
+  },
   "06_josue/0333/no_translation/272590b9": {
    "book_dir": "06_josue",
    "kind": "no_translation",
@@ -472,6 +2062,36 @@
    "book_dir": "06_josue",
    "kind": "no_translation",
    "msg": "Note 7 (℣ 19): latin_quote “ANAHARATH, RABBOTH, CESION, ABES.” has no french_translation; the comment starts “On n'en sait autre chose, sinon qu'elles sont de la tribu d'…”: the translation run into the commentary?",
+   "page": 333
+  },
+  "06_josue/0333/no_translation/3d7dd64e": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 5 (℣ 19): latin_quote “HAPHARAIM,” has no french_translation; the comment starts “ou _Haphraïm_, à six milles de Légion vers le nord.…”: the translation run into the commentary?",
+   "page": 333
+  },
+  "06_josue/0333/no_translation/4381080f": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 18): latin_quote “CASALOTH.” has no french_translation; the comment starts “Voyez le ℣. 12. de ce chapitre.…”: the translation run into the commentary?",
+   "page": 333
+  },
+  "06_josue/0333/no_translation/56cfde0b": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 11 (℣ 22): latin_quote “THABOR.” has no french_translation; the comment starts “Ville située au pied, ou au haut de la fameuse…”: the translation run into the commentary?",
+   "page": 333
+  },
+  "06_josue/0333/no_translation/75e6f0c8": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 4 (℣ 18): latin_quote “SUNEM,” has no french_translation; the comment starts “ou _Sunam_. Lieu connu, parce que le Prophète Élisée avait a…”: the translation run into the commentary?",
+   "page": 333
+  },
+  "06_josue/0333/no_translation/ca48fc32": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 8 (℣ 21): latin_quote “RAMET,” has no french_translation; the comment starts “nommée _Ramot_ dans les Paralipomènes, ^{(c)} et Jaramot dan…”: a name Calmet leaves untranslated?",
    "page": 333
   },
   "06_josue/0333/no_translation/db9e7dac": {
@@ -486,6 +2106,36 @@
    "msg": "The scan prints “saint” in italics; the text has it in roman",
    "page": 333
   },
+  "06_josue/0334/lemma_unknown_word/46662f15": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: HALCHAT in “HALCHAT,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 334
+  },
+  "06_josue/0334/lemma_unknown_word/bfd7177f": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: BETSAMES in “BETSAMES.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 334
+  },
+  "06_josue/0334/no_translation/430ad76d": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 22): latin_quote “BETSAMES.” has no french_translation; the comment starts “On connaît plusieurs villes de ce nom ; il y en a une dans J…”: a name Calmet leaves untranslated?",
+   "page": 334
+  },
+  "06_josue/0334/no_translation/79ea2bbb": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 4 (℣ 25): latin_quote “CHALI,” has no french_translation; the comment starts “Béten, Axaph, Elmelec, Amaad, Messal, villes inconnues. Je c…”: the translation run into the commentary?",
+   "page": 334
+  },
+  "06_josue/0334/no_translation/b9d45d76": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 25): latin_quote “HALCHAT,” has no french_translation; the comment starts “ou _Helchat_, ^{(a)} ou _Huchat_. ^{(b)} C'est une des ville…”: the translation run into the commentary?",
+   "page": 334
+  },
   "06_josue/0335/no_translation/35cc9a5e": {
    "book_dir": "06_josue",
    "kind": "no_translation",
@@ -498,11 +2148,47 @@
    "msg": "Note 3 (℣ 27): latin_quote “BETH-DAGON.” has no french_translation; the comment starts “Elle est différente d'un autre lieu de même…”: a translation lost?",
    "page": 335
   },
+  "06_josue/0336/lemma_unknown_word/bdcb5a3a": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: JEPHTAEL in “VALLEM JEPHTAEL.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 336
+  },
+  "06_josue/0336/no_translation/288deb30": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 6 (℣ 28): latin_quote “ROHOB.” has no french_translation; the comment starts “On lit encore ci-après, ^{(k)} une ville de même nom dans la…”: a name Calmet leaves untranslated?",
+   "page": 336
+  },
+  "06_josue/0336/no_translation/6af0b518": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 5 (℣ 28): latin_quote “ABRAN.” has no french_translation; the comment starts “L'Hébreu : _Hébron_, c'est-à-dire le passage. La Vulgate a l…”: the translation run into the commentary?",
+   "page": 336
+  },
+  "06_josue/0336/no_translation/6bdab029": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 7 (℣ 28): latin_quote “HAMON.” has no french_translation; the comment starts “Je pense que cette ville était simplement sur les fron-…”: a name Calmet leaves untranslated?",
+   "page": 336
+  },
+  "06_josue/0336/no_translation/a5acbfcf": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 27): latin_quote “ZABULON.” has no french_translation; the comment starts “C'est une ville forte de Galilée qui prend son nom de la tri…”: a name Calmet leaves untranslated?",
+   "page": 336
+  },
   "06_josue/0336/translation_no_punct/559fe8a5": {
    "book_dir": "06_josue",
    "kind": "translation_no_punct",
    "msg": "Note 3 (℣ 27): french_translation does not end with punctuation: “La ville de Jephtael”",
    "page": 336
+  },
+  "06_josue/0337/no_translation/5b8037b4": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 28): latin_quote “CANA.” has no french_translation; the comment starts “Eusèbe et saint Jérôme semblent croire que c'est dans cette …”: a name Calmet leaves untranslated?",
+   "page": 337
   },
   "06_josue/0337/ocr_italic/8ea8b0a5": {
    "book_dir": "06_josue",
@@ -510,17 +2196,65 @@
    "msg": "The scan prints “elle se terminait à la mer” in roman; the text has it in italics",
    "page": 337
   },
+  "06_josue/0341/no_translation/47862bd9": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 30): latin_quote “AMMA.” has no french_translation; the comment starts “Il y a quelque apparence qu'il faudrait lire _Acco_, qui est…”: a name Calmet leaves untranslated?",
+   "page": 341
+  },
+  "06_josue/0342/no_translation/31ea75da": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 30): latin_quote “APHEC,” has no french_translation; the comment starts “C'est selon toutes les apparences la ville d'Aphec dans la C…”: a name Calmet leaves untranslated?",
+   "page": 342
+  },
+  "06_josue/0343/lemma_unknown_word/6f0f5dec": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: AZANOTH in “AZANOTH-THABOR,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 343
+  },
+  "06_josue/0343/lemma_unknown_word/a656ea05": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: SAANNANIM in “ET ELON IN SAANNANIM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 343
+  },
+  "06_josue/0343/no_translation/40ad19cf": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 33): latin_quote “HELEPH.” has no french_translation; the comment starts “Cette ville était apparemment sur les frontières septentrion…”: a name Calmet leaves untranslated?",
+   "page": 343
+  },
   "06_josue/0343/no_translation/59e3c3f3": {
    "book_dir": "06_josue",
    "kind": "no_translation",
    "msg": "Note 6 (℣ 34): latin_quote “AZANOTH-THABOR,” has no french_translation; the comment starts “ou simplement _Azanoth_. C'était une ville dans la campagne …”: the translation run into the commentary?",
    "page": 343
   },
+  "06_josue/0344/lemma_unknown_word/402f83b9": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: HARAMA in “EDEMA, HARAMA, ASOR.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 344
+  },
   "06_josue/0344/no_translation/bb97c3db": {
    "book_dir": "06_josue",
    "kind": "no_translation",
    "msg": "Note 3 (℣ 36): latin_quote “EDEMA, HARAMA, ASOR.” has no french_translation; the comment starts “On pourrait traduire, _Adama_,…”: the translation run into the commentary?",
    "page": 344
+  },
+  "06_josue/0345/no_translation/14f0cb7d": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 36): latin_quote “EDRAI.” has no french_translation; the comment starts “L'on a vu une ville d'Edraï au-delà du Jourdain dans les Éta…”: a name Calmet leaves untranslated?",
+   "page": 345
+  },
+  "06_josue/0345/no_translation/791e8f8d": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 36): latin_quote “CEDÉS.” has no french_translation; the comment starts “Elle est nommée Cédès de Nephtali dans quelques endroits de …”: a name Calmet leaves untranslated?",
+   "page": 345
   },
   "06_josue/0345/no_translation/b1bfd0a0": {
    "book_dir": "06_josue",
@@ -534,11 +2268,53 @@
    "msg": "Note 4 (℣ 36): latin_quote “EN-HASOR,” has no french_translation; the comment starts “ou _la fontaine d'Asor_. C'est apparemment la fontaine de Da…”: the translation run into the commentary?",
    "page": 345
   },
+  "06_josue/0345/no_translation/eff80cd8": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 6 (℣ 38): latin_quote “BETHSAMES,” has no french_translation; the comment starts “c'est-à-dire, la maison du soleil. On juge bien qu'elle est …”: the translation run into the commentary?",
+   "page": 345
+  },
   "06_josue/0345/no_translation/f399d489": {
    "book_dir": "06_josue",
    "kind": "no_translation",
    "msg": "Note 5 (℣ 38): latin_quote “BETH-ANATH.” has no french_translation; the comment starts “Ou la maison de la pauvreté ; Eusèbe et Saint Jérôme croient…”: the translation run into the commentary?",
    "page": 345
+  },
+  "06_josue/0346/lemma_unknown_word/68af57c2": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: SEMES in “HIR-SEMES,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 346
+  },
+  "06_josue/0346/lemma_unknown_word/88db4bfd": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: BALAAT in “BALAAT,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 346
+  },
+  "06_josue/0346/lemma_unknown_word/b1b4ceed": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: ELTHECÉ in “ELTHECÉ,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 346
+  },
+  "06_josue/0346/lemma_unknown_word/d76f313a": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: SELEBIM in “SELEBIM,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 346
+  },
+  "06_josue/0346/lemma_unknown_word/eb421294": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: JEBBETHON in “JEBBETHON,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 346
+  },
+  "06_josue/0346/no_translation/3130ed1a": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 10 (℣ 44): latin_quote “BALAAT,” has no french_translation; the comment starts “ou _Baalat_. Il y avait une ville de _Baala_, ou _Balot_ dan…”: the translation run into the commentary?",
+   "page": 346
   },
   "06_josue/0346/no_translation/3ec239a8": {
    "book_dir": "06_josue",
@@ -558,11 +2334,53 @@
    "msg": "Note 6 (℣ 43): latin_quote “THEMNA, ou Thamna.” has no french_translation; the comment starts “On en a parlé dans le dénombrement des villes de Juda.^{(b)}…”: French in the lemma?",
    "page": 346
   },
+  "06_josue/0346/no_translation/99ee4242": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 9 (℣ 44): latin_quote “JEBBETHON,” has no french_translation; the comment starts “ou Gebbéthon, ou Gabbathon. Il y avait plusieurs villes de c…”: the translation run into the commentary?",
+   "page": 346
+  },
   "06_josue/0346/no_translation/b066f375": {
    "book_dir": "06_josue",
    "kind": "no_translation",
    "msg": "Note 2 (℣ 41): latin_quote “HIR-SEMES,” has no french_translation; the comment starts “ou la ville du soleil. Il y en a qui croient que c'est la mê…”: the translation run into the commentary?",
    "page": 346
+  },
+  "06_josue/0346/no_translation/b44102ad": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 8 (℣ 44): latin_quote “ELTHECÉ,” has no french_translation; the comment starts “Elthéco, ou Elthécon. Elle fut d'abord à Juda ;^{(c)} ensuit…”: the translation run into the commentary?",
+   "page": 346
+  },
+  "06_josue/0346/no_translation/b50e894d": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 7 (℣ 43): latin_quote “ACRON.” has no french_translation; the comment starts “C'est _Accaron_ ville des Philistins.…”: a name Calmet leaves untranslated?",
+   "page": 346
+  },
+  "06_josue/0346/no_translation/baf18cdf": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 4 (℣ 42): latin_quote “AIALON.” has no french_translation; the comment starts “On connaît un lieu nommé Aïalon à deux milles de Nicopolis, …”: a name Calmet leaves untranslated?",
+   "page": 346
+  },
+  "06_josue/0346/no_translation/c7dafe49": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 42): latin_quote “SELEBIM,” has no french_translation; the comment starts “ou _Salebim_ ; c'est-à-dire, les Renards. On voit par le pre…”: the translation run into the commentary?",
+   "page": 346
+  },
+  "06_josue/0346/no_translation/d1d45c9e": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 6 (℣ 43): latin_quote “THEMNA,” has no french_translation; the comment starts “ou _Thamna_. On en a parlé dans le dénombrement des villes d…”: the translation run into the commentary?",
+   "page": 346
+  },
+  "06_josue/0347/lemma_unknown_word/84980409": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: JARCON in “ME-JARCON,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 347
   },
   "06_josue/0347/no_translation/265865b5": {
    "book_dir": "06_josue",
@@ -594,6 +2412,18 @@
    "msg": "The scan prints “Dan” in italics; the text has it in roman",
    "page": 347
   },
+  "06_josue/0347/ocr_word/adb4c436": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “te” where the text has “ce”",
+   "page": 347
+  },
+  "06_josue/0347/ocr_word/b3e0a0e4": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “sortis” where the text has “sorties”",
+   "page": 347
+  },
   "06_josue/0349/ocr_italic/c3e41cfa": {
    "book_dir": "06_josue",
    "kind": "ocr_italic",
@@ -606,10 +2436,46 @@
    "msg": "“ou” in the translation of “NEC ANTE BIDUUM TRIDUUMVE EJUS PROBATUR ”: “Et qu'on ne saurait prouver que deux ou trois jours auparavant il ait été son ennemi.…”: commentary or a variant run into the translation?",
    "page": 353
   },
+  "06_josue/0353/lemma_unknown_word/1b462b91": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: DECREVERUNTQUE in “DECREVERUNTQUE CEDES, ETC.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 353
+  },
+  "06_josue/0353/ocr_word/4988768c": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “qu” where the text has “jusqu”",
+   "page": 353
+  },
+  "06_josue/0354/lemma_unknown_word/b24d2cd2": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: RAMOT in “RAMOT DE GALAAD,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 354
+  },
+  "06_josue/0354/no_translation/38b1b608": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 7): latin_quote “CADÈS,” has no french_translation; the comment starts “ou _Cédès_ de Galilée, et _Hébron_, étaient comme aux deux e…”: a name Calmet leaves untranslated?",
+   "page": 354
+  },
+  "06_josue/0354/no_translation/4c139102": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 5 (℣ 8): latin_quote “GAULON,” has no french_translation; the comment starts “était Capitale d'un petit pays nommé Gaulanite dans la terre…”: a name Calmet leaves untranslated?",
+   "page": 354
+  },
   "06_josue/0354/no_translation/cfe05959": {
    "book_dir": "06_josue",
    "kind": "no_translation",
    "msg": "Note 4 (℣ 8): latin_quote “RAMOT DE GALAAD,” has no french_translation; the comment starts “était presque au milieu de la longueur du même pays, vers le…”: a translation lost?",
+   "page": 354
+  },
+  "06_josue/0354/no_translation/d1eaa97d": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 8): latin_quote “BOSOR,” has no french_translation; the comment starts “était dans la partie méridionale du partage des Israélites a…”: a name Calmet leaves untranslated?",
    "page": 354
   },
   "06_josue/0359/hebrew_in_translation/a64d1c62": {
@@ -618,17 +2484,95 @@
    "msg": "“c'est-à-dire” in the translation of “RELIQUIS FILIORUM CAATH, ID EST, LEVITIS”: “Aux autres enfants de Caath, c'est-à-dire aux…”: commentary or a variant run into the translation?",
    "page": 359
   },
+  "06_josue/0359/ocr_word/e857a9cf": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “vus” where the text has “vos”",
+   "page": 359
+  },
+  "06_josue/0361/lemma_unknown_word/6822680b": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: ESTEMO in “ESTEMO.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 361
+  },
+  "06_josue/0361/no_translation/28e4b1ce": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 14): latin_quote “ESTEMO.” has no french_translation; the comment starts “Voyez Josué 15:50. et 1 Rois 30:28.…”: the translation run into the commentary?",
+   "page": 361
+  },
+  "06_josue/0361/no_translation/67422817": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 4 (℣ 15): latin_quote “HOLON,” has no french_translation; the comment starts “ou _Hélon_, ou _Olon_. Elle est jointe à Gosen et Gilo,^{(a)…”: the translation run into the commentary?",
+   "page": 361
+  },
   "06_josue/0361/no_translation/b8f96de7": {
    "book_dir": "06_josue",
    "kind": "no_translation",
    "msg": "Note 5 (℣ 16): latin_quote “AIN ET JETA.” has no french_translation; the comment starts “La première devait être dans la partie la plus méridionale d…”: a translation lost?",
    "page": 361
   },
+  "06_josue/0362/lemma_unknown_word/24c4d5ef": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: ANATHOT in “ANATHOT,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 362
+  },
+  "06_josue/0362/no_translation/48eda225": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 1 (℣ 17): latin_quote “GABAON.” has no french_translation; the comment starts “Voyez Josué 9:3. Elle ne se lit point dans l'endroit cité de…”: the translation run into the commentary?",
+   "page": 362
+  },
+  "06_josue/0362/no_translation/77d50a7b": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 18): latin_quote “ANATHOT,” has no french_translation; the comment starts “célèbre par la naissance de Jérémie ; elle est à trois mille…”: a name Calmet leaves untranslated?",
+   "page": 362
+  },
+  "06_josue/0362/no_translation/88c29998": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 18): latin_quote “ALMON.” has no french_translation; the comment starts “Elle est nommée Almath dans les Paralipomènes. ^{(b)} Masius…”: a name Calmet leaves untranslated?",
+   "page": 362
+  },
+  "06_josue/0362/ocr_word/567f5d59": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “Almatb” where the text has “Almath”",
+   "page": 362
+  },
+  "06_josue/0363/lemma_unknown_word/195305ca": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: HORON in “BETH-HORON,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 363
+  },
+  "06_josue/0363/no_translation/5b5a6874": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 22): latin_quote “CIBSAIM.” has no french_translation; the comment starts “Elle est appelée _Jecmaan_ dans les Paralipomènes ; ^{(e)} o…”: a name Calmet leaves untranslated?",
+   "page": 363
+  },
   "06_josue/0363/no_translation/afee4492": {
    "book_dir": "06_josue",
    "kind": "no_translation",
    "msg": "Note 3 (℣ 22): latin_quote “BETH-HORON,” has no french_translation; the comment starts “L'Écriture ne dit pas si c'était la basse, ou la haute Betho…”: a translation lost?",
    "page": 363
+  },
+  "06_josue/0364/lemma_unknown_word/1ccac6bf": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: THENACH in “THENACH,”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 364
+  },
+  "06_josue/0364/lemma_unknown_word/cf49bc31": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: GANNIM in “JARAMOTH, EN-GANNIM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 364
   },
   "06_josue/0364/no_translation/3b276506": {
    "book_dir": "06_josue",
@@ -640,6 +2584,12 @@
    "book_dir": "06_josue",
    "kind": "no_translation",
    "msg": "Note 2 (℣ 24): latin_quote “AIALON ET GETH-REMMON.” has no french_translation; the comment starts “Voyez Josué 10:12 et 19:42, 45. Il y a une ville de Geth-rem…”: the translation run into the commentary?",
+   "page": 364
+  },
+  "06_josue/0364/no_translation/c79bbdc0": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 25): latin_quote “THENACH,” has no french_translation; the comment starts “ou _Thanac_, sur le torrent de Cisson ; il était à trois ou …”: the translation run into the commentary?",
    "page": 364
   },
   "06_josue/0364/no_translation/edebb98b": {
@@ -672,11 +2622,143 @@
    "msg": "Note 3 (℣ 34): latin_quote “JECNAM, ET CARTHA, ET DAMNA ET NAALOL.” has no french_translation; the comment starts “Les Paralipomènes^{(d)} ne mettent que deux villes, _Remmono…”: the translation run into the commentary?",
    "page": 365
   },
+  "06_josue/0367/no_translation/2f0c5b2e": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 4 (℣ 36): latin_quote “MEPHAAT.” has no french_translation; the comment starts “On peut voir Josué 13:18.…”: the translation run into the commentary?",
+   "page": 367
+  },
+  "06_josue/0367/no_translation/e333e673": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 3 (℣ 36): latin_quote “JASER,” has no french_translation; the comment starts “ou plutôt _Jaza_, est fort différente de Jazer, située à la …”: the translation run into the commentary?",
+   "page": 367
+  },
+  "06_josue/0367/no_translation/f8a48a79": {
+   "book_dir": "06_josue",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 36): latin_quote “JETHSON,” has no french_translation; the comment starts “n'a point encore paru parmi les villes de Ruben, à moins que…”: a name Calmet leaves untranslated?",
+   "page": 367
+  },
+  "06_josue/0372/ocr_word/dd1a0a10": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “repus” where the text has “repos”",
+   "page": 372
+  },
+  "06_josue/0373/extra_footnotes/b6c62a02": {
+   "book_dir": "06_josue",
+   "kind": "extra_footnotes",
+   "msg": "5 footnotes for 4 calls in the text: nothing calls (e) (footnote from another page, a call lost, or a duplicate?)",
+   "page": 373
+  },
+  "06_josue/0383/lemma_unknown_word/62b1b06a": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: EVOLUTO in “EVOLUTO MULTO TEMPORE.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 383
+  },
+  "06_josue/0389/first_no_lemma/b42f0657": {
+   "book_dir": "06_josue",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Ceci est une suite de ce qui est rapporté au chapi…”) has no latin_quote or french_translation, but the page before ends a sentence (…n du Temple et de la ville de Jérusalem.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 389
+  },
+  "06_josue/0389/ocr_gap/1871e69c": {
+   "book_dir": "06_josue",
+   "kind": "ocr_gap",
+   "msg": "The scan has “les Princes.” after “…Sichem, fit venir les Anciens,”",
+   "page": 389
+  },
+  "06_josue/0389/ocr_gap/b6791588": {
+   "book_dir": "06_josue",
+   "kind": "ocr_gap",
+   "msg": "A whole note missing? The scan has, after “…ant assemblé toutes les tribus”: “ISRAEL.... JET VOCAVIT MAJORES NATU AC PRINCIPES. An.2572. Josué assembla toutes les tribus d’Israel, & fit venir les”",
+   "page": 389
+  },
   "06_josue/0389/ocr_italic/7b9a6e35": {
    "book_dir": "06_josue",
    "kind": "ocr_italic",
    "msg": "The scan prints “Anciens” in italics; the text has it in roman",
    "page": 389
+  },
+  "06_josue/0390/ocr_word/4086615d": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “ayeuls” where the text has “aïeux”",
+   "page": 390
+  },
+  "06_josue/0391/lemma_unknown_word/566bdf66": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: EDUXIQUE in “EDUXIQUE VOS ET PATRES VESTROS DE ÆGYPTO.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 391
+  },
+  "06_josue/0392/ocr_word/0ab68d8c": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “10” where the text has “14:30”",
+   "page": 392
+  },
+  "06_josue/0392/ocr_word/641baf49": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “leva” where the text has “éleva”",
+   "page": 392
+  },
+  "06_josue/0393/first_no_lemma/cc81ff41": {
+   "book_dir": "06_josue",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Ceux de Jéricho se sont opposés à vous, vous ont f…”) has no latin_quote or french_translation, but the page before ends a sentence (…osué eut à soutenir au-deçà du Jourdain.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 393
+  },
+  "06_josue/0394/ocr_word/2fe2fb8f": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “14” where the text has “11”",
+   "page": 394
+  },
+  "06_josue/0398/ocr_word/6688c58a": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “virons” where the text has “servirons”",
+   "page": 398
+  },
+  "06_josue/0399/ocr_word/a4548f48": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “ayons” where the text has “avons”",
+   "page": 399
+  },
+  "06_josue/0400/first_no_lemma/d3be5af2": {
+   "book_dir": "06_josue",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Mais il est malaisé de croire qu'un arbre ait pu d…”) has no latin_quote or french_translation, but the page before ends a sentence (…re plusieurs siècles après Jésus-Christ.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 400
+  },
+  "06_josue/0404/first_no_lemma/9bd27fd2": {
+   "book_dir": "06_josue",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“On trouve dans la Gémarre de Babylone^{(a)} dix an…”) has no latin_quote or french_translation, but the page before ends a sentence (…urs propres armes et leur propre malice.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 404
+  },
+  "06_josue/0405/ocr_word/1af257df": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “avant” where the text has “ayant”",
+   "page": 405
+  },
+  "06_josue/0406/ocr_word/42638be4": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “avent” where the text has “aient”",
+   "page": 406
+  },
+  "06_josue/0407/lemma_unknown_word/3b7b1dc6": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: SARE in “SEPELIERUNT EUM IN FINIBUS POSSESSIONIS SUÆ IN THAMNATH-SARE”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 407
   }
  },
  "reviewed": {
@@ -687,7 +2769,10 @@
  "status": {
   "06_josue/0065/no_translation/5f92f6dd": "resolved",
   "06_josue/0065/ocr_italic/c5237171": "false_positive",
+  "06_josue/0067/ocr_gap/5b5f5b8e": "false_positive",
+  "06_josue/0069/lemma_unknown_word/2caf0ebd": "false_positive",
   "06_josue/0069/ocr_italic/b7e10f82": "resolved",
+  "06_josue/0070/agent_differ/eb7c8e5c": "resolved",
   "06_josue/0070/ocr_italic/c44f79e1": "resolved",
   "06_josue/0070/ocr_italic/e97bb3b5": "resolved",
   "06_josue/0071/italic_seam/56ed30a4": "resolved",
@@ -700,10 +2785,14 @@
   "06_josue/0073/ocr_italic/09fa46cf": "resolved",
   "06_josue/0075/ocr_italic/b7616f29": "resolved",
   "06_josue/0076/seam_repeat/0075": "resolved",
+  "06_josue/0078/ocr_both/88c14178": "false_positive",
   "06_josue/0078/ocr_italic/bc0e61c7": "false_positive",
+  "06_josue/0078/ocr_word/1498912f": "false_positive",
+  "06_josue/0078/ocr_word/a3f4b1de": "false_positive",
   "06_josue/0079/ocr_italic/12120211": "resolved",
   "06_josue/0080/footnote_writeout/0dcbde7c": "resolved",
   "06_josue/0080/ocr_italic/57c7f6ba": "resolved",
+  "06_josue/0081/footnote_asterisk/662559ec": "false_positive",
   "06_josue/0081/footnote_no_period/4e5526be": "resolved",
   "06_josue/0081/missing_footnote/0d01fd08": "resolved",
   "06_josue/0081/missing_footnote/0d3bbe68": "resolved",
@@ -714,6 +2803,7 @@
   "06_josue/0081/missing_footnote/f0c68a41": "resolved",
   "06_josue/0081/ocr_italic/60028265": "resolved",
   "06_josue/0081/ocr_italic/ae6d5a16": "resolved",
+  "06_josue/0082/agent_differ/8f7d314c": "resolved",
   "06_josue/0082/extra_footnotes/adda31cf": "resolved",
   "06_josue/0082/ocr_italic/5499bfae": "resolved",
   "06_josue/0082/ocr_italic/6389f034": "resolved",
@@ -721,11 +2811,15 @@
   "06_josue/0082/ocr_italic/e588119a": "resolved",
   "06_josue/0083/ocr_italic/e20fd035": "resolved",
   "06_josue/0084/seam_missing/0083": "resolved",
+  "06_josue/0085/agent_differ/0ab0125f": "resolved",
+  "06_josue/0086/agent_differ/d795341d": "resolved",
   "06_josue/0087/ocr_italic/b0128910": "resolved",
+  "06_josue/0087/ocr_word/1d8e3603": "false_positive",
   "06_josue/0089/hyphen_cut/60f80687": "resolved",
   "06_josue/0089/long_translation/682831c6": "resolved",
   "06_josue/0089/ocr_italic/d0daea1a": "resolved",
   "06_josue/0090/lowercase_lemma/f9aa7cee": "resolved",
+  "06_josue/0091/lemma_unknown_word/3c269086": "false_positive",
   "06_josue/0092/no_translation/7eea1146": "resolved",
   "06_josue/0092/no_translation/93ca92ed": "resolved",
   "06_josue/0092/no_translation/beebe0b0": "resolved",
@@ -733,9 +2827,11 @@
   "06_josue/0094/ocr_italic/97c22593": "resolved",
   "06_josue/0094/ocr_italic/c13e73f3": "resolved",
   "06_josue/0094/ocr_italic/f0735719": "resolved",
+  "06_josue/0095/ocr_gap/f28d5cb4": "false_positive",
   "06_josue/0095/ocr_italic/cab9f5c1": "resolved",
   "06_josue/0095/seam_repeat/0094": "resolved",
   "06_josue/0096/long_translation/f0aa99bc": "resolved",
+  "06_josue/0097/agent_differ/f2348724": "resolved",
   "06_josue/0097/ocr_italic/c02a9300": "resolved",
   "06_josue/0097/seam_repeat/0096": "resolved",
   "06_josue/0098/hebrew_in_translation/785d9197": "resolved",
@@ -753,8 +2849,10 @@
   "06_josue/0103/seam_repeat/0102": "resolved",
   "06_josue/0103/translation_no_punct/4e664532": "resolved",
   "06_josue/0104/ocr_italic/298031ec": "resolved",
+  "06_josue/0105/first_no_lemma/9561811b": "false_positive",
   "06_josue/0105/footnote_writeout/b157ead8": "resolved",
   "06_josue/0105/hyphen_cut/51baf857": "resolved",
+  "06_josue/0106/agent_differ/9e67cb24": "resolved",
   "06_josue/0106/ocr_italic/280ccfac": "resolved",
   "06_josue/0106/ocr_italic/35c138fc": "resolved",
   "06_josue/0106/ocr_italic/7befcbc5": "resolved",
@@ -770,25 +2868,38 @@
   "06_josue/0107/ocr_italic/0a4ec23c": "resolved",
   "06_josue/0107/ocr_italic/1947d539": "resolved",
   "06_josue/0108/ocr_italic/2d2dfcd6": "resolved",
+  "06_josue/0108/ocr_word/1148e7b8": "false_positive",
   "06_josue/0109/ocr_italic/0e4354f9": "resolved",
   "06_josue/0110/empty_commentary/6bafef04": "resolved",
   "06_josue/0110/extra_footnotes/bf11c6d4": "resolved",
+  "06_josue/0110/ocr_word/3a0a842c": "false_positive",
   "06_josue/0110/verse_no_punct/0aa4906e": "resolved",
+  "06_josue/0111/lemma_unknown_word/d4f68f24": "false_positive",
   "06_josue/0111/ocr_italic/721a2c8f": "resolved",
   "06_josue/0111/seam_missing/0110": "resolved",
   "06_josue/0112/ocr_italic/c439cc1d": "resolved",
+  "06_josue/0113/agent_held/ac278295": "resolved",
+  "06_josue/0113/agent_held/cb39f420": "resolved",
+  "06_josue/0114/agent_differ/97f099dc": "resolved",
   "06_josue/0114/long_translation/fb79e069": "resolved",
   "06_josue/0115/ocr_italic/c89c9c16": "resolved",
   "06_josue/0115/verse_mismatch/5e89e646": "resolved",
+  "06_josue/0116/lemma_unknown_word/57d801eb": "false_positive",
+  "06_josue/0116/ocr_word/b808c13f": "false_positive",
+  "06_josue/0117/agent_held/1cbe074c": "resolved",
   "06_josue/0117/ocr_italic/76ca016a": "resolved",
+  "06_josue/0118/ocr_gap/04cb9f31": "false_positive",
   "06_josue/0118/ocr_italic/e4d32e31": "resolved",
   "06_josue/0118/seam_missing/0117": "resolved",
+  "06_josue/0119/agent_differ/2cc1e5cc": "resolved",
+  "06_josue/0119/agent_differ/89014c81": "resolved",
   "06_josue/0120/seam_repeat/0119": "resolved",
   "06_josue/0121/ocr_italic/b07d3b2b": "resolved",
   "06_josue/0121/seam_repeat/0120": "resolved",
   "06_josue/0122/seam_missing/0121": "resolved",
   "06_josue/0122/verse_no_punct/97d51c7c": "false_positive",
   "06_josue/0122/verse_no_punct/defe7ce7": "false_positive",
+  "06_josue/0123/lemma_unknown_word/21b2ae25": "resolved",
   "06_josue/0123/ocr_italic/d47bd1b4": "resolved",
   "06_josue/0124/extra_footnotes/7ad774d0": "resolved",
   "06_josue/0125/etc_for_et/a81ff40c": "resolved",
@@ -799,6 +2910,7 @@
   "06_josue/0127/ocr_italic/6090258b": "resolved",
   "06_josue/0127/verse_no_punct/3efd103c": "false_positive",
   "06_josue/0127/verse_no_punct/94f0500f": "false_positive",
+  "06_josue/0128/lemma_unknown_word/e2c61b6b": "false_positive",
   "06_josue/0128/ocr_italic/018c977d": "resolved",
   "06_josue/0128/ocr_italic/0e0b95bf": "resolved",
   "06_josue/0128/ocr_italic/362070f0": "resolved",
@@ -810,30 +2922,43 @@
   "06_josue/0129/etc_for_et/2657b84a": "resolved",
   "06_josue/0129/etc_for_et/a36d40c6": "resolved",
   "06_josue/0129/italic_seam/48556646": "resolved",
+  "06_josue/0129/lemma_unknown_word/3ea68842": "resolved",
   "06_josue/0129/ocr_italic/6d3ba8cf": "resolved",
   "06_josue/0129/seam_repeat/0128": "resolved",
+  "06_josue/0130/agent_differ/1702842e": "resolved",
   "06_josue/0130/verse_no_punct/6385be06": "false_positive",
   "06_josue/0131/footnote_writeout/47685809": "resolved",
   "06_josue/0131/hebrew_in_translation/049cdecc": "resolved",
   "06_josue/0131/ocr_italic/b849cb5e": "false_positive",
+  "06_josue/0132/ocr_gap/b76f721f": "false_positive",
+  "06_josue/0133/agent_differ/80245415": "resolved",
   "06_josue/0133/ocr_italic/c0049263": "resolved",
   "06_josue/0134/hyphen_cut/17915706": "resolved",
+  "06_josue/0134/lemma_unknown_word/b1d8fe04": "false_positive",
   "06_josue/0135/ocr_italic/2281bb51": "resolved",
   "06_josue/0135/ocr_italic/dd3ce162": "resolved",
+  "06_josue/0136/first_no_lemma/063cd7e7": "false_positive",
   "06_josue/0136/ocr_italic/48c86968": "resolved",
   "06_josue/0136/ocr_italic/75fcd30c": "resolved",
   "06_josue/0137/seam_repeat/0136": "resolved",
+  "06_josue/0138/agent_differ/8e6ca753": "resolved",
+  "06_josue/0138/agent_differ/a197bd65": "resolved",
+  "06_josue/0138/ocr_word/70228565": "false_positive",
   "06_josue/0139/ocr_italic/3a173c9d": "resolved",
   "06_josue/0139/ocr_italic/d22a95a3": "resolved",
   "06_josue/0139/ocr_italic/d50cb9f6": "resolved",
   "06_josue/0140/long_translation/33e93db6": "resolved",
   "06_josue/0141/ocr_italic/c6cb0a23": "resolved",
   "06_josue/0142/ocr_italic/5e129dde": "resolved",
+  "06_josue/0142/ocr_word/e10f7f88": "false_positive",
+  "06_josue/0143/agent_differ/bad0af9a": "resolved",
   "06_josue/0143/etc_for_et/3622d8a0": "resolved",
   "06_josue/0143/etc_for_et/9ac8407e": "resolved",
   "06_josue/0143/italic_seam/12441a6d": "resolved",
   "06_josue/0143/ocr_italic/34b2b257": "resolved",
   "06_josue/0143/ocr_italic/97258f57": "resolved",
+  "06_josue/0144/agent_differ/4b0324b7": "resolved",
+  "06_josue/0144/agent_differ/8ca7aaab": "resolved",
   "06_josue/0144/footnote_writeout/072f3209": "resolved",
   "06_josue/0144/footnote_writeout/63417575": "resolved",
   "06_josue/0144/ocr_italic/0bb3f7ae": "resolved",
@@ -843,27 +2968,36 @@
   "06_josue/0145/ocr_italic/63e3a233": "resolved",
   "06_josue/0145/seam_repeat/0144": "resolved",
   "06_josue/0146/etc_for_et/12eb0609": "resolved",
+  "06_josue/0146/lemma_unknown_word/ff8cc0f9": "false_positive",
   "06_josue/0146/ocr_italic/b7edb503": "resolved",
   "06_josue/0146/ocr_italic/d5bd345b": "resolved",
+  "06_josue/0147/lemma_unknown_word/a819fa26": "false_positive",
+  "06_josue/0147/lemma_unknown_word/cb5f2fc7": "resolved",
   "06_josue/0148/footnote_asterisk/815261d7": "resolved",
   "06_josue/0148/ocr_italic/30dd197a": "resolved",
   "06_josue/0148/ocr_italic/7cbf136a": "resolved",
   "06_josue/0148/ocr_italic/7f624e56": "resolved",
   "06_josue/0148/ocr_italic/7fb723fe": "resolved",
   "06_josue/0148/ocr_italic/dd94cdfc": "resolved",
+  "06_josue/0148/ocr_word/4c84b318": "false_positive",
   "06_josue/0149/hyphen_cut/3e69fc5c": "resolved",
   "06_josue/0150/hebrew_in_translation/82fc870c": "resolved",
   "06_josue/0150/ocr_italic/76088444": "resolved",
   "06_josue/0150/ocr_italic/d18565b7": "resolved",
   "06_josue/0150/ocr_italic/e0c96b3c": "resolved",
+  "06_josue/0150/ocr_word/501aa8d4": "false_positive",
+  "06_josue/0151/agent_differ/4f348c4d": "resolved",
   "06_josue/0151/footnote_writeout/88883cf0": "resolved",
   "06_josue/0151/ocr_italic/f774e962": "resolved",
   "06_josue/0151/seam_repeat/0150": "resolved",
   "06_josue/0153/ocr_gap/8f831816": "resolved",
   "06_josue/0153/ocr_italic/fd01ec28": "false_positive",
   "06_josue/0154/footnote_asterisk/815261d7": "resolved",
+  "06_josue/0155/ocr_word/964d53f9": "false_positive",
   "06_josue/0156/period_seam/d8f4d784": "resolved",
+  "06_josue/0157/agent_differ/aca18a23": "resolved",
   "06_josue/0157/ocr_italic/ba3dbabb": "false_positive",
+  "06_josue/0158/agent_differ/7fd0cb5b": "resolved",
   "06_josue/0158/footnote_no_period/3859b839": "resolved",
   "06_josue/0158/footnote_no_period/b731da49": "resolved",
   "06_josue/0158/footnote_writeout/89ca6c59": "resolved",
@@ -876,57 +3010,91 @@
   "06_josue/0159/ocr_italic/6cd3406a": "resolved",
   "06_josue/0159/ocr_italic/98de3064": "resolved",
   "06_josue/0159/ocr_italic/f37c8cf7": "resolved",
+  "06_josue/0159/ocr_word/a4997557": "false_positive",
   "06_josue/0159/period_seam/e2a17c98": "resolved",
   "06_josue/0159/verse_no_punct/077b6a62": "false_positive",
+  "06_josue/0160/agent_differ/8778a455": "resolved",
   "06_josue/0160/ocr_italic/364fed8a": "resolved",
   "06_josue/0160/ocr_italic/cfc4ca23": "resolved",
+  "06_josue/0161/agent_held/fc0492fa": "resolved",
   "06_josue/0161/ocr_italic/4957a499": "resolved",
+  "06_josue/0162/lemma_unknown_word/4b52591a": "resolved",
   "06_josue/0163/ocr_italic/20192003": "resolved",
   "06_josue/0164/ocr_italic/7a2ee384": "resolved",
   "06_josue/0166/ocr_italic/7dc0297e": "resolved",
   "06_josue/0166/ocr_italic/b0c0addf": "resolved",
+  "06_josue/0166/ocr_word/612b3b8d": "false_positive",
   "06_josue/0167/ocr_italic/712ab668": "resolved",
   "06_josue/0167/ocr_italic/75111f6d": "resolved",
   "06_josue/0167/seam_repeat/0166": "resolved",
   "06_josue/0168/ocr_italic/410a4261": "false_positive",
+  "06_josue/0170/first_no_lemma/d4ecef79": "false_positive",
   "06_josue/0170/ocr_italic/067c51c5": "resolved",
   "06_josue/0170/ocr_italic/1e212431": "resolved",
   "06_josue/0171/ocr_italic/9460318c": "resolved",
   "06_josue/0172/ocr_italic/10c0f0cb": "resolved",
+  "06_josue/0173/agent_differ/1c71e922": "resolved",
   "06_josue/0173/footnote_no_period/be4190ec": "resolved",
+  "06_josue/0173/lemma_unknown_word/4644fd0b": "false_positive",
   "06_josue/0173/ocr_italic/af62f72d": "resolved",
+  "06_josue/0173/ocr_word/11ec72ec": "false_positive",
   "06_josue/0173/stray_underscore/d3394681": "resolved",
   "06_josue/0173/verse_no_punct/381d8870": "false_positive",
   "06_josue/0173/verse_no_punct/97ea7c81": "false_positive",
+  "06_josue/0174/lemma_unknown_word/cefd5a04": "false_positive",
   "06_josue/0174/missing_french/793d9ac7": "resolved",
   "06_josue/0174/ocr_italic/40811469": "resolved",
+  "06_josue/0174/ref_unsure/169e415a": "resolved",
   "06_josue/0175/italic_seam/2f7f331c": "resolved",
   "06_josue/0175/missing_footnote/28176d55": "resolved",
   "06_josue/0175/verse_no_punct/4aecc646": "false_positive",
   "06_josue/0175/verse_no_punct/ba9ed38e": "false_positive",
+  "06_josue/0176/agent_differ/175d6025": "resolved",
+  "06_josue/0176/agent_differ/c21f610b": "resolved",
+  "06_josue/0176/ocr_word/dd5c68bd": "false_positive",
   "06_josue/0176/period_seam/2461cbd5": "resolved",
+  "06_josue/0178/agent_differ/09687f41": "resolved",
+  "06_josue/0178/agent_differ/212e81bb": "resolved",
+  "06_josue/0178/agent_differ/62418784": "resolved",
+  "06_josue/0178/agent_differ/6582abbb": "resolved",
+  "06_josue/0178/agent_differ/dbf4a8af": "resolved",
+  "06_josue/0178/agent_differ/ee259cf2": "resolved",
+  "06_josue/0178/first_no_lemma/05982760": "false_positive",
   "06_josue/0178/ocr_italic/23583bf4": "resolved",
   "06_josue/0178/ocr_italic/b7cdd326": "resolved",
+  "06_josue/0178/ocr_word/9304d709": "false_positive",
+  "06_josue/0179/agent_differ/907f9940": "resolved",
+  "06_josue/0179/agent_differ/c8a02e20": "resolved",
+  "06_josue/0179/first_no_lemma/a9881cdb": "false_positive",
   "06_josue/0179/footnote_writeout/40405bd5": "resolved",
+  "06_josue/0179/ocr_unscanned/4793d18a": "false_positive",
   "06_josue/0180/missing_footnote/28176d55": "resolved",
   "06_josue/0180/ocr_italic/8ef749c4": "resolved",
+  "06_josue/0181/agent_differ/6802ac59": "resolved",
   "06_josue/0181/seam_missing/0180": "resolved",
+  "06_josue/0182/agent_differ/7ed19aa5": "resolved",
   "06_josue/0182/ocr_italic/bdf932a4": "resolved",
   "06_josue/0182/ocr_italic/f11efdab": "resolved",
   "06_josue/0182/ocr_italic/faed6386": "resolved",
+  "06_josue/0182/ocr_word/04abda51": "false_positive",
+  "06_josue/0183/lemma_unknown_word/3a745201": "false_positive",
   "06_josue/0183/ocr_italic/f0158fe3": "resolved",
+  "06_josue/0184/agent_differ/d3e9f763": "resolved",
+  "06_josue/0184/footnote_no_period/e4f7d325": "false_positive",
   "06_josue/0184/footnote_writeout/08800a98": "resolved",
   "06_josue/0184/footnote_writeout/2623e9b8": "resolved",
   "06_josue/0184/ocr_italic/1a2112cc": "resolved",
   "06_josue/0184/ocr_italic/36432dce": "resolved",
   "06_josue/0184/ocr_italic/5851054a": "resolved",
   "06_josue/0184/ocr_italic/705fe1c6": "resolved",
+  "06_josue/0185/agent_differ/6a954d1e": "resolved",
   "06_josue/0185/ocr_italic/7c262618": "resolved",
   "06_josue/0185/ocr_italic/9b76a644": "resolved",
   "06_josue/0185/ocr_italic/ce67944f": "resolved",
   "06_josue/0185/ocr_italic/d305184d": "resolved",
   "06_josue/0185/ocr_italic/e9795592": "resolved",
   "06_josue/0186/ocr_italic/f5f84445": "resolved",
+  "06_josue/0186/ocr_word/79c9f38a": "false_positive",
   "06_josue/0187/hyphen_cut/be29e8d1": "resolved",
   "06_josue/0187/ocr_italic/4066bf24": "resolved",
   "06_josue/0187/ocr_italic/fb031d46": "resolved",
@@ -934,14 +3102,21 @@
   "06_josue/0188/ocr_italic/7de63fc7": "resolved",
   "06_josue/0188/ocr_italic/900244bf": "resolved",
   "06_josue/0188/ocr_italic/f1cbf6c9": "resolved",
+  "06_josue/0189/agent_differ/27ddbfc3": "resolved",
+  "06_josue/0189/agent_differ/55e220c2": "resolved",
   "06_josue/0190/ocr_italic/d1000ac3": "resolved",
   "06_josue/0190/ocr_italic/f8d7be4c": "resolved",
+  "06_josue/0191/ocr_word/f50ed03a": "false_positive",
   "06_josue/0192/caps_in_commentary/45868972": "resolved",
   "06_josue/0192/ocr_italic/d4d3581e": "resolved",
   "06_josue/0192/translation_no_punct/2a45e939": "resolved",
   "06_josue/0192/translation_no_punct/9520251d": "resolved",
+  "06_josue/0193/lemma_unknown_word/5e91f6ae": "false_positive",
   "06_josue/0193/no_translation/1e01278e": "resolved",
   "06_josue/0193/seam_repeat/0192": "resolved",
+  "06_josue/0194/agent_differ/09d2816e": "resolved",
+  "06_josue/0194/agent_differ/f3a9ebd3": "resolved",
+  "06_josue/0194/lemma_unknown_word/64f30615": "false_positive",
   "06_josue/0194/ocr_italic/68facd9e": "resolved",
   "06_josue/0194/ocr_italic/70315515": "resolved",
   "06_josue/0194/ocr_italic/891ed813": "resolved",
@@ -955,6 +3130,7 @@
   "06_josue/0197/ocr_italic/1771e405": "resolved",
   "06_josue/0197/ocr_italic/d52aa4d8": "false_positive",
   "06_josue/0197/ocr_italic/f4c5cab0": "resolved",
+  "06_josue/0198/lemma_unknown_word/eff42d6c": "resolved",
   "06_josue/0198/missing_footnote/28176d55": "resolved",
   "06_josue/0198/missing_footnote/575243f0": "resolved",
   "06_josue/0198/ocr_italic/76b10505": "resolved",
@@ -964,22 +3140,29 @@
   "06_josue/0198/ocr_italic/f3598b71": "resolved",
   "06_josue/0198/ocr_italic/fc02e43c": "resolved",
   "06_josue/0199/empty_commentary/32241694": "resolved",
+  "06_josue/0199/footnote_asterisk/a2b05bbb": "resolved",
+  "06_josue/0199/footnote_no_period/059e737b": "false_positive",
   "06_josue/0199/footnote_no_period/e03f230e": "resolved",
   "06_josue/0199/lemma_no_punct/58bfcb0a": "resolved",
   "06_josue/0199/no_lemma/8a25e720": "resolved",
   "06_josue/0199/ocr_italic/ad1f1b08": "resolved",
   "06_josue/0199/ocr_italic/c9599bca": "resolved",
   "06_josue/0199/ocr_word/9bee2f47": "resolved",
+  "06_josue/0200/agent_differ/10263bc6": "resolved",
   "06_josue/0200/ocr_italic/2a665efc": "false_positive",
   "06_josue/0200/ocr_italic/ad8cb7d0": "resolved",
   "06_josue/0200/ocr_italic/bf193830": "resolved",
   "06_josue/0200/ocr_italic/edb27572": "resolved",
   "06_josue/0201/ocr_italic/ada20f82": "resolved",
+  "06_josue/0202/agent_differ/8a2e5eda": "resolved",
+  "06_josue/0203/lemma_unknown_word/7a4f84d7": "resolved",
   "06_josue/0203/ocr_italic/0f338dda": "resolved",
   "06_josue/0203/ocr_italic/3f98dbb0": "resolved",
   "06_josue/0203/ocr_italic/47fbbf97": "resolved",
   "06_josue/0203/ocr_italic/c58eb1ad": "resolved",
+  "06_josue/0204/agent_differ/35fb17ed": "resolved",
   "06_josue/0204/chapter_ref/81a53253": "resolved",
+  "06_josue/0204/ocr_gap/77b09dfc": "false_positive",
   "06_josue/0204/ocr_italic/3edf8627": "resolved",
   "06_josue/0204/ocr_italic/b2404bbc": "resolved",
   "06_josue/0205/ocr_italic/31141970": "resolved",
@@ -987,50 +3170,69 @@
   "06_josue/0205/ocr_italic/b84d8a9e": "resolved",
   "06_josue/0205/ocr_italic/f2940947": "resolved",
   "06_josue/0206/footnote_asterisk/b6d8c2be": "resolved",
+  "06_josue/0207/agent_differ/1772a5c1": "resolved",
+  "06_josue/0207/ocr_gap/30c3542a": "false_positive",
   "06_josue/0207/ocr_italic/0d9360ac": "resolved",
   "06_josue/0208/ocr_italic/16526d0c": "resolved",
+  "06_josue/0209/agent_differ/acc76eb3": "resolved",
   "06_josue/0209/ocr_gap/1ee2e0e6": "resolved",
   "06_josue/0209/ocr_italic/8c4879fa": "resolved",
   "06_josue/0209/ocr_word/fc97b85c": "resolved",
   "06_josue/0209/seam_repeat/0208": "resolved",
+  "06_josue/0210/agent_differ/38eed2a9": "resolved",
+  "06_josue/0210/ocr_gap/7854a8c5": "false_positive",
   "06_josue/0210/ocr_italic/08008573": "resolved",
   "06_josue/0211/ocr_italic/c564ba3f": "false_positive",
   "06_josue/0212/ocr_italic/dd8e99ee": "resolved",
   "06_josue/0212/seam_missing/0211": "resolved",
   "06_josue/0213/ocr_italic/2ee97469": "false_positive",
+  "06_josue/0214/agent_differ/c51ddec2": "resolved",
   "06_josue/0214/long_translation/fdc0e3ac": "resolved",
+  "06_josue/0214/no_translation/9257de23": "false_positive",
   "06_josue/0214/ocr_italic/4c1fd4c1": "resolved",
   "06_josue/0214/ocr_italic/d7d2ba5b": "resolved",
   "06_josue/0215/long_translation/b55cf66b": "resolved",
   "06_josue/0215/ocr_italic/59484405": "resolved",
   "06_josue/0216/ocr_italic/2dda1c62": "resolved",
   "06_josue/0216/ocr_italic/d45a536b": "resolved",
+  "06_josue/0217/agent_differ/7682f6ca": "resolved",
+  "06_josue/0217/no_translation/a3cc2833": "false_positive",
   "06_josue/0217/ocr_italic/6bce2d07": "resolved",
   "06_josue/0217/ocr_italic/9f4e44cc": "resolved",
   "06_josue/0217/ocr_italic/ba8b696c": "resolved",
   "06_josue/0217/ocr_italic/d4de20cd": "resolved",
+  "06_josue/0217/ocr_word/e5053cd3": "false_positive",
   "06_josue/0218/missing_footnote/575243f0": "resolved",
   "06_josue/0218/ocr_italic/ff98a472": "resolved",
+  "06_josue/0219/lemma_unknown_word/dbdad162": "false_positive",
   "06_josue/0219/no_lemma/41607254": "resolved",
   "06_josue/0219/ref_order/a4e3a760": "resolved",
+  "06_josue/0220/agent_differ/241eba25": "resolved",
+  "06_josue/0220/lemma_unknown_word/cf4294f3": "false_positive",
+  "06_josue/0221/agent_differ/fdf5885f": "resolved",
   "06_josue/0221/ocr_italic/292684c5": "resolved",
   "06_josue/0221/ocr_italic/4e949c6d": "resolved",
   "06_josue/0221/ocr_italic/6f2ba48e": "resolved",
   "06_josue/0221/ocr_italic/aca7e3b6": "resolved",
+  "06_josue/0222/lemma_unknown_word/c083a770": "false_positive",
   "06_josue/0222/ocr_italic/8b1e9680": "resolved",
+  "06_josue/0223/agent_differ/7efb4074": "resolved",
   "06_josue/0223/long_translation/7fdfa8d2": "resolved",
   "06_josue/0223/ocr_italic/d7268db1": "resolved",
   "06_josue/0224/italic_seam/0d7ccb1e": "resolved",
+  "06_josue/0224/lemma_unknown_word/8dd2b041": "false_positive",
   "06_josue/0224/ocr_italic/27e19609": "resolved",
   "06_josue/0225/no_translation/05cc45f2": "resolved",
   "06_josue/0225/ocr_gap/02e75fd1": "resolved",
   "06_josue/0225/ocr_italic/8b9b1e84": "resolved",
   "06_josue/0225/ocr_italic/a89198c8": "resolved",
+  "06_josue/0226/lemma_unknown_word/3328dc7b": "false_positive",
   "06_josue/0226/no_translation/06f383ac": "resolved",
   "06_josue/0226/no_translation/20c31d12": "resolved",
   "06_josue/0226/no_translation/bb92a0ad": "resolved",
   "06_josue/0226/ocr_italic/3629b0ee": "resolved",
   "06_josue/0226/translation_no_punct/4272d78f": "false_positive",
+  "06_josue/0227/ocr_gap/c0bc685f": "false_positive",
   "06_josue/0227/ocr_italic/0175223e": "false_positive",
   "06_josue/0227/ocr_italic/0982943e": "resolved",
   "06_josue/0227/ocr_italic/214eacf0": "false_positive",
@@ -1041,7 +3243,10 @@
   "06_josue/0227/ocr_italic/e998ac74": "resolved",
   "06_josue/0227/period_seam/e7ca6572": "resolved",
   "06_josue/0227/seam_missing/0226": "resolved",
+  "06_josue/0228/agent_differ/04886725": "resolved",
+  "06_josue/0228/lemma_unknown_word/505c0683": "false_positive",
   "06_josue/0228/ocr_italic/22a7bc73": "false_positive",
+  "06_josue/0229/no_translation/36fdd385": "false_positive",
   "06_josue/0229/ocr_gap/f17e9d7d": "resolved",
   "06_josue/0229/ocr_italic/03bd397a": "resolved",
   "06_josue/0229/ocr_italic/2e982d0f": "false_positive",
@@ -1050,25 +3255,40 @@
   "06_josue/0229/ocr_italic/fca2049f": "resolved",
   "06_josue/0229/seam_repeat/0228": "resolved",
   "06_josue/0230/footnote_writeout/9cdc0122": "resolved",
+  "06_josue/0230/lemma_unknown_word/badba7ac": "false_positive",
   "06_josue/0230/lowercase_lemma/9d4e9e4a": "false_positive",
   "06_josue/0230/lowercase_lemma/e7c57c28": "resolved",
   "06_josue/0230/no_translation/49458f0b": "false_positive",
   "06_josue/0230/ocr_italic/2db07bd9": "resolved",
   "06_josue/0230/ocr_italic/4900fdf3": "resolved",
   "06_josue/0231/lemma_no_punct/374a7725": "resolved",
+  "06_josue/0231/lemma_unknown_word/19b09b93": "false_positive",
   "06_josue/0231/lowercase_lemma/1b88a591": "resolved",
   "06_josue/0231/lowercase_lemma/36742aa5": "resolved",
   "06_josue/0231/no_translation/1a3ff667": "false_positive",
+  "06_josue/0231/no_translation/e1cbeb21": "false_positive",
+  "06_josue/0232/agent_differ/21cb4b51": "resolved",
+  "06_josue/0232/agent_differ/8179d5cf": "resolved",
+  "06_josue/0232/ocr_gap/b1db0331": "false_positive",
   "06_josue/0232/ocr_italic/7b36b8c0": "resolved",
+  "06_josue/0232/ocr_word/cc4bbf42": "false_positive",
   "06_josue/0233/hyphen_cut/34f34b08": "resolved",
+  "06_josue/0233/lemma_unknown_word/038f6f5c": "false_positive",
   "06_josue/0233/ocr_italic/1f10bc54": "resolved",
   "06_josue/0233/seam_missing/0232": "resolved",
+  "06_josue/0234/lemma_unknown_word/9ba3880b": "false_positive",
+  "06_josue/0234/lemma_unknown_word/dc7f4e4b": "false_positive",
   "06_josue/0234/ocr_italic/194743de": "resolved",
   "06_josue/0234/ocr_italic/b137de93": "resolved",
   "06_josue/0234/ocr_italic/c869fb1f": "resolved",
   "06_josue/0234/ocr_italic/c89a0468": "resolved",
+  "06_josue/0235/lemma_unknown_word/7368f147": "false_positive",
+  "06_josue/0235/ocr_gap/37eb9a76": "false_positive",
   "06_josue/0235/ocr_italic/4ac4dcf8": "resolved",
   "06_josue/0235/verse_no_punct/815ec25c": "false_positive",
+  "06_josue/0236/agent_differ/df5fa8e0": "resolved",
+  "06_josue/0236/lemma_unknown_word/153e7b42": "false_positive",
+  "06_josue/0236/lemma_unknown_word/795c7d18": "false_positive",
   "06_josue/0236/missing_footnote/575243f0": "resolved",
   "06_josue/0236/ocr_italic/24eea54f": "resolved",
   "06_josue/0236/ocr_italic/2d1318e2": "resolved",
@@ -1080,21 +3300,39 @@
   "06_josue/0237/broken_marker/2b6b74a9": "resolved",
   "06_josue/0237/lowercase_lemma/5d8b2f8f": "resolved",
   "06_josue/0237/lowercase_lemma/bf518743": "resolved",
+  "06_josue/0237/no_translation/043c7d3c": "false_positive",
+  "06_josue/0237/no_translation/da352617": "false_positive",
+  "06_josue/0237/no_translation/f3f683d9": "false_positive",
+  "06_josue/0237/no_translation/f83dad61": "false_positive",
+  "06_josue/0237/ocr_gap/cbb2ee8a": "false_positive",
   "06_josue/0237/verse_no_punct/54681f2e": "resolved",
   "06_josue/0238/footnote_asterisk/662559ec": "resolved",
   "06_josue/0238/lowercase_lemma/51348a76": "resolved",
   "06_josue/0238/lowercase_lemma/7b998854": "resolved",
   "06_josue/0238/lowercase_lemma/909f5875": "resolved",
+  "06_josue/0238/no_translation/24d3b853": "false_positive",
+  "06_josue/0238/no_translation/81910232": "false_positive",
+  "06_josue/0238/no_translation/95226968": "false_positive",
+  "06_josue/0238/no_translation/a6a5991f": "false_positive",
   "06_josue/0238/ocr_italic/039ea8c3": "resolved",
   "06_josue/0238/ocr_italic/6c259643": "resolved",
   "06_josue/0238/ocr_italic/d1172949": "false_positive",
+  "06_josue/0239/no_translation/27b82729": "false_positive",
+  "06_josue/0239/no_translation/28230620": "false_positive",
+  "06_josue/0239/no_translation/76b6e250": "false_positive",
+  "06_josue/0239/no_translation/7d401a1f": "false_positive",
   "06_josue/0239/no_translation/7f0c489f": "resolved",
+  "06_josue/0240/agent_differ/e30ad70e": "resolved",
   "06_josue/0240/ocr_italic/0452b199": "resolved",
   "06_josue/0240/ocr_italic/1c50d36a": "resolved",
   "06_josue/0240/ocr_italic/5756fe63": "resolved",
   "06_josue/0240/ocr_italic/79433ba2": "resolved",
   "06_josue/0240/verse_mismatch/edc7cf03": "resolved",
   "06_josue/0241/footnote_writeout/7ce46528": "resolved",
+  "06_josue/0241/no_translation/f7b7a334": "false_positive",
+  "06_josue/0243/agent_differ/b39c98ea": "resolved",
+  "06_josue/0243/agent_differ/da542dca": "resolved",
+  "06_josue/0243/lemma_unknown_word/b4506f59": "false_positive",
   "06_josue/0243/ocr_italic/10260e2d": "resolved",
   "06_josue/0243/ocr_italic/7f5a8692": "resolved",
   "06_josue/0243/ocr_italic/b658c5ec": "resolved",
@@ -1110,44 +3348,79 @@
   "06_josue/0246/ocr_italic/4bdc64d1": "resolved",
   "06_josue/0246/ocr_italic/97c4e6a9": "resolved",
   "06_josue/0246/ref_order/5b93343d": "resolved",
+  "06_josue/0247/first_no_lemma/d2ba50fd": "false_positive",
+  "06_josue/0247/footnote_asterisk/7ab504db": "false_positive",
+  "06_josue/0247/lemma_unknown_word/182dc807": "false_positive",
   "06_josue/0247/ocr_italic/cb8ebb75": "resolved",
+  "06_josue/0248/lemma_unknown_word/0a4528d0": "false_positive",
+  "06_josue/0248/lemma_unknown_word/63a29997": "false_positive",
   "06_josue/0248/ocr_italic/841e446a": "resolved",
   "06_josue/0248/seam_repeat/0247": "resolved",
+  "06_josue/0249/first_no_lemma/4fed3011": "false_positive",
   "06_josue/0249/ocr_italic/a55ca5ff": "resolved",
   "06_josue/0249/ocr_italic/ecdda155": "resolved",
   "06_josue/0249/period_seam/34ca498f": "resolved",
+  "06_josue/0250/lemma_unknown_word/db626d96": "false_positive",
   "06_josue/0250/ocr_italic/dea1f398": "resolved",
+  "06_josue/0251/lemma_unknown_word/61ba6d81": "false_positive",
   "06_josue/0251/no_translation/0ff624a1": "false_positive",
+  "06_josue/0251/no_translation/3dbf1817": "false_positive",
   "06_josue/0251/no_translation/e38e8faa": "false_positive",
+  "06_josue/0251/ocr_gap/5859e591": "false_positive",
   "06_josue/0251/ocr_italic/6348ff6e": "resolved",
   "06_josue/0251/ocr_italic/9aabed2d": "resolved",
   "06_josue/0251/ocr_italic/e2eb364a": "resolved",
   "06_josue/0252/lemma_no_punct/46df2635": "resolved",
+  "06_josue/0252/lemma_unknown_word/252adb85": "false_positive",
+  "06_josue/0252/lemma_unknown_word/39aa1a03": "false_positive",
+  "06_josue/0252/lemma_unknown_word/56c9239d": "false_positive",
+  "06_josue/0252/lemma_unknown_word/91169f4c": "false_positive",
+  "06_josue/0252/lemma_unknown_word/adf40f15": "false_positive",
+  "06_josue/0252/lemma_unknown_word/cc339719": "false_positive",
   "06_josue/0252/no_lemma/76c63c39": "resolved",
   "06_josue/0252/no_lemma/d606d417": "resolved",
+  "06_josue/0252/no_translation/146f1def": "false_positive",
+  "06_josue/0252/no_translation/2df147ed": "false_positive",
+  "06_josue/0252/no_translation/8967d39b": "false_positive",
+  "06_josue/0252/no_translation/a5c613b9": "false_positive",
+  "06_josue/0252/no_translation/c3d0f8f9": "false_positive",
+  "06_josue/0252/no_translation/f52c2381": "false_positive",
+  "06_josue/0253/lemma_unknown_word/56c17476": "false_positive",
   "06_josue/0253/seam_repeat/0252": "resolved",
   "06_josue/0254/ocr_italic/604da80a": "resolved",
   "06_josue/0254/ocr_italic/f59eb6a9": "resolved",
+  "06_josue/0255/lemma_unknown_word/d0204562": "false_positive",
   "06_josue/0255/lowercase_lemma/670cf6c9": "false_positive",
+  "06_josue/0255/no_translation/0cdf549c": "false_positive",
+  "06_josue/0255/no_translation/4209e632": "false_positive",
   "06_josue/0255/no_translation/a4465403": "resolved",
   "06_josue/0255/no_translation/b41565ad": "false_positive",
+  "06_josue/0255/no_translation/e6fb149d": "false_positive",
   "06_josue/0256/hyphen_cut/2c2ec72c": "resolved",
+  "06_josue/0256/lemma_unknown_word/f2a9d0f8": "false_positive",
+  "06_josue/0256/no_translation/4064c046": "false_positive",
+  "06_josue/0256/no_translation/442cfc79": "false_positive",
   "06_josue/0256/ocr_italic/00d27fac": "resolved",
   "06_josue/0256/ocr_italic/00fd3a10": "resolved",
   "06_josue/0256/ocr_italic/0bc1575b": "resolved",
   "06_josue/0256/ocr_italic/783a8944": "resolved",
   "06_josue/0256/ocr_italic/8a6fc53d": "resolved",
+  "06_josue/0257/agent_differ/360bda4a": "resolved",
   "06_josue/0257/ocr_italic/87092248": "resolved",
   "06_josue/0257/ocr_italic/87cf1805": "false_positive",
   "06_josue/0258/hebrew_in_translation/43e01207": "resolved",
   "06_josue/0258/ocr_italic/4f511f47": "resolved",
+  "06_josue/0258/ocr_word/36ee847c": "false_positive",
+  "06_josue/0259/lemma_unknown_word/eec6d275": "resolved",
   "06_josue/0259/missing_verse/379f3fc4": "resolved",
   "06_josue/0259/ocr_italic/05c41490": "resolved",
   "06_josue/0259/ocr_italic/6e4ee99e": "resolved",
   "06_josue/0259/ocr_italic/70581c90": "resolved",
   "06_josue/0259/ocr_italic/96388cd9": "resolved",
   "06_josue/0260/ocr_italic/7d001198": "resolved",
+  "06_josue/0261/agent_differ/3d281ce4": "resolved",
   "06_josue/0261/ocr_italic/09e517a1": "resolved",
+  "06_josue/0262/lemma_unknown_word/ab6fe133": "false_positive",
   "06_josue/0262/ocr_italic/315d1b56": "resolved",
   "06_josue/0262/ocr_italic/ee28c18d": "resolved",
   "06_josue/0262/ocr_italic/fa7c9334": "resolved",
@@ -1157,11 +3430,14 @@
   "06_josue/0264/long_translation/a7859057": "resolved",
   "06_josue/0264/ocr_italic/21fdd4aa": "false_positive",
   "06_josue/0264/ocr_italic/8beeedf0": "resolved",
+  "06_josue/0265/first_no_lemma/afe93ebb": "false_positive",
   "06_josue/0265/ocr_italic/47628c44": "resolved",
   "06_josue/0265/ocr_italic/8d1840c0": "resolved",
   "06_josue/0266/hebrew_in_translation/9c39437e": "resolved",
+  "06_josue/0266/lemma_unknown_word/d16e91c9": "false_positive",
   "06_josue/0266/ocr_italic/6954b946": "resolved",
   "06_josue/0266/ocr_italic/fe56173b": "resolved",
+  "06_josue/0266/ocr_word/98c34f7b": "false_positive",
   "06_josue/0267/ocr_italic/1fdc316c": "resolved",
   "06_josue/0267/ocr_italic/407fd5a3": "resolved",
   "06_josue/0267/ocr_italic/4b11deb4": "resolved",
@@ -1172,16 +3448,21 @@
   "06_josue/0268/ocr_italic/07a1411d": "resolved",
   "06_josue/0268/ocr_italic/ca6c06e7": "resolved",
   "06_josue/0269/ocr_italic/a3dbb512": "resolved",
+  "06_josue/0270/agent_differ/1a3902a1": "resolved",
+  "06_josue/0270/agent_differ/64a5bc62": "resolved",
   "06_josue/0270/ocr_italic/0c758b43": "resolved",
   "06_josue/0270/ocr_italic/1d6a0e3d": "false_positive",
   "06_josue/0270/ocr_italic/61795c77": "resolved",
   "06_josue/0270/ocr_italic/6fb379a9": "resolved",
   "06_josue/0270/ocr_italic/b33b8dc8": "resolved",
   "06_josue/0271/hebrew_in_translation/645bc6a0": "resolved",
+  "06_josue/0271/lemma_unknown_word/e21c3433": "false_positive",
+  "06_josue/0271/lemma_unknown_word/fb23ea1c": "false_positive",
   "06_josue/0271/long_translation/23d4d52b": "resolved",
   "06_josue/0271/long_translation/5698d1b3": "resolved",
   "06_josue/0271/long_translation/d72fd354": "resolved",
   "06_josue/0271/long_translation/d900108a": "resolved",
+  "06_josue/0271/no_translation/c972c184": "false_positive",
   "06_josue/0271/ocr_gap/59ffb44d": "resolved",
   "06_josue/0271/ocr_italic/239bd09a": "resolved",
   "06_josue/0271/ocr_italic/4bac602d": "resolved",
@@ -1198,44 +3479,71 @@
   "06_josue/0272/ocr_italic/80211268": "resolved",
   "06_josue/0272/ocr_italic/e169a163": "resolved",
   "06_josue/0272/ocr_italic/f9c2c579": "resolved",
+  "06_josue/0273/agent_differ/cf845ff3": "resolved",
   "06_josue/0273/footnote_asterisk/662559ec": "resolved",
   "06_josue/0273/long_translation/14cf43c9": "resolved",
+  "06_josue/0273/ocr_gap/7253287b": "false_positive",
   "06_josue/0274/footnote_asterisk/7ab504db": "resolved",
   "06_josue/0274/ocr_italic/2dc5bebb": "false_positive",
   "06_josue/0274/ocr_italic/3baa00e4": "resolved",
   "06_josue/0274/ocr_italic/4b76cc2e": "false_positive",
+  "06_josue/0275/lemma_unknown_word/4595bc7e": "false_positive",
+  "06_josue/0275/lemma_unknown_word/a2ff3482": "false_positive",
   "06_josue/0275/ocr_gap/35d5bc5c": "resolved",
   "06_josue/0275/ocr_italic/174b0237": "resolved",
   "06_josue/0275/ocr_italic/9487cb2b": "resolved",
   "06_josue/0275/ocr_italic/9825bd2d": "resolved",
   "06_josue/0275/ocr_italic/dd5b6f9a": "resolved",
+  "06_josue/0275/ocr_word/7458b75d": "false_positive",
   "06_josue/0275/ocr_word/dc1dd863": "resolved",
+  "06_josue/0276/lemma_unknown_word/53e1e3e0": "false_positive",
+  "06_josue/0276/lemma_unknown_word/ce8f2302": "false_positive",
   "06_josue/0276/no_translation/75b381c1": "false_positive",
   "06_josue/0276/no_translation/8752de35": "false_positive",
   "06_josue/0276/no_translation/dad5be05": "false_positive",
   "06_josue/0276/ocr_italic/13e4085e": "resolved",
   "06_josue/0276/ocr_italic/9d8140ca": "resolved",
   "06_josue/0276/ocr_italic/b0e08b32": "resolved",
+  "06_josue/0277/ocr_word/9bba560e": "false_positive",
+  "06_josue/0278/agent_differ/a1ed57fd": "resolved",
   "06_josue/0278/italic_seam/fa58c986": "resolved",
   "06_josue/0278/missing_verse/f7ccd18a": "resolved",
   "06_josue/0278/ocr_italic/24a2a28a": "resolved",
+  "06_josue/0279/lemma_unknown_word/0a08d5e3": "false_positive",
   "06_josue/0279/missing_footnote/f0c68a41": "resolved",
   "06_josue/0279/ocr_italic/203bf1a6": "resolved",
   "06_josue/0279/ocr_italic/4f8146e8": "resolved",
+  "06_josue/0279/ocr_word/1ec2b630": "false_positive",
+  "06_josue/0280/agent_differ/64219d02": "resolved",
+  "06_josue/0280/agent_differ/70c4e04a": "resolved",
   "06_josue/0280/hebrew_in_translation/f1363f76": "resolved",
+  "06_josue/0280/lemma_unknown_word/7af3382a": "false_positive",
+  "06_josue/0280/ocr_gap/4a947db6": "false_positive",
   "06_josue/0280/ocr_italic/0fe2f44a": "resolved",
   "06_josue/0280/ocr_italic/7cdc7171": "resolved",
   "06_josue/0280/ocr_italic/aafebbda": "resolved",
   "06_josue/0280/ocr_italic/df4304d9": "resolved",
+  "06_josue/0280/ocr_word/b775f6aa": "false_positive",
   "06_josue/0280/seam_missing/0279": "resolved",
+  "06_josue/0281/agent_differ/36107320": "resolved",
+  "06_josue/0281/agent_differ/f6a4354a": "resolved",
   "06_josue/0281/chapter_ref/2d664410": "resolved",
+  "06_josue/0281/lemma_unknown_word/3d17d2ad": "resolved",
   "06_josue/0281/long_translation/1455c0ad": "resolved",
   "06_josue/0281/lowercase_lemma/4d23dc2a": "resolved",
   "06_josue/0281/missing_footnote/c97fe82f": "resolved",
+  "06_josue/0281/no_translation/a0e6851a": "false_positive",
+  "06_josue/0281/no_translation/e5e10f9f": "false_positive",
+  "06_josue/0281/ocr_gap/fb896d87": "false_positive",
   "06_josue/0281/seam_repeat/0280": "resolved",
+  "06_josue/0282/lemma_unknown_word/22c0694b": "false_positive",
   "06_josue/0282/lowercase_lemma/1a7bb3d2": "resolved",
   "06_josue/0282/lowercase_lemma/4c702ed8": "resolved",
+  "06_josue/0282/no_translation/06ebd254": "false_positive",
+  "06_josue/0282/no_translation/2f049939": "false_positive",
   "06_josue/0282/no_translation/81ae1380": "false_positive",
+  "06_josue/0282/no_translation/81dd8e03": "false_positive",
+  "06_josue/0282/no_translation/c522e8d6": "false_positive",
   "06_josue/0282/ocr_italic/36b7f73d": "resolved",
   "06_josue/0282/ocr_italic/4a736a01": "resolved",
   "06_josue/0282/ocr_italic/6c67c89a": "resolved",
@@ -1245,59 +3553,126 @@
   "06_josue/0283/long_translation/295ec9c6": "resolved",
   "06_josue/0283/long_translation/515cca78": "resolved",
   "06_josue/0283/long_translation/60f48944": "resolved",
+  "06_josue/0283/no_translation/5d234aff": "false_positive",
+  "06_josue/0283/no_translation/6140f62a": "false_positive",
+  "06_josue/0283/no_translation/76c16829": "false_positive",
+  "06_josue/0283/no_translation/8058ca6a": "false_positive",
+  "06_josue/0283/no_translation/c7f66edb": "false_positive",
   "06_josue/0283/ocr_italic/3f6ff408": "resolved",
   "06_josue/0283/ocr_italic/ce48eb98": "resolved",
+  "06_josue/0284/agent_differ/987a92e1": "resolved",
+  "06_josue/0284/lemma_unknown_word/75fac415": "false_positive",
+  "06_josue/0284/lemma_unknown_word/91d6c41a": "resolved",
   "06_josue/0284/lowercase_lemma/955bdf73": "resolved",
   "06_josue/0284/no_translation/2497bbba": "false_positive",
+  "06_josue/0284/no_translation/3bf97d8b": "false_positive",
   "06_josue/0285/lowercase_lemma/259bb988": "resolved",
   "06_josue/0285/lowercase_lemma/76d16d65": "resolved",
   "06_josue/0285/lowercase_lemma/e9961e70": "resolved",
+  "06_josue/0285/no_translation/082f44c1": "false_positive",
   "06_josue/0285/no_translation/3dbb2732": "false_positive",
+  "06_josue/0285/no_translation/42a4ad85": "false_positive",
+  "06_josue/0285/no_translation/4db5fad1": "false_positive",
+  "06_josue/0285/no_translation/86776528": "false_positive",
+  "06_josue/0285/no_translation/bbf33102": "false_positive",
+  "06_josue/0285/no_translation/d140e9d2": "false_positive",
   "06_josue/0285/ocr_gap/c548e5a3": "resolved",
   "06_josue/0285/ocr_italic/51230c37": "resolved",
   "06_josue/0285/ocr_italic/97cfa603": "resolved",
   "06_josue/0285/ocr_italic/d10c82ca": "resolved",
   "06_josue/0285/ocr_italic/d7918e25": "resolved",
   "06_josue/0285/verse_no_punct/67250820": "resolved",
+  "06_josue/0286/agent_differ/70e3bca8": "resolved",
+  "06_josue/0286/first_no_lemma/4666d4b1": "false_positive",
+  "06_josue/0286/lemma_unknown_word/007496e0": "false_positive",
+  "06_josue/0286/lemma_unknown_word/4aa06078": "false_positive",
   "06_josue/0286/lowercase_lemma/a58695a6": "resolved",
   "06_josue/0286/lowercase_lemma/f112f9c2": "resolved",
   "06_josue/0286/no_translation/0d1722c0": "false_positive",
+  "06_josue/0286/no_translation/12a266e6": "false_positive",
+  "06_josue/0286/no_translation/31ebaf11": "false_positive",
   "06_josue/0286/no_translation/521c9442": "false_positive",
+  "06_josue/0286/no_translation/65c08c51": "false_positive",
+  "06_josue/0286/no_translation/84319bc7": "false_positive",
+  "06_josue/0286/no_translation/a809288a": "false_positive",
   "06_josue/0286/no_translation/d0d1b843": "false_positive",
+  "06_josue/0286/no_translation/d195563b": "false_positive",
   "06_josue/0286/ocr_gap/5c5821a7": "resolved",
   "06_josue/0286/ocr_italic/ceeb4b37": "resolved",
+  "06_josue/0287/agent_differ/a4257e1e": "resolved",
   "06_josue/0287/footnote_writeout/a348d51f": "resolved",
+  "06_josue/0287/lemma_unknown_word/5b94f2c3": "false_positive",
+  "06_josue/0287/lemma_unknown_word/ac4226f4": "false_positive",
+  "06_josue/0287/lemma_unknown_word/d72fa196": "false_positive",
   "06_josue/0287/lowercase_lemma/bf091b9b": "resolved",
+  "06_josue/0287/no_translation/0e9a1e98": "false_positive",
   "06_josue/0287/no_translation/3864d9b3": "false_positive",
   "06_josue/0287/no_translation/3c778c10": "false_positive",
+  "06_josue/0287/no_translation/b139c15e": "false_positive",
   "06_josue/0287/no_translation/ba2626a7": "false_positive",
+  "06_josue/0287/no_translation/c4824130": "false_positive",
+  "06_josue/0287/no_translation/da9bcd6c": "false_positive",
   "06_josue/0287/ocr_italic/1e696d0c": "resolved",
   "06_josue/0287/stray_underscore/38b01ff9": "resolved",
   "06_josue/0287/stray_underscore/53b7c71b": "resolved",
+  "06_josue/0288/lemma_unknown_word/1115f5f9": "false_positive",
+  "06_josue/0288/lemma_unknown_word/9f595fae": "false_positive",
+  "06_josue/0288/lemma_unknown_word/c6d2d5a2": "false_positive",
   "06_josue/0288/lowercase_lemma/d1fc91e1": "resolved",
+  "06_josue/0288/no_translation/530e6d76": "false_positive",
+  "06_josue/0288/no_translation/859b7783": "false_positive",
+  "06_josue/0288/no_translation/8c5a60d9": "false_positive",
+  "06_josue/0288/no_translation/9ffabb3f": "false_positive",
+  "06_josue/0288/no_translation/ab568ff7": "false_positive",
+  "06_josue/0288/no_translation/b64cd5c8": "false_positive",
   "06_josue/0288/no_translation/bc2236fc": "false_positive",
   "06_josue/0288/ocr_italic/12454e9d": "resolved",
   "06_josue/0288/ocr_italic/33ce3250": "resolved",
+  "06_josue/0289/lemma_unknown_word/90ce9246": "false_positive",
+  "06_josue/0289/lemma_unknown_word/fc23ad2f": "false_positive",
   "06_josue/0289/lowercase_lemma/02ed1772": "resolved",
   "06_josue/0289/lowercase_lemma/06c759c9": "resolved",
   "06_josue/0289/lowercase_lemma/0df36322": "resolved",
   "06_josue/0289/lowercase_lemma/709e22cc": "resolved",
+  "06_josue/0289/no_translation/0de0b4bb": "false_positive",
   "06_josue/0289/no_translation/5a533319": "false_positive",
   "06_josue/0289/no_translation/5c6642d4": "false_positive",
+  "06_josue/0289/no_translation/62dd914d": "false_positive",
+  "06_josue/0289/no_translation/765ad9b3": "false_positive",
+  "06_josue/0289/no_translation/cb2ff2fc": "false_positive",
+  "06_josue/0289/no_translation/dac3b8a8": "false_positive",
+  "06_josue/0289/no_translation/ec952beb": "false_positive",
+  "06_josue/0289/no_translation/f67b6ad9": "false_positive",
   "06_josue/0289/ocr_italic/57fa9be8": "resolved",
+  "06_josue/0290/lemma_unknown_word/51f8ce01": "false_positive",
   "06_josue/0290/lowercase_translation/7376af2f": "resolved",
   "06_josue/0290/lowercase_translation/dbaf24b4": "resolved",
+  "06_josue/0290/no_translation/0cff7b7f": "false_positive",
+  "06_josue/0290/no_translation/0f1d670f": "false_positive",
+  "06_josue/0290/no_translation/0f2fdc6b": "false_positive",
+  "06_josue/0290/no_translation/72e0bb88": "false_positive",
+  "06_josue/0290/no_translation/cfb9f87a": "false_positive",
+  "06_josue/0290/ocr_gap/7e389ef9": "false_positive",
   "06_josue/0290/ocr_italic/43558919": "false_positive",
   "06_josue/0290/ocr_italic/4e780938": "resolved",
   "06_josue/0290/ref_order/a0bee723": "resolved",
   "06_josue/0290/ref_order/dc943969": "resolved",
   "06_josue/0290/ref_order/eb742e96": "resolved",
   "06_josue/0291/caps_in_commentary/0d6bac4a": "resolved",
+  "06_josue/0291/extra_footnotes/fcf4ac9b": "false_positive",
   "06_josue/0291/leading_call/5b531c6c": "resolved",
+  "06_josue/0291/lemma_unknown_word/e36fee34": "false_positive",
+  "06_josue/0291/no_translation/29ff6db4": "false_positive",
+  "06_josue/0291/no_translation/a5ed1cca": "false_positive",
   "06_josue/0291/no_translation/a7d8aa6e": "false_positive",
+  "06_josue/0291/no_translation/d1be29f3": "false_positive",
+  "06_josue/0292/agent_differ/f71524c3": "resolved",
   "06_josue/0292/no_translation/a94873e6": "false_positive",
+  "06_josue/0292/ocr_gap/f00134e9": "false_positive",
   "06_josue/0292/ocr_italic/7c8a66d4": "resolved",
   "06_josue/0292/ocr_italic/92a43140": "resolved",
+  "06_josue/0293/agent_held/33dbd28b": "resolved",
+  "06_josue/0293/first_no_lemma/984cc219": "false_positive",
   "06_josue/0293/ocr_italic/0103440c": "resolved",
   "06_josue/0293/ocr_italic/45c19ceb": "resolved",
   "06_josue/0293/ocr_italic/5436083d": "resolved",
@@ -1305,6 +3680,8 @@
   "06_josue/0293/ocr_italic/c7c3a670": "resolved",
   "06_josue/0293/ocr_italic/e18421d8": "resolved",
   "06_josue/0293/ocr_italic/ec6e104a": "resolved",
+  "06_josue/0293/ref_context/7bd18955": "resolved",
+  "06_josue/0294/agent_differ/d9ed1e47": "resolved",
   "06_josue/0294/ocr_italic/68b0bf29": "resolved",
   "06_josue/0294/ocr_italic/af5765a3": "resolved",
   "06_josue/0294/ocr_italic/b4e38113": "resolved",
@@ -1322,11 +3699,16 @@
   "06_josue/0297/chapter_vulgate/d0760c07": "resolved",
   "06_josue/0297/verse_mismatch/32bce62a": "resolved",
   "06_josue/0298/chapter_field/b68b0804": "resolved",
+  "06_josue/0298/lemma_unknown_word/b74b4dbd": "false_positive",
   "06_josue/0298/missing_verse/8d5365a6": "resolved",
   "06_josue/0298/ocr_italic/f83739b6": "resolved",
+  "06_josue/0299/agent_differ/4f882268": "resolved",
+  "06_josue/0299/lemma_unknown_word/29001c76": "false_positive",
   "06_josue/0299/ocr_italic/1c3c6d65": "resolved",
   "06_josue/0299/ocr_italic/ec2c7d5a": "resolved",
+  "06_josue/0299/ocr_word/0682f141": "false_positive",
   "06_josue/0300/footnote_writeout/b40d01c0": "resolved",
+  "06_josue/0300/lemma_unknown_word/06e376ba": "false_positive",
   "06_josue/0300/ocr_italic/aeb3cf37": "resolved",
   "06_josue/0300/ocr_italic/b03e55e7": "resolved",
   "06_josue/0301/footnote_writeout/fa522736": "resolved",
@@ -1340,6 +3722,7 @@
   "06_josue/0302/no_lemma/d439d0da": "resolved",
   "06_josue/0302/ocr_italic/62411f5d": "resolved",
   "06_josue/0302/seam_repeat/0301": "resolved",
+  "06_josue/0303/agent_differ/d431a023": "resolved",
   "06_josue/0303/hyphen_cut/3ec052e8": "resolved",
   "06_josue/0303/ocr_italic/ae20a625": "resolved",
   "06_josue/0304/lemma_no_punct/f6de9487": "resolved",
@@ -1355,73 +3738,127 @@
   "06_josue/0306/ocr_italic/efbbfecf": "resolved",
   "06_josue/0306/ocr_italic/fb545949": "resolved",
   "06_josue/0307/ocr_italic/98de1eb3": "resolved",
+  "06_josue/0308/agent_differ/b2b71100": "resolved",
+  "06_josue/0308/first_no_lemma/27162e31": "false_positive",
   "06_josue/0308/footnote_writeout/2a8cf1cc": "resolved",
+  "06_josue/0308/lemma_unknown_word/b30581b2": "false_positive",
+  "06_josue/0308/no_translation/b511dacb": "false_positive",
   "06_josue/0308/ocr_italic/6dec6413": "resolved",
   "06_josue/0309/lemma_no_punct/9a75235b": "resolved",
+  "06_josue/0309/lemma_unknown_word/1795262b": "resolved",
+  "06_josue/0309/lemma_unknown_word/90efa6a6": "resolved",
+  "06_josue/0309/lemma_unknown_word/d49c7db7": "resolved",
+  "06_josue/0309/no_translation/0f5260c3": "false_positive",
+  "06_josue/0309/no_translation/15704543": "false_positive",
+  "06_josue/0309/no_translation/7a01c2b0": "false_positive",
+  "06_josue/0309/no_translation/c50a751b": "false_positive",
+  "06_josue/0309/no_translation/f04701d5": "false_positive",
   "06_josue/0309/ocr_italic/63bcd5d2": "resolved",
   "06_josue/0309/ocr_italic/e8f0e771": "resolved",
   "06_josue/0309/period_seam/6cda2b5d": "resolved",
   "06_josue/0310/footnote_asterisk/a7af8929": "resolved",
   "06_josue/0310/ocr_italic/942deecf": "resolved",
   "06_josue/0310/ocr_italic/a7add1b1": "resolved",
+  "06_josue/0311/agent_differ/5f7ed32a": "resolved",
   "06_josue/0311/ocr_italic/18970493": "resolved",
   "06_josue/0311/ocr_italic/31952c1d": "resolved",
   "06_josue/0311/ocr_italic/ad7184d8": "resolved",
+  "06_josue/0312/agent_differ/732d09f8": "resolved",
   "06_josue/0312/footnote_writeout/6ffd7279": "resolved",
+  "06_josue/0312/lemma_unknown_word/f6bc8d89": "false_positive",
   "06_josue/0312/ocr_italic/f172b8f0": "resolved",
   "06_josue/0312/ocr_italic/f88c765d": "resolved",
+  "06_josue/0313/agent_differ/13b737b1": "resolved",
   "06_josue/0313/ocr_italic/030c444b": "resolved",
   "06_josue/0313/ocr_italic/0752e5cf": "resolved",
   "06_josue/0313/ocr_italic/a44b1098": "resolved",
   "06_josue/0313/ocr_italic/dabb59cf": "resolved",
+  "06_josue/0314/first_no_lemma/5ee352cb": "false_positive",
   "06_josue/0314/ocr_italic/a9df2329": "resolved",
   "06_josue/0314/ocr_italic/d85bff0d": "resolved",
   "06_josue/0314/ocr_italic/fce4ae82": "resolved",
+  "06_josue/0315/agent_differ/f34abe80": "resolved",
   "06_josue/0315/ocr_italic/33c90758": "resolved",
   "06_josue/0315/ocr_italic/421c9632": "resolved",
+  "06_josue/0315/ocr_word/2c334def": "false_positive",
   "06_josue/0316/broken_marker/3f7c586a": "resolved",
   "06_josue/0316/extra_footnotes/bc44166d": "resolved",
   "06_josue/0316/hyphen_cut/1d2b418e": "resolved",
+  "06_josue/0316/lemma_unknown_word/d8740a43": "false_positive",
+  "06_josue/0316/ocr_word/1ca097de": "false_positive",
+  "06_josue/0316/ocr_word/23f0a930": "false_positive",
   "06_josue/0317/ocr_italic/22eea87d": "resolved",
   "06_josue/0317/ocr_italic/48edc1b4": "resolved",
   "06_josue/0318/ocr_italic/310c4399": "resolved",
+  "06_josue/0319/ocr_word/d77c2262": "false_positive",
+  "06_josue/0320/first_no_lemma/d961193a": "false_positive",
+  "06_josue/0321/agent_differ/2ad42852": "resolved",
   "06_josue/0321/ocr_gap/20c596d9": "resolved",
   "06_josue/0321/ocr_italic/9557742d": "resolved",
   "06_josue/0321/ocr_italic/c7eeeb33": "false_positive",
   "06_josue/0321/seam_repeat/0320": "resolved",
   "06_josue/0322/no_translation/3c5537b7": "resolved",
+  "06_josue/0322/no_translation/e9349b89": "false_positive",
   "06_josue/0322/ocr_italic/f24c0130": "resolved",
   "06_josue/0322/translation_no_punct/365999ab": "resolved",
+  "06_josue/0323/agent_differ/c710566b": "resolved",
   "06_josue/0323/no_translation/058735cc": "false_positive",
+  "06_josue/0323/no_translation/3756b491": "false_positive",
+  "06_josue/0323/no_translation/b7aff915": "false_positive",
   "06_josue/0323/no_translation/e2dc9d2c": "false_positive",
   "06_josue/0323/ocr_italic/48542be4": "resolved",
   "06_josue/0323/ocr_italic/706fe508": "resolved",
   "06_josue/0323/ocr_italic/8799496b": "resolved",
   "06_josue/0323/ocr_italic/ac669911": "resolved",
+  "06_josue/0324/no_translation/0ea386bf": "false_positive",
+  "06_josue/0324/no_translation/100470e6": "false_positive",
+  "06_josue/0324/no_translation/10376abe": "false_positive",
+  "06_josue/0324/no_translation/4f4c1a2c": "false_positive",
   "06_josue/0324/no_translation/61ca371f": "resolved",
   "06_josue/0324/no_translation/bd6ac66a": "false_positive",
+  "06_josue/0324/no_translation/ebecce0d": "false_positive",
   "06_josue/0324/ocr_italic/7da984f1": "resolved",
   "06_josue/0324/ocr_italic/cc46fa1a": "resolved",
+  "06_josue/0325/no_translation/728285c6": "false_positive",
+  "06_josue/0325/no_translation/8e3588c1": "false_positive",
+  "06_josue/0325/no_translation/b5856553": "false_positive",
   "06_josue/0325/ocr_italic/58c54e70": "false_positive",
   "06_josue/0325/ocr_italic/b25e6595": "resolved",
   "06_josue/0325/seam_repeat/0324": "resolved",
+  "06_josue/0326/agent_differ/b0411fc3": "resolved",
+  "06_josue/0326/lemma_unknown_word/c2611aea": "false_positive",
+  "06_josue/0326/no_translation/58f5fa5a": "false_positive",
+  "06_josue/0326/no_translation/e5f7241a": "false_positive",
   "06_josue/0327/ocr_italic/aa913bc6": "resolved",
   "06_josue/0327/verse_no_punct/ab30b6ca": "false_positive",
+  "06_josue/0328/lemma_unknown_word/374723b2": "false_positive",
   "06_josue/0328/no_translation/28fa2b0c": "resolved",
+  "06_josue/0328/no_translation/74d787ca": "false_positive",
+  "06_josue/0328/no_translation/d42b3a77": "false_positive",
   "06_josue/0328/no_translation/e0043841": "false_positive",
   "06_josue/0328/ocr_italic/1a0f26f0": "false_positive",
   "06_josue/0328/ocr_italic/672edd64": "resolved",
+  "06_josue/0329/lemma_unknown_word/dd993f1e": "false_positive",
+  "06_josue/0329/lemma_unknown_word/f0339fb9": "false_positive",
   "06_josue/0329/lowercase_lemma/c7601f5d": "resolved",
+  "06_josue/0329/no_translation/2a4f1aed": "false_positive",
   "06_josue/0329/no_translation/2d1d038e": "false_positive",
+  "06_josue/0329/no_translation/5502fc5a": "false_positive",
+  "06_josue/0329/no_translation/6539182a": "false_positive",
+  "06_josue/0329/no_translation/718b37bd": "false_positive",
   "06_josue/0329/no_translation/8ae34d16": "false_positive",
   "06_josue/0329/no_translation/9cc873df": "false_positive",
   "06_josue/0329/no_translation/9ec1dd1e": "false_positive",
+  "06_josue/0329/no_translation/b5de3fbb": "false_positive",
+  "06_josue/0329/no_translation/cc7f37bf": "false_positive",
+  "06_josue/0329/no_translation/f5636528": "false_positive",
   "06_josue/0329/ocr_italic/2a2c08df": "resolved",
   "06_josue/0329/ocr_italic/7bc1b5d8": "resolved",
   "06_josue/0329/ocr_italic/854422b2": "resolved",
   "06_josue/0329/ocr_italic/c2596ea4": "resolved",
   "06_josue/0329/ocr_italic/cbefb192": "resolved",
   "06_josue/0329/ocr_italic/ea6808e2": "resolved",
+  "06_josue/0329/ocr_word/3643a8e4": "false_positive",
   "06_josue/0330/empty_commentary/c8107ac9": "resolved",
   "06_josue/0330/long_translation/6c343d7e": "resolved",
   "06_josue/0330/no_lemma/38070175": "resolved",
@@ -1434,22 +3871,44 @@
   "06_josue/0330/ocr_italic/e32d4a21": "resolved",
   "06_josue/0330/ocr_italic/ee3bb5fb": "resolved",
   "06_josue/0330/ocr_word/13e20550": "resolved",
+  "06_josue/0330/ocr_word/ec50b70d": "false_positive",
   "06_josue/0331/caps_in_commentary/1185fbde": "resolved",
+  "06_josue/0331/lemma_unknown_word/2922b08b": "false_positive",
+  "06_josue/0331/no_translation/4e94d86a": "false_positive",
   "06_josue/0331/no_translation/68be3b55": "false_positive",
   "06_josue/0331/no_translation/7678d7be": "false_positive",
+  "06_josue/0331/no_translation/e7114c0d": "false_positive",
+  "06_josue/0331/no_translation/f685d135": "false_positive",
   "06_josue/0331/ocr_italic/9640c67e": "resolved",
+  "06_josue/0332/no_translation/28a9df93": "false_positive",
+  "06_josue/0332/no_translation/9c1aa372": "false_positive",
   "06_josue/0332/ocr_italic/2261c08c": "resolved",
   "06_josue/0332/ocr_italic/9d403139": "resolved",
   "06_josue/0332/ocr_italic/bbe64c91": "resolved",
   "06_josue/0332/ref_order/7fed3547": "resolved",
+  "06_josue/0333/lemma_unknown_word/42196e27": "false_positive",
+  "06_josue/0333/lemma_unknown_word/6d54a414": "false_positive",
+  "06_josue/0333/lemma_unknown_word/b2fd1376": "false_positive",
   "06_josue/0333/lowercase_lemma/9ab5d9be": "resolved",
   "06_josue/0333/lowercase_lemma/f534689e": "resolved",
+  "06_josue/0333/no_translation/1b765cf4": "false_positive",
+  "06_josue/0333/no_translation/216a9db7": "false_positive",
   "06_josue/0333/no_translation/272590b9": "false_positive",
   "06_josue/0333/no_translation/390666f9": "false_positive",
+  "06_josue/0333/no_translation/3d7dd64e": "false_positive",
+  "06_josue/0333/no_translation/4381080f": "false_positive",
+  "06_josue/0333/no_translation/56cfde0b": "false_positive",
+  "06_josue/0333/no_translation/75e6f0c8": "false_positive",
+  "06_josue/0333/no_translation/ca48fc32": "false_positive",
   "06_josue/0333/no_translation/db9e7dac": "false_positive",
   "06_josue/0333/ocr_italic/ab9fef93": "false_positive",
   "06_josue/0334/footnote_no_period/71078cb1": "resolved",
+  "06_josue/0334/lemma_unknown_word/46662f15": "false_positive",
+  "06_josue/0334/lemma_unknown_word/bfd7177f": "false_positive",
   "06_josue/0334/long_translation/91175f1e": "resolved",
+  "06_josue/0334/no_translation/430ad76d": "false_positive",
+  "06_josue/0334/no_translation/79ea2bbb": "false_positive",
+  "06_josue/0334/no_translation/b9d45d76": "false_positive",
   "06_josue/0334/ocr_italic/737e87e0": "resolved",
   "06_josue/0334/ref_order/c18479ef": "resolved",
   "06_josue/0335/missing_footnote/f0c68a41": "resolved",
@@ -1459,11 +3918,17 @@
   "06_josue/0335/ocr_italic/3d50322c": "resolved",
   "06_josue/0335/ocr_italic/5b75dd41": "resolved",
   "06_josue/0336/footnote_writeout/d106ad22": "resolved",
+  "06_josue/0336/lemma_unknown_word/bdcb5a3a": "false_positive",
+  "06_josue/0336/no_translation/288deb30": "false_positive",
+  "06_josue/0336/no_translation/6af0b518": "false_positive",
+  "06_josue/0336/no_translation/6bdab029": "false_positive",
   "06_josue/0336/no_translation/9312cd76": "resolved",
+  "06_josue/0336/no_translation/a5acbfcf": "false_positive",
   "06_josue/0336/ocr_italic/939ecf37": "resolved",
   "06_josue/0336/ocr_italic/e0e8160c": "resolved",
   "06_josue/0336/seam_repeat/0335": "resolved",
   "06_josue/0336/translation_no_punct/559fe8a5": "false_positive",
+  "06_josue/0337/no_translation/5b8037b4": "false_positive",
   "06_josue/0337/ocr_italic/0be5c088": "resolved",
   "06_josue/0337/ocr_italic/78681a1b": "resolved",
   "06_josue/0337/ocr_italic/8ea8b0a5": "false_positive",
@@ -1471,14 +3936,22 @@
   "06_josue/0338/ocr_italic/b8e07f9c": "resolved",
   "06_josue/0339/footnote_writeout/9c6fddeb": "resolved",
   "06_josue/0339/seam_missing/0338": "resolved",
+  "06_josue/0340/agent_differ/7729ef84": "resolved",
   "06_josue/0340/extra_footnotes/cbb1a3e1": "resolved",
+  "06_josue/0341/no_translation/47862bd9": "false_positive",
   "06_josue/0341/ocr_italic/1aa25399": "resolved",
   "06_josue/0341/ocr_italic/3b74cffb": "resolved",
+  "06_josue/0342/agent_differ/c6da97bd": "resolved",
+  "06_josue/0342/no_translation/31ea75da": "false_positive",
   "06_josue/0342/ocr_italic/69517949": "resolved",
+  "06_josue/0343/agent_differ/278dd41d": "resolved",
+  "06_josue/0343/lemma_unknown_word/6f0f5dec": "false_positive",
+  "06_josue/0343/lemma_unknown_word/a656ea05": "false_positive",
   "06_josue/0343/long_translation/ac0be64a": "resolved",
   "06_josue/0343/lowercase_translation/77271ccb": "resolved",
   "06_josue/0343/missing_verse/2d7157ec": "resolved",
   "06_josue/0343/missing_verse/fedfe653": "resolved",
+  "06_josue/0343/no_translation/40ad19cf": "false_positive",
   "06_josue/0343/no_translation/59e3c3f3": "false_positive",
   "06_josue/0343/ocr_italic/03ce5beb": "resolved",
   "06_josue/0343/ocr_italic/257212be": "resolved",
@@ -1492,29 +3965,46 @@
   "06_josue/0343/verse_mismatch/2deae49b": "resolved",
   "06_josue/0344/empty_commentary/11f854b1": "resolved",
   "06_josue/0344/extra_footnotes/0a016e29": "resolved",
+  "06_josue/0344/lemma_unknown_word/402f83b9": "false_positive",
   "06_josue/0344/no_lemma/9c3942d9": "resolved",
   "06_josue/0344/no_translation/bb97c3db": "false_positive",
   "06_josue/0344/ocr_gap/6bc7d352": "resolved",
   "06_josue/0344/ocr_italic/24404e4e": "resolved",
   "06_josue/0345/missing_footnote/0d3bbe68": "resolved",
   "06_josue/0345/missing_footnote/2288af94": "resolved",
+  "06_josue/0345/no_translation/14f0cb7d": "false_positive",
+  "06_josue/0345/no_translation/791e8f8d": "false_positive",
   "06_josue/0345/no_translation/b1bfd0a0": "false_positive",
   "06_josue/0345/no_translation/b254dd51": "false_positive",
+  "06_josue/0345/no_translation/eff80cd8": "false_positive",
   "06_josue/0345/no_translation/f399d489": "false_positive",
   "06_josue/0345/seam_repeat/0344": "resolved",
   "06_josue/0346/caps_in_commentary/6c0dff69": "resolved",
+  "06_josue/0346/lemma_unknown_word/68af57c2": "false_positive",
+  "06_josue/0346/lemma_unknown_word/88db4bfd": "false_positive",
+  "06_josue/0346/lemma_unknown_word/b1b4ceed": "false_positive",
+  "06_josue/0346/lemma_unknown_word/d76f313a": "false_positive",
+  "06_josue/0346/lemma_unknown_word/eb421294": "false_positive",
   "06_josue/0346/lowercase_lemma/09f3ee19": "resolved",
   "06_josue/0346/lowercase_lemma/3bbbdd0f": "resolved",
   "06_josue/0346/lowercase_lemma/628020c9": "resolved",
   "06_josue/0346/lowercase_lemma/71142936": "resolved",
   "06_josue/0346/lowercase_lemma/a35a2e5a": "resolved",
   "06_josue/0346/no_lemma/d978a6b7": "resolved",
+  "06_josue/0346/no_translation/3130ed1a": "false_positive",
   "06_josue/0346/no_translation/3ec239a8": "false_positive",
   "06_josue/0346/no_translation/4c86c8ae": "false_positive",
   "06_josue/0346/no_translation/64110a67": "false_positive",
+  "06_josue/0346/no_translation/99ee4242": "false_positive",
   "06_josue/0346/no_translation/b066f375": "false_positive",
+  "06_josue/0346/no_translation/b44102ad": "false_positive",
+  "06_josue/0346/no_translation/b50e894d": "false_positive",
+  "06_josue/0346/no_translation/baf18cdf": "false_positive",
+  "06_josue/0346/no_translation/c7dafe49": "false_positive",
+  "06_josue/0346/no_translation/d1d45c9e": "false_positive",
   "06_josue/0347/hyphen_cut/e773a269": "resolved",
   "06_josue/0347/leading_call/abda6284": "resolved",
+  "06_josue/0347/lemma_unknown_word/84980409": "false_positive",
   "06_josue/0347/long_translation/274aed9e": "resolved",
   "06_josue/0347/lowercase_lemma/d46c32f4": "resolved",
   "06_josue/0347/no_translation/265865b5": "false_positive",
@@ -1523,6 +4013,8 @@
   "06_josue/0347/no_translation/dd1f76a5": "false_positive",
   "06_josue/0347/ocr_italic/2d85f86f": "false_positive",
   "06_josue/0347/ocr_italic/983967a9": "resolved",
+  "06_josue/0347/ocr_word/adb4c436": "false_positive",
+  "06_josue/0347/ocr_word/b3e0a0e4": "false_positive",
   "06_josue/0348/footnote_writeout/b46e8aad": "resolved",
   "06_josue/0348/hebrew_in_translation/56cf88c7": "resolved",
   "06_josue/0348/hyphen_cut/6a61d4a3": "resolved",
@@ -1540,15 +4032,23 @@
   "06_josue/0350/ocr_italic/8922d110": "resolved",
   "06_josue/0350/ocr_italic/95f0d6db": "resolved",
   "06_josue/0350/ocr_italic/b6350ec9": "resolved",
+  "06_josue/0351/agent_differ/83990fda": "resolved",
   "06_josue/0351/ocr_italic/c2b03a1a": "resolved",
   "06_josue/0351/ocr_italic/f26b740e": "resolved",
   "06_josue/0352/ocr_italic/c8626916": "resolved",
   "06_josue/0352/ocr_italic/e2c2d23c": "resolved",
   "06_josue/0353/hebrew_in_translation/d79f9701": "false_positive",
   "06_josue/0353/hyphen_cut/90c892a8": "resolved",
+  "06_josue/0353/lemma_unknown_word/1b462b91": "false_positive",
   "06_josue/0353/ocr_italic/518dc9f0": "resolved",
+  "06_josue/0353/ocr_word/4988768c": "false_positive",
   "06_josue/0353/seam_repeat/0352": "resolved",
+  "06_josue/0354/agent_differ/5735df64": "resolved",
+  "06_josue/0354/lemma_unknown_word/b24d2cd2": "false_positive",
+  "06_josue/0354/no_translation/38b1b608": "false_positive",
+  "06_josue/0354/no_translation/4c139102": "false_positive",
   "06_josue/0354/no_translation/cfe05959": "false_positive",
+  "06_josue/0354/no_translation/d1eaa97d": "false_positive",
   "06_josue/0354/ocr_italic/15d39797": "resolved",
   "06_josue/0354/ocr_italic/2a6ba622": "resolved",
   "06_josue/0354/ocr_italic/9b97673c": "resolved",
@@ -1564,17 +4064,27 @@
   "06_josue/0356/ocr_italic/9c8c06e4": "resolved",
   "06_josue/0356/ocr_italic/e9bdeaa6": "resolved",
   "06_josue/0356/ocr_italic/eca8e018": "resolved",
+  "06_josue/0357/agent_differ/6fbfa56a": "resolved",
   "06_josue/0357/hebrew_in_translation/d4e967a3": "resolved",
   "06_josue/0357/leading_call/c9544800": "resolved",
+  "06_josue/0358/agent_differ/3b195917": "resolved",
   "06_josue/0358/lowercase_lemma/0b488c01": "resolved",
   "06_josue/0358/ocr_italic/39c058f3": "resolved",
   "06_josue/0358/ocr_italic/63f1d91c": "resolved",
   "06_josue/0359/hebrew_in_translation/a64d1c62": "false_positive",
   "06_josue/0359/hyphen_cut/55e3e51c": "resolved",
+  "06_josue/0359/ocr_word/e857a9cf": "false_positive",
+  "06_josue/0361/lemma_unknown_word/6822680b": "false_positive",
   "06_josue/0361/long_translation/9970fa0e": "resolved",
+  "06_josue/0361/no_translation/28e4b1ce": "false_positive",
+  "06_josue/0361/no_translation/67422817": "false_positive",
   "06_josue/0361/no_translation/b8f96de7": "false_positive",
   "06_josue/0361/ocr_italic/1b454fe7": "resolved",
   "06_josue/0361/ocr_italic/2e23d98e": "resolved",
+  "06_josue/0362/lemma_unknown_word/24c4d5ef": "false_positive",
+  "06_josue/0362/no_translation/48eda225": "false_positive",
+  "06_josue/0362/no_translation/77d50a7b": "false_positive",
+  "06_josue/0362/no_translation/88c29998": "false_positive",
   "06_josue/0362/ocr_italic/00e6cb91": "resolved",
   "06_josue/0362/ocr_italic/22f1c885": "resolved",
   "06_josue/0362/ocr_italic/66bd0026": "resolved",
@@ -1582,19 +4092,27 @@
   "06_josue/0362/ocr_italic/b4343d8b": "resolved",
   "06_josue/0362/ocr_italic/b4ce7db0": "resolved",
   "06_josue/0362/ocr_italic/fb197934": "resolved",
+  "06_josue/0362/ocr_word/567f5d59": "false_positive",
+  "06_josue/0363/lemma_unknown_word/195305ca": "false_positive",
+  "06_josue/0363/no_translation/5b5a6874": "false_positive",
   "06_josue/0363/no_translation/afee4492": "false_positive",
   "06_josue/0363/no_translation/e3f2a2a0": "resolved",
   "06_josue/0363/ocr_italic/2541d49b": "resolved",
   "06_josue/0363/ocr_italic/2df01fd1": "resolved",
   "06_josue/0363/period_seam/efd9cb33": "resolved",
+  "06_josue/0364/agent_differ/1239f5f4": "resolved",
   "06_josue/0364/italic_seam/a63e0eb6": "resolved",
+  "06_josue/0364/lemma_unknown_word/1ccac6bf": "false_positive",
+  "06_josue/0364/lemma_unknown_word/cf49bc31": "false_positive",
   "06_josue/0364/lowercase_lemma/243409b1": "resolved",
   "06_josue/0364/no_translation/3b276506": "false_positive",
   "06_josue/0364/no_translation/c1fb670a": "false_positive",
+  "06_josue/0364/no_translation/c79bbdc0": "false_positive",
   "06_josue/0364/no_translation/edebb98b": "false_positive",
   "06_josue/0364/no_translation/eff5a6d5": "false_positive",
   "06_josue/0364/no_translation/fa729ff4": "false_positive",
   "06_josue/0364/ocr_italic/7cdae2eb": "resolved",
+  "06_josue/0364/ocr_unscanned/d3a7b1d0": "resolved",
   "06_josue/0365/no_translation/3fbcb89b": "false_positive",
   "06_josue/0365/no_translation/68b195d6": "false_positive",
   "06_josue/0365/ocr_italic/ca2342c3": "resolved",
@@ -1607,9 +4125,13 @@
   "06_josue/0367/leading_punctuation/ff657422": "resolved",
   "06_josue/0367/lowercase_lemma/ce0d1776": "resolved",
   "06_josue/0367/lowercase_translation/714ce433": "resolved",
+  "06_josue/0367/no_translation/2f0c5b2e": "false_positive",
+  "06_josue/0367/no_translation/e333e673": "false_positive",
+  "06_josue/0367/no_translation/f8a48a79": "false_positive",
   "06_josue/0369/ocr_italic/69603675": "resolved",
   "06_josue/0369/ocr_italic/db3bb156": "resolved",
   "06_josue/0369/seam_repeat/0368": "resolved",
+  "06_josue/0372/agent_differ/e689d518": "resolved",
   "06_josue/0372/extra_footnotes/7ad774d0": "resolved",
   "06_josue/0372/long_translation/3ca0aa65": "resolved",
   "06_josue/0372/ocr_italic/28dacf0e": "resolved",
@@ -1617,8 +4139,10 @@
   "06_josue/0372/ocr_italic/72af5bfb": "resolved",
   "06_josue/0372/ocr_italic/76b3cb44": "resolved",
   "06_josue/0372/ocr_italic/c964bfd0": "resolved",
+  "06_josue/0372/ocr_word/dd1a0a10": "false_positive",
   "06_josue/0373/extra_footnotes/0cdf2ba3": "resolved",
   "06_josue/0373/extra_footnotes/27bb0e8b": "skipped",
+  "06_josue/0373/extra_footnotes/b6c62a02": "false_positive",
   "06_josue/0373/extra_footnotes/c0aceb7a": "resolved",
   "06_josue/0373/hebrew_in_translation/fd5731ce": "resolved",
   "06_josue/0373/long_translation/3d3ce08e": "resolved",
@@ -1660,7 +4184,9 @@
   "06_josue/0382/ocr_italic/bc0f6937": "resolved",
   "06_josue/0382/ocr_italic/c5fb4df8": "resolved",
   "06_josue/0382/ocr_italic/dcd7e4cd": "resolved",
+  "06_josue/0383/lemma_unknown_word/62b1b06a": "false_positive",
   "06_josue/0383/ocr_italic/9b763431": "resolved",
+  "06_josue/0384/agent_differ/5ed78ccb": "resolved",
   "06_josue/0384/ocr_italic/9bbc82bf": "resolved",
   "06_josue/0385/ocr_italic/3ccd4add": "resolved",
   "06_josue/0385/ocr_italic/5d75c77f": "resolved",
@@ -1679,12 +4205,17 @@
   "06_josue/0388/ocr_italic/edffbd98": "resolved",
   "06_josue/0388/seam_repeat/0387": "resolved",
   "06_josue/0389/caps_in_commentary/39c62593": "resolved",
+  "06_josue/0389/first_no_lemma/b42f0657": "false_positive",
+  "06_josue/0389/ocr_gap/1871e69c": "false_positive",
+  "06_josue/0389/ocr_gap/b6791588": "false_positive",
   "06_josue/0389/ocr_italic/6efabf88": "resolved",
   "06_josue/0389/ocr_italic/7b9a6e35": "false_positive",
   "06_josue/0390/ocr_italic/604c347c": "resolved",
   "06_josue/0390/ocr_italic/8ab911f8": "resolved",
   "06_josue/0390/ocr_italic/9b6757bc": "resolved",
   "06_josue/0390/ocr_italic/aae9f199": "resolved",
+  "06_josue/0390/ocr_word/4086615d": "false_positive",
+  "06_josue/0391/lemma_unknown_word/566bdf66": "false_positive",
   "06_josue/0391/ocr_italic/315e8872": "resolved",
   "06_josue/0391/ocr_italic/3bf5bc74": "resolved",
   "06_josue/0391/ocr_italic/b4271495": "resolved",
@@ -1693,26 +4224,41 @@
   "06_josue/0391/period_seam/3f77bd61": "resolved",
   "06_josue/0392/guessed_ref/6a51318e": "resolved",
   "06_josue/0392/ocr_italic/bd38fa86": "resolved",
+  "06_josue/0392/ocr_word/0ab68d8c": "false_positive",
+  "06_josue/0392/ocr_word/641baf49": "false_positive",
+  "06_josue/0393/first_no_lemma/cc81ff41": "false_positive",
   "06_josue/0393/ocr_italic/b23636ae": "resolved",
   "06_josue/0394/guessed_ref/e4f6dfd5": "resolved",
   "06_josue/0394/ocr_italic/322aaaee": "resolved",
   "06_josue/0394/ocr_italic/c4652882": "resolved",
   "06_josue/0394/ocr_italic/ef99ff3e": "resolved",
+  "06_josue/0394/ocr_word/2fe2fb8f": "false_positive",
   "06_josue/0395/ocr_italic/84c6c21c": "resolved",
   "06_josue/0396/long_translation/76659d24": "resolved",
+  "06_josue/0397/agent_differ/46914bc8": "resolved",
   "06_josue/0398/ocr_italic/860325e7": "resolved",
   "06_josue/0398/ocr_italic/def32569": "resolved",
+  "06_josue/0398/ocr_word/6688c58a": "false_positive",
   "06_josue/0398/seam_repeat/0397": "resolved",
   "06_josue/0399/ocr_italic/0082ab73": "resolved",
+  "06_josue/0399/ocr_word/a4548f48": "false_positive",
+  "06_josue/0400/first_no_lemma/d3be5af2": "false_positive",
   "06_josue/0400/ocr_italic/be9dbc12": "resolved",
   "06_josue/0401/footnote_asterisk/a7af8929": "resolved",
   "06_josue/0403/ocr_italic/3bffde21": "resolved",
   "06_josue/0403/seam_repeat/0402": "resolved",
+  "06_josue/0404/first_no_lemma/9bd27fd2": "false_positive",
   "06_josue/0404/ocr_italic/54fb5bc8": "resolved",
   "06_josue/0405/footnote_no_period/44c33dd1": "resolved",
+  "06_josue/0405/ocr_word/1af257df": "false_positive",
+  "06_josue/0406/ocr_word/21cfe70e": "resolved",
+  "06_josue/0406/ocr_word/42638be4": "false_positive",
+  "06_josue/0407/agent_differ/b87d5988": "resolved",
+  "06_josue/0407/lemma_unknown_word/3b7b1dc6": "false_positive",
   "06_josue/0407/ocr_italic/afbd7ce0": "resolved",
   "06_josue/0407/ocr_italic/d12ec69c": "resolved",
   "06_josue/0407/ocr_italic/ed715d69": "resolved",
+  "06_josue/0408/agent_differ/3539b4f2": "resolved",
   "06_josue/0408/ocr_italic/19d5e6f4": "resolved",
   "06_josue/0408/ocr_italic/2512d1c1": "resolved",
   "06_josue/0408/ocr_italic/2b1e40e0": "resolved",
@@ -1724,6 +4270,7 @@
   "06_josue/0408/ocr_italic/b6b52e9a": "resolved",
   "06_josue/0408/ocr_italic/bb74ccaa": "resolved",
   "06_josue/0408/ocr_italic/f21381a0": "resolved",
+  "06_josue/0409/lemma_unknown_word/e529f2bd": "resolved",
   "06_josue/0409/seam_repeat/0408": "resolved",
   "06_josue/0410/italic_seam/0b80f7e5": "resolved",
   "06_josue/0410/ocr_italic/43a6b8f3": "resolved",

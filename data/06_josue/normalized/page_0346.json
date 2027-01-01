@@ -125,7 +125,7 @@
   "footnotes": [
     {
       "marker": "(a)",
-      "text": "Voyez Josué xvI. 33.",
+      "text": "Voyez Josué 15:33.",
       "tags": []
     },
     {
@@ -144,17 +144,17 @@
     },
     {
       "marker": "(d)",
-      "text": "Iosue xxI. 23.",
+      "text": "Josué 21:23.",
       "tags": []
     },
     {
       "marker": "(e)",
-      "text": "I sue xv. 24.",
+      "text": "Josué 15:24.",
       "tags": []
     },
     {
       "marker": "(f)",
-      "text": "Iosue xIx. ℣. 3.",
+      "text": "Josué 19:3.",
       "tags": []
     },
     {
@@ -165,5 +165,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[2].french_commentary",
+      "text": "℣. 35",
+      "book": "judges",
+      "chapter": 1,
+      "verse": 35
+    }
+  ]
 }
