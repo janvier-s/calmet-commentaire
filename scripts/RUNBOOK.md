@@ -8,6 +8,8 @@ end.
 
 ## How to work
 
+Follow the [project rules](../AGENTS.md) on handovers and brief replies. Claude-specific instructions below apply only to Claude.
+
 **Decide yourself** whatever the scans, the Vulgate or the rules below settle. **Stop and ask** when:
 - the two scans disagree, or neither can be read, and the choice changes the meaning;
 - following the print would break a rule below, or the print looks wrong and nothing settles it;
