@@ -84,6 +84,36 @@
    "msg": "The scan has “Prés” where the text has “les”",
    "page": 108
   },
+  "06_josue/0110/ocr_word/3a0a842c": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “hii” where the text has “hui”",
+   "page": 110
+  },
+  "06_josue/0111/lemma_unknown_word/d4f68f24": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: FESTINAVITQUE in “FESTINAVITQUE POPULUS ET TRANSIIT.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 111
+  },
+  "06_josue/0116/lemma_unknown_word/57d801eb": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CANAAN in “CUNCTI REGES CANAAN.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 116
+  },
+  "06_josue/0116/ocr_word/b808c13f": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “naan” where the text has “Canaan”",
+   "page": 116
+  },
+  "06_josue/0118/ocr_gap/04cb9f31": {
+   "book_dir": "06_josue",
+   "kind": "ocr_gap",
+   "msg": "The scan has “ne résolution, ni de se déterminer à aucun parti.” after “…oncision aux enfants d'Israël.”",
+   "page": 118
+  },
   "06_josue/0122/verse_no_punct/97d51c7c": {
    "book_dir": "06_josue",
    "kind": "verse_no_punct",
@@ -107,6 +137,12 @@
    "kind": "verse_no_punct",
    "msg": "Verse 5:12: french does not end with punctuation: “…de la terre, la manne cessa, et les enfants” (a word lost, or the verse runs on overleaf?)",
    "page": 127
+  },
+  "06_josue/0128/lemma_unknown_word/e2c61b6b": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: CANAAN in “DE FRUGIBUS PRÆSENTIS ANNI TERRÆ CANAAN.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 128
   },
   "06_josue/0130/verse_no_punct/6385be06": {
    "book_dir": "06_josue",
@@ -856,22 +892,30 @@
   "06_josue/0109/ocr_italic/0e4354f9": "resolved",
   "06_josue/0110/empty_commentary/6bafef04": "resolved",
   "06_josue/0110/extra_footnotes/bf11c6d4": "resolved",
+  "06_josue/0110/ocr_word/3a0a842c": "false_positive",
   "06_josue/0110/verse_no_punct/0aa4906e": "resolved",
+  "06_josue/0111/lemma_unknown_word/d4f68f24": "false_positive",
   "06_josue/0111/ocr_italic/721a2c8f": "resolved",
   "06_josue/0111/seam_missing/0110": "resolved",
   "06_josue/0112/ocr_italic/c439cc1d": "resolved",
   "06_josue/0114/long_translation/fb79e069": "resolved",
   "06_josue/0115/ocr_italic/c89c9c16": "resolved",
   "06_josue/0115/verse_mismatch/5e89e646": "resolved",
+  "06_josue/0116/lemma_unknown_word/57d801eb": "false_positive",
+  "06_josue/0116/ocr_word/b808c13f": "false_positive",
   "06_josue/0117/ocr_italic/76ca016a": "resolved",
+  "06_josue/0118/ocr_gap/04cb9f31": "false_positive",
   "06_josue/0118/ocr_italic/e4d32e31": "resolved",
   "06_josue/0118/seam_missing/0117": "resolved",
+  "06_josue/0119/agent_differ/2cc1e5cc": "resolved",
+  "06_josue/0119/agent_differ/89014c81": "resolved",
   "06_josue/0120/seam_repeat/0119": "resolved",
   "06_josue/0121/ocr_italic/b07d3b2b": "resolved",
   "06_josue/0121/seam_repeat/0120": "resolved",
   "06_josue/0122/seam_missing/0121": "resolved",
   "06_josue/0122/verse_no_punct/97d51c7c": "false_positive",
   "06_josue/0122/verse_no_punct/defe7ce7": "false_positive",
+  "06_josue/0123/lemma_unknown_word/21b2ae25": "resolved",
   "06_josue/0123/ocr_italic/d47bd1b4": "resolved",
   "06_josue/0124/extra_footnotes/7ad774d0": "resolved",
   "06_josue/0125/etc_for_et/a81ff40c": "resolved",
@@ -882,6 +926,7 @@
   "06_josue/0127/ocr_italic/6090258b": "resolved",
   "06_josue/0127/verse_no_punct/3efd103c": "false_positive",
   "06_josue/0127/verse_no_punct/94f0500f": "false_positive",
+  "06_josue/0128/lemma_unknown_word/e2c61b6b": "false_positive",
   "06_josue/0128/ocr_italic/018c977d": "resolved",
   "06_josue/0128/ocr_italic/0e0b95bf": "resolved",
   "06_josue/0128/ocr_italic/362070f0": "resolved",
@@ -893,8 +938,10 @@
   "06_josue/0129/etc_for_et/2657b84a": "resolved",
   "06_josue/0129/etc_for_et/a36d40c6": "resolved",
   "06_josue/0129/italic_seam/48556646": "resolved",
+  "06_josue/0129/lemma_unknown_word/3ea68842": "resolved",
   "06_josue/0129/ocr_italic/6d3ba8cf": "resolved",
   "06_josue/0129/seam_repeat/0128": "resolved",
+  "06_josue/0130/agent_differ/1702842e": "resolved",
   "06_josue/0130/verse_no_punct/6385be06": "false_positive",
   "06_josue/0131/footnote_writeout/47685809": "resolved",
   "06_josue/0131/hebrew_in_translation/049cdecc": "resolved",
