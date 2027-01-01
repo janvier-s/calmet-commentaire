@@ -4,6 +4,9 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
 
 ## Page checks and exports
 
+- [ ] Finish Joshua paired review (16/347). [First readings](../docs/changes/06_josue_refs.md#paired-review-first-16-pages) include the doubtful Josephus citation on print 3 and Serarius on print 19.
+- [x] Corrected Joshua print 6 (b) against Joshua 11:19-20.
+
 - [x] Five books checked and exported. See [the report](../docs/changes/structured-export.md)
   for reference counts, the page changes and validation.
 - [x] Numbers closed; see [the report](../docs/changes/04_nombres.md). Before the next Kraken training, refresh the

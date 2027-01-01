@@ -84,3 +84,11 @@ The OCR can put a number in the wrong note. This list excludes the commentary.
 | 394 | (b) | Vide Geneſ. XLVIII. 22. Pſal. XLIII. 7. & VIII. 13. 14. | Voyez Genèse 48:22 ; Psaumes 43:7 ; 7:13-14. |
 | 401 | (b) | (b) Voyez Deut. XXXII. 29. 2. Reg. XIII. 45. Pſalm. LXV 3. Es LXXX. 16. Iſai. LIX. 13. | Voyez Deutéronome 33:29 ; 2 Rois 22:45 ; Psaumes 65:3 ; 80:16 ; Isaïe 59:13. |
 | 409 | (d) | Genes. XLVIII. 19. Do tibi partem unam extra fratres tuos, quam tuli de manu Amorrhæi in gladio & arcu meo. | Genèse 48:22. Do tibi partem unam extra fratres tuos, quam tuli de manu Amorrhai in gladio et arcu meo. |
+
+## Paired review, first 16 pages
+
+- File 66, print 2, first comment. The end of “Auteurs sacrés” and the following sentence appear at the top of the commentary on [print 3](../../data/06_josue/source_images/commentaire/page_0067.png). Kept once on file 66.
+- File 67, print 3, note (d). Both readers saw “chapitre 9. du Livre 13 de la guerre des Juifs”. Kept the printed reference pending evidence for the intended passage.
+- [File 70](../../data/06_josue/source_images/commentaire/page_0070.png), print 6, note (b). Corrected “cœpit” to “cepit” and “Josué 11:20” to “Josué 11:19-20”. “Non fuit civitas” through “bellando cepit” is verse 19, and “Domini enim sententia” begins verse 20 (files 227 and 228).
+- [File 74](../../data/06_josue/source_images/commentaire/page_0074.png), print 10, note (a). Accepted הזאת for הזות in Joshua 1:13.
+- [File 83](../../data/06_josue/source_images/commentaire/page_0083.png), print 19, note (c). Kept “question 1”. The mark after 1 looks like a stop. No second digit is clear.
