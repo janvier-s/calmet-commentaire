@@ -1,10 +1,74 @@
 [
  {
+  "page": 52,
+  "field": "commentary[1].french_commentary",
+  "printed": "c. 42.",
+  "text": "c. 92.",
+  "why": "Wrong chapter in the print: Herodotus 3.92 lists the satrapies.",
+  "by": "hand"
+ },
+ {
+  "page": 56,
+  "field": "footnotes[4].text",
+  "printed": "Judith 1. 5.",
+  "text": "Judith 1:16",
+  "why": "Wrong number in the print, checked against the Vulgate.",
+  "by": "hand"
+ },
+ {
+  "page": 62,
+  "field": "commentary[1].french_commentary",
+  "printed": "Lysanias",
+  "text": "Pausanias",
+  "why": "Wrong name in the print.",
+  "by": "hand"
+ },
+ {
+  "page": 63,
+  "field": "footnotes[2].text",
+  "printed": "lib. x.",
+  "text": "livre 11",
+  "why": "Wrong book of Josephus in the print.",
+  "by": "hand"
+ },
+ {
+  "page": 66,
+  "field": "verses[0].latin",
+  "printed": "Abgatha, & Charchas",
+  "text": "Abgatha, et Zethar, et Charchas",
+  "why": "Name left out of the printed Latin verse.",
+  "by": "hand"
+ },
+ {
+  "page": 70,
+  "field": "footnotes[4].text",
+  "printed": "lib. xiv.",
+  "text": "livre 17",
+  "why": "Wrong book of Diodorus in the print.",
+  "by": "hand"
+ },
+ {
   "page": 75,
   "field": "verses[1].latin",
   "printed": "percrebuisset",
   "text": "percrebruisset",
   "why": "The print reads « percrebuißet », without the second r, but the Vulgate text is « percrebruisset », which the present text gives."
+ },
+ {
+  "page": 78,
+  "field": "footnotes[8].text",
+  "printed": "Ποτιματιποίους",
+  "text": "Ποτηματοποιούς",
+  "why": "Printer's slip in the Greek.",
+  "by": "hand"
+ },
+ {
+  "page": 79,
+  "field": "footnotes[0].text",
+  "printed": "Οἰνοηθήτας",
+  "text": "Οἰνοηθητάς",
+  "why": "Printer's slip in the Greek.",
+  "by": "hand"
  },
  {
   "page": 89,
@@ -14,6 +78,14 @@
   "why": "The print reads « La premiére année du Roi Assuérus », a plain misprint, since the lemma just above has « anno duodecimo regni Assueri » and the verse column « La douziéme année du regne d'Assuérus », so the correction « douzième » (A and B alike) is certain."
  },
  {
+  "page": 91,
+  "field": "footnotes[0].text",
+  "printed": "לכל מדינות מלכותיך תורתיהם שנות לכל עם",
+  "text": "בכל מדינות מלכותך ודתיהם שנות מכל עם",
+  "why": "The print departs from the Masoretic text, which ours gives.",
+  "by": "hand"
+ },
+ {
   "page": 93,
   "field": "commentary[0].latin_quote",
   "printed": "REGI.",
@@ -21,11 +93,43 @@
   "why": "The print shows \"SATRAPAS REGI\" with the final S and stop missing; the verse on the same page has \"Satrapas Regis\", so REGIS is certain (A and B are identical)."
  },
  {
+  "page": 94,
+  "field": "commentary[0].french_commentary",
+  "printed": "Hensius",
+  "text": "Heinsius",
+  "why": "Wrong name in the print.",
+  "by": "hand"
+ },
+ {
   "page": 99,
   "field": "verses[0].latin",
   "printed": "thesauro",
   "text": "thesauros",
   "why": "The print reads \"in thesauro Regis ... inferret argentum\", but the Vulgate has \"in thesauros regis\" (accusative with inferret, and the French has \"dans les trésors du Roi\"), so the dropped s is a misprint and the present text is right."
+ },
+ {
+  "page": 106,
+  "field": "footnotes[2].text",
+  "printed": "cap. 3.",
+  "text": "chapitre 31",
+  "why": "Wrong chapter of Seneca in the print.",
+  "by": "hand"
+ },
+ {
+  "page": 109,
+  "field": "commentary[1].french_commentary",
+  "printed": "une de leur fête",
+  "text": "une de leurs fêtes",
+  "why": "Printer's slip.",
+  "by": "hand"
+ },
+ {
+  "page": 112,
+  "field": "commentary[1].french_commentary",
+  "printed": "Combalus",
+  "text": "Combabus",
+  "why": "Wrong name in the print.",
+  "by": "hand"
  },
  {
   "page": 118,
@@ -47,6 +151,38 @@
   "printed": "2. Matt. xv. 37.",
   "text": "2 Machabées 15:37.",
   "why": "The print has « 2. Matt. xv. 37. », a plain misprint for 2. Macc., since 2 Maccabees 15:37 names the day of Mardochée and there is no second Matthew."
+ },
+ {
+  "page": 142,
+  "field": "footnotes[0].text",
+  "printed": "מאוך",
+  "text": "מאוד",
+  "why": "Printer's slip in the Hebrew.",
+  "by": "hand"
+ },
+ {
+  "page": 142,
+  "field": "footnotes[0].text",
+  "printed": "מרדו כי",
+  "text": "מרדכי",
+  "why": "Printer's slip in the Hebrew.",
+  "by": "hand"
+ },
+ {
+  "page": 158,
+  "field": "footnotes[0].text",
+  "printed": "ξενιζούσαις",
+  "text": "ξενίζουσαν",
+  "why": "Printer's slip in the Greek.",
+  "by": "hand"
+ },
+ {
+  "page": 159,
+  "field": "footnotes[3].text",
+  "printed": "Ἴσους",
+  "text": "Ὅσους",
+  "why": "Printer's slip in the Greek.",
+  "by": "hand"
  },
  {
   "page": 160,
