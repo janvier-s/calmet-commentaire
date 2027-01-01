@@ -4,7 +4,7 @@ For an agent that closes one volume on its own from start to finish. Genesis and
 first two (December 2026). Follow the steps in order; each has a command, a "done when" and the
 decisions that are yours. Seeding and modernizing a new volume comes before this (`NEXT_VOLUMES.md`
 §4, steps 1 to 13, and §10 for writing out footnotes). Add what a book teaches to "Lessons" at the
-end.
+end. A new rule also gets a column in [BACKLOG.md](BACKLOG.md), which tracks the finished books.
 
 ## How to work
 
