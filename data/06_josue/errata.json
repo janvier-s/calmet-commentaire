@@ -31,9 +31,10 @@
  {
   "page": 100,
   "field": "commentary[0].french_commentary",
-  "printed": "entré",
-  "text": "entrés",
-  "why": "L’imprimé porte « Lorsque vous serez entré », mais le pluriel « entrés » convient aux prêtres."
+  "printed": "Lorsque vous serez entré",
+  "text": "Lorsque vous serez entrés",
+  "why": "L’imprimé porte « Lorsque vous serez entré », mais le pluriel « entrés » convient aux prêtres.",
+  "by": "hand"
  },
  {
   "page": 134,
@@ -64,11 +65,349 @@
   "why": "L’imprimé donne « à coup de pierres », alors que la locution demande « à coups de pierres »."
  },
  {
+  "page": 173,
+  "field": "footnotes[3].text",
+  "printed": "telli",
+  "text": "teli",
+  "why": "The print reads \"Gæsus est telli genus\", a plain misprint for the Latin genitive \"teli\", so the readers' correction is certain."
+ },
+ {
+  "page": 174,
+  "field": "footnotes[4].text",
+  "printed": "מין",
+  "text": "מן",
+  "why": "The print has \"מין העיר\", a plain misprint for \"מן העיר\" of Joshua 8:22, which both readers correct alike."
+ },
+ {
+  "page": 174,
+  "field": "footnotes[5].text",
+  "printed": "אלתי",
+  "text": "בלתי",
+  "why": "The print has \"עד אלתי השאיר\", a plain misprint for \"עד בלתי השאיר\" of Joshua 8:22, which both readers correct alike."
+ },
+ {
+  "page": 182,
+  "field": "verses[1].latin",
+  "printed": "Jéricho",
+  "text": "Jericho",
+  "why": "The print does read \"Josue, Jéricho & Haï\" with an accent, but the accent is a French intrusion in the Latin verse, where \"Jericho\" is right."
+ },
+ {
+  "page": 185,
+  "field": "footnotes[4].text",
+  "printed": "9:12.",
+  "text": "9:14.",
+  "why": "The print has « (e) ℣. 19. », a plain misprint for 14, since the note supports « les Israëlites prirent du pain des Gabaonites », which is Josué 9:14 and not 9:12."
+ },
+ {
+  "page": 191,
+  "field": "footnotes[1].text",
+  "printed": "3 Rois 21",
+  "text": "2 Rois 21",
+  "why": "The print reads \"3. Reg. XXI. 1. 2. & seq.\", a plain mistake: the famine and the seven descendants of Saul given to the Gabaonites are in 2 Kings (2 Samuel) 21, so the correction to 2 is certain.",
+  "by": "hand"
+ },
+ {
+  "page": 192,
+  "field": "verses[0].french",
+  "printed": "Carithiarim.",
+  "text": "Cariathiarim.",
+  "why": "The French column prints « Carithiarim », a plain misprint: the Latin beside it and the commentary on the same page both print « Cariathiarim », so the readers' correction is certain."
+ },
+ {
+  "page": 198,
+  "field": "commentary[1].latin_quote",
+  "printed": "TRASFUGISSENT",
+  "text": "TRANSFUGISSENT",
+  "why": "The print reads \"QUOD TRASFUGISSENT GABAONITÆ AD ISRAEL\", a plain misprint (dropped N) for the Vulgate's \"transfugissent\" (Jos 10:1), which both readers correctly restore."
+ },
+ {
+  "page": 205,
+  "field": "footnotes[0].text",
+  "printed": "בחצו",
+  "text": "בחצי",
+  "why": "Note (a) prints \"בחצי השמים\"; the last letter is worn and could pass for a vav, but the Hebrew of Joshua 10:13 is certainly בחצי."
+ },
+ {
   "page": 214,
   "field": "commentary[0].french_commentary",
   "printed": "on y met Bersabé",
   "text": "on y met Betsamés",
   "why": "Printed page 150. Errata of the 1711 edition, not applied in the 1720 print; 2 Chronicles 28:18 lists Bethsamès.",
   "by": "hand"
+ },
+ {
+  "page": 226,
+  "field": "commentary[1].french_commentary",
+  "printed": "14.",
+  "text": "41.",
+  "why": "The print reads \"x. ℣. 14.\", a plain mistake: the land of Gosen is in Joshua 10:41 (\"omnem terram Gosen usque Gabaon\"), so the readers' 41 is a certain correction."
+ },
+ {
+  "page": 226,
+  "field": "footnotes[2].text",
+  "printed": "מין",
+  "text": "מן",
+  "why": "The print appears to read \"מין ההר החלק\", a plain misprint for \"מן ההר החלק\" of Joshua 11:17, which the readers correctly restore."
+ },
+ {
+  "page": 243,
+  "field": "footnotes[5].text",
+  "printed": "ועל",
+  "text": "ועד",
+  "why": "The print has \"ועל גבול עקרון\", a plain mistake for \"ועד\" of Joshua 13:3, which Calmet himself renders \"jusqu'aux frontieres d'Accaron\"."
+ },
+ {
+  "page": 243,
+  "field": "footnotes[5].text",
+  "printed": "ימין",
+  "text": "מן",
+  "why": "The print has \"ימין השיחור\", a plain mistake for \"מן השיחור\" of Joshua 13:3, which Calmet himself renders \"Depuis le Sichor\"."
+ },
+ {
+  "page": 246,
+  "field": "commentary[0].french_commentary",
+  "printed": "Lysanias",
+  "text": "Lysias",
+  "why": "The print reads \"(c) Lysanias pour gouverner\", but its own note cites 1 Macc. III. 32, where the Vulgate names Lysias (\"Et reliquit Lysiam\"), so the reader's correction of this plain slip is certain."
+ },
+ {
+  "page": 255,
+  "field": "commentary[6].french_translation",
+  "printed": "ville",
+  "text": "vallée",
+  "why": "The print reads \"Dans la ville de Bétharan\", a plain slip: it renders \"In valle quoque Betharan\", and the verse above on the same page has \"dans la vallée de Bétharan\"."
+ },
+ {
+  "page": 259,
+  "field": "commentary[1].latin_quote",
+  "printed": "SUCCESSERANT…",
+  "text": "SUCCESSERUNT…",
+  "why": "The lemma prints \"SUCCESSERANT....\", a plain misprint, since the verse on the same page reads \"Sed in eorum successerunt locum filii Joseph\", as in the Vulgate."
+ },
+ {
+  "page": 269,
+  "field": "footnotes[0].text",
+  "printed": "מין",
+  "text": "מן",
+  "why": "The print appears to read \"מין הלשון הפנה נגבה\" with a yod, a plain misprint for the preposition \"מן\" of Joshua 15:2 (\"from the tongue\"), so the readers' correction is certain."
+ },
+ {
+  "page": 278,
+  "field": "commentary[1].latin_quote",
+  "printed": "QUI",
+  "text": "QUÆ",
+  "why": "The commentary prints \"QUI CUM PERGERENT SIMUL\", a plain slip, since the verse at the head of the same page prints \"Quæ cùm pergerent simul\", as in the Vulgate."
+ },
+ {
+  "page": 281,
+  "field": "commentary[4].latin_quote",
+  "printed": "HERSON,",
+  "text": "HESRON,",
+  "why": "The print has \"CARIOTH HERSON\", a plain transposition, since the verse and the translation on the same page both read \"Carioth Hesron\"."
+ },
+ {
+  "page": 282,
+  "field": "commentary[4].french_commentary",
+  "printed": "premier",
+  "text": "troisième",
+  "why": "The print reads \"chap. XIX. ℣. 3. du premier des Rois\", a plain mistake: Bersabee of Juda is in 3 Kings 19:3 in the Vulgate numbering Calmet uses (his note \"1. Reg. XII. 17\" is Samuel)."
+ },
+ {
+  "page": 286,
+  "field": "commentary[6].french_commentary",
+  "printed": "le nom de Jactaël",
+  "text": "le nom de Jectaël",
+  "why": "The print has \"Jactaël\" here, but the same sentence has just named the same city \"Jectaël, autrement Pétra\", so this is a plain misprint.",
+  "by": "hand"
+ },
+ {
+  "page": 286,
+  "field": "verses[2].french",
+  "printed": "Jecthrel,",
+  "text": "Jecthel,",
+  "why": "The print has what looks like \"Jecthrel\" with a stray letter, a plain misprint for the Vulgate's \"Jecthel\" (Calmet's lemma is \"Jectel\")."
+ },
+ {
+  "page": 287,
+  "field": "commentary[3].french_commentary",
+  "printed": "Simon.^{(b)}",
+  "text": "Siméon.^{(b)}",
+  "why": "The print reads « celle de Simon. (b) », a plain slip for the tribe of Siméon, as its note « Josue XIX. 7 » confirms; A and B agree."
+ },
+ {
+  "page": 291,
+  "field": "commentary[1].french_commentary",
+  "printed": "19:36",
+  "text": "12:13",
+  "why": "The print reads \"de Gader chap. XII. ℣. 36.\", but Joshua 12 has only 24 verses and names the king of Gader at 12:13, so the 36 is a slip repeated from \"Gadera ℣. 36\" and 12:13 is the certain correction; chapter 19 has no support in the print."
+ },
+ {
+  "page": 292,
+  "field": "footnotes[1].text",
+  "printed": "15,",
+  "text": "5,",
+  "why": "The print reads \"Plin. l. 15. c. 17.\", a plain mistake, since Pliny describes ruined Engaddi in book 5, chapter 17."
+ },
+ {
+  "page": 293,
+  "field": "commentary[0].french_commentary",
+  "printed": "_Zamoé_",
+  "text": "_Zanoé_",
+  "why": "The print reads \"Zamoé s'y trouve au ℣. 34. & encore au ℣. 56.\", a plain misprint for Zanoé, the town named in both verses."
+ },
+ {
+  "page": 293,
+  "field": "footnotes[2].text",
+  "printed": "15:28.",
+  "text": "15:12.",
+  "why": "The print reads \"(c) ℣. 28.\", but the words quoted, \"Hi sunt termini filiorum Juda in cognationibus suis\", are those of Josué 15:12, so the correction is certain."
+ },
+ {
+  "page": 295,
+  "field": "commentary[0].french_commentary",
+  "printed": "avait",
+  "text": "avaient",
+  "why": "The print reads « les Jébuséens avoit apparemment repris », a plain agreement slip, since the plural subject and the following « s'y étoient fortifiez » require « avaient »."
+ },
+ {
+  "page": 295,
+  "field": "footnotes[3].text",
+  "printed": "Capit",
+  "text": "Cepit",
+  "why": "The print reads « Capit autem David arcem Sion », a plain misprint of the Vulgate's « Cepit autem David arcem Sion » (2 Reg. 5:7), which is being quoted."
+ },
+ {
+  "page": 299,
+  "field": "verses[3].french",
+  "printed": "Machmethah",
+  "text": "Machmethath",
+  "why": "The print has \"Machmethah regarde vers le septentrion\", a plain misprint, since the Latin beside it and the commentary both print \"Machmethath\"."
+ },
+ {
+  "page": 309,
+  "field": "commentary[1].latin_quote",
+  "printed": "JELLAAM",
+  "text": "JEBLAAM",
+  "why": "The print reads \"JEILAAM\" (or \"JELLAAM\"), a plain misprint for the Vulgate's \"Jeblaam\" in Josué 17:11."
+ },
+ {
+  "page": 309,
+  "field": "commentary[4].latin_quote",
+  "printed": "THANAO.",
+  "text": "THANAC.",
+  "why": "The print reads \"THANAO.\", a plain O-for-C misprint for \"THANAC\", the town the Vulgate names in Josué 17:11 (\"Thenac\")."
+ },
+ {
+  "page": 309,
+  "field": "commentary[6].latin_quote",
+  "printed": "UBBIS",
+  "text": "URBIS",
+  "why": "The print reads \"TERTIA PARS UBBIS NOPHET\", a plain misprint for \"URBIS\", which Calmet translates \"de la ville\"."
+ },
+ {
+  "page": 313,
+  "field": "footnotes[4].text",
+  "printed": "3",
+  "text": "2",
+  "why": "The print has \"3. Reg. III. 8.\", a plain mistake: Abner's words to Isboseth (\"Abner dit à Isboseth\") are in 2 Rois 3:8."
+ },
+ {
+  "page": 319,
+  "field": "footnotes[0].text",
+  "printed": "יאסף",
+  "text": "יוסף",
+  "why": "The print reads \"ובית יאסף\", a plain mistake for יוסף (Joshua 18:5), which Calmet himself translates \"la maison de Joseph\"."
+ },
+ {
+  "page": 319,
+  "field": "footnotes[0].text",
+  "printed": "מנגד",
+  "text": "מנגב",
+  "why": "The print appears to read \"מנגד\", a plain mistake for מנגב (Joshua 18:5), which Calmet himself translates \"du côté du midi\"."
+ },
+ {
+  "page": 321,
+  "field": "verses[2].latin",
+  "printed": "Bethaven.]",
+  "text": "Bethaven.",
+  "why": "The trailing mark is a stray stroke on the page, not part of the text. / stray closing bracket in the print, with no opening bracket"
+ },
+ {
+  "page": 322,
+  "field": "footnotes[0].text",
+  "printed": "הדר",
+  "text": "ההר",
+  "why": "The print appears to read \"קצה הדר\", a plain misprint for \"קצה ההר\" (Joshua 18:16), which Calmet renders \"l'extrémité, ou le haut de la montagne\"."
+ },
+ {
+  "page": 322,
+  "field": "verses[3].french",
+  "printed": "terres élevées",
+  "text": "tertres élevés",
+  "why": "The print has \"terres élevez\", a plain misprint: the masculine \"élevez\", Latin \"tumulos\" and the commentary's \"Aux tertres élevez\" on the same page confirm \"tertres élevés\"."
+ },
+ {
+  "page": 328,
+  "field": "commentary[1].french_commentary",
+  "printed": "27.",
+  "text": "28.",
+  "why": "The print reads \"chap. xv. 27.\", but this is a plain misprint, since Bersabee is named in Josué 15:28 (with Hasersual, which this page itself cites as \"xv. 28\")."
+ },
+ {
+  "page": 334,
+  "field": "footnotes[3].text",
+  "printed": "ופנע",
+  "text": "ופגע",
+  "why": "The print's \"ופגע כרמל הימה\" has a third letter that looks much like a nun, but the word is certainly ופגע, as in Joshua 19:26."
+ },
+ {
+  "page": 334,
+  "field": "verses[2].latin",
+  "printed": "terminos corum",
+  "text": "terminus eorum",
+  "why": "The print reads \"Fuitque terminos eorum\": \"eorum\" is clear, and \"terminos\" is a plain misprint for the Vulgate's \"terminus\", which the readers rightly correct."
+ },
+ {
+  "page": 340,
+  "field": "footnotes[1].text",
+  "printed": "10,",
+  "text": "9,",
+  "why": "The print reads \"De Præpar. l. x. c. 33. 34.\", a plain mistake: Eupolemus's letters are in book 9, chapters 33-34, and book 10 has far fewer chapters."
+ },
+ {
+  "page": 346,
+  "field": "footnotes[0].text",
+  "printed": "xvI. 33.",
+  "text": "15:33.",
+  "why": "The print reads \"Voyez Josué xvi. 33.\", a plain mistake, since Josué 16 has no verse 33 and Estaol and Saraa are named in 15:33; A and B are identical."
+ },
+ {
+  "page": 360,
+  "field": "footnotes[0].text",
+  "printed": "הנותרם",
+  "text": "הנותרים",
+  "why": "The print shows \"הנותר ם\" with a gap before the final mem where the yod is not visible; the word in Joshua 21:5 is certainly הנותרים, as both readers give it."
+ },
+ {
+  "page": 367,
+  "field": "footnotes[0].text",
+  "printed": "Τουβὴν,",
+  "text": "Ῥουβὴν,",
+  "why": "The print appears to read « Τȣβὴν », a plain misprint for Ῥουβὴν, since Calmet's own translation on the page has « Jéricho de la tribu de Ruben » (A and B are identical)."
+ },
+ {
+  "page": 379,
+  "field": "footnotes[4].text",
+  "printed": "ועים",
+  "text": "ואם",
+  "why": "The print reads \"ועים\", a plain misprint for \"ואם\", which is the certain Hebrew text of Joshua 22:23 (\"ואם לעשות עליו זבחי שלמים\")."
+ },
+ {
+  "page": 408,
+  "field": "footnotes[1].text",
+  "printed": "Thamnash-Saré.",
+  "text": "Thamnath-Saré.",
+  "why": "Note (b) appears to print « Thamnash-Saré », a plain misprint, since the Hebrew תמנת and the body's « Thamnath-Saré, (b) » make Thamnath certain (A and B are identical)."
  }
 ]
