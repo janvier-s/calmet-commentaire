@@ -30,3 +30,8 @@ neighbour's text. Empty and shortened notes were checked.
   p336 (h) κάτω, γαλιλαίας ; p344 (c) הצידים ; p375 (a) ποταμόν, βωμόν ; p379 (d) Κύριός ἐστι ; p382 (a) ויקראו.
   (p = page file; printed page is p - 64.)
 - Abbreviations in 14 notes written out.
+
+## Step 4, comparison with the Vienna 1720 print
+The 474 likely and number candidates were read on the image by Sonnet and Opus. About 85 rows both readers (or the
+crop) confirmed were corrected, mostly a long s read as l (la/sa, les/ses, le/se), dropped "que" in "avant que de",
+and singular/plural slips. Print wording kept ("montagnes Hermon", "une espace", "dans eux").
