@@ -291,8 +291,8 @@ def verify(book, xml):
 
     read(body)
     texts = [visible(f["text"]) for _, _, f in fields(book)]
-    extra = [t["text"] for part in book["intro"] for t in part["titles"]]
-    extra += [e["year"] for part in book["intro"] for e in part.get("entries", []) if e["year"]]
+    extra = [x for part in book["intro"]  # each part's headings, then the years of its table
+             for x in [t["text"] for t in part["titles"]] + [e["year"] for e in part.get("entries", []) if e["year"]]]
     extra += [book["title"]] if book["title"] else []
     extra += [c["title"] for c in book["chapters"] if c["title"]]
     extra += [t["text"] for t in book["end"]]

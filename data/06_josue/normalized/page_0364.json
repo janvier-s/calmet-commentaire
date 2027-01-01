@@ -103,7 +103,7 @@
       "chapter": 21,
       "latin_quote": "HELCATH, ROHOB.",
       "french_translation": null,
-      "french_commentary": "Les Paralipomènes : ^{(g)} _Hucuc, Ro-_"
+      "french_commentary": "Les Paralipomènes : ^{(g)} _Hucuc, Rohob._"
     }
   ],
   "footnotes": [
@@ -157,5 +157,12 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "language_decisions": [
+    {
+      "field": "commentary[7].french_commentary",
+      "text": "Hucuc, Rohob",
+      "lang": null
+    }
+  ]
 }
