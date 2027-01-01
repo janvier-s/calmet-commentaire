@@ -109,6 +109,10 @@ Both scans agreed with ten random aligned passages on pp63, 67, 71, 72, 97, 120,
 140, 142, 145 and 155 and ten additional lines chosen independently of alignment
 on pp37, 50, 76, 83, 122, 137, 144, 151, 152 and 165, allowing for modern spelling.
 
+## Later rules (January 2027)
+
+16 print slips are now in `errata.json`. The open card (p. 77 Cimon) is closed as kept. Text unchanged.
+
 ## Field changes by commit
 
 ## 25b782cae judith: apply the three printed errata and record the dissertation correction
