@@ -937,6 +937,15 @@
 | 0305 | commentary[1].french_commentary | …haut ; on croit que _Jési_ des Paralipoménes c'est le même que _Jazer_ du Livre d… | …haut ; on croit que _Jési_ des Paralipomènes c'est le même que _Jazer_ du Livre d… |
 | 0308 | commentary[2].french_commentary | …e, au-dessous de sa sortie du lac de Tiberiade ; on lui donna le nom de Scytopoli… | …e, au-dessous de sa sortie du lac de Tibériade ; on lui donna le nom de Scytopoli… |
 | 0330 | commentary[5].french_commentary | …it pas la situation de _Mérahala_. Bonfrere soutient que Zabulon ne s'étendait pa… | …it pas la situation de _Mérahala_. Bonfrère soutient que Zabulon ne s'étendait pa… |
+## Step 5, italics and passages missing against the print
+
+The scan comparison (ocr_gaps.py, verse_italics.py) and the leftover candidates of step 4 were read on the page images.
+
+- Missing passages put back: pp. 66 (end of a sentence and the next one), 105, 154, 206 (the Chaldean's translation), 252, 255, 273, 308 (verse).
+- A sentence moved back to the end of p. 272 from the start of p. 273. p. 389: the first comment of chapter 24 had the wrong verse number and had lost its Latin quotation and translation.
+- About 45 wrong words corrected, among them Calmet's own forms that had been modernized away ("violement", "efficace", "milles d'Israël", "en delà").
+- Italics set or removed on about 25 passages, in the commentary and for supplied words in verses.
+
 ## Step 6, references
 The 79 footnote references that differ from raw_json were checked against the Vulgate. Fixed: p. 195 (b)
 "1 Paralipomènes 22:2" (1720 prints XIII. 2, 1711 XXII. 2); p. 227 (f) "Sagesse 12:10-12". The list is in
