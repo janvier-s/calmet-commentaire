@@ -42,11 +42,47 @@
    "msg": "The scan has “Massons” where the text has “Maçons”",
    "page": 78
   },
+  "06_josue/0081/footnote_asterisk/662559ec": {
+   "book_dir": "06_josue",
+   "kind": "footnote_asterisk",
+   "msg": "Footnote (a): words marked * were guessed: check them against the scan, then remove the asterisks",
+   "page": 81
+  },
+  "06_josue/0087/ocr_word/1d8e3603": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “SS” where the text has “saints”",
+   "page": 87
+  },
+  "06_josue/0091/lemma_unknown_word/3c269086": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: DETISQUE in “DETISQUE MIHI SIGNUM VERUM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 91
+  },
+  "06_josue/0095/ocr_gap/f28d5cb4": {
+   "book_dir": "06_josue",
+   "kind": "ocr_gap",
+   "msg": "The scan has “uini pracedentes.” after “…décampez et marchez après eux.”",
+   "page": 95
+  },
   "06_josue/0098/ocr_italic/15bc1397": {
    "book_dir": "06_josue",
    "kind": "ocr_italic",
    "msg": "The scan prints “s'avancer” in italics; the text has it in roman",
    "page": 98
+  },
+  "06_josue/0105/first_no_lemma/9561811b": {
+   "book_dir": "06_josue",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Les causes naturelles de l'inondation du Jourdain …”) has no latin_quote or french_translation, but the page before ends a sentence (…pieds plus haut que la surface de l'eau.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 105
+  },
+  "06_josue/0108/ocr_word/1148e7b8": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “Prés” where the text has “les”",
+   "page": 108
   },
   "06_josue/0122/verse_no_punct/97d51c7c": {
    "book_dir": "06_josue",
@@ -740,6 +776,7 @@
   "06_josue/0079/ocr_italic/12120211": "resolved",
   "06_josue/0080/footnote_writeout/0dcbde7c": "resolved",
   "06_josue/0080/ocr_italic/57c7f6ba": "resolved",
+  "06_josue/0081/footnote_asterisk/662559ec": "false_positive",
   "06_josue/0081/footnote_no_period/4e5526be": "resolved",
   "06_josue/0081/missing_footnote/0d01fd08": "resolved",
   "06_josue/0081/missing_footnote/0d3bbe68": "resolved",
@@ -750,6 +787,7 @@
   "06_josue/0081/missing_footnote/f0c68a41": "resolved",
   "06_josue/0081/ocr_italic/60028265": "resolved",
   "06_josue/0081/ocr_italic/ae6d5a16": "resolved",
+  "06_josue/0082/agent_differ/8f7d314c": "resolved",
   "06_josue/0082/extra_footnotes/adda31cf": "resolved",
   "06_josue/0082/ocr_italic/5499bfae": "resolved",
   "06_josue/0082/ocr_italic/6389f034": "resolved",
@@ -757,11 +795,15 @@
   "06_josue/0082/ocr_italic/e588119a": "resolved",
   "06_josue/0083/ocr_italic/e20fd035": "resolved",
   "06_josue/0084/seam_missing/0083": "resolved",
+  "06_josue/0085/agent_differ/0ab0125f": "resolved",
+  "06_josue/0086/agent_differ/d795341d": "resolved",
   "06_josue/0087/ocr_italic/b0128910": "resolved",
+  "06_josue/0087/ocr_word/1d8e3603": "false_positive",
   "06_josue/0089/hyphen_cut/60f80687": "resolved",
   "06_josue/0089/long_translation/682831c6": "resolved",
   "06_josue/0089/ocr_italic/d0daea1a": "resolved",
   "06_josue/0090/lowercase_lemma/f9aa7cee": "resolved",
+  "06_josue/0091/lemma_unknown_word/3c269086": "false_positive",
   "06_josue/0092/no_translation/7eea1146": "resolved",
   "06_josue/0092/no_translation/93ca92ed": "resolved",
   "06_josue/0092/no_translation/beebe0b0": "resolved",
@@ -769,9 +811,11 @@
   "06_josue/0094/ocr_italic/97c22593": "resolved",
   "06_josue/0094/ocr_italic/c13e73f3": "resolved",
   "06_josue/0094/ocr_italic/f0735719": "resolved",
+  "06_josue/0095/ocr_gap/f28d5cb4": "false_positive",
   "06_josue/0095/ocr_italic/cab9f5c1": "resolved",
   "06_josue/0095/seam_repeat/0094": "resolved",
   "06_josue/0096/long_translation/f0aa99bc": "resolved",
+  "06_josue/0097/agent_differ/f2348724": "resolved",
   "06_josue/0097/ocr_italic/c02a9300": "resolved",
   "06_josue/0097/seam_repeat/0096": "resolved",
   "06_josue/0098/hebrew_in_translation/785d9197": "resolved",
@@ -789,8 +833,10 @@
   "06_josue/0103/seam_repeat/0102": "resolved",
   "06_josue/0103/translation_no_punct/4e664532": "resolved",
   "06_josue/0104/ocr_italic/298031ec": "resolved",
+  "06_josue/0105/first_no_lemma/9561811b": "false_positive",
   "06_josue/0105/footnote_writeout/b157ead8": "resolved",
   "06_josue/0105/hyphen_cut/51baf857": "resolved",
+  "06_josue/0106/agent_differ/9e67cb24": "resolved",
   "06_josue/0106/ocr_italic/280ccfac": "resolved",
   "06_josue/0106/ocr_italic/35c138fc": "resolved",
   "06_josue/0106/ocr_italic/7befcbc5": "resolved",
@@ -806,6 +852,7 @@
   "06_josue/0107/ocr_italic/0a4ec23c": "resolved",
   "06_josue/0107/ocr_italic/1947d539": "resolved",
   "06_josue/0108/ocr_italic/2d2dfcd6": "resolved",
+  "06_josue/0108/ocr_word/1148e7b8": "false_positive",
   "06_josue/0109/ocr_italic/0e4354f9": "resolved",
   "06_josue/0110/empty_commentary/6bafef04": "resolved",
   "06_josue/0110/extra_footnotes/bf11c6d4": "resolved",
