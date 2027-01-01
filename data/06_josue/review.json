@@ -180,11 +180,47 @@
    "msg": "The scan has “retourne” where the text has “retourna”",
    "page": 138
   },
+  "06_josue/0142/ocr_word/e10f7f88": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “laissa” where the text has “laissât”",
+   "page": 142
+  },
+  "06_josue/0146/lemma_unknown_word/ff8cc0f9": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: IRATUSQUE in “FILII AUTEM ISRAEL PRÆVARICATI SUNT… IRATUSQUE EST DOMINUS C”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 146
+  },
+  "06_josue/0147/lemma_unknown_word/a819fa26": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: IRATUSQUE in “IRATUSQUE EST DOMINUS CONTRA FILIOS ISRAEL.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 147
+  },
+  "06_josue/0148/ocr_word/4c84b318": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “Quand” where the text has “Quant”",
+   "page": 148
+  },
+  "06_josue/0150/ocr_word/501aa8d4": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “soin” where the text has “soir”",
+   "page": 150
+  },
   "06_josue/0153/ocr_italic/fd01ec28": {
    "book_dir": "06_josue",
    "kind": "ocr_italic",
    "msg": "The scan prints “Israël” in italics; the text has it in roman",
    "page": 153
+  },
+  "06_josue/0155/ocr_word/964d53f9": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “differens” where the text has “différends”",
+   "page": 155
   },
   "06_josue/0157/ocr_italic/ba3dbabb": {
    "book_dir": "06_josue",
@@ -192,17 +228,35 @@
    "msg": "The scan prints “Israël” in italics; the text has it in roman",
    "page": 157
   },
+  "06_josue/0159/ocr_word/a4997557": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “An” where the text has “la”",
+   "page": 159
+  },
   "06_josue/0159/verse_no_punct/077b6a62": {
    "book_dir": "06_josue",
    "kind": "verse_no_punct",
    "msg": "Verse 7:24: latin does not end with punctuation: “…e Achan filium Zare, argentumque et pallium et au-” (a word lost, or the verse runs on overleaf?)",
    "page": 159
   },
+  "06_josue/0166/ocr_word/612b3b8d": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “derniere” where the text has “derrière”",
+   "page": 166
+  },
   "06_josue/0168/ocr_italic/410a4261": {
    "book_dir": "06_josue",
    "kind": "ocr_italic",
    "msg": "The scan prints “Haï” in italics; the text has it in roman",
    "page": 168
+  },
+  "06_josue/0170/first_no_lemma/d4ecef79": {
+   "book_dir": "06_josue",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Ils sortirent aussitôt qu'ils eurent aperçu les Is…”) has no latin_quote or french_translation, but the page before ends a sentence (…ui peut recevoir plusieurs explications.): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 170
   },
   "06_josue/0173/verse_no_punct/381d8870": {
    "book_dir": "06_josue",
@@ -989,6 +1043,7 @@
   "06_josue/0140/long_translation/33e93db6": "resolved",
   "06_josue/0141/ocr_italic/c6cb0a23": "resolved",
   "06_josue/0142/ocr_italic/5e129dde": "resolved",
+  "06_josue/0142/ocr_word/e10f7f88": "false_positive",
   "06_josue/0143/etc_for_et/3622d8a0": "resolved",
   "06_josue/0143/etc_for_et/9ac8407e": "resolved",
   "06_josue/0143/italic_seam/12441a6d": "resolved",
@@ -1003,25 +1058,31 @@
   "06_josue/0145/ocr_italic/63e3a233": "resolved",
   "06_josue/0145/seam_repeat/0144": "resolved",
   "06_josue/0146/etc_for_et/12eb0609": "resolved",
+  "06_josue/0146/lemma_unknown_word/ff8cc0f9": "false_positive",
   "06_josue/0146/ocr_italic/b7edb503": "resolved",
   "06_josue/0146/ocr_italic/d5bd345b": "resolved",
+  "06_josue/0147/lemma_unknown_word/a819fa26": "false_positive",
+  "06_josue/0147/lemma_unknown_word/cb5f2fc7": "resolved",
   "06_josue/0148/footnote_asterisk/815261d7": "resolved",
   "06_josue/0148/ocr_italic/30dd197a": "resolved",
   "06_josue/0148/ocr_italic/7cbf136a": "resolved",
   "06_josue/0148/ocr_italic/7f624e56": "resolved",
   "06_josue/0148/ocr_italic/7fb723fe": "resolved",
   "06_josue/0148/ocr_italic/dd94cdfc": "resolved",
+  "06_josue/0148/ocr_word/4c84b318": "false_positive",
   "06_josue/0149/hyphen_cut/3e69fc5c": "resolved",
   "06_josue/0150/hebrew_in_translation/82fc870c": "resolved",
   "06_josue/0150/ocr_italic/76088444": "resolved",
   "06_josue/0150/ocr_italic/d18565b7": "resolved",
   "06_josue/0150/ocr_italic/e0c96b3c": "resolved",
+  "06_josue/0150/ocr_word/501aa8d4": "false_positive",
   "06_josue/0151/footnote_writeout/88883cf0": "resolved",
   "06_josue/0151/ocr_italic/f774e962": "resolved",
   "06_josue/0151/seam_repeat/0150": "resolved",
   "06_josue/0153/ocr_gap/8f831816": "resolved",
   "06_josue/0153/ocr_italic/fd01ec28": "false_positive",
   "06_josue/0154/footnote_asterisk/815261d7": "resolved",
+  "06_josue/0155/ocr_word/964d53f9": "false_positive",
   "06_josue/0156/period_seam/d8f4d784": "resolved",
   "06_josue/0157/ocr_italic/ba3dbabb": "false_positive",
   "06_josue/0158/footnote_no_period/3859b839": "resolved",
@@ -1036,19 +1097,23 @@
   "06_josue/0159/ocr_italic/6cd3406a": "resolved",
   "06_josue/0159/ocr_italic/98de3064": "resolved",
   "06_josue/0159/ocr_italic/f37c8cf7": "resolved",
+  "06_josue/0159/ocr_word/a4997557": "false_positive",
   "06_josue/0159/period_seam/e2a17c98": "resolved",
   "06_josue/0159/verse_no_punct/077b6a62": "false_positive",
   "06_josue/0160/ocr_italic/364fed8a": "resolved",
   "06_josue/0160/ocr_italic/cfc4ca23": "resolved",
   "06_josue/0161/ocr_italic/4957a499": "resolved",
+  "06_josue/0162/lemma_unknown_word/4b52591a": "resolved",
   "06_josue/0163/ocr_italic/20192003": "resolved",
   "06_josue/0164/ocr_italic/7a2ee384": "resolved",
   "06_josue/0166/ocr_italic/7dc0297e": "resolved",
   "06_josue/0166/ocr_italic/b0c0addf": "resolved",
+  "06_josue/0166/ocr_word/612b3b8d": "false_positive",
   "06_josue/0167/ocr_italic/712ab668": "resolved",
   "06_josue/0167/ocr_italic/75111f6d": "resolved",
   "06_josue/0167/seam_repeat/0166": "resolved",
   "06_josue/0168/ocr_italic/410a4261": "false_positive",
+  "06_josue/0170/first_no_lemma/d4ecef79": "false_positive",
   "06_josue/0170/ocr_italic/067c51c5": "resolved",
   "06_josue/0170/ocr_italic/1e212431": "resolved",
   "06_josue/0171/ocr_italic/9460318c": "resolved",
