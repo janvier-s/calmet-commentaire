@@ -46,7 +46,7 @@
     },
     {
       "marker": "(e)",
-      "text": "Voyez Lévitique 18. 21 et 27. 20. 2. 23 et hic, verset 12.",
+      "text": "Voyez Lévitique 18:21 et 27 ; 20:2, 23 et hic, verset 12.",
       "tags": [
         "verse"
       ]
@@ -184,5 +184,14 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[4].text",
+      "text": "verset 12",
+      "book": "deuteronomy",
+      "chapter": 18,
+      "verse": 12
+    }
+  ]
 }

@@ -76,5 +76,41 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "verset 29",
+      "book": "deuteronomy",
+      "chapter": 2,
+      "verse": 29
+    },
+    {
+      "field": "footnotes[3].text",
+      "text": "Psaumes 10:9-10",
+      "aside": "doubtful",
+      "why": "Psalm 10 has no verses 9 and 10 in this numbering. The reference to the eyes is ambiguous."
+    },
+    {
+      "field": "footnotes[3].text",
+      "text": "16:2",
+      "book": "psalms",
+      "chapter": 16,
+      "verse": 2
+    },
+    {
+      "field": "footnotes[3].text",
+      "text": "32:18",
+      "book": "psalms",
+      "chapter": 32,
+      "verse": 18
+    },
+    {
+      "field": "footnotes[3].text",
+      "text": "33:16",
+      "book": "psalms",
+      "chapter": 33,
+      "verse": 16
+    }
+  ]
 }

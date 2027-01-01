@@ -84,5 +84,19 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[3].text",
+      "text": "chapitre 9",
+      "book": "1-kings",
+      "chapter": 9
+    },
+    {
+      "field": "footnotes[3].text",
+      "text": "chapitre 38",
+      "aside": "other_work",
+      "why": "Augustine, De vera religione."
+    }
+  ]
 }

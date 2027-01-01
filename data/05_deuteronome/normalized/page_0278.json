@@ -56,5 +56,28 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "versets 10",
+      "book": "deuteronomy",
+      "chapter": 20,
+      "verse": 10
+    },
+    {
+      "field": "footnotes[2].text",
+      "text": "34:15",
+      "book": "exodus",
+      "chapter": 34,
+      "verse": 15
+    },
+    {
+      "field": "footnotes[2].text",
+      "text": "verset 16",
+      "book": "exodus",
+      "chapter": 34,
+      "verse": 16
+    }
+  ]
 }

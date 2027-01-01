@@ -109,5 +109,42 @@
     }
   ],
   "book_end_marker": null,
-  "chapter_title": null
+  "chapter_title": null,
+  "reference_decisions": [
+    {
+      "field": "footnotes[4].text",
+      "text": "versets 11",
+      "book": "deuteronomy",
+      "chapter": 12,
+      "verse": 11
+    },
+    {
+      "field": "footnotes[4].text",
+      "text": "chapitres 14:23",
+      "book": "deuteronomy",
+      "chapter": 14,
+      "verse": 23
+    },
+    {
+      "field": "footnotes[4].text",
+      "text": "16:2",
+      "book": "deuteronomy",
+      "chapter": 16,
+      "verse": 2
+    },
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "versets 11",
+      "book": "deuteronomy",
+      "chapter": 12,
+      "verse": 11
+    }
+  ],
+  "language_decisions": [
+    {
+      "field": "footnotes[8].text",
+      "text": "Levantes manus puras sine ira, etc",
+      "lang": "la"
+    }
+  ]
 }
