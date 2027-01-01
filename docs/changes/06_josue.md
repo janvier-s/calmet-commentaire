@@ -946,6 +946,14 @@ The scan comparison (ocr_gaps.py, verse_italics.py) and the leftover candidates 
 - About 45 wrong words corrected, among them Calmet's own forms that had been modernized away ("violement", "efficace", "milles d'Israël", "en delà").
 - Italics set or removed on about 25 passages, in the commentary and for supplied words in verses.
 
+## Step 6, open references and doubtful Latin
+
+- 86 references settled by reading, 3 set aside as other works; 0 left to read. 50 random links checked (seed 20270101, order of the joined export): all right.
+- 14 phrases marked Latin or not. One split across pp. 364-365 ("Hucuc, Rohob", a name list) stays in the doubtful list.
+- p. 329: "1 Paralipomènes 4:300" → "4:30" (the print has "iv. 3.").
+- p. 291: the note call (a) at the head of the page put back. pp. 389-390: two comments of chapter 24 were numbered chapter 23.
+- Left as printed: p. 281 "chapitre 21:15" (Jeta stands at Josue 21:16; the link goes to 21:16). p. 373 note (e) has no call in the print that I could find.
+
 ## Step 6, references
 The 79 footnote references that differ from raw_json were checked against the Vulgate. Fixed: p. 195 (b)
 "1 Paralipomènes 22:2" (1720 prints XIII. 2, 1711 XXII. 2); p. 227 (f) "Sagesse 12:10-12". The list is in

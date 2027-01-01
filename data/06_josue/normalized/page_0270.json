@@ -84,5 +84,20 @@
       ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[1].french_commentary",
+      "text": "chapitre 32:8",
+      "book": "numbers",
+      "chapter": 32,
+      "verse": 8
+    },
+    {
+      "field": "footnotes[2].text",
+      "text": "Abdias, chapitres 2",
+      "aside": "other_work",
+      "why": "Saint Jerome on Abdias, his own books"
+    }
+  ]
 }

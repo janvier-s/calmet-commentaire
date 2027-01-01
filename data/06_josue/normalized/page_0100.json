@@ -56,8 +56,33 @@
     {
       "marker": "(b)",
       "text": "גשו הנה",
-      "tags": ["hebrew"]
+      "tags": [
+        "hebrew"
+      ]
     }
   ],
-  "book_end_marker": null
+  "book_end_marker": null,
+  "reference_decisions": [
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "℣. 17",
+      "book": "josue",
+      "chapter": 3,
+      "verse": 17
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "℣. 9",
+      "book": "josue",
+      "chapter": 4,
+      "verse": 9
+    },
+    {
+      "field": "commentary[0].french_commentary",
+      "text": "℣. 15",
+      "book": "josue",
+      "chapter": 3,
+      "verse": 15
+    }
+  ]
 }
