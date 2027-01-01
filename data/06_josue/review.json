@@ -156,6 +156,30 @@
    "msg": "The scan prints “Josué fit” in italics; the text has it in roman",
    "page": 131
   },
+  "06_josue/0132/ocr_gap/b76f721f": {
+   "book_dir": "06_josue",
+   "kind": "ocr_gap",
+   "msg": "The scan has “Bonfr. Cornel. Gret. Drus.” after “…L'”",
+   "page": 132
+  },
+  "06_josue/0134/lemma_unknown_word/b1d8fe04": {
+   "book_dir": "06_josue",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: JUBILEO in “JUBILEO.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 134
+  },
+  "06_josue/0136/first_no_lemma/063cd7e7": {
+   "book_dir": "06_josue",
+   "kind": "first_no_lemma",
+   "msg": "The first note (“Le Chaldéen ; le mur tombera, et sera englouti sou…”) has no latin_quote or french_translation, but the page before ends a sentence (…^{(i)} _les murs tomberont d'eux-mêmes._): a new note whose lemma was lost, or the next sentence of the same note?",
+   "page": 136
+  },
+  "06_josue/0138/ocr_word/70228565": {
+   "book_dir": "06_josue",
+   "kind": "ocr_word",
+   "msg": "The scan has “retourne” where the text has “retourna”",
+   "page": 138
+  },
   "06_josue/0153/ocr_italic/fd01ec28": {
    "book_dir": "06_josue",
    "kind": "ocr_italic",
@@ -946,13 +970,19 @@
   "06_josue/0131/footnote_writeout/47685809": "resolved",
   "06_josue/0131/hebrew_in_translation/049cdecc": "resolved",
   "06_josue/0131/ocr_italic/b849cb5e": "false_positive",
+  "06_josue/0132/ocr_gap/b76f721f": "false_positive",
   "06_josue/0133/ocr_italic/c0049263": "resolved",
   "06_josue/0134/hyphen_cut/17915706": "resolved",
+  "06_josue/0134/lemma_unknown_word/b1d8fe04": "false_positive",
   "06_josue/0135/ocr_italic/2281bb51": "resolved",
   "06_josue/0135/ocr_italic/dd3ce162": "resolved",
+  "06_josue/0136/first_no_lemma/063cd7e7": "false_positive",
   "06_josue/0136/ocr_italic/48c86968": "resolved",
   "06_josue/0136/ocr_italic/75fcd30c": "resolved",
   "06_josue/0137/seam_repeat/0136": "resolved",
+  "06_josue/0138/agent_differ/8e6ca753": "resolved",
+  "06_josue/0138/agent_differ/a197bd65": "resolved",
+  "06_josue/0138/ocr_word/70228565": "false_positive",
   "06_josue/0139/ocr_italic/3a173c9d": "resolved",
   "06_josue/0139/ocr_italic/d22a95a3": "resolved",
   "06_josue/0139/ocr_italic/d50cb9f6": "resolved",
