@@ -41,7 +41,7 @@ puts the entry in `errata.json`.
 | Leviticus | no (12) | yes (0) | ? | ? |
 | Numbers | no (40) | yes (0) | ? | ? |
 | Deuteronomy | no (5) | yes (0) | ? | ? |
-| Joshua | yes (0) | ? (1) | ? | ? |
+| Joshua | yes (0) | yes (0) | ? | ? |
 | Judith | no (1) | yes (0) | ? | ? |
 | Esther | no (8) | yes (0) | ? | ? |
 
