@@ -227,8 +227,10 @@ cloned elsewhere, set `CALMET_WEB=<dom-calmet-web>/src/lib/data`. In a fresh clo
 2. In the website, for a **new book**:
    - add it to the hard-coded `books` list in `src/routes/+page.svelte` (id = site slug,
      name, chapter count);
-   - Psalms: `src/routes/[book]/[id]/+page.server.ts` rejects chapters > 50; verse 0 (the
-     title) needs a heading-style display; `chapter_argument` isn't exported yet.
+   - Check the chapter limit in `src/routes/[book]/[id]/+page.server.ts` for every book.
+     The Deuteronomy build logged 120 unrelated 404s above chapter 50 in Psalms, Isaiah,
+     Jeremiah and Ecclesiasticus. A successful build alone does not establish coverage.
+   - Psalms: verse 0 (the title) needs a heading-style display; `chapter_argument` isn't exported yet.
 3. `npm run build`. Every exported chapter is prerendered through `entries()` in
    `+page.server.ts` (before this, only Genesis was built and every other chapter was a 404).
 4. Check against the production worker, not `vite dev` (they differ: the dev server rendered

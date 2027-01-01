@@ -270,6 +270,10 @@ If coverage falls after changing checkout, locate the original `docs/agent_revie
 before starting more paid calls. Record the branch, checkout, scratch path, last verified commit,
 models and remaining pages at handoff.
 
+If a reader hits a quota, check the applied page list even if the command exited successfully.
+If the user chooses a manual review, list those pages separately in the report. Leave the paired
+reader log intact. Count sampled edits separately from proposals the readers left unchanged.
+
 ### Check the edits and record doubts
 
 First run `check_pages.py` and `join_book.py` again, as after step 4, and add the book to `FINISHED` in
@@ -359,6 +363,11 @@ python3 join_book.py "$CALMET_BOOK" --review-latin    # italics that may be Lati
 **Done when** the build reports 0 still to read, 0 that may be Latin and no "decision not placed", every
 `doubtful` is in `TODO.md`, and the 50 are right. If one is wrong, fix the rule and draw 50 new ones.
 
+For each sampled note, read the sentence at its call as well as the target verse. Include the
+introduction in the draw. On Deuteronomy intro 48, Judges 6:21 exists, but Samson in chains
+belongs to 16:21. Check each number in a list after changing punctuation or the book name.
+Record the sample seed and the source order so another reader can reproduce the draw.
+
 ### Build the joined book and TEI
 
 After the last correction, run the following from `scripts/`. Use the work directory from
@@ -382,6 +391,12 @@ book key to `FINISHED` in `tests/test_join_book.py`. Run the tests from step 8 a
 another run, the TEI text matches the joined book and `xmllint` reports that it validates.
 Account for every erratum. Report how many references are linked and how many set aside. Keep the two outputs in
 `../exports/` out of git. Rebuild both after any change to the pages or errata.
+
+If the word count is off by one, inspect italics at page turns. Deuteronomy 158 to 159 joined
+as `Em_brasement` until both halves were marked in italics. Keep printed markers such as (ſ)
+and (s) distinct. Use XML-safe IDs and check that each call still points to its own note.
+Finish page and errata edits before starting the final tests. Editing during the suite can make
+the cached book disagree with the current errata file.
 
 ### Merge and return to main
 
@@ -407,7 +422,11 @@ A book is finished only when it is merged and the folder is back on `main`.
    If `git diff` finds a difference, someone else changed `main`: look at it and run the tests before
    deleting the branch.
 5. If agreed, close the issue (`gh issue close <n> --comment ...`, linking `docs/changes/<vol>.md`).
-6. Compare any temporary copy with `main`, ignored files included. Save what exists only there, then ask
+6. If publishing was approved, follow NEXT_VOLUMES.md §8. Before exporting, check that `python3 -c 'from paths import WEB; print(WEB)'` from
+   `scripts/` points to the website checkout. If needed, set `CALMET_WEB` to its `src/lib/data`
+   directory. Check both JSON files for every chapter and verify a changed passage on the live site.
+
+7. Compare any temporary copy with `main`, ignored files included. Save what exists only there, then ask
    before removing it.
 
 **Done when** `git status -sb` shows `main` level with `origin/main` and nothing uncommitted, the

@@ -8,7 +8,7 @@ Not urgent; tick or delete as they are done. Method: `RUNBOOK.md`.
   for reference counts, the page changes and validation.
 - [x] Numbers closed; see [the report](../docs/changes/04_nombres.md). Before the next Kraken training, refresh the
   17 training labels that `kraken_set.py audit 04_nombres` lists as changed (8 unmatched).
-- [ ] Deuteronomy awaits merge, issue #5 closure and publication. Joshua is next.
+- [x] Deuteronomy merged in #59, issue #5 closed, all 34 chapters published and checked. Joshua is next.
   - Paired review covered 361 pages. Manual review covered 431 and 433 to 458. See the [report](../docs/changes/05_deuteronome.md).
   - Doubtful links left out on file 87 (d), Psaumes 10:9-10, and 317 (h), Grotius on verse 2.
   - Printed numbers retained with corrected links on intro 41 (b), verse 20, intro 61 (h), Ecclésiastique 7:21, and file 202 (b), 1 Thessaloniciens 4:12.
