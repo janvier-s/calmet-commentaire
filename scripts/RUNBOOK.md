@@ -13,7 +13,7 @@ Follow the [project rules](../AGENTS.md) on handovers and brief replies. Claude-
 **Decide yourself** whatever the scans, the Vulgate or the rules below settle. **Stop and ask** when:
 - the two scans disagree, or neither can be read, and the choice changes the meaning;
 - following the print would break a rule below, or the print looks wrong and nothing settles it;
-- a step would delete something that is not in git, merge into `main`, close a GitHub issue, publish or post.
+- a step would delete something that is not in git, merge into `main`, post, or close an issue or publish before the merge is approved.
 
 **No need to ask** (settled by the user, December 2026): correcting a plain slip of the print, words
 included (`Héros` for `Hérauts`), as long as it is listed; the introduction; the model calls the steps need
@@ -39,7 +39,8 @@ the user asks.
   and `docs/changes/<vol>_refs.md` in the same step so they never disagree.
 
 **Git.** Start from an up-to-date `main` with nothing uncommitted. Work in the project folder, on a branch `close-<volume>`. No worktree or second copy unless the
-user asks; if the folder is busy, ask. Commit after each step, naming only your own paths (the
+user asks; if the folder is busy, ask. Before a second book starts in the same folder, say which
+agent owns the folder: a branch switch affects both. Commit after each step, naming only your own paths (the
 tree may hold someone else's uncommitted work). Push the branch after each step, as the backup; never
 force-push. No pull request per step: merge into `main` once, when
 the book is done. `raw_json` and `cache/` are not in git: copy a folder to `~/Data/31.01-calmet/`
@@ -161,6 +162,9 @@ python3 close_book/names.py                        # proper-noun spelling varian
 
 Check flagged punctuation marks on the Vienna scan before changing them, and unify clear proper-noun
 variants to match the print (leave Latin ablatives and intentional quotes alone).
+
+Also search the page files for margin dates that slipped into sentences (`An. 2553.`):
+`grep -nE '"(french|french_commentary|french_translation|text)": .*An\. [0-9]{3,4}' ../data/$CALMET_BOOK/normalized/*.json`.
 
 **Done when** every A and N candidate is applied, rejected or listed, and `punct.py` and `names.py`
 have been reviewed. (Genesis: 133 candidates, 112 fixed.)
@@ -295,8 +299,9 @@ erratum; update or drop what no longer fits.
   your earlier decisions and the pages before and after.
 - For Greek or Hebrew, enlarge the print beside the same letter elsewhere before you accept a change or
   make a card. On Judith 55 (e) the readers took `ȣ` for υ, and a right reading was replaced by a wrong one.
-- Settle a card yourself when the print, or the plain sense of the sentence, settles it, and list it.
-- Go through the cards that are left with the user in this chat, one at a time: a crop, the text now, the text proposed.
+- Settle every card that the print, the Vulgate or the plain sense of the sentence decides, and list it.
+  Add each corrected print slip to `data/<vol>/errata.json` with `"by": "hand"` as you settle it.
+- Bring only the rest to the user in this chat, one at a time: a crop, the text now, the text proposed.
   Save each answer before the next card. Leave skipped cards open.
 - When an answer changes a reading, update `data/<vol>/errata.json`, `scripts/TODO.md` and
   `docs/changes/<vol>_refs.md` too.
@@ -304,6 +309,9 @@ erratum; update or drop what no longer fits.
 After settling cards, run `python3 agent_review.py errata "$CALMET_BOOK"`. Check that manual
 corrections marked `"by": "hand"` survived and that rejected proposals are absent. A full page count
 can still leave editorial doubts. List each one in the report and link it from `TODO.md`.
+
+Then rebuild with `python3 join_book.py "$CALMET_BOOK"`. Fix every "decision not placed", open reference
+and unplaced erratum, and commit only when the tests pass.
 
 ## 9. Log, close out and hand over
 
@@ -407,8 +415,8 @@ A book is finished only when it is merged and the folder is back on `main`.
    (`git worktree list`). `data/<vol>/errata.json` must show in `git ls-files`. The Exodus and Esther
    lists were left in a temporary copy and missing from the export until December 2026.
 2. Push the branch and open one pull request with the counts, the checks and what stays open.
-3. **Ask once**, in one message, for: the merge, closing the book's GitHub issue, and publishing
-   (`NEXT_VOLUMES.md` §8). Give the pull request link and the open doubts.
+3. **Ask only for the merge.** Give the pull request link and the open doubts. A yes also covers
+   steps 5 and 6 and deleting the merged branch: do them without asking (user rule, January 1, 2027).
 4. After a yes to the merge, from the top of the repository:
 
    ```sh
@@ -422,8 +430,8 @@ A book is finished only when it is merged and the folder is back on `main`.
    Fetch `main` before switching: an old commit can replace the link `data/good_calmet` with a folder.
    If `git diff` finds a difference, someone else changed `main`: look at it and run the tests before
    deleting the branch.
-5. If agreed, close the issue (`gh issue close <n> --comment ...`, linking `docs/changes/<vol>.md`).
-6. If publishing was approved, follow NEXT_VOLUMES.md §8. Before exporting, check that `python3 -c 'from paths import WEB; print(WEB)'` from
+5. Close the issue (`gh issue close <n> --comment ...`, linking `docs/changes/<vol>.md`).
+6. Publish: follow NEXT_VOLUMES.md §8. `export.py` takes the site slug (`josue`), not the volume (`06_josue`). Before exporting, check that `python3 -c 'from paths import WEB; print(WEB)'` from
    `scripts/` points to the website checkout. If needed, set `CALMET_WEB` to its `src/lib/data`
    directory. Check both JSON files for every chapter and verify a changed passage on the live site.
 
