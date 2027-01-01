@@ -309,6 +309,10 @@ The paired readers applied 993 changes. I checked the 71 sampled edits against t
 - I removed the false pairing at 437 (h) from the generated table. The other 84 comparisons remain.
 - The long s keeps its printed marker and uses long-s in IDs. The TEI validates with all 129 errata placed. No notes or decisions are unplaced.
 
+## Later rules (January 2027)
+
+19 print slips are now in `errata.json`. The 5 open cards are closed: 2 already applied, 3 kept as decided before.
+
 ## Field changes by commit
 
 ## fe7f91c38 Deuteronomy step 0: page files pass the schema; restore two notes, drop a doubled sentence
