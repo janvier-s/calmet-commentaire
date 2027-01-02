@@ -1920,6 +1920,24 @@
    "msg": "Note 2 (℣ 6): latin_quote “DAN” has no french_translation; the comment starts “en Hébreu signifie juger. Dieu a pris ma défense, et a jugé …”: a name Calmet leaves untranslated?",
    "page": 680
   },
+  "01_genese/0691/lemma_unknown_word/4b7bbea0": {
+   "book_dir": "01_genese",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: PARUMNE in “PARUMNE TIBI VIDETUR QUOD PRÆRIPUERIS MARITUM MIHI.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 691
+  },
+  "01_genese/0692/no_translation/72df2bbc": {
+   "book_dir": "01_genese",
+   "kind": "no_translation",
+   "msg": "Note 2 (℣ 21): latin_quote “DINA” has no french_translation; the comment starts “vient de la racine _dun_, juger. D'où vient aussi le nom de …”: a name Calmet leaves untranslated?",
+   "page": 692
+  },
+  "01_genese/0692/no_translation/9281307e": {
+   "book_dir": "01_genese",
+   "kind": "no_translation",
+   "msg": "Note 1 (℣ 20): latin_quote “ZABULON,” has no french_translation; the comment starts “c'est-à-dire, _demeure._ L'Auteur des noms hébreux lui donne…”: the translation run into the commentary?",
+   "page": 692
+  },
   "01_genese/0695/hebrew_in_translation/ab0e0c87": {
    "book_dir": "01_genese",
    "kind": "hebrew_in_translation",
@@ -3403,8 +3421,11 @@
   "01_genese/0689/footnote_writeout/de1eb904": "resolved",
   "01_genese/0689/ocr_italic/5bdf5ee5": "resolved",
   "01_genese/0689/ocr_italic/6e530eb1": "resolved",
+  "01_genese/0691/lemma_unknown_word/4b7bbea0": "false_positive",
   "01_genese/0691/ocr_italic/defe6316": "resolved",
   "01_genese/0692/lemma_no_punct/b865b8aa": "resolved",
+  "01_genese/0692/no_translation/72df2bbc": "false_positive",
+  "01_genese/0692/no_translation/9281307e": "false_positive",
   "01_genese/0692/ocr_italic/370e7db5": "resolved",
   "01_genese/0692/ocr_italic/7e7638a6": "resolved",
   "01_genese/0692/ocr_italic/eda19073": "resolved",

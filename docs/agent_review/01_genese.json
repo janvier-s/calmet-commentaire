@@ -96896,6 +96896,1375 @@
    "problems": [],
    "suggest_error": "no usable answer: API Error: Can't reach the API server — check your internet or DNS (ENOTFOUND)",
    "items": {}
+  },
+  {
+   "page": 689,
+   "read": "2027-01-02T13:16:53",
+   "text": "8124931e41c30277",
+   "models": {
+    "a": "agy:claude-sonnet-5-5-medium",
+    "b": "agy:claude-opus-5-5-medium",
+    "opus": "agy:claude-opus-5-5-medium"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": null,
+     "output_tokens": 786,
+     "input_tokens": 31005,
+     "seconds": 14.1,
+     "cached": true
+    },
+    "b": {
+     "cost_usd": null,
+     "output_tokens": 796,
+     "input_tokens": 31006,
+     "seconds": 16.6,
+     "cached": true
+    },
+    "opus": {
+     "cost_usd": null,
+     "output_tokens": 331,
+     "input_tokens": 24784,
+     "seconds": 12.7,
+     "cached": true
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 563,
+     "end": 572,
+     "old": "_Haddad_,",
+     "a": "_Haddod_,",
+     "b": "_Haddod_,",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "_Haddod_,",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "Haddod",
+      "b": "Haddod"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Printed Haddod, not Haddad",
+      "b": "print reads Haddod"
+     },
+     "before": "mblable que les anciens Juifs lisaient, le fruit de l'arbre ",
+     "after": " ^{(b)} au lieu du fruit de l'arbre [_Haddar_^{(c)}] magnifi",
+     "id": "7734a014",
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 1848,
+     "end": 1858,
+     "old": "Autiphanes",
+     "a": null,
+     "b": "Antiphanes",
+     "state": "differ",
+     "why": [
+      "the print itself is corrected"
+     ],
+     "guard": {
+      "b": [
+       "the print itself is corrected"
+      ]
+     },
+     "new": null,
+     "edits": {
+      "a": [],
+      "b": [
+       2
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "Autiphanes"
+     },
+     "print_error": true,
+     "notes": {
+      "a": "",
+      "b": "comic poet Antiphanes cited by Athenaeus; u/n misprint"
+     },
+     "before": "ncement de l'usage, qui régnait alors, de manger du citron. ",
+     "after": " cité dans Athénée, assure que les citrons n'étaient connus ",
+     "id": "b496af1e",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print reads \"Autiphanes cité dans Athenée\", but that is a typo (a turned n) for the comic poet Antiphanes, whom Athenaeus quotes on the citron, so the fix is certain."
+     }
+    },
+    {
+     "field": "footnotes[5].text",
+     "start": 0,
+     "end": 6,
+     "old": "פרי עץ",
+     "a": "עץ פריח",
+     "b": "עץ פריח",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "עץ פריח",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "עץ פריח",
+      "b": "עץ פריח"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Hebrew words differ: 'ets periach'",
+      "b": "print has ets periah, matching text"
+     },
+     "before": "",
+     "after": "",
+     "id": "11d5bc44",
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 691,
+   "read": "2027-01-02T13:17:14",
+   "text": "decac71cd63c104b",
+   "models": {
+    "a": "agy:claude-sonnet-5-5-medium",
+    "b": "agy:claude-opus-5-5-medium",
+    "opus": "agy:claude-opus-5-5-medium"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": null,
+     "output_tokens": 923,
+     "input_tokens": 21065,
+     "seconds": 18.5,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": null,
+     "output_tokens": 789,
+     "input_tokens": 21039,
+     "seconds": 21.4,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": null,
+     "output_tokens": 294,
+     "input_tokens": 14444,
+     "seconds": 12.0,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "footnotes[0].text",
+     "start": 50,
+     "end": 53,
+     "old": "42.",
+     "a": "49.",
+     "b": "49.",
+     "state": "settled",
+     "why": [
+      "a number or reference changes"
+     ],
+     "guard": {
+      "a": [
+       "a number or reference changes"
+      ],
+      "b": [
+       "a number or reference changes"
+      ]
+     },
+     "new": "49.",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "cap. 49",
+      "b": "cap. 49."
+     },
+     "print_error": false,
+     "notes": {
+      "a": "print reads 49, not 42",
+      "b": "Chapter number printed 49"
+     },
+     "before": "Saint Augustin, Contre Fauste, livre 22, chapitre ",
+     "after": "",
+     "id": "3e5e395d",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The footnote prints \"cap. 49.\", not 42."
+     },
+     "sample": false
+    },
+    {
+     "field": "commentary[2].french_commentary",
+     "start": 430,
+     "end": 440,
+     "old": "quand-même",
+     "a": "quand même",
+     "b": "quand même",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "quand même",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "quand même",
+      "b": "quand même"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "print has no hyphen",
+      "b": "No hyphen in print or modern usage"
+     },
+     "before": "œurs. La coutume du pays voulait qu'il en usât de la sorte, ",
+     "after": " il n'y aurait pas eu d'autre raison qui l'y engageât. Cette",
+     "id": "59b64d72",
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {
+    "01_genese/0691/lemma_unknown_word/4b7bbea0": "false_positive"
+   }
+  },
+  {
+   "page": 694,
+   "read": "2027-01-02T13:17:17",
+   "text": "2548a8d195e3b1e5",
+   "models": {
+    "a": "agy:claude-sonnet-5-5-medium",
+    "b": "agy:claude-opus-5-5-medium",
+    "opus": "agy:claude-opus-5-5-medium"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": null,
+     "output_tokens": 682,
+     "input_tokens": 20461,
+     "seconds": 23.9,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": null,
+     "output_tokens": 555,
+     "input_tokens": 20453,
+     "seconds": 14.9,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": null,
+     "output_tokens": 271,
+     "input_tokens": 14387,
+     "seconds": 11.1,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[3].french_commentary",
+     "start": 232,
+     "end": 235,
+     "old": "pas",
+     "a": "par",
+     "b": "par",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "par",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "par mon travail",
+      "b": "par mon travail"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "'par' misread as 'pas'",
+      "b": "par, not pas"
+     },
+     "before": "Dieu vous a béni à cause de moi. D'autres, Par mon secours, ",
+     "after": " mon travail, par mes services.",
+     "id": "93554999",
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 95,
+     "end": 106,
+     "old": "_Naschasch_",
+     "a": null,
+     "b": "_Nachasch_",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": "_Nachasch_",
+     "edits": {
+      "a": [],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "Nachasch"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Print reads Nachasch"
+     },
+     "before": "e la Vulgate, semble faire un sens plus juste ; et l'hébreu ",
+     "after": " se prend quelquefois dans le sens d'_expérimenter_, par exe",
+     "id": "2e0dcf49",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print reads \"l'hébreu Nachaſch se prend quelquefois\", so the word is Nachasch, not Naschasch."
+     },
+     "sample": true
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 693,
+   "read": "2027-01-02T13:17:16",
+   "text": "735d47e3875e7da9",
+   "models": {
+    "a": "agy:claude-sonnet-5-5-medium",
+    "b": "agy:claude-opus-5-5-medium",
+    "opus": "agy:claude-opus-5-5-medium"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": null,
+     "output_tokens": 689,
+     "input_tokens": 20982,
+     "seconds": 22.6,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": null,
+     "output_tokens": 508,
+     "input_tokens": 20981,
+     "seconds": 19.9,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": null,
+     "output_tokens": 352,
+     "input_tokens": 14459,
+     "seconds": 12.8,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "verses[1].latin",
+     "start": 89,
+     "end": 92,
+     "old": "qua",
+     "a": "quà",
+     "b": "quâ",
+     "state": "differ",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": null,
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "quà",
+      "b": "servitutem quâ servivi"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Latin keeps printed accent",
+      "b": "Latin keeps printed accent"
+     },
+     "before": "os, pro quibus servivi tibi, ut abeam : tu nosti servitutem ",
+     "after": " servivi tibi.",
+     "id": "7162104b",
+     "opus": {
+      "choice": "keep",
+      "text": "",
+      "reason": "The print has \"tutem quâ servivi tibi\"; the circumflex is old spelling, so the modernised \"qua\" is the same word."
+     }
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 695,
+   "read": "2027-01-02T13:17:18",
+   "text": "16509d95943bf0d8",
+   "models": {
+    "a": "agy:claude-sonnet-5-5-medium",
+    "b": "agy:claude-opus-5-5-medium",
+    "opus": "agy:claude-opus-5-5-medium"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": null,
+     "output_tokens": 828,
+     "input_tokens": 20605,
+     "seconds": 23.1,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": null,
+     "output_tokens": 696,
+     "input_tokens": 20602,
+     "seconds": 24.5,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": null,
+     "output_tokens": 280,
+     "input_tokens": 14408,
+     "seconds": 11.9,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "verses[1].french",
+     "start": 157,
+     "end": 166,
+     "old": "brunette,",
+     "a": "brune,",
+     "b": "brune,",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "brune,",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "couleur brune",
+      "b": "couleur bru-ne"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "print reads brune, not brunette",
+      "b": "Print has brune, not brunette"
+     },
+     "before": "s couleurs. Et [ à l'avenir ] tout ce qui naîtra de couleur ",
+     "after": " tacheté, et de diverse couleur, tant dans les brebis que da",
+     "id": "e399bcbf",
+     "sample": false
+    },
+    {
+     "field": "footnotes[0].text",
+     "start": 0,
+     "end": 5,
+     "old": "Esti.",
+     "a": null,
+     "b": "Estius.",
+     "state": "differ",
+     "why": [
+      "the print, as a reader quotes it, is closer to the present text"
+     ],
+     "guard": {
+      "b": [
+       "the print, as a reader quotes it, is closer to the present text"
+      ]
+     },
+     "new": null,
+     "edits": {
+      "a": [],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "Esti."
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Author abbreviation written out in full"
+     },
+     "before": "",
+     "after": "",
+     "id": "e8760d2d",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print has the short form \"(a) Esti.\", and footnotes are written out in full, which gives \"Estius.\""
+     }
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 690,
+   "read": "2027-01-02T13:17:21",
+   "text": "bbc3693748b13fd9",
+   "models": {
+    "a": "agy:claude-sonnet-5-5-medium",
+    "b": "agy:claude-opus-5-5-medium",
+    "opus": "agy:claude-opus-5-5-medium"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": null,
+     "output_tokens": 1405,
+     "input_tokens": 20136,
+     "seconds": 27.8,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": null,
+     "output_tokens": 1124,
+     "input_tokens": 20138,
+     "seconds": 24.6,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": null,
+     "output_tokens": 853,
+     "input_tokens": 15070,
+     "seconds": 16.7,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "verses[0].latin",
+     "start": 155,
+     "end": 166,
+     "old": "mandragoras",
+     "a": "mandragoris",
+     "b": "mandragoris",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "mandragoris",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "pro mandragoris filii tui",
+      "b": "pro mandragoris filii tui"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "wrong case ending",
+      "b": "ablative mandragoris"
+     },
+     "before": "lii mei tuleris ? Ait Rachel : Dormiat tecum hac nocte, pro ",
+     "after": " filii tui.",
+     "id": "50400ec9",
+     "sample": false
+    },
+    {
+     "field": "verses[1].latin",
+     "start": 76,
+     "end": 80,
+     "old": "ait,",
+     "a": "ad me,",
+     "b": "ad me,",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "ad me,",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "& ad me, inquit",
+      "b": "& ad me, inquit"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "'ait' misread for 'ad me'",
+      "b": "ad me misread as ait"
+     },
+     "before": "esperam Jacob de agro, egressa est in occursum ejus Lia, et ",
+     "after": " inquit, intrabis : quia mercede conduxi te pro mandragoris ",
+     "id": "c46befc4",
+     "sample": false
+    },
+    {
+     "field": "verses[1].latin",
+     "start": 128,
+     "end": 139,
+     "old": "mandragoras",
+     "a": "mandragoris",
+     "b": "mandragoris",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "mandragoris",
+     "edits": {
+      "a": [
+       2
+      ],
+      "b": [
+       2
+      ]
+     },
+     "printed": {
+      "a": "pro mandragoris filii mei",
+      "b": "pro mandragoris filii mei"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "wrong case ending",
+      "b": "ablative mandragoris"
+     },
+     "before": "a, et ad me, inquit, intrabis : quia mercede conduxi te pro ",
+     "after": " filii mei. Dormivitque cum ea nocte illa.",
+     "id": "d301434e",
+     "sample": false
+    },
+    {
+     "field": "verses[1].latin",
+     "start": 176,
+     "end": 181,
+     "old": "illa.",
+     "a": null,
+     "b": "illâ.",
+     "state": "kept",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": null,
+     "edits": {
+      "a": [],
+      "b": [
+       3
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "nocte illâ."
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "printed accent kept in Latin"
+     },
+     "before": "duxi te pro mandragoris filii mei. Dormivitque cum ea nocte ",
+     "after": "",
+     "id": "6cdb877a",
+     "opus": {
+      "choice": "keep",
+      "text": "",
+      "reason": "The print has \"nocte illâ\"; the circumflex is old Latin spelling, so the plain \"illa\" is fine."
+     },
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 273,
+     "end": 283,
+     "old": "_Thyedes_,",
+     "a": "_Thyodes_,",
+     "b": "_Thyodes_,",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "_Thyodes_,",
+     "edits": {
+      "a": [
+       3
+      ],
+      "b": [
+       4
+      ]
+     },
+     "printed": {
+      "a": "Thyodes",
+      "b": "Thyodes"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "name misread",
+      "b": "o misread as e"
+     },
+     "before": "u le citron sous le nom de _Thyon_, ^{(b)} d'où l'on a tiré ",
+     "after": " et Philoxene dans ses Gloses appelle le citron _Thyion_, ^{",
+     "id": "48fdf840",
+     "sample": true
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 287,
+     "end": 296,
+     "old": "Philoxene",
+     "a": null,
+     "b": "Philoxène",
+     "state": "kept",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": null,
+     "edits": {
+      "a": [],
+      "b": [
+       5
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "Philoxene"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "modern name form"
+     },
+     "before": "us le nom de _Thyon_, ^{(b)} d'où l'on a tiré _Thyodes_, et ",
+     "after": " dans ses Gloses appelle le citron _Thyion_, ^{(c)} ce qui r",
+     "id": "a0306fbe",
+     "opus": {
+      "choice": "keep",
+      "text": "",
+      "reason": "The print has \"Philoxene dans ses Gloses\"; adding the accent only changes the spelling, not the wording."
+     },
+     "sample": false
+    },
+    {
+     "field": "footnotes[1].text",
+     "start": 43,
+     "end": 47,
+     "old": "Dub.",
+     "a": "Θυόν.",
+     "b": "θυόν.",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "θυόν.",
+     "edits": {
+      "a": [
+       4
+      ],
+      "b": [
+       6
+      ]
+     },
+     "printed": {
+      "a": "Θυόν.",
+      "b": "Θυόν."
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Greek word misread as Latin",
+      "b": "Greek word misread"
+     },
+     "before": "Macrobe, livre 3, chapitre 19, Saturnales. ",
+     "after": "",
+     "id": "20611583",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "Footnote (b) reads \"Macrob. l. III. c. 19. Saturn. ϑυόν\" in lower case, not \"Dub.\"."
+     },
+     "sample": false
+    },
+    {
+     "field": "footnotes[2].text",
+     "start": 0,
+     "end": 6,
+     "old": "Guise.",
+     "a": "Θυίον.",
+     "b": "θύϊον.",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "Θυίον.",
+     "edits": {
+      "a": [
+       5
+      ],
+      "b": [
+       7
+      ]
+     },
+     "printed": {
+      "a": "Θυίον",
+      "b": "Θυΐον."
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Greek word misread",
+      "b": "Greek word misread"
+     },
+     "before": "",
+     "after": "",
+     "id": "bdcd5ff7",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "Footnote (c) reads \"Θυίον\" with a capital theta and the accent on the iota, not \"Guise.\"."
+     },
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 692,
+   "read": "2027-01-02T13:17:22",
+   "text": "ff491ed0e066bbd4",
+   "models": {
+    "a": "agy:claude-sonnet-5-5-medium",
+    "b": "agy:claude-opus-5-5-medium",
+    "opus": "agy:claude-opus-5-5-medium"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": null,
+     "output_tokens": 1011,
+     "input_tokens": 22074,
+     "seconds": 19.3,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": null,
+     "output_tokens": 1727,
+     "input_tokens": 22070,
+     "seconds": 28.9,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": null,
+     "output_tokens": 823,
+     "input_tokens": 15042,
+     "seconds": 16.0,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "verses[0].french",
+     "start": 131,
+     "end": 138,
+     "old": "l'apela",
+     "a": "l'appela",
+     "b": "l'appela",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "l'appela",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       3
+      ]
+     },
+     "printed": {
+      "a": "l'appella",
+      "b": "l'appella"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Misspelt: appela for appela (double p).",
+      "b": "misspelled"
+     },
+     "before": "ore cette fois, parce que je lui ai donné six fils, et elle ",
+     "after": " Zabulon.",
+     "id": "c038e73f",
+     "sample": false
+    },
+    {
+     "field": "verses[0].latin",
+     "start": 30,
+     "end": 34,
+     "old": "bona",
+     "a": "bonâ",
+     "b": "bonâ",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "bonâ",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "bonâ",
+      "b": "dote bonâ"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Printed circumflex accent on bonâ was dropped.",
+      "b": "Latin accent dropped"
+     },
+     "before": "Et ait : Dotavit me Deus dote ",
+     "after": " : etiam hac vice mecum erit maritus meus, eo quod genuerim ",
+     "id": "858da5e2",
+     "sample": false
+    },
+    {
+     "field": "verses[0].latin",
+     "start": 80,
+     "end": 84,
+     "old": "quod",
+     "a": null,
+     "b": "quòd",
+     "state": "kept",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": null,
+     "edits": {
+      "a": [],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "eo quòd"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Latin accent dropped"
+     },
+     "before": "Deus dote bonâ : etiam hac vice mecum erit maritus meus, eo ",
+     "after": " genuerim ei sex filios : et idcirco appellavit nomen ejus, ",
+     "id": "8872950e",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "Print has \"eo quòd genuerim\"; the accent is only old typesetting, not wording."
+     },
+     "sample": false
+    },
+    {
+     "field": "verses[0].latin",
+     "start": 113,
+     "end": 120,
+     "old": "idcirco",
+     "a": null,
+     "b": "idcircò",
+     "state": "kept",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": null,
+     "edits": {
+      "a": [],
+      "b": [
+       2
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "idcircò"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Latin accent dropped"
+     },
+     "before": "ecum erit maritus meus, eo quod genuerim ei sex filios : et ",
+     "after": " appellavit nomen ejus, Zabulon.",
+     "id": "a0860837",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "Print has \"& idcircò appellavit\"; the accent is only old typesetting, not wording."
+     },
+     "sample": true
+    },
+    {
+     "field": "verses[1].french",
+     "start": 6,
+     "end": 9,
+     "old": "ces",
+     "a": null,
+     "b": "ce",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": "ce",
+     "edits": {
+      "a": [],
+      "b": [
+       4
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "Aprés ce fils"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "print has singular ce fils"
+     },
+     "before": "Après ",
+     "after": " fils, elle eut une fille nommée Dina.",
+     "id": "f7ae1502",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "Print reads \"Aprés ce fils, elle eut une fille\", in the singular."
+     },
+     "sample": false
+    },
+    {
+     "field": "footnotes[4].text",
+     "start": 2,
+     "end": 6,
+     "old": "Rois",
+     "a": null,
+     "b": "Samuel",
+     "state": "kept",
+     "why": [],
+     "guard": {
+      "b": [
+       "the print, as a reader quotes it, is closer to the present text"
+      ]
+     },
+     "new": null,
+     "edits": {
+      "a": [],
+      "b": [
+       5
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "1. Reg. 1. 6."
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Vulgate 1 Reg = 1 Samuel (Anne's reproach)"
+     },
+     "before": "1 ",
+     "after": " 1:6 ; Luc 1:25.",
+     "id": "a1c4d4ad",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "Print footnote reads \"1. Reg. 1. 6.\", and Reg. is written out as Rois."
+     },
+     "sample": true
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {
+    "01_genese/0692/no_translation/9281307e": "false_positive",
+    "01_genese/0692/no_translation/72df2bbc": "false_positive"
+   }
+  },
+  {
+   "page": 699,
+   "read": "2027-01-02T13:17:45",
+   "text": "1f1d71ac3ebd367a",
+   "models": {
+    "a": "agy:claude-sonnet-5-5-medium",
+    "b": "agy:claude-opus-5-5-medium",
+    "opus": "agy:claude-opus-5-5-medium"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": null,
+     "output_tokens": 514,
+     "input_tokens": 20570,
+     "seconds": 11.6,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": null,
+     "output_tokens": 701,
+     "input_tokens": 20574,
+     "seconds": 15.8,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 696,
+   "read": "2027-01-02T13:17:48",
+   "text": "7bea8b818bdea82d",
+   "models": {
+    "a": "agy:claude-sonnet-5-5-medium",
+    "b": "agy:claude-opus-5-5-medium",
+    "opus": "agy:claude-opus-5-5-medium"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": null,
+     "output_tokens": 754,
+     "input_tokens": 19852,
+     "seconds": 12.9,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": null,
+     "output_tokens": 719,
+     "input_tokens": 19848,
+     "seconds": 21.3,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 391,
+     "end": 399,
+     "old": "respersa",
+     "a": "respersæ",
+     "b": "respersæ",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "respersæ",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "punctis respersæ &",
+      "b": "punctis resperſæ"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Latin keeps printed æ",
+      "b": "Latin ending is -æ in print"
+     },
+     "before": "s_ ; [c'est-à-dire, et les brebis et les chèvres,] _punctis ",
+     "after": " et maculosæ, et omne pecus nigrum in agnis, et maculosum et",
+     "id": "03ac4c3a",
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 403,
+     "end": 412,
+     "old": "maculosa,",
+     "a": "maculosæ,",
+     "b": "maculosæ,",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "maculosæ,",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "maculosæ, & omne",
+      "b": "macu-losæ"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Latin keeps printed æ",
+      "b": "Latin ending is -æ in print"
+     },
+     "before": "à-dire, et les brebis et les chèvres,] _punctis respersæ et ",
+     "after": " et omne pecus nigrum in agnis, et maculosum et punctis resp",
+     "id": "c2004ead",
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 698,
+   "read": "2027-01-02T13:17:48",
+   "text": "140fdbd886c5488c",
+   "models": {
+    "a": "agy:claude-sonnet-5-5-medium",
+    "b": "agy:claude-opus-5-5-medium",
+    "opus": "agy:claude-opus-5-5-medium"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": null,
+     "output_tokens": 1079,
+     "input_tokens": 20336,
+     "seconds": 19.4,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": null,
+     "output_tokens": 589,
+     "input_tokens": 20328,
+     "seconds": 16.9,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
   }
  ]
 }
