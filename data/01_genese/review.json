@@ -18,6 +18,24 @@
    "msg": "The scan has “Hine hominum, pacudumque genus, vit eque” after “…la production des choses, etc.”",
    "page": 108
   },
+  "01_genese/0109/lemma_unknown_word/db7bd2dc": {
+   "book_dir": "01_genese",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: NOC in “APPELLAVITQUE LUCEM DIEM, ET TENEBRAS NOC-”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 109
+  },
+  "01_genese/0110/lemma_unknown_word/5896f63b": {
+   "book_dir": "01_genese",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: TEM in “TEM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 110
+  },
+  "01_genese/0123/lemma_unknown_word/d7eb45a2": {
+   "book_dir": "01_genese",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: PRODUCANT in “PRODUCANT AQUÆ REPTILE ANIMÆ VIVENTIS ET VOLATILE SUPER TERR”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 123
+  },
   "01_genese/0128/ocr_italic/240add05": {
    "book_dir": "01_genese",
    "kind": "ocr_italic",
@@ -29,6 +47,18 @@
    "kind": "ocr_word",
    "msg": "The scan has “aine” where the text has “graine”",
    "page": 134
+  },
+  "01_genese/0136/lemma_unknown_word/8ac9ba2b": {
+   "book_dir": "01_genese",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: COMPLEVITQUE in “COMPLEVITQUE DIE SEPTIMO OPUS SUUM.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 136
+  },
+  "01_genese/0146/lemma_unknown_word/fcc75272": {
+   "book_dir": "01_genese",
+   "kind": "lemma_unknown_word",
+   "msg": "Not in the Vulgate: PLANTAVERAT in “PLANTAVERAT AUTEM DOMINUS DEUS PARADISUM VOLUPTATIS A PRINCI”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
+   "page": 146
   },
   "01_genese/0149/ocr_word/1708e0c8": {
    "book_dir": "01_genese",
@@ -1025,7 +1055,9 @@
   "01_genese/0107/ocr_italic/a0157714": "resolved",
   "01_genese/0108/etc_for_et/d556d970": "false_positive",
   "01_genese/0108/ocr_gap/e7fd3924": "false_positive",
+  "01_genese/0109/lemma_unknown_word/db7bd2dc": "false_positive",
   "01_genese/0110/lemma_no_punct/809d35b1": "resolved",
+  "01_genese/0110/lemma_unknown_word/5896f63b": "false_positive",
   "01_genese/0110/lowercase_lemma/016bf6a7": "resolved",
   "01_genese/0110/ocr_italic/01ba9a31": "resolved",
   "01_genese/0110/ocr_italic/143e6587": "resolved",
@@ -1041,6 +1073,7 @@
   "01_genese/0116/ocr_italic/8a065264": "resolved",
   "01_genese/0117/footnote_no_period/c4e3e956": "resolved",
   "01_genese/0120/ocr_italic/1d938abf": "resolved",
+  "01_genese/0123/lemma_unknown_word/d7eb45a2": "false_positive",
   "01_genese/0125/etc_for_et/35ade5b1": "resolved",
   "01_genese/0125/ocr_italic/009cb7c4": "resolved",
   "01_genese/0126/ocr_word/0b57f5f5": "resolved",
@@ -1051,6 +1084,7 @@
   "01_genese/0133/ocr_italic/9307238c": "resolved",
   "01_genese/0133/ocr_italic/f9a8a584": "resolved",
   "01_genese/0134/ocr_word/4ed1dd6e": "false_positive",
+  "01_genese/0136/lemma_unknown_word/8ac9ba2b": "false_positive",
   "01_genese/0138/ocr_italic/cda7a425": "resolved",
   "01_genese/0142/footnote_no_period/eda60f9a": "resolved",
   "01_genese/0143/ocr_italic/437d4c82": "resolved",
@@ -1060,6 +1094,7 @@
   "01_genese/0143/ocr_italic/cdab1ab6": "resolved",
   "01_genese/0143/ocr_italic/dcf0a5e4": "resolved",
   "01_genese/0143/ocr_italic/e35488f7": "resolved",
+  "01_genese/0146/lemma_unknown_word/fcc75272": "false_positive",
   "01_genese/0147/seam_unclear/0146": "resolved",
   "01_genese/0148/ocr_italic/b6a58f54": "resolved",
   "01_genese/0149/ocr_italic/15835c3a": "skipped",

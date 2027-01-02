@@ -1,0 +1,6207 @@
+{
+ "volume": "01_genese",
+ "runs": [
+  {
+   "page": 99,
+   "read": "2027-01-02T04:47:54",
+   "text": "e1495eb98a37da07",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0254061,
+     "output_tokens": 429,
+     "input_tokens": 19071,
+     "seconds": 5.8,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.047014200000000006,
+     "output_tokens": 247,
+     "input_tokens": 18377,
+     "seconds": 5.4,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 103,
+   "read": "2027-01-02T04:47:57",
+   "text": "40ac8d1998922098",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0314162,
+     "output_tokens": 804,
+     "input_tokens": 20792,
+     "seconds": 8.5,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0567498,
+     "output_tokens": 507,
+     "input_tokens": 20103,
+     "seconds": 7.5,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 2318,
+     "end": 2333,
+     "old": "_supervehebatur",
+     "a": "_supervectabatur",
+     "b": "_supervectabatur",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "_supervectabatur",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "supervectabatur",
+      "b": "supervectabatur aquis"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Latin word misread in the quotation from Tertullian.",
+      "b": "The scan clearly reads supervectabatur (ct ligature), not supervehebatur."
+     },
+     "before": "es, il volait par-dessus, _involitabat_. Tertullien lisait, ",
+     "after": " aquis_, il se promenait sur les eaux, comme sur un chariot.",
+     "id": "4b8d64d8",
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 100,
+   "read": "2027-01-02T04:48:01",
+   "text": "567ae67e06e268bf",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.037695099999999995,
+     "output_tokens": 1372,
+     "input_tokens": 21237,
+     "seconds": 12.6,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0602922,
+     "output_tokens": 625,
+     "input_tokens": 20543,
+     "seconds": 8.3,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "footnotes[6].text",
+     "start": 0,
+     "end": 10,
+     "old": "ET Origène",
+     "a": "Origène",
+     "b": "Origène",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "Origène",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "Origen.",
+      "b": "Origen. S. Jeron. S. Epiphan."
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Stray 'ET' not in the print; note (g) begins with Origen.",
+      "b": "Stray 'ET' is not in the print"
+     },
+     "before": "",
+     "after": " ;\nSaint Jérôme ;\nSaint Épiphane.",
+     "id": "5ad43cb0",
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 101,
+   "read": "2027-01-02T04:47:56",
+   "text": "5afbbe628340cd15",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0316609,
+     "output_tokens": 780,
+     "input_tokens": 21127,
+     "seconds": 8.0,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.054733000000000004,
+     "output_tokens": 360,
+     "input_tokens": 20423,
+     "seconds": 7.1,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.0531272,
+     "output_tokens": 290,
+     "input_tokens": 13634,
+     "seconds": 5.2,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[1].french_commentary",
+     "start": 709,
+     "end": 715,
+     "old": "Nuées,",
+     "a": "Nues,",
+     "b": null,
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "a": []
+     },
+     "new": "Nues,",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": []
+     },
+     "printed": {
+      "a": "les Nuës",
+      "b": ""
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Print has 'Nuës' (modern 'Nues'), not 'Nuées'.",
+      "b": ""
+     },
+     "before": "et l'abîme, et dont Dieu composa les Cieux, les Astres, les ",
+     "after": " l'Air, et les Eaux supérieures.",
+     "id": "e8f0e9df",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads \"les Astres, les Nuës, l'Air\", and \"Nuës\" is the old spelling of \"Nues\", a different word from \"Nuées\"."
+     },
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 102,
+   "read": "2027-01-02T04:47:59",
+   "text": "3227479bf6e62048",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.035224,
+     "output_tokens": 1128,
+     "input_tokens": 21214,
+     "seconds": 10.9,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.06013,
+     "output_tokens": 620,
+     "input_tokens": 20520,
+     "seconds": 8.3,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.0369108,
+     "output_tokens": 249,
+     "input_tokens": 13644,
+     "seconds": 4.8,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 118,
+     "end": 120,
+     "old": "I.",
+     "a": "1.",
+     "b": null,
+     "state": "differ",
+     "why": [
+      "a number or reference changes"
+     ],
+     "guard": {
+      "a": [
+       "a number or reference changes"
+      ]
+     },
+     "new": null,
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": []
+     },
+     "printed": {
+      "a": "le 1. vers.",
+      "b": ""
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Arabic numeral 1 (verse 1), not a roman I.",
+      "b": ""
+     },
+     "before": "crit par les Poètes. ^{(a)}\nQuelques-uns ^{(b)} joignent le ",
+     "after": " vers. au 2. de cette sorte : _Avant que Dieu créât le Ciel ",
+     "id": "bcd322b7",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads \"joignent le 1. vers. au 2. de cette sorte\", with the small old-style arabic figure 1 (shaped like a small-capital I), parallel to the arabic \"2.\"."
+     }
+    },
+    {
+     "field": "commentary[1].french_commentary",
+     "start": 75,
+     "end": 78,
+     "old": "fut",
+     "a": "fût",
+     "b": "fût",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "fût",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "fût un Ciel orné",
+      "b": "verset fût un Ciel"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Imperfect subjunctive, printed with circumflex.",
+      "b": "Imperfect subjunctive; circumflex is in the print"
+     },
+     "before": "'imaginât pas que le Ciel dont il a parlé au premier verset ",
+     "after": " un Ciel orné, éclairé, et qui répandît sa lumière sur la Te",
+     "id": "3002c26f",
+     "sample": false
+    },
+    {
+     "field": "commentary[1].french_commentary",
+     "start": 109,
+     "end": 117,
+     "old": "répandit",
+     "a": "répandît",
+     "b": "répandît",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "répandît",
+     "edits": {
+      "a": [
+       2
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "qui répandît sa lumiere",
+      "b": "répandît sa lumiere"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Imperfect subjunctive, printed with circumflex.",
+      "b": "Imperfect subjunctive; circumflex is in the print"
+     },
+     "before": "a parlé au premier verset fût un Ciel orné, éclairé, et qui ",
+     "after": " sa lumière sur la Terre, Moïse nous avertit ici, que sous l",
+     "id": "5d1b826b",
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 106,
+   "read": "2027-01-02T04:48:07",
+   "text": "6a19c3ded80bac3b",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0341673,
+     "output_tokens": 1066,
+     "input_tokens": 20855,
+     "seconds": 10.1,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0641104,
+     "output_tokens": 865,
+     "input_tokens": 20146,
+     "seconds": 10.2,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 562,
+     "end": 568,
+     "old": "magna,",
+     "a": "magna...",
+     "b": "magna...",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "magna...",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "luminaria magna... & stellas",
+      "b": "luminaria magna... & stellas"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Print has suspension points marking words omitted from the quotation, not a comma.",
+      "b": "Print has an ellipsis marking omitted words of Genesis 1:16; the comma hides the omission"
+     },
+     "before": " placés dans le firmament. ^{(b)} _Fecit Deus duo luminaria ",
+     "after": " et stellas, et posuit eas in firmamento Coeli_, etc. Dans l",
+     "id": "a819d7a9",
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 104,
+   "read": "2027-01-02T04:48:02",
+   "text": "6ce4cf1df194528b",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0375899,
+     "output_tokens": 1402,
+     "input_tokens": 20905,
+     "seconds": 11.6,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.07196179999999999,
+     "output_tokens": 1249,
+     "input_tokens": 20211,
+     "seconds": 13.5,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.044191400000000006,
+     "output_tokens": 561,
+     "input_tokens": 14023,
+     "seconds": 7.0,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 308,
+     "end": 314,
+     "old": "Thétis",
+     "a": null,
+     "b": "Téthys",
+     "state": "differ",
+     "why": [
+      "the print itself is corrected"
+     ],
+     "guard": {
+      "b": [
+       "the print itself is corrected"
+      ]
+     },
+     "new": null,
+     "edits": {
+      "a": [],
+      "b": [
+       2
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "l'Ocean & Thetis"
+     },
+     "print_error": true,
+     "notes": {
+      "a": "",
+      "b": "Ocean's consort in Aristotle, Metaphysics 1, is Tethys, not the Nereid Thetis"
+     },
+     "before": " c'est ce qu'ils voulaient marquer en disant que l'Océan et ",
+     "after": " étaient les principes de la génération. Cicéron^{(c)} parle",
+     "id": "0556e88d",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print reads \"l'Ocean & Thetis étoient les principes de la generation\", a plain confusion: the pair in Aristotle (Metaphysics I) and Homer is Ocean and Tethys, so B's correction is certain."
+     }
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 399,
+     "end": 406,
+     "old": "_Thalès",
+     "a": "_Thales",
+     "b": "_Thales",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "_Thales",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "Thales Milesius,",
+      "b": "Thales Milesius"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Latin quotation keeps the printed spelling, without accent.",
+      "b": "Latin quotation keeps printed spelling; no French accent"
+     },
+     "before": " la génération. Cicéron^{(c)} parle ainsi de cette opinion. ",
+     "after": " Milesius, qui primus de talibus rebus scripsit, aquam dixit",
+     "id": "09613e2c",
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 517,
+     "end": 521,
+     "old": "aqua",
+     "a": "aquâ",
+     "b": "aquâ",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "aquâ",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "quæ ex aquâ cuncta",
+      "b": "ex aquâ cuncta"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Latin accent of the print dropped.",
+      "b": "printed Latin accent dropped"
+     },
+     "before": "uam dixit esse initium rerum, Deum autem eam mentem, quæ ex ",
+     "after": " cuncta fingeret._ « Thalès de Milet, qui le premier a écrit",
+     "id": "902ace72",
+     "sample": false
+    },
+    {
+     "field": "footnotes[6].text",
+     "start": 8,
+     "end": 14,
+     "old": "103:5.",
+     "a": "135:6.",
+     "b": "135:6.",
+     "state": "settled",
+     "why": [
+      "a Bible reference changes"
+     ],
+     "guard": {
+      "a": [
+       "a Bible reference changes"
+      ],
+      "b": [
+       "a Bible reference changes"
+      ]
+     },
+     "new": "135:6.",
+     "edits": {
+      "a": [
+       2
+      ],
+      "b": [
+       3
+      ]
+     },
+     "printed": {
+      "a": "Psal. ciii. 5.",
+      "b": "Psal. CIII. 5."
+     },
+     "print_error": true,
+     "notes": {
+      "a": "The quoted words 'terram super aquas' are in Vulgate Ps 135:6; Ps 103:5 reads 'super stabilitatem suam'.",
+      "b": "The words 'terram super aquas' stand in Ps 135:6 (Vulgate: Qui firmavit terram super aquas); 103:5 is the verse already quoted at note (d)"
+     },
+     "before": "Psaumes ",
+     "after": "",
+     "id": "21ed3ba5",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads \"(g) Psal. CIII. 5.\", but the words it cites, \"Qui fundavit Terram super aquas\", are those of Psalm 135:6 (\"firmavit terram super aquas\"), not 103:5, so the correction both readers give is certain."
+     },
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 110,
+   "read": "2027-01-02T04:48:15",
+   "text": "74bf8090af16e610",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0353447,
+     "output_tokens": 999,
+     "input_tokens": 22313,
+     "seconds": 8.1,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.061256,
+     "output_tokens": 536,
+     "input_tokens": 21614,
+     "seconds": 6.6,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {
+    "01_genese/0110/lemma_unknown_word/5896f63b": "false_positive"
+   }
+  },
+  {
+   "page": 109,
+   "read": "2027-01-02T04:48:14",
+   "text": "93fe3ff36b0c6faa",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0368662,
+     "output_tokens": 1245,
+     "input_tokens": 21592,
+     "seconds": 10.0,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0660298,
+     "output_tokens": 867,
+     "input_tokens": 20903,
+     "seconds": 9.5,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.036635600000000004,
+     "output_tokens": 239,
+     "input_tokens": 13628,
+     "seconds": 4.4,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 319,
+     "end": 332,
+     "old": "perfection et",
+     "a": "perfection,",
+     "b": "perfection,",
+     "state": "settled",
+     "why": [
+      "the print, as a reader quotes it, is closer to the present text"
+     ],
+     "guard": {
+      "a": [
+       "the print, as a reader quotes it, is closer to the present text"
+      ],
+      "b": [
+       "the print, as a reader quotes it, is closer to the present text"
+      ]
+     },
+     "new": "perfection,",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "de la perfection , de la beauté",
+      "b": "de la perfection, de la beauté, du merite"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "The print has a comma, not 'et'.",
+      "b": "The print has a comma, no '&', between perfection and de la beauté."
+     },
+     "before": "fait ?_ Et pouvait-il nous donner une plus haute idée de la ",
+     "after": " de la beauté, du mérite des ouvrages du Créateur, qu'en dis",
+     "id": "563ea8fc",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads « une plus haute idée de la perfection, de la beauté, du merite des ouvrages du Créateur », with a comma and no « et » (A and B are identical)."
+     },
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [
+    {
+     "field": "commentary[0].french_commentary",
+     "note": "The print reads 'au verset 7. de la création du Soleil', and the transcription matches it. The Sun's creation is told in Genesis 1:14-18, not in verse 7, so the number looks wrong. The intended verse cannot be determined from this page, so no edit is proposed.",
+     "reader": "a"
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "note": "'au verset 7. de la création du Soleil' agrees with the print, but Genesis 1:7 is about the firmament; the Sun is created in verses 14-16. Probable print error, but the scan does not show whether 14 or 16 was meant, so no edit is made.",
+     "reader": "b"
+    }
+   ],
+   "items": {
+    "01_genese/0109/lemma_unknown_word/db7bd2dc": "false_positive"
+   }
+  },
+  {
+   "page": 105,
+   "read": "2027-01-02T04:48:09",
+   "text": "3e89bdc264ba204a",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0453219,
+     "output_tokens": 2141,
+     "input_tokens": 21205,
+     "seconds": 15.5,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0688966,
+     "output_tokens": 1060,
+     "input_tokens": 20521,
+     "seconds": 11.3,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.0516692,
+     "output_tokens": 791,
+     "input_tokens": 15164,
+     "seconds": 9.1,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 84,
+     "end": 89,
+     "old": "s'ils",
+     "a": "ils",
+     "b": "ils",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "ils",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "ils croyoient que les diverses",
+      "b": "ils croyoient que"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Print has 'ils', not 's'ils'.",
+      "b": "Print has 'ils', not 's'ils'; no conditional"
+     },
+     "before": "que la terre nageât sur l'eau, et qu'elle en fût pénétrée ; ",
+     "after": " croyaient que les diverses parties de la terre étaient sout",
+     "id": "117b0a3e",
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 547,
+     "end": 559,
+     "old": "concluserunt",
+     "a": "vectes concluserunt",
+     "b": "vectes concluserunt",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "vectes concluserunt",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "terræ vectes concluserunt me",
+      "b": "terræ vectes concluserunt me"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "'vectes' dropped from the Latin quotation.",
+      "b": "'vectes' dropped"
+     },
+     "before": "ux portes de la terre, _ad extrema montium descendi ; terræ ",
+     "after": " me_. C'est aussi par une suite de cette hypothèse que l'on ",
+     "id": "bfed4a4d",
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 571,
+     "end": 587,
+     "old": "ce qui est aussi",
+     "a": "aussi",
+     "b": "aussi",
+     "state": "settled",
+     "why": [
+      "the print, as a reader quotes it, is closer to the present text"
+     ],
+     "guard": {
+      "a": [
+       "the print, as a reader quotes it, is closer to the present text"
+      ],
+      "b": [
+       "the print, as a reader quotes it, is closer to the present text"
+      ]
+     },
+     "new": "aussi",
+     "edits": {
+      "a": [
+       2
+      ],
+      "b": [
+       2
+      ]
+     },
+     "printed": {
+      "a": "C'est aussi par une suite",
+      "b": "C'est aussi par une suite"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "'ce qui est' is not in the print.",
+      "b": "'ce qui est' is not in the print"
+     },
+     "before": "ema montium descendi ; terræ vectes concluserunt me_. C'est ",
+     "after": " par une suite de cette hypothèse que l'on croyait que toute",
+     "id": "57277a7f",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads \"C'est aussi par une suite de cette hypothese\", without \"ce qui est\"."
+     },
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 1328,
+     "end": 1336,
+     "old": "Coelum._",
+     "a": "Cælum._",
+     "b": null,
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "a": []
+     },
+     "new": "Cælum._",
+     "edits": {
+      "a": [
+       3
+      ],
+      "b": []
+     },
+     "printed": {
+      "a": "firmamentum Cælum",
+      "b": ""
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Latin keeps the printed spelling.",
+      "b": ""
+     },
+     "before": "le nom de Ciel au firmament, ^{(f)} _vocavitque firmamentum ",
+     "after": " Et plus bas ^{(g)} l'on dit que Dieu mit les astres dans le",
+     "id": "38fc0647",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads \"firmamentum Cælum.\" with the same æ ligature as in \"terræ\"."
+     },
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 1441,
+     "end": 1448,
+     "old": "Coeli._",
+     "a": "Cæli._",
+     "b": null,
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "a": []
+     },
+     "new": "Cæli._",
+     "edits": {
+      "a": [
+       4
+      ],
+      "b": []
+     },
+     "printed": {
+      "a": "firmamento Cæli",
+      "b": ""
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Latin keeps the printed spelling.",
+      "b": ""
+     },
+     "before": " astres dans le firmament du Ciel, _posuit ea in firmamento ",
+     "after": " Souvent le nom de Ciel marque l'espace qui est entre la ter",
+     "id": "36545b8b",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads \"in firmamento Cæli.\" with the æ ligature."
+     },
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 1894,
+     "end": 1923,
+     "old": "Coelum est, et Coelum Coeli._",
+     "a": "Cælum est, et Cælum Cæli._",
+     "b": null,
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "a": []
+     },
+     "new": "Cælum est, et Cælum Cæli._",
+     "edits": {
+      "a": [
+       5
+      ],
+      "b": []
+     },
+     "printed": {
+      "a": "Dei tui Cælum est, & Cælum Cæli",
+      "b": ""
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Latin keeps the printed spelling.",
+      "b": ""
+     },
+     "before": " comme la demeure du Tout-puissant ; ^{(i)} _Domini Dei tui ",
+     "after": " Le Ciel et le Ciel du Ciel appartient à votre Dieu. Et aill",
+     "id": "53a9c505",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads \"Domini Dei tui Cælum est, & Cælum Cæli.\" with the æ ligature."
+     },
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 2027,
+     "end": 2043,
+     "old": "excelso Coelorum",
+     "a": "excelsô Cælorum",
+     "b": null,
+     "state": "differ",
+     "why": [],
+     "guard": {
+      "a": []
+     },
+     "new": null,
+     "edits": {
+      "a": [
+       6
+      ],
+      "b": []
+     },
+     "printed": {
+      "a": "excelsô Cælorum",
+      "b": ""
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Printed accent and spelling of the Latin.",
+      "b": ""
+     },
+     "before": "re Dieu. Et ailleurs en parlant à Dieu : ^{(k)} _Respice de ",
+     "after": " habitaculo._ Regardez du haut du Ciel, où est votre demeure",
+     "id": "9a8b1f3e",
+     "opus": {
+      "choice": "other",
+      "text": "excelso Cælorum",
+      "reason": "The print reads \"Respice de excelso Cælorum habitaculo\", with æ but no circumflex visible on \"excelso\"."
+     }
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 2133,
+     "end": 2146,
+     "old": "_Coelum Coeli",
+     "a": "_Cælum Cæli",
+     "b": null,
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "a": []
+     },
+     "new": "_Cælum Cæli",
+     "edits": {
+      "a": [
+       7
+      ],
+      "b": []
+     },
+     "printed": {
+      "a": "Cælum Cæli Domino",
+      "b": ""
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Latin keeps the printed spelling.",
+      "b": ""
+     },
+     "before": " du Ciel, où est votre demeure. Et dans les Psaumes, ^{(l)} ",
+     "after": " Domino, terram autem dedit filiis hominum._ C'est le Ciel d",
+     "id": "a00881f9",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads \"Cælum Cæli Domino\" with the æ ligature."
+     },
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 107,
+   "read": "2027-01-02T04:48:13",
+   "text": "7daafdc2312da290",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.03517289999999999,
+     "output_tokens": 1136,
+     "input_tokens": 21127,
+     "seconds": 9.1,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0703878,
+     "output_tokens": 1146,
+     "input_tokens": 20433,
+     "seconds": 12.2,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.0369852,
+     "output_tokens": 257,
+     "input_tokens": 13624,
+     "seconds": 6.1,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 666,
+     "end": 672,
+     "old": "paitri",
+     "a": "pétri",
+     "b": "pétri",
+     "state": "settled",
+     "why": [
+      "the print, as a reader quotes it, is closer to the present text"
+     ],
+     "guard": {
+      "a": [
+       "the print, as a reader quotes it, is closer to the present text"
+      ],
+      "b": [
+       "the print, as a reader quotes it, is closer to the present text"
+      ]
+     },
+     "new": "pétri",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "se trouva paitri de",
+      "b": "paitri"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Old spelling left unmodernised.",
+      "b": "old spelling left unmodernised"
+     },
+     "before": "haut par sa rapidité, et forma les Astres. Ce qui se trouva ",
+     "after": " de l'humide et du terrestre, demeura mêlé, jusqu'à ce que s",
+     "id": "eba6e532",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads \"Ce qui se trouva paitri de l'humide & du terrestre\"; \"paitri\" is the old spelling of \"pétri\", so the modernised form is \"pétri\" (A and B agree)."
+     },
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 1683,
+     "end": 1689,
+     "old": "primum",
+     "a": "primùm",
+     "b": "primùm",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "primùm",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "eas primùm confu-sas",
+      "b": "eas primùm confusas"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Latin accent of the print dropped.",
+      "b": "printed Latin accent dropped"
+     },
+     "before": "nfinitam, sed eas particulas similes inter se, minutas, eas ",
+     "after": " confusas, postea in ordinem adductas mente divinâ_. « Anaxa",
+     "id": "46e97168",
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 1733,
+     "end": 1741,
+     "old": "divina_.",
+     "a": "divinâ_.",
+     "b": "divinâ_.",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "divinâ_.",
+     "edits": {
+      "a": [
+       2
+      ],
+      "b": [
+       2
+      ]
+     },
+     "printed": {
+      "a": "mente divinâ",
+      "b": "mente divinâ"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Latin accent of the print dropped.",
+      "b": "printed Latin accent dropped"
+     },
+     "before": "utas, eas primùm confusas, postea in ordinem adductas mente ",
+     "after": " « Anaxagore dit, que la matière est infinie, et que ces par",
+     "id": "9c8fd368",
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [
+    {
+     "field": "footnotes[4].text",
+     "note": "On this scan the note ends at 'miscet.'; the two lines 'Hinc hominum... pontus' and the Virgil reference are not on this page. They may be the note's continuation from the next page, so they could not be checked here.",
+     "reader": "b"
+    }
+   ],
+   "items": {}
+  },
+  {
+   "page": 108,
+   "read": "2027-01-02T04:48:17",
+   "text": "1bb0cc7309d39538",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.044895300000000006,
+     "output_tokens": 2120,
+     "input_tokens": 21055,
+     "seconds": 15.6,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0698726,
+     "output_tokens": 1132,
+     "input_tokens": 20361,
+     "seconds": 12.3,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.037757399999999997,
+     "output_tokens": 298,
+     "input_tokens": 13625,
+     "seconds": 5.1,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 881,
+     "end": 899,
+     "old": "Aristophanes^{(b)}",
+     "a": "Aristophane^{(b)}",
+     "b": null,
+     "state": "kept",
+     "why": [],
+     "guard": {
+      "a": []
+     },
+     "new": null,
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": []
+     },
+     "printed": {
+      "a": "Aristophanes ( b )",
+      "b": ""
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Name left in old form; modern form is Aristophane, as in footnote (b).",
+      "b": ""
+     },
+     "before": "semences des choses, et la matière de toutes les créatures. ",
+     "after": " rapporte à peu près de même l'origine des choses, qu'on cro",
+     "id": "75ebd061",
+     "opus": {
+      "choice": "keep",
+      "text": "",
+      "reason": "The print reads \"Aristophanes (b) rapporte à peu prés de même\", with a clear final s, so the present text matches it; \"Aristophane\" would only modernise the name."
+     },
+     "sample": true
+    },
+    {
+     "field": "footnotes[1].text",
+     "start": 243,
+     "end": 256,
+     "old": "περιπλομέναις",
+     "a": "περιτελλομέναις",
+     "b": "περιτελλομέναις",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "περιτελλομέναις",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "περιτελλομέναις",
+      "b": "περιτελλομέναις"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "The print shows the double lambda of περιτελλομέναις.",
+      "b": "Print has the longer participle, which is also Aristophanes' text (Birds 696)."
+     },
+     "before": "ις\nΤίκτει πρώτιστον ὑπηνέμιον νὺξ ἡ μελανόπτερος ᾠὸν,\nἘξ οὗ ",
+     "after": " ὥραις ἔβλαστεν ἔρως ὁ ποθεινὸς,\nΣτίλβων νῶτον πτερύγοιν χρυ",
+     "id": "c6eccabe",
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [
+    {
+     "field": "footnotes[0].text",
+     "note": "Above note (a), the left column opens with the end of a footnote carried over from the previous page (apparently its note on Virgil): 'Hinc hominum, pecudumque genus, vitæque volantum, / Et quæ marmoreo fert monstra sub æquore pontus. Virgil. Aeneid. vi. v. 127.' It is not among this page's entries. Check that the previous page's footnote includes it. The print's 'v. 127' also looks doubtful: these lines are Aeneid 6:728-729.",
+     "reader": "a"
+    },
+    {
+     "field": "footnotes[0].text",
+     "note": "The notes on this scan open, before (a), with the unlettered end of a note begun on the previous page (apparently its note (e), Virgil): \"Hinc hominum, pecudumque genus, vitæque volantum, Et quæ marmoreo fert monstra sub æquore pontus. Virgil. Æneid. VI. v. 127.\" It is not in ENTRIES; check that it is filed with the previous page's note. The printed verse number 127 is wrong: the lines are Aeneid 6:728-729.",
+     "reader": "b"
+    }
+   ],
+   "items": {}
+  },
+  {
+   "page": 111,
+   "read": "2027-01-02T04:48:19",
+   "text": "95aa09a196e53a2c",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0351097,
+     "output_tokens": 1026,
+     "input_tokens": 21943,
+     "seconds": 9.9,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.06745680000000001,
+     "output_tokens": 895,
+     "input_tokens": 21254,
+     "seconds": 9.8,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.0387344,
+     "output_tokens": 344,
+     "input_tokens": 13646,
+     "seconds": 6.1,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 161,
+     "end": 168,
+     "old": "_Rakab_",
+     "a": "_Rakah_",
+     "b": "_Rakah_",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "_Rakah_",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "Rakah",
+      "b": "Rakah"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Final letter is h, not b.",
+      "b": "Italic h misread as b; Hebrew raka' (final ayin)"
+     },
+     "before": "bronze massif. Quelques-uns ^{(b)} soutiennent que l'hébreu ",
+     "after": " ne signifie jamais étendre, mais seulement affermir, serrer",
+     "id": "93d8ecc3",
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 374,
+     "end": 384,
+     "old": "_ςερέωμα_,",
+     "a": "_στερέωμα_,",
+     "b": "_στερέωμα_,",
+     "state": "settled",
+     "why": [
+      "the print, as a reader quotes it, is closer to the present text"
+     ],
+     "guard": {
+      "a": [
+       "the print, as a reader quotes it, is closer to the present text"
+      ],
+      "b": [
+       "the print, as a reader quotes it, is closer to the present text"
+      ]
+     },
+     "new": "_στερέωμα_,",
+     "edits": {
+      "a": [
+       2
+      ],
+      "b": [
+       2
+      ]
+     },
+     "printed": {
+      "a": "ϛερέωμα (st ligature)",
+      "b": "ϛερέωμα"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "The print's first character is the st ligature, read as a final sigma, which drops the tau.",
+      "b": "The first sign is the st ligature (stigma), not a final sigma"
+     },
+     "before": "me ont eu en vue cette signification, en traduisant les uns ",
+     "after": " et l'autre _firmamentum_. Castalion traduit _Rakiah_ par _l",
+     "id": "3e27ad6e",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print has \"ϛερέωμα,\" beginning with the stigma ligature (ϛ = στ), so it reads στερέωμα; the present text wrongly renders the ligature as a final sigma (A and B are identical)."
+     },
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 429,
+     "end": 437,
+     "old": "_Rakiab_",
+     "a": "_Rakiah_",
+     "b": "_Rakiah_",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "_Rakiah_",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "Rakiah",
+      "b": "Rakiah"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Final letter is h, not b.",
+      "b": "Italic h misread as b; Hebrew rakia'"
+     },
+     "before": "uns _στερέωμα_, et l'autre _firmamentum_. Castalion traduit ",
+     "after": " par _liquidum_, ce qu'il entend de l'air ou du Ciel aérien.",
+     "id": "8da1a67c",
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 115,
+   "read": "2027-01-02T04:48:25",
+   "text": "1e68b7beaa0313c2",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0294353,
+     "output_tokens": 543,
+     "input_tokens": 21275,
+     "seconds": 6.0,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.052828,
+     "output_tokens": 248,
+     "input_tokens": 20586,
+     "seconds": 4.6,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 114,
+   "read": "2027-01-02T04:48:27",
+   "text": "a30784c01866ba56",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0327796,
+     "output_tokens": 871,
+     "input_tokens": 21342,
+     "seconds": 8.3,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.059485800000000005,
+     "output_tokens": 576,
+     "input_tokens": 20643,
+     "seconds": 6.7,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "verses[0].latin",
+     "start": 75,
+     "end": 79,
+     "old": "quod",
+     "a": "quòd",
+     "b": "quòd",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "quòd",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "Deus quòd esset",
+      "b": "quòd"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Printed Latin accent dropped.",
+      "b": "printed Latin accent dropped"
+     },
+     "before": "ei ac nocti, et dividerent lucem ac tenebras. Et vidit Deus ",
+     "after": " esset bonum.",
+     "id": "fef8efe0",
+     "sample": false
+    },
+    {
+     "field": "verses[1].latin",
+     "start": 25,
+     "end": 30,
+     "old": "mane,",
+     "a": "manè,",
+     "b": "manè,",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "manè,",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "vespere & manè,",
+      "b": "manè,"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Printed Latin accent dropped.",
+      "b": "printed Latin accent dropped"
+     },
+     "before": "Et factum est vespere et ",
+     "after": " dies quartus.",
+     "id": "91a164e5",
+     "sample": false
+    },
+    {
+     "field": "verses[2].latin",
+     "start": 98,
+     "end": 104,
+     "old": "Coeli.",
+     "a": "Cœli.",
+     "b": "Cœli.",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "Cœli.",
+     "edits": {
+      "a": [
+       2
+      ],
+      "b": [
+       2
+      ]
+     },
+     "printed": {
+      "a": "Cœli",
+      "b": "Cœli"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Print uses the œ ligature.",
+      "b": "print has the ligature œ"
+     },
+     "before": "ile animæ viventis, et volatile super terram sub firmamento ",
+     "after": "",
+     "id": "e0dcf568",
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 112,
+   "read": "2027-01-02T04:48:26",
+   "text": "59b9e902f2cb94df",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0368668,
+     "output_tokens": 1217,
+     "input_tokens": 21806,
+     "seconds": 10.7,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0697956,
+     "output_tokens": 1028,
+     "input_tokens": 21112,
+     "seconds": 11.3,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.0401616,
+     "output_tokens": 382,
+     "input_tokens": 13886,
+     "seconds": 7.7,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 703,
+     "end": 711,
+     "old": "entr'eux",
+     "a": null,
+     "b": "entre eux",
+     "state": "kept",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": null,
+     "edits": {
+      "a": [],
+      "b": [
+       3
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "entr'eux"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "old spelling left"
+     },
+     "before": "oique ni les Pères, ni les Commentateurs ne conviennent pas ",
+     "after": " de la nature de ces eaux supérieures, saint Augustin ^{(d)}",
+     "id": "62f1ca57",
+     "opus": {
+      "choice": "keep",
+      "text": "",
+      "reason": "The print reads « ne conviennent pas entr'eux de la nature », the same wording as the present text; B differs only in modern spelling."
+     },
+     "sample": true
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 881,
+     "end": 892,
+     "old": "» l'assure,",
+     "a": "l'assure,",
+     "b": "l'assure,",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "l'assure,",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "l'Ecriture qui » l'assure",
+      "b": "qui » l'assure"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "The mark is a line-start guillemet repeating the open quotation, not a closing quote.",
+      "b": "marginal line-start quote mark, not a closing quote; the quotation continues"
+     },
+     "before": "des eaux sur les Cieux, et que l'autorité de l'Écriture qui ",
+     "after": " doit faire plus d'impression sur nous, que tout ce que l'es",
+     "id": "136c17df",
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 948,
+     "end": 958,
+     "old": "« l'esprit",
+     "a": "l'esprit",
+     "b": "l'esprit",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "l'esprit",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       2
+      ]
+     },
+     "printed": {
+      "a": "tout ce que l'es- » prit humain",
+      "b": "que l'es- » prit humain"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "The line-start guillemet is only a continuation mark; no new quotation opens here.",
+      "b": "marginal line-start quote mark wrongly kept as an opening quote"
+     },
+     "before": "ure, doit faire plus d'impression sur nous, que tout ce que ",
+     "after": " humain peut opposer au contraire. » _Major est scripturæ hu",
+     "id": "d813f4a0",
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 1006,
+     "end": 1015,
+     "old": "scriptura",
+     "a": null,
+     "b": "scripturæ",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": "scripturæ",
+     "edits": {
+      "a": [],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "Major est scripturæ hujus"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "print has the genitive with final æ"
+     },
+     "before": "que l'esprit humain peut opposer au contraire. » _Major est ",
+     "after": " hujus authoritas, quàm omnis ingenii humani capacitas_. Ori",
+     "id": "a055d26b",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print reads « Major est scripturæ hujus authoritas », with a final æ ligature, the genitive the Latin requires."
+     },
+     "sample": true
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 120,
+   "read": "2027-01-02T04:48:34",
+   "text": "ce5115e72354aca8",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0383635,
+     "output_tokens": 537,
+     "input_tokens": 20845,
+     "seconds": 6.3,
+     "cached": true
+    },
+    "b": {
+     "cost_usd": 0.0725626,
+     "output_tokens": 419,
+     "input_tokens": 20151,
+     "seconds": 6.3,
+     "cached": true
+    }
+   },
+   "status": "applied",
+   "entries": [],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 113,
+   "read": "2027-01-02T04:48:28",
+   "text": "a00a9c857e0f94bf",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0360684,
+     "output_tokens": 1192,
+     "input_tokens": 21386,
+     "seconds": 9.4,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0627096,
+     "output_tokens": 727,
+     "input_tokens": 20702,
+     "seconds": 9.2,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.0401066,
+     "output_tokens": 353,
+     "input_tokens": 14087,
+     "seconds": 6.4,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 56,
+     "end": 63,
+     "old": "déelare",
+     "a": "déclare",
+     "b": "déclare",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "déclare",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "déclare",
+      "b": "déclare"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Misread letter.",
+      "b": "c misread as e"
+     },
+     "before": "jeté ces conjectures et ces fables, comme il les nomme, ",
+     "after": " qu'il faut entendre de l'eau véritable : _aquam ut aquam in",
+     "id": "6514463d",
+     "sample": false
+    },
+    {
+     "field": "footnotes[1].text",
+     "start": 91,
+     "end": 101,
+     "old": "dissipent.",
+     "a": "dissipent.\nSaint Ambroise, Hexaméron, livre 2 ; et Sévérien de Gabala, Discours 2, Sur la création du monde, etc.",
+     "b": null,
+     "state": "differ",
+     "why": [
+      "this text already stands on this page or the next one"
+     ],
+     "guard": {
+      "a": [
+       "this text already stands on this page or the next one"
+      ]
+     },
+     "new": null,
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": []
+     },
+     "printed": {
+      "a": "Ambros. l. 2. in Hexaëmer & Severian. Gabal. Orat. 2. de mundi creat. &c.",
+      "b": ""
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Top of the second footnote column continues note (b), before the (c) call.",
+      "b": ""
+     },
+     "before": "que terræ rivulis ;\nUt unda flammas temperet\nTerræ solum ne ",
+     "after": "",
+     "id": "0e3aedfc",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "Note (b) runs on from \"Terræ solum ne dissipent.\" to the top of the next column, \"Ambros. l. 2. in Hexaëmer & Severian. Gabal. Orat. 2. de mundi creat. &c.\", before the mark (c)."
+     }
+    },
+    {
+     "field": "footnotes[2].text",
+     "start": 0,
+     "end": 110,
+     "old": "Saint Ambroise, Hexaméron, livre 2 ; et Sévérien de Gabala, Discours 2, Sur la création du monde, etc. Quidam,",
+     "a": "Quidam,",
+     "b": null,
+     "state": "differ",
+     "why": [
+      "a number or reference changes",
+      "more than 5 words cut or replaced"
+     ],
+     "guard": {
+      "a": [
+       "a number or reference changes",
+       "more than 5 words cut or replaced"
+      ]
+     },
+     "new": null,
+     "edits": {
+      "a": [
+       2
+      ],
+      "b": []
+     },
+     "printed": {
+      "a": "(c) Quidam apud Bedam l. de natura rerum.",
+      "b": ""
+     },
+     "print_error": false,
+     "notes": {
+      "a": "The Ambrose and Severian references belong to note (b), not (c).",
+      "b": ""
+     },
+     "before": "",
+     "after": " dans Bède, livre De natura rerum.",
+     "id": "acd36ec1",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "Note (c) begins only at \"(c) Quidam apud Bedam l. de natura rerum.\"; the Ambrose and Severian reference stands before it, in note (b)."
+     }
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [
+    {
+     "field": "footnotes[2].text",
+     "note": "The Ambrose and Severian of Gabala references belong to footnote (b): they continue it at the top of the right column, before the printed marker (c). Footnote (c) contains only 'Quidam apud Bedam l. de natura rerum'. The text 'Saint Ambroise, Hexaméron, livre 2 ; et Sévérien de Gabala, Discours 2, Sur la création du monde, etc.' should move to the end of footnotes[1].text.",
+     "reader": "b"
+    }
+   ],
+   "items": {}
+  },
+  {
+   "page": 118,
+   "read": "2027-01-02T04:48:35",
+   "text": "d71977280295f0f0",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.032524700000000004,
+     "output_tokens": 883,
+     "input_tokens": 21001,
+     "seconds": 8.2,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0634268,
+     "output_tokens": 809,
+     "input_tokens": 20312,
+     "seconds": 9.4,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 100,
+     "end": 106,
+     "old": "- Ceux",
+     "a": "Ceux",
+     "b": "Ceux",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "Ceux",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "Ceux qui",
+      "b": "Ceux qui tiennent"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Stray list dash; the print only starts a new paragraph.",
+      "b": "Stray dash at paragraph start; the print has only an indent"
+     },
+     "before": "ivent les premiers jours du monde, comme un beau Printemps.\n",
+     "after": " qui tiennent pour l'Automne, apportent pour raisons, que le",
+     "id": "11124d02",
+     "sample": false
+    },
+    {
+     "field": "footnotes[0].text",
+     "start": 81,
+     "end": 91,
+     "old": "Cum primum",
+     "a": "Cùm primùm",
+     "b": "Cùm primùm",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "Cùm primùm",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "Cùm primùm lucem",
+      "b": "Cùm primùm lucem"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Latin keeps the printed accents.",
+      "b": "Printed Latin accents dropped"
+     },
+     "before": "r magnus agebat Orbis, et hibernis parcebant flatibus Euri, ",
+     "after": " lucem pecudes hausere. --- Virgile, Géorgiques, livre 2, ve",
+     "id": "19e33c43",
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 116,
+   "read": "2027-01-02T04:48:33",
+   "text": "bac4e0dfc72ab8cf",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0333063,
+     "output_tokens": 887,
+     "input_tokens": 21625,
+     "seconds": 8.0,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.06769460000000001,
+     "output_tokens": 949,
+     "input_tokens": 20931,
+     "seconds": 10.2,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.040771400000000006,
+     "output_tokens": 424,
+     "input_tokens": 13815,
+     "seconds": 5.6,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 94,
+     "end": 105,
+     "old": "contendunt_",
+     "a": "contendant_",
+     "b": "contendant_",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "contendant_",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "impetuque contendant",
+      "b": "contendant"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "The print has the subjunctive 'contendant', parallel to 'confluant'.",
+      "b": "Print has the subjunctive, parallel to confluant"
+     },
+     "before": "ussi traduire ^{(a)} par _confluant, recto cursu, impetuque ",
+     "after": " : comme si l'on voulait dire qu'elles se retirèrent par un ",
+     "id": "ead6c1b4",
+     "sample": false
+    },
+    {
+     "field": "verses[0].latin",
+     "start": 106,
+     "end": 114,
+     "old": "secundum",
+     "a": null,
+     "b": "secundùm",
+     "state": "kept",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": null,
+     "edits": {
+      "a": [],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "secundùm"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Printed Latin accent dropped"
+     },
+     "before": "ntem in genere suo ; jumenta, et reptilia, et bestias terræ ",
+     "after": " species suas. Factumque est ita.",
+     "id": "2fe6bd34",
+     "opus": {
+      "choice": "keep",
+      "text": "",
+      "reason": "The print has \"secundùm species suas\", but the accent is only an old typographic mark and the word is the same as the present \"secundum\"."
+     },
+     "sample": true
+    },
+    {
+     "field": "footnotes[7].text",
+     "start": 74,
+     "end": 89,
+     "old": "les adversaires",
+     "a": null,
+     "b": "l'adversaire",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": "l'adversaire",
+     "edits": {
+      "a": [],
+      "b": [
+       2
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "contra advers. Leg. & Prophetarum"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Abbreviation wrongly expanded: Augustine's work is Contra adversarium Legis et Prophetarum (singular)"
+     },
+     "before": ", De la Genèse à la lettre, livre 1, chapitre 12, et Contre ",
+     "after": " de la Loi et des prophètes, livre 1.",
+     "id": "c60acf93",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print abbreviates \"l. 1. contra advers. Leg. & Prophetarum\", which is Augustine's \"Contra adversarium Legis et Prophetarum\", in the singular."
+     },
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 119,
+   "read": "2027-01-02T04:48:35",
+   "text": "5a05174e018bb3b7",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0314819,
+     "output_tokens": 804,
+     "input_tokens": 20825,
+     "seconds": 7.6,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0592058,
+     "output_tokens": 624,
+     "input_tokens": 20131,
+     "seconds": 7.5,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.0363538,
+     "output_tokens": 230,
+     "input_tokens": 13575,
+     "seconds": 4.9,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 0,
+     "end": 7,
+     "old": "L'Homme",
+     "a": null,
+     "b": "l'Homme",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": "l'Homme",
+     "edits": {
+      "a": [],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "l'Homme fut créé"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Lower-case l in print; the sentence continues from the previous page (\"dans le lieu où\")."
+     },
+     "before": "",
+     "after": " fut créé ; et quand nous disons que le monde fut créé en Au",
+     "id": "98cbf3ed",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print reads \"l'Homme fut créé ; & quand nous disons\" with a lowercase l, the page continuing a sentence begun on the previous page."
+     },
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 117,
+   "read": "2027-01-02T04:48:35",
+   "text": "a79dec3a08861693",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0332919,
+     "output_tokens": 928,
+     "input_tokens": 21245,
+     "seconds": 8.6,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0633058,
+     "output_tokens": 772,
+     "input_tokens": 20551,
+     "seconds": 9.6,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.0383442,
+     "output_tokens": 323,
+     "input_tokens": 13603,
+     "seconds": 5.9,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "verses[1].french",
+     "start": 70,
+     "end": 73,
+     "old": "les",
+     "a": null,
+     "b": "le",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": "le",
+     "edits": {
+      "a": [],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "il le créa"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Print has singular 'le', not 'les'"
+     },
+     "before": "éa l'homme à son image ; il le fit à l'image de Dieu, et il ",
+     "after": " créa mâle et femelle.",
+     "id": "98588af0",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print clearly reads « & il le créa mâle & femelle »; although the Latin has « eos », the singular agrees with « l'homme » and is a sound rendering, not a plain misprint."
+     },
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 122,
+   "read": "2027-01-02T04:48:41",
+   "text": "f00deacacbccf3eb",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.031137700000000004,
+     "output_tokens": 743,
+     "input_tokens": 21011,
+     "seconds": 7.3,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.056728200000000006,
+     "output_tokens": 472,
+     "input_tokens": 20327,
+     "seconds": 6.4,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 125,
+   "read": "2027-01-02T04:48:47",
+   "text": "aef4691abe41ddb1",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0319408,
+     "output_tokens": 801,
+     "input_tokens": 21202,
+     "seconds": 7.6,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.057934400000000004,
+     "output_tokens": 510,
+     "input_tokens": 20518,
+     "seconds": 7.0,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[1].french_commentary",
+     "start": 455,
+     "end": 466,
+     "old": "_Nachafch_,",
+     "a": "_Nachasch_,",
+     "b": "_Nachasch_,",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "_Nachasch_,",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "Nachasch",
+      "b": "Nachaſch"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Long s read as f; Hebrew nachash.",
+      "b": "Long s misread as f in the Hebrew word for serpent"
+     },
+     "before": "e les baleines. Dans l'Exode 7:9, _tanninim_ est synonyme à ",
+     "after": " ^{(d)} serpent, Exode 4:3. Le mot _cete_, que notre Vulgate",
+     "id": "c36e312e",
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 124,
+   "read": "2027-01-02T04:48:47",
+   "text": "07547e88cc80d298",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0337007,
+     "output_tokens": 1004,
+     "input_tokens": 20973,
+     "seconds": 9.0,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.06044340000000001,
+     "output_tokens": 664,
+     "input_tokens": 20279,
+     "seconds": 7.9,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 1740,
+     "end": 1743,
+     "old": "des",
+     "a": "de ces",
+     "b": "de ces",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "de ces",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "de même que celle de ces animaux de la terre",
+      "b": "de même que celle de ces animaux de la terre"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Print reads 'de ces animaux', not 'des animaux'.",
+      "b": "print has 'de ces', not 'des'"
+     },
+     "before": "ns doute leur production au sixième jour, de même que celle ",
+     "after": " animaux de la terre. Quand au chapitre 2 verset 19 il dit :",
+     "id": "f2b64039",
+     "sample": false
+    },
+    {
+     "field": "footnotes[1].text",
+     "start": 164,
+     "end": 179,
+     "old": "Saint Cutberti.",
+     "a": "saint Cuthbert.",
+     "b": "saint Cuthbert.",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "saint Cuthbert.",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "vitam S. Cutberti",
+      "b": "vitam S. Cutberti"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Latin genitive left in the French footnote; modern French name is Cuthbert.",
+      "b": "Latin genitive left untranslated; modern French name is Cuthbert"
+     },
+     "before": "e 78, et la lettre de Théodemar à Charlemagne, et la vie de ",
+     "after": "",
+     "id": "cd9eaf99",
+     "sample": true
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 121,
+   "read": "2027-01-02T04:48:44",
+   "text": "f1e0f9b0dea2353d",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0360752,
+     "output_tokens": 1188,
+     "input_tokens": 21422,
+     "seconds": 10.2,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.06499239999999999,
+     "output_tokens": 838,
+     "input_tokens": 20728,
+     "seconds": 9.2,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.0370104,
+     "output_tokens": 258,
+     "input_tokens": 13626,
+     "seconds": 6.3,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "footnotes[6].text",
+     "start": 109,
+     "end": 117,
+     "old": "Guildel.",
+     "a": "Guillaume",
+     "b": "Guillaume",
+     "state": "settled",
+     "why": [
+      "the print, as a reader quotes it, is closer to the present text"
+     ],
+     "guard": {
+      "a": [
+       "the print, as a reader quotes it, is closer to the present text"
+      ],
+      "b": [
+       "the print, as a reader quotes it, is closer to the present text"
+      ]
+     },
+     "new": "Guillaume",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "Guil-lel. Spencer",
+      "b": "Guillel. Spencer"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Print reads Guillel. (Guillelmus = Guillaume), split across lines; there is no 'd'.",
+      "b": "Print has Guil-lel. (Guillelmus) across the line end; misread as Guildel."
+     },
+     "before": ", chapitre 18, et Enchiridion à Laurent. Voyez les notes de ",
+     "after": " Spencer sur le livre 5 d'Origène, Contre Celse.",
+     "id": "1e4708cf",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads \"Vide not. Guil-lel. Spencer. in l. v. Orig. contra Cels.\", i.e. Guillelmus (William) Spencer, written out in full as Guillaume; A and B are identical."
+     },
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [
+    {
+     "field": "footnotes[2].text",
+     "note": "Notes (c) and (d) seem interchanged in the print itself: Diogenes Laertius book 8 concerns Pythagoras (call d), while Plato's Timaeus and Aristotle fit call (c). The transcription follows the print faithfully.",
+     "reader": "b"
+    }
+   ],
+   "items": {}
+  },
+  {
+   "page": 126,
+   "read": "2027-01-02T04:48:47",
+   "text": "3e577373d23cbf94",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.030137900000000002,
+     "output_tokens": 735,
+     "input_tokens": 20357,
+     "seconds": 6.6,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.05608239999999999,
+     "output_tokens": 534,
+     "input_tokens": 19658,
+     "seconds": 6.1,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.036472199999999996,
+     "output_tokens": 241,
+     "input_tokens": 13571,
+     "seconds": 4.4,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[1].french_commentary",
+     "start": 1506,
+     "end": 1515,
+     "old": "rendaient",
+     "a": "rendait",
+     "b": "rendait",
+     "state": "settled",
+     "why": [
+      "the print itself is corrected"
+     ],
+     "guard": {
+      "a": [
+       "the print itself is corrected"
+      ],
+      "b": [
+       "the print itself is corrected"
+      ]
+     },
+     "new": "rendait",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "qui rendoient la terre",
+      "b": "rendoient"
+     },
+     "print_error": true,
+     "notes": {
+      "a": "Agreement misprint: the subject is the singular 'la grande humidité'.",
+      "b": "Singular subject 'la grande humidité qui'; the print wrongly has the plural"
+     },
+     "before": "s vents et le soleil eurent desséché la grande humidité qui ",
+     "after": " la terre si féconde, elle cessa de produire d'elle-même de ",
+     "id": "62fc76c1",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads « la grande humidité qui rendoient la terre si feconde », a plain agreement mistake, since the only subject is the singular « humidité »; « rendait » is the certain correction."
+     },
+     "sample": false
+    },
+    {
+     "field": "commentary[1].french_commentary",
+     "start": 1682,
+     "end": 1693,
+     "old": "suppléerent",
+     "a": "suppléèrent",
+     "b": "suppléèrent",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "suppléèrent",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "supleérent",
+      "b": "supleérent"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Accent not modernised.",
+      "b": "Old/misaccented spelling left; modern form is suppléèrent"
+     },
+     "before": "oduisit plus que quelques insectes, et les animaux parfaits ",
+     "after": " à ce défaut, en se reproduisant eux-mêmes par la génération",
+     "id": "0b7359ef",
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 123,
+   "read": "2027-01-02T04:48:46",
+   "text": "2033888cf7411609",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0375774,
+     "output_tokens": 1360,
+     "input_tokens": 21236,
+     "seconds": 11.4,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.06917680000000001,
+     "output_tokens": 1069,
+     "input_tokens": 20542,
+     "seconds": 11.4,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.0410182,
+     "output_tokens": 386,
+     "input_tokens": 14169,
+     "seconds": 5.6,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[1].french_commentary",
+     "start": 964,
+     "end": 987,
+     "old": "etc.)\nD'autre part, ils",
+     "a": "etc.)\n2°. Ils",
+     "b": "etc.) 2°. Ils",
+     "state": "differ",
+     "why": [
+      "a number or reference changes",
+      "a paragraph break changes"
+     ],
+     "guard": {
+      "a": [
+       "a number or reference changes"
+      ],
+      "b": [
+       "a number or reference changes",
+       "a paragraph break changes"
+      ]
+     },
+     "new": null,
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "2°. Ils soûtiennent",
+      "b": "2º. Ils soûtiennent"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Print has the enumeration mark '2°.', replaced by words not in the print.",
+      "b": "Print has the numeral 2°, running on in the same paragraph; \"D'autre part\" is not printed"
+     },
+     "before": "eu ayant formé de la terre tous les animaux et les oiseaux, ",
+     "after": " soutiennent que le texte du verset 20 que nous expliquons i",
+     "id": "2584600f",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print runs on in the same paragraph: « les oiseaux, &c.) 2°. Ils soûtiennent que le texte », with no line break and no « D'autre part »."
+     }
+    },
+    {
+     "field": "footnotes[4].text",
+     "start": 144,
+     "end": 147,
+     "old": "30.",
+     "a": "50.",
+     "b": "50.",
+     "state": "settled",
+     "why": [
+      "a number or reference changes"
+     ],
+     "guard": {
+      "a": [
+       "a number or reference changes"
+      ],
+      "b": [
+       "a number or reference changes"
+      ]
+     },
+     "new": "50.",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "c. 50.",
+      "b": "c. 50."
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Scan reads chapter 50, not 30.",
+      "b": "Chapter number is 50 in the print"
+     },
+     "before": "apitre 3, et Saint Rupert, De la Trinité, livre 1, chapitre ",
+     "after": "",
+     "id": "430ec8e2",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The note prints « & S. Rupert l. 1. c. 50. de la Trinité », the first digit matching the 5 of « xv. 15 » and not a 3 (A and B are identical)."
+     },
+     "sample": true
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 512,
+     "end": 517,
+     "old": "_Cæli",
+     "a": null,
+     "b": "_Cœli",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": "_Cœli",
+     "edits": {
+      "a": [],
+      "b": [
+       2
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "Cœli non"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Print has the oe ligature, unlike the ae of Stellæ"
+     },
+     "before": "ipso_ ; et ailleurs ^{(c)} il dit la même chose des cieux : ",
+     "after": " non sunt mundi in conspectu ejus_. Ce qui était un des prin",
+     "id": "fcc9b479",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print has « Cœli non sunt mundi in conspectu ejus », with the œ ligature, which is also the correct Latin form."
+     },
+     "sample": true
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {
+    "01_genese/0123/lemma_unknown_word/d7eb45a2": "false_positive"
+   }
+  },
+  {
+   "page": 127,
+   "read": "2027-01-02T04:48:53",
+   "text": "90c21425da66b9a5",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0382206,
+     "output_tokens": 1505,
+     "input_tokens": 20632,
+     "seconds": 11.6,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0606078,
+     "output_tokens": 722,
+     "input_tokens": 19933,
+     "seconds": 8.3,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.0385318,
+     "output_tokens": 300,
+     "input_tokens": 13889,
+     "seconds": 5.7,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 690,
+     "end": 693,
+     "old": "dés",
+     "a": "dès",
+     "b": "dès",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "dès",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "furent créez dés le commen-ment",
+      "b": "furent créez dés le"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Old accent left in 'dés'; modern form is 'dès'.",
+      "b": "old accent left; modern dès"
+     },
+     "before": "erset 22.\nOn demande si les animaux imparfaits furent créés ",
+     "after": " le commencement. Il y a des animaux monstrueux, qui viennen",
+     "id": "74b50b4d",
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 868,
+     "end": 875,
+     "old": "produit",
+     "a": "produits",
+     "b": null,
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "a": []
+     },
+     "new": "produits",
+     "edits": {
+      "a": [
+       3
+      ],
+      "b": []
+     },
+     "printed": {
+      "a": "ne les ait pas produit immediatement",
+      "b": ""
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Past participle agreement with 'les' in modern French.",
+      "b": ""
+     },
+     "before": "e, et l'on peut dire ^{(c)} que quoique Dieu ne les ait pas ",
+     "after": " immédiatement, il les a créés en produisant les animaux don",
+     "id": "dfd26cf0",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads \"ne les ait pas produit immediatement\", the same word with old unmarked agreement; modern spelling requires \"produits\" after the preceding object \"les\"."
+     },
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 1347,
+     "end": 1350,
+     "old": "dés",
+     "a": "dès",
+     "b": "dès",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "dès",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "les a créez dés le commencement",
+      "b": "les a créez dés le"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Old accent left in 'dés'.",
+      "b": "old accent left; modern dès"
+     },
+     "before": "oive dire que Dieu en est le Créateur, et qu'il les a créés ",
+     "after": " le commencement. Mais plusieurs de nos Philosophes ne veule",
+     "id": "92a677e0",
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 1701,
+     "end": 1704,
+     "old": "dés",
+     "a": "dès",
+     "b": "dès",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "dès",
+     "edits": {
+      "a": [
+       2
+      ],
+      "b": [
+       2
+      ]
+     },
+     "printed": {
+      "a": "de Dieu dés l'origine",
+      "b": "de Dieu dés l'origine"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Old accent left in 'dés'.",
+      "b": "old accent left; modern dès"
+     },
+     "before": "nifestement qu'ils ont tous été créés immédiatement de Dieu ",
+     "after": " l'origine du monde.\nPour ce qui est des animaux carnassiers",
+     "id": "91531236",
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 1753,
+     "end": 1764,
+     "old": "carnaciers,",
+     "a": "carnassiers,",
+     "b": null,
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "a": []
+     },
+     "new": "carnassiers,",
+     "edits": {
+      "a": [
+       4
+      ],
+      "b": []
+     },
+     "printed": {
+      "a": "animaux carnaciers",
+      "b": ""
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Old spelling; modern form is 'carnassiers'.",
+      "b": ""
+     },
+     "before": "de Dieu dès l'origine du monde.\nPour ce qui est des animaux ",
+     "after": " il y a beaucoup d'apparence qu'ils ne mangeaient point de c",
+     "id": "2ee0c7b5",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads \"animaux carnaciers,\", an old spelling whose modern form is \"carnassiers\"."
+     },
+     "sample": true
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 132,
+   "read": "2027-01-02T04:49:00",
+   "text": "67c20ab1349c6789",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.03340800000000001,
+     "output_tokens": 969,
+     "input_tokens": 21018,
+     "seconds": 8.2,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0615826,
+     "output_tokens": 716,
+     "input_tokens": 20319,
+     "seconds": 8.3,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "footnotes[4].text",
+     "start": 34,
+     "end": 38,
+     "old": "Mai-",
+     "a": "Maïmonide.",
+     "b": "Maïmonide.",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "Maïmonide.",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "Mai-monide.",
+      "b": "Mai-monide."
+     },
+     "print_error": false,
+     "notes": {
+      "a": "The note runs on into the second column ('monide.'); the name was left cut.",
+      "b": "Name is cut at the column end; 'monide.' stands at the top of the right footnote column"
+     },
+     "before": "Rabbi Samuel, Manasse Ben-Israël. ",
+     "after": "",
+     "id": "6a157f4d",
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 73,
+     "end": 75,
+     "old": "ou",
+     "a": "; ou",
+     "b": "; ou",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "; ou",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "dangereuses; ou il pouvoit",
+      "b": "dangereuses; ou"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Semicolon dropped between the two clauses.",
+      "b": "Semicolon separating the two alternatives was dropped"
+     },
+     "before": "pouvait ne pas user de celles qu'il connaissait dangereuses ",
+     "after": " il pouvait, au cas qu'il en eût usé, employer des antidotes",
+     "id": "66a5662a",
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 128,
+   "read": "2027-01-02T04:48:55",
+   "text": "0b9abcebf0820716",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0320083,
+     "output_tokens": 854,
+     "input_tokens": 20825,
+     "seconds": 7.7,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.056318599999999996,
+     "output_tokens": 477,
+     "input_tokens": 20131,
+     "seconds": 6.8,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.0370532,
+     "output_tokens": 247,
+     "input_tokens": 13692,
+     "seconds": 6.1,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[1].french_commentary",
+     "start": 830,
+     "end": 847,
+     "old": "parfaitement… _ad",
+     "a": "parfaitement. _Ad",
+     "b": null,
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "a": []
+     },
+     "new": "parfaitement. _Ad",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": []
+     },
+     "printed": {
+      "a": "parfaitement. Ad imaginem",
+      "b": ""
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Print has a full stop and capital A, not an ellipsis.",
+      "b": ""
+     },
+     "before": "gaux à Dieu, de même nature que lui, qu'ils lui ressemblent ",
+     "after": " imaginem et similitudinem nostram._\nD'autres prétendent que",
+     "id": "3e87e962",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads \"qu'ils lui ressemblent parfaitement. Ad imaginem & similitudinem nostram.\", with a full stop and capital \"Ad\", and no ellipsis."
+     },
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 129,
+   "read": "2027-01-02T04:48:57",
+   "text": "63b1ae5871978f0f",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0316775,
+     "output_tokens": 803,
+     "input_tokens": 21057,
+     "seconds": 7.4,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0643032,
+     "output_tokens": 856,
+     "input_tokens": 20378,
+     "seconds": 9.1,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.0385736,
+     "output_tokens": 354,
+     "input_tokens": 13546,
+     "seconds": 5.3,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 35,
+     "end": 55,
+     "old": "pluriel : ils disent",
+     "a": null,
+     "b": "pluriel,",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": "pluriel,",
+     "edits": {
+      "a": [],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "au plurier que ce stile"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "'ils disent' is not in the print; the clause depends on 'prétendent que' on the page before. The comma is supplied for readability; the print has none."
+     },
+     "before": "qui parlent souvent d'eux-mêmes au ",
+     "after": " que ce style a une emphase et une autorité particulière. Il",
+     "id": "0e38dfc0",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print reads « qui parlent souvent d'eux-mêmes au plurier que ce stile a une emphase », with no « ils disent »; B's comma is only modernised punctuation."
+     },
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 683,
+     "end": 692,
+     "old": "Hérétique",
+     "a": "Hérésiarque",
+     "b": "Hérésiarque",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "Hérésiarque",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "depuis cet Héresiarque",
+      "b": "depuis cet Héresiarque"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "The print has 'Héresiarque' (heresiarch), not 'Hérétique'.",
+      "b": "The print reads Hérésiarque, not Hérétique"
+     },
+     "before": "tabli cette doctrine avant le temps d'Arius ; et depuis cet ",
+     "after": " tous les Pères l'ont fortement soutenue, et l'on en fit un ",
+     "id": "74ebae7d",
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 131,
+   "read": "2027-01-02T04:49:00",
+   "text": "53c10254cc166913",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0314806,
+     "output_tokens": 825,
+     "input_tokens": 20680,
+     "seconds": 7.9,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.055814,
+     "output_tokens": 474,
+     "input_tokens": 19996,
+     "seconds": 6.4,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.036701,
+     "output_tokens": 242,
+     "input_tokens": 13631,
+     "seconds": 4.3,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[1].french_commentary",
+     "start": 1063,
+     "end": 1072,
+     "old": "aussi tôt",
+     "a": null,
+     "b": "aussitôt",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": "aussitôt",
+     "edits": {
+      "a": [],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "auſſi tôt"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "old two-word spelling left; modern French 'aussitôt que'"
+     },
+     "before": "is à Dieu, les animaux demeurèrent obéissants à Adam : Mais ",
+     "after": " qu'il se révolta contre son Créateur, les animaux ne reconn",
+     "id": "7b2c6b0e",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print has \"Mais aussi tôt qu'il se revolta\", the old spaced spelling of the conjunction \"aussitôt que\", which modernised spelling writes as one word."
+     },
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 130,
+   "read": "2027-01-02T04:49:00",
+   "text": "5844abbc3ce08abc",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0348528,
+     "output_tokens": 1062,
+     "input_tokens": 21414,
+     "seconds": 8.8,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0611122,
+     "output_tokens": 641,
+     "input_tokens": 20715,
+     "seconds": 7.5,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.03672980000000001,
+     "output_tokens": 235,
+     "input_tokens": 13659,
+     "seconds": 5.9,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 1221,
+     "end": 1230,
+     "old": "au dessus",
+     "a": "au-dessus",
+     "b": null,
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "a": []
+     },
+     "new": "au-dessus",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": []
+     },
+     "printed": {
+      "a": "l'éleve au dessus des bêtes",
+      "b": ""
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Old spelling of 'au-dessus' left unmodernised.",
+      "b": ""
+     },
+     "before": "s le corps de l'homme un certain air de majesté qui l'élève ",
+     "after": " des bêtes, et qui l'approche de la Divinité. Enfin quelques",
+     "id": "df82732e",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads « qui l'éleve au dessus des bêtes »: same words, and since spelling is modernised on purpose, the modern form is « au-dessus »."
+     },
+     "sample": true
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 2139,
+     "end": 2156,
+     "old": "Antropomorphites.",
+     "a": "Anthropomorphites.",
+     "b": "Anthropomorphites.",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "Anthropomorphites.",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "des Antropomorphites",
+      "b": "Antropomorphites"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Modern form is 'Anthropomorphites'.",
+      "b": "old spelling left unmodernised"
+     },
+     "before": "Ouvrier qui l'a formé. Mais ici il faut éviter l'erreur des ",
+     "after": "",
+     "id": "2fe9121d",
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 133,
+   "read": "2027-01-02T04:49:07",
+   "text": "fa664eb422f69609",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0308153,
+     "output_tokens": 733,
+     "input_tokens": 20875,
+     "seconds": 7.2,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.057308000000000005,
+     "output_tokens": 524,
+     "input_tokens": 20186,
+     "seconds": 7.9,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.0365214,
+     "output_tokens": 233,
+     "input_tokens": 13633,
+     "seconds": 4.9,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 158,
+     "end": 166,
+     "old": "Lucidius",
+     "a": "Lucidus",
+     "b": "Lucidus,",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "Lucidus,",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "Jean Lucidus",
+      "b": "Lucidus, Auteur"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "The print reads Lucidus, with no second i.",
+      "b": "Name misread: the scan has Lucidus, followed by a comma"
+     },
+     "before": "cit de beaucoup ; ce qui n'empêche pas, selon un nommé Jean ",
+     "after": " Auteur Chrétien, qu'il ne fût encore le plus grand de tous ",
+     "id": "1b100cff",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print reads « selon un nommé Jean Lucidus , Auteur Chrétien , qu'il ne fût encore », with Lucidus followed by a comma."
+     },
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 134,
+   "read": "2027-01-02T04:49:12",
+   "text": "0f2ecf074f5e8d06",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0363569,
+     "output_tokens": 1273,
+     "input_tokens": 20947,
+     "seconds": 11.9,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.062425,
+     "output_tokens": 768,
+     "input_tokens": 20243,
+     "seconds": 8.7,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 0,
+     "end": 4,
+     "old": "rait",
+     "a": "rerait",
+     "b": "rerait",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "rerait",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "reroit les noms",
+      "b": "reroit les noms de conquêtes"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Page begins with 'reroit' (end of 'igno-reroit'); the syllable 're' was dropped.",
+      "b": "Page begins with 'reroit', completing 'igno-' (ignorerait); syllable 're' dropped"
+     },
+     "before": "",
+     "after": " les noms de conquêtes et de conquérants, de guerre et de ba",
+     "id": "8973dfe3",
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 137,
+   "read": "2027-01-02T04:49:11",
+   "text": "b48b2c797607816f",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.030204,
+     "output_tokens": 675,
+     "input_tokens": 20850,
+     "seconds": 7.3,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.05627,
+     "output_tokens": 476,
+     "input_tokens": 20156,
+     "seconds": 6.7,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.036051400000000004,
+     "output_tokens": 209,
+     "input_tokens": 13635,
+     "seconds": 4.0,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[1].french_commentary",
+     "start": 198,
+     "end": 206,
+     "old": "_Tanquam",
+     "a": null,
+     "b": "_Tamquam",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": "_Tamquam",
+     "edits": {
+      "a": [],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "Tamquam"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Latin keeps the printed spelling; the scan has m, not n"
+     },
+     "before": " lettre, d'un Dieu fatigué, et qui a besoin de se reposer : ",
+     "after": " lassati mollis imago Dei._ Dieu est la force essentielle, q",
+     "id": "c9335441",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print reads \"Tamquam lassati mollis imago Dei\", with an m."
+     },
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 136,
+   "read": "2027-01-02T04:49:12",
+   "text": "23bc62ab4deac60c",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0367579,
+     "output_tokens": 1304,
+     "input_tokens": 21017,
+     "seconds": 10.0,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.065607,
+     "output_tokens": 918,
+     "input_tokens": 20313,
+     "seconds": 10.3,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.0367976,
+     "output_tokens": 235,
+     "input_tokens": 13686,
+     "seconds": 4.3,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 71,
+     "end": 79,
+     "old": "; ^{(a)}",
+     "a": "^{(a)},",
+     "b": null,
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "a": []
+     },
+     "new": "^{(a)},",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": []
+     },
+     "printed": {
+      "a": "Zaba (a), qui",
+      "b": ""
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Print has a comma after the footnote call, not a semicolon before it.",
+      "b": ""
+     },
+     "before": "la Vulgate ont rendu par _ornement_, le terme hébreu _Zaba_ ",
+     "after": " qui signifie ordinairement une armée ; comme s'ils voulaien",
+     "id": "6ac3e56a",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads \"le terme hébreu Zaba (a), qui signifie ordinairement une Armée\", with a comma after the note mark and no semicolon before it."
+     },
+     "sample": false
+    },
+    {
+     "field": "footnotes[1].text",
+     "start": 3,
+     "end": 14,
+     "old": "τῆ ἡμέρᾳ τῆ",
+     "a": "τῇ ἡμέρᾳ τῇ",
+     "b": "τῇ ἡμέρᾳ τῇ",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "τῇ ἡμέρᾳ τῇ",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       0,
+       1
+      ]
+     },
+     "printed": {
+      "a": "Ε'ν τῇ ἡμέρᾳ τῇ ἕκτῃ.",
+      "b": "Ε᾽ν τῇ / τῇ ἕκτῃ"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "The dative article carries an iota subscript (τῇ), not a bare circumflex.",
+      "b": "Dative article: iota subscript dropped / Dative article: iota subscript dropped"
+     },
+     "before": "Ἐν ",
+     "after": " ἕκτῃ.",
+     "id": "e486eee2",
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {
+    "01_genese/0136/lemma_unknown_word/8ac9ba2b": "false_positive"
+   }
+  },
+  {
+   "page": 138,
+   "read": "2027-01-02T04:49:17",
+   "text": "feb58b2464fb6582",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.034402300000000004,
+     "output_tokens": 996,
+     "input_tokens": 21613,
+     "seconds": 8.6,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.06349740000000001,
+     "output_tokens": 737,
+     "input_tokens": 20929,
+     "seconds": 11.2,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.036582,
+     "output_tokens": 242,
+     "input_tokens": 13588,
+     "seconds": 5.1,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "footnotes[6].text",
+     "start": 0,
+     "end": 7,
+     "old": "Ἑβδόμον",
+     "a": null,
+     "b": "Ἕβδομον",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": "Ἕβδομον",
+     "edits": {
+      "a": [],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "Ἕβδομον"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Accent misplaced: the print has breathing and acute on the initial epsilon, none on the omicron; this is also the correct Greek form."
+     },
+     "before": "",
+     "after": " ἦμαρ ἔην καὶ τῷ τετέλεστο ἅπαντα.",
+     "id": "9dd7462e",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "Note (g) prints « Ἕβδομον ἦμαρ », with the breathing and accent marks both at the initial E and no accent visible on the second syllable, which is also the correct Greek form."
+     },
+     "sample": true
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 141,
+   "read": "2027-01-02T04:49:25",
+   "text": "1279a3912538f3ef",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.035421,
+     "output_tokens": 1133,
+     "input_tokens": 21340,
+     "seconds": 9.5,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.05984400000000001,
+     "output_tokens": 591,
+     "input_tokens": 20646,
+     "seconds": 7.5,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "verses[2].latin",
+     "start": 20,
+     "end": 21,
+     "old": "e",
+     "a": "è",
+     "b": "è",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "è",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "ascendebat è Terra",
+      "b": "ascendebat è Terra"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "The print has a grave accent on è; Latin keeps printed accents.",
+      "b": "Latin keeps the printed accent; print has è"
+     },
+     "before": "Sed fons ascendebat ",
+     "after": " Terra, irrigans universam superficiem Terræ.",
+     "id": "5653c8ed",
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 135,
+   "read": "2027-01-02T04:49:17",
+   "text": "a3158ca2f73c3648",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.045127799999999996,
+     "output_tokens": 2231,
+     "input_tokens": 20416,
+     "seconds": 16.4,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0735868,
+     "output_tokens": 1407,
+     "input_tokens": 19712,
+     "seconds": 12.5,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.0423534,
+     "output_tokens": 511,
+     "input_tokens": 13793,
+     "seconds": 7.9,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 668,
+     "end": 678,
+     "old": "que d'Abel",
+     "a": "qu'Abel",
+     "b": "qu'Abel",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "qu'Abel",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       5
+      ]
+     },
+     "printed": {
+      "a": "qu'Abel n'auroit",
+      "b": "qu'Abel"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Spurious \"de\" added before Abel.",
+      "b": "spurious d'"
+     },
+     "before": "ux animaux, qui sont marqués au verset précédent. Il ajoute ",
+     "after": " n'aurait pas offert des sacrifices à Dieu, s'il n'eût pas é",
+     "id": "406b3ba4",
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 791,
+     "end": 797,
+     "old": "que en",
+     "a": "qu'en",
+     "b": "qu'en",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "qu'en",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       6
+      ]
+     },
+     "printed": {
+      "a": "& qu'en vain",
+      "b": "qu'en vain"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Print has the elided form.",
+      "b": "elision lost"
+     },
+     "before": "t pas été permis de manger de la chair de ses victimes ; et ",
+     "after": " vain il aurait nourri des Brebis et des Agneaux, s'il ne lu",
+     "id": "e964f850",
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 1132,
+     "end": 1138,
+     "old": "penser",
+     "a": null,
+     "b": "douter",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": "douter",
+     "edits": {
+      "a": [],
+      "b": [
+       7
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "lieu de douter que"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "print has douter, not penser"
+     },
+     "before": "utient que le texte de l'Écriture ne donne pas même lieu de ",
+     "after": " que les Justes en aient jamais mangé.\n2°. Qu'Abel a pu n'of",
+     "id": "aea37690",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print reads \"même lieu de douter que les Justes en aïent jamais mangé\", where \"douter\" can carry its old sense of \"suspect\", so it is not a plain misprint."
+     },
+     "sample": true
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 1968,
+     "end": 1977,
+     "old": "prétend ;",
+     "a": "prétend,",
+     "b": "prétend,",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "prétend,",
+     "edits": {
+      "a": [
+       2
+      ],
+      "b": [
+       8
+      ]
+     },
+     "printed": {
+      "a": "qu'on prétend, sans y ajoûter",
+      "b": "qu'on prétend, sans y"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Print has a comma, not a semicolon.",
+      "b": "print has a comma; semicolon cuts the clause off"
+     },
+     "before": "faire dire ; et qu'on ne peut l'entendre dans le sens qu'on ",
+     "after": " sans y ajouter sans nécessité des paroles qui en corrompent",
+     "id": "d6e6b321",
+     "sample": false
+    },
+    {
+     "field": "footnotes[1].text",
+     "start": 57,
+     "end": 81,
+     "old": "tanta apud Priores cura,",
+     "a": "tantæ apud Priores curæ,",
+     "b": "tantæ apud Priores curæ,",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "tantæ apud Priores curæ,",
+     "edits": {
+      "a": [
+       3
+      ],
+      "b": [
+       0,
+       1
+      ]
+     },
+     "printed": {
+      "a": "tantæ apud Priores curæ,",
+      "b": "tantæ apud / Priores curæ,"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Both words end in the æ ligature, as in Pliny.",
+      "b": "ae ligature misread; genitive with curæ / ae ligature misread"
+     },
+     "before": "Socium enim laboris, agrique culturæ habemus hoc animal, ",
+     "after": " ut sit inter exempla damnatus à Populo Romano die dictâ qui",
+     "id": "f6d5de65",
+     "sample": false
+    },
+    {
+     "field": "footnotes[1].text",
+     "start": 112,
+     "end": 113,
+     "old": "a",
+     "a": null,
+     "b": "à",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": "à",
+     "edits": {
+      "a": [],
+      "b": [
+       2
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "damnatus à Populo"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "printed Latin accent dropped"
+     },
+     "before": "mal, tantæ apud Priores curæ, ut sit inter exempla damnatus ",
+     "after": " Populo Romano die dictâ qui occiderat bovem, actusque in ex",
+     "id": "b42a9595",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print reads \"damnatus à Populo Ro-mano die dictâ\", with the accent on \"à\", and the transcription already keeps such Latin accents in \"dictâ\"."
+     },
+     "sample": false
+    },
+    {
+     "field": "footnotes[1].text",
+     "start": 132,
+     "end": 137,
+     "old": "dicta",
+     "a": "dictâ",
+     "b": "dictâ",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "dictâ",
+     "edits": {
+      "a": [
+       4
+      ],
+      "b": [
+       3
+      ]
+     },
+     "printed": {
+      "a": "die dictâ qui",
+      "b": "die dictâ qui"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Latin keeps the printed accent.",
+      "b": "printed Latin accent dropped"
+     },
+     "before": "res curæ, ut sit inter exempla damnatus à Populo Romano die ",
+     "after": " qui occiderat bovem, actusque in exilium, tanquam colono su",
+     "id": "1740b6d2",
+     "sample": false
+    },
+    {
+     "field": "footnotes[1].text",
+     "start": 159,
+     "end": 166,
+     "old": "abusque",
+     "a": "actusque",
+     "b": "actusque",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "actusque",
+     "edits": {
+      "a": [
+       5
+      ],
+      "b": [
+       4
+      ]
+     },
+     "printed": {
+      "a": "actusque in exilium",
+      "b": "actusque in exilium"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "ct ligature misread as b.",
+      "b": "word misread"
+     },
+     "before": "pla damnatus à Populo Romano die dictâ qui occiderat bovem, ",
+     "after": " in exilium, tanquam colono suo interempto. Pline, Histoire ",
+     "id": "447c89ac",
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 140,
+   "read": "2027-01-02T04:49:22",
+   "text": "4e7cd1fe2b86c183",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.035555500000000004,
+     "output_tokens": 1138,
+     "input_tokens": 21369,
+     "seconds": 9.7,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.06678219999999999,
+     "output_tokens": 931,
+     "input_tokens": 20665,
+     "seconds": 9.2,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.0404938,
+     "output_tokens": 347,
+     "input_tokens": 14247,
+     "seconds": 5.5,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "footnotes[2].text",
+     "start": 84,
+     "end": 89,
+     "old": "Mosis",
+     "a": null,
+     "b": "Moïsi",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": "Moïsi",
+     "edits": {
+      "a": [],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "manu Moïsi"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Latin keeps the printed form; scan reads Moïsi"
+     },
+     "before": "ndisti, et Sabbathum sanctum tuum notum fecisti eis in manu ",
+     "after": " servi tui. 2 Esdras 9:14. Voyez aussi Ézéchiel 20:10 ; et E",
+     "id": "9357dcb7",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "Footnote (c) prints \"in manu Moïsi servi tui\", a valid Latin genitive, not \"Mosis\"."
+     },
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 1784,
+     "end": 1798,
+     "old": "circumcisione,",
+     "a": null,
+     "b": "circuncisione,",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": "circuncisione,",
+     "edits": {
+      "a": [],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "sine Circuncisione"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Latin keeps the printed spelling, with n"
+     },
+     "before": " Judæorum populo, ostendit scriptura quod Abraham ipse sine ",
+     "after": " et sine observatione Sabbathorum Deo credidit, et amicus De",
+     "id": "c0ac682b",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print reads \"sine Circuncisione, & sine observatione\", with n, an accepted Latin spelling of the period rather than a plain mistake."
+     },
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 1820,
+     "end": 1830,
+     "old": "Sabbatorum",
+     "a": null,
+     "b": "Sabbathorum",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": "Sabbathorum",
+     "edits": {
+      "a": [],
+      "b": [
+       2
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "observatione Sabbathorum"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Latin keeps the printed spelling, with th"
+     },
+     "before": " quod Abraham ipse sine circuncisione, et sine observatione ",
+     "after": " Deo credidit, et amicus Dei vocatus est_. Voyez les auteurs",
+     "id": "80cb3ec1",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print reads \"sine observatione Sabbathorum Deo credidit\", with th."
+     },
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 144,
+   "read": "2027-01-02T04:49:33",
+   "text": "e32269e03187aa42",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0330986,
+     "output_tokens": 995,
+     "input_tokens": 20580,
+     "seconds": 8.3,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.061659200000000004,
+     "output_tokens": 776,
+     "input_tokens": 19886,
+     "seconds": 8.8,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "footnotes[0].text",
+     "start": 198,
+     "end": 212,
+     "old": "Ecclésiastique",
+     "a": "Actes",
+     "b": "Actes",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "Actes",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "Act. xvii. 25.",
+      "b": "Act. xvii. 25."
+     },
+     "print_error": false,
+     "notes": {
+      "a": "The print cites Acts, not Ecclesiasticus; 'Act.' ends the left column and 'xvii. 25' opens the right.",
+      "b": "Print has Act. (Acts), not Ecclesiasticus; Acts 17:25 speaks of God giving life and breath."
+     },
+     "before": ", et in pulverem suum revertentur. Voyez Ecclésiaste 12:7 ;\n",
+     "after": " 17:25.",
+     "id": "a0872b14",
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 597,
+     "end": 600,
+     "old": "qua",
+     "a": "quâ",
+     "b": "quâ",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "quâ",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "in quâ est spiritus",
+      "b": "in quâ est"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Latin accent printed in the original.",
+      "b": "Printed Latin accent dropped."
+     },
+     "before": "ant de tous les animaux, Genèse 6:17 dit : _Omnem carnem in ",
+     "after": " est spiritus vitæ_. Toute chair qui a l'esprit de vie.\nMais",
+     "id": "a7a4851b",
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 1431,
+     "end": 1436,
+     "old": "una,_",
+     "a": "unà,_",
+     "b": "unà,_",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "unà,_",
+     "edits": {
+      "a": [
+       2
+      ],
+      "b": [
+       2
+      ]
+     },
+     "printed": {
+      "a": "prægravat unà,",
+      "b": "prægravat unà,"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Latin accent printed in the original.",
+      "b": "Printed Latin accent dropped; adverb unà."
+     },
+     "before": " corpus onustum_\n_Hesternis vitiis, animam quoque prægravat ",
+     "after": "\n_Atque affigit humo divinæ particulam auræ._\nQuelques Pères",
+     "id": "268ab93c",
+     "sample": true
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 142,
+   "read": "2027-01-02T04:49:32",
+   "text": "aa5835d49ddb093a",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.044497400000000006,
+     "output_tokens": 2060,
+     "input_tokens": 21156,
+     "seconds": 15.4,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0761122,
+     "output_tokens": 1423,
+     "input_tokens": 20467,
+     "seconds": 13.1,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.03925,
+     "output_tokens": 290,
+     "input_tokens": 14208,
+     "seconds": 6.1,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "footnotes[0].text",
+     "start": 48,
+     "end": 184,
+     "old": "Homélie 3 sur l'Hexaméron, chapitre 6, et livre 4, chapitre 1 ;\nSaint Jean Chrysostome, Homélie 6 sur la Genèse ;\nSaint Ambroise, livre.",
+     "a": "Saint Jean Chrysostome, Homélie 6 sur la Genèse ;\nSaint Ambroise, livre 3 sur l'Hexaméron, chapitre 6, et livre 4, chapitre 1.",
+     "b": "Saint Jean Chrysostome, Homélie 6 sur la Genèse ;\nSaint Ambroise, livre 3 sur l'Hexaméron, chapitre 6, et livre 4, chapitre 1.",
+     "state": "held",
+     "why": [
+      "a paragraph break changes",
+      "more than 5 words cut or replaced",
+      "this text already stands on this page or the next one"
+     ],
+     "guard": {
+      "a": [
+       "a paragraph break changes",
+       "more than 5 words cut or replaced",
+       "this text already stands on this page or the next one"
+      ],
+      "b": [
+       "a paragraph break changes",
+       "more than 5 words cut or replaced",
+       "this text already stands on this page or the next one"
+      ]
+     },
+     "new": "Saint Jean Chrysostome, Homélie 6 sur la Genèse ;\nSaint Ambroise, livre 3 sur l'Hexaméron, chapitre 6, et livre 4, chapitre 1.",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "Chrysost. homil. vi. in Genes. Ambros. lib. | iii. in Hexaëm. c. 6, & lib. iv. c. 1.",
+      "b": "Chrysost. homil. VI. in Genes. Ambros. lib. III. in Hexaëm. c. 6. & lib. IV. c. 1."
+     },
+     "print_error": false,
+     "notes": {
+      "a": "The footnote is set in two columns; the right column continues after 'Ambros. lib.' at the end of the left one.",
+      "b": "Two-column footnote read across the columns: the right column continues 'Ambros. lib.', so book 3 is Ambrose's, not a homily of Basil"
+     },
+     "before": "Voyez saint Basile, Homélie 6 sur l'Hexaméron ;\n",
+     "after": "",
+     "id": "e9c6cfb3",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads « Vid. Basil. homil. VI. in Hexaëm. Chrysost. homil. VI. in Genes. Ambros. lib. | III. in Hexaëm. c. 6, & lib. IV. c. 1. », the note running on into the second column, so « III » is Ambrose's book number; A and B are identical."
+     }
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 795,
+     "end": 804,
+     "old": "e terra._",
+     "a": "è terrâ._",
+     "b": "è terrâ._",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "è terrâ._",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "Fons ascendebat è terrâ.",
+      "b": "ascendebat è terrâ"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Latin keeps the printed accents.",
+      "b": "Printed Latin accents dropped"
+     },
+     "before": "c'est qu'elle était toute couverte d'eau : _Fons ascendebat ",
+     "after": " On peut traduire l'hébreu : _L'eau s'élevait au-dessus de l",
+     "id": "6d474dc5",
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [
+    {
+     "field": "commentary[0].french_commentary",
+     "note": "The opening word 'Il' is not on this scan, which starts at 'faut prendre'; it must come from the foot of the previous page, where the start of this note and any lemma should be checked.",
+     "reader": "b"
+    }
+   ],
+   "items": {}
+  },
+  {
+   "page": 139,
+   "read": "2027-01-02T04:49:29",
+   "text": "5ca89439a20fb963",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0477008,
+     "output_tokens": 2433,
+     "input_tokens": 20786,
+     "seconds": 17.8,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0674282,
+     "output_tokens": 1043,
+     "input_tokens": 20087,
+     "seconds": 10.0,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.045983,
+     "output_tokens": 593,
+     "input_tokens": 14501,
+     "seconds": 8.7,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 107,
+     "end": 115,
+     "old": "samedi ;",
+     "a": null,
+     "b": "samedi,",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": "samedi,",
+     "edits": {
+      "a": [],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "le Samedi, de même"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "print has a comma; the semicolon cuts the comparison off from its verb"
+     },
+     "before": "e, que les païens honoraient le jour de Saturne, qui est le ",
+     "after": " de même à peu près que les Juifs. _Non longe a Saturno, et ",
+     "id": "1574a012",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print reads \"qui est le Samedi, de même à peu prés\", with a comma."
+     },
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 161,
+     "end": 162,
+     "old": "a",
+     "a": "à",
+     "b": null,
+     "state": "kept",
+     "why": [],
+     "guard": {
+      "a": []
+     },
+     "new": null,
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": []
+     },
+     "printed": {
+      "a": "longe à Saturno",
+      "b": ""
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Latin keeps the printed accent.",
+      "b": ""
+     },
+     "before": "est le samedi, de même à peu près que les Juifs. _Non longe ",
+     "after": " Saturno, et Sabbathis vestris sumus._\nPour répondre à toute",
+     "id": "916a803e",
+     "opus": {
+      "choice": "keep",
+      "text": "",
+      "reason": "The print has \"Non longe à Saturno\", but the accent is only an old typographic mark on the Latin preposition \"a\", so the wording is the same."
+     },
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 175,
+     "end": 183,
+     "old": "Sabbathi",
+     "a": "Sabbathis",
+     "b": "Sabbathis",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "Sabbathis",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "Sabbathis vestris",
+      "b": "Sabbathis vestris"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Final s of Sabbathis dropped.",
+      "b": "final s dropped"
+     },
+     "before": " de même à peu près que les Juifs. _Non longe a Saturno, et ",
+     "after": " vestris sumus._\nPour répondre à toutes ces autorités, l'on ",
+     "id": "ea06e245",
+     "sample": false
+    },
+    {
+     "field": "footnotes[0].text",
+     "start": 27,
+     "end": 35,
+     "old": "Sabbatis",
+     "a": "Sabbathis",
+     "b": "Sabbathis",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "Sabbathis",
+     "edits": {
+      "a": [
+       2
+      ],
+      "b": [
+       2
+      ]
+     },
+     "printed": {
+      "a": "Sabbathis",
+      "b": "Sabbathis"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Latin keeps the printed spelling.",
+      "b": "Latin keeps the printed spelling"
+     },
+     "before": "Accendere aliquem lucernam ",
+     "after": " prohibeamus ; quoniam nec lumine dii egent, etc.",
+     "id": "066d10f6",
+     "sample": false
+    },
+    {
+     "field": "footnotes[5].text",
+     "start": 25,
+     "end": 32,
+     "old": "ἡμέραν.",
+     "a": "ἡμέραν,",
+     "b": null,
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "a": []
+     },
+     "new": "ἡμέραν,",
+     "edits": {
+      "a": [
+       3
+      ],
+      "b": []
+     },
+     "printed": {
+      "a": "ἡμέραν , &",
+      "b": ""
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Comma in print, not a full stop.",
+      "b": ""
+     },
+     "before": "Τὴν τοῦ κόσμου γενέθλιον ",
+     "after": " et Τὴν ἑορτὴν τοῦ κόσμου γενέσιον, Idel. de Mundi opificio.",
+     "id": "8c404a2c",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads \"ἡμέραν, & Τὴν\", with a comma after ἡμέραν."
+     },
+     "sample": false
+    },
+    {
+     "field": "footnotes[5].text",
+     "start": 68,
+     "end": 92,
+     "old": "Idel. de Mundi opificio.",
+     "a": "Le même, livre de la Création du monde.",
+     "b": "Le même, livre De la création du monde.",
+     "state": "differ",
+     "why": [
+      "the print, as a reader quotes it, is closer to the present text"
+     ],
+     "guard": {
+      "a": [
+       "the print, as a reader quotes it, is closer to the present text"
+      ],
+      "b": [
+       "the print, as a reader quotes it, is closer to the present text"
+      ]
+     },
+     "new": null,
+     "edits": {
+      "a": [
+       4
+      ],
+      "b": [
+       3
+      ]
+     },
+     "printed": {
+      "a": "Id. l. de Mundi opificio",
+      "b": "Id. l. de Mundi opificio"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "'Id. l.' (Idem, liber) was run together as 'Idel.'",
+      "b": "'Id. l.' (idem, libro) misread as 'Idel.'; written out in French"
+     },
+     "before": "κόσμου γενέθλιον ἡμέραν, et Τὴν ἑορτὴν τοῦ κόσμου γενέσιον, ",
+     "after": "",
+     "id": "e86cd5d0",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print reads \"Id. l. de Mundi opificio\", that is Idem, libro De mundi opificio, so \"Idel.\" is a misreading and \"De\" belongs to the title."
+     }
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 143,
+   "read": "2027-01-02T04:49:34",
+   "text": "f8b411f11cb2cae5",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0373311,
+     "output_tokens": 1350,
+     "input_tokens": 21141,
+     "seconds": 11.9,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0691042,
+     "output_tokens": 1080,
+     "input_tokens": 20447,
+     "seconds": 11.2,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.0420208,
+     "output_tokens": 450,
+     "input_tokens": 14078,
+     "seconds": 6.9,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[1].french_commentary",
+     "start": 168,
+     "end": 176,
+     "old": "_Aphrar_",
+     "a": "_Aphar_",
+     "b": "_Aphar_",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "_Aphar_",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "Aphar",
+      "b": "Aphar"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "The print has Aphar (Hebrew aphar, dust), with no first r.",
+      "b": "Extra r; the print has Aphar (Hebrew עפר)"
+     },
+     "before": "ière de la terre._ La Vulgate a rendu par _limus_, l'hébreu ",
+     "after": " ; ^{(d)} parce qu'une poussière sèche et déliée ne paraît p",
+     "id": "89e2cda5",
+     "sample": false
+    },
+    {
+     "field": "commentary[1].french_commentary",
+     "start": 440,
+     "end": 446,
+     "old": "πήλε._",
+     "a": "πήλου._",
+     "b": "πήλου._",
+     "state": "settled",
+     "why": [
+      "the print, as a reader quotes it, is closer to the present text"
+     ],
+     "guard": {
+      "a": [
+       "the print, as a reader quotes it, is closer to the present text"
+      ],
+      "b": [
+       "the print, as a reader quotes it, is closer to the present text"
+      ]
+     },
+     "new": "πήλου._",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "πήλȣ",
+      "b": "πήλȣ"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "The final character is the Greek omicron-upsilon ligature, not epsilon.",
+      "b": "The final sign is the ou ligature, not epsilon"
+     },
+     "before": "es poètes nomment les hommes des figures de boue. _πλάσματα ",
+     "after": " Aristophane.",
+     "id": "d849485a",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads \"πλάσματα πήλȣ.\", ending in the ου ligature, so the word is πήλου, not πήλε (A and B are identical)."
+     },
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 1172,
+     "end": 1177,
+     "old": "retro",
+     "a": null,
+     "b": "retrò",
+     "state": "kept",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": null,
+     "edits": {
+      "a": [],
+      "b": [
+       2
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "recessit retrò cor"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Printed Latin accent dropped"
+     },
+     "before": "ation au second membre, et au Psaume 43:19 _et non recessit ",
+     "after": " cor nostrum, et declinavit gressus noster a via tua :_ au l",
+     "id": "b66b9560",
+     "opus": {
+      "choice": "keep",
+      "text": "",
+      "reason": "The print has \"non recessit retrò cor nostrum\", but the grave is only an old typographic accent on the same Latin word."
+     },
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 1220,
+     "end": 1221,
+     "old": "a",
+     "a": null,
+     "b": "à",
+     "state": "kept",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": null,
+     "edits": {
+      "a": [],
+      "b": [
+       3
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "noster à via tua"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Printed Latin accent dropped"
+     },
+     "before": "on recessit retro cor nostrum, et declinavit gressus noster ",
+     "after": " via tua :_ au lieu de _non declinavit, etc._ Notre cœur ne ",
+     "id": "f47a9ac1",
+     "opus": {
+      "choice": "keep",
+      "text": "",
+      "reason": "The print has \"gressus noster à via tua\", but the grave is only an old typographic accent on the Latin preposition a."
+     },
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 146,
+   "read": "2027-01-02T04:49:38",
+   "text": "8cf4c43db940e16e",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.03523899999999999,
+     "output_tokens": 1182,
+     "input_tokens": 20788,
+     "seconds": 10.6,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0590846,
+     "output_tokens": 621,
+     "input_tokens": 20089,
+     "seconds": 7.3,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.037122800000000004,
+     "output_tokens": 251,
+     "input_tokens": 13688,
+     "seconds": 5.5,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 604,
+     "end": 614,
+     "old": "αὐτόχθονες",
+     "a": null,
+     "b": "αὐτόχθονας",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": "αὐτόχθονας",
+     "edits": {
+      "a": [],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "ἀυτόχθονας"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "The print has the accusative ending -ας, not -ες."
+     },
+     "before": "Arcadie, de la Thessalie, et quantité d'autres se nommaient ",
+     "after": " nés de la même terre, et qu'ils donnaient le même nom à d'a",
+     "id": "db61ce22",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print reads « se nommoient αὐτόχθονας nez de la même Terre », with the ending -ας clearly visible; the accusative is a legitimate form as object of « se nommaient », not a plain mistake."
+     },
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {
+    "01_genese/0146/lemma_unknown_word/fcc75272": "false_positive"
+   }
+  },
+  {
+   "page": 145,
+   "read": "2027-01-02T04:49:39",
+   "text": "f54a0124dd24f69e",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0346026,
+     "output_tokens": 1184,
+     "input_tokens": 20320,
+     "seconds": 10.3,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0642118,
+     "output_tokens": 943,
+     "input_tokens": 19621,
+     "seconds": 13.1,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.0417628,
+     "output_tokens": 460,
+     "input_tokens": 13900,
+     "seconds": 6.0,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 104,
+     "end": 106,
+     "old": "la",
+     "a": "sa",
+     "b": "sa",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "sa",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "propres à sa nature",
+      "b": "propres à sa nature"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Print reads 'sa', not 'la'.",
+      "b": "long s misread as l"
+     },
+     "before": " de vie, et capable de faire toutes les fonctions propres à ",
+     "after": " nature. On pourrait traduire : _Factus est in inspirationem",
+     "id": "8241765c",
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 153,
+     "end": 166,
+     "old": "inspirationem",
+     "a": null,
+     "b": "spirationem",
+     "state": "differ",
+     "why": [
+      "the print, as a reader quotes it, is closer to the present text"
+     ],
+     "guard": {
+      "b": [
+       "the print, as a reader quotes it, is closer to the present text"
+      ]
+     },
+     "new": null,
+     "edits": {
+      "a": [],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "in spirationem"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "print has spirationem, not inspirationem"
+     },
+     "before": " propres à sa nature. On pourrait traduire : _Factus est in ",
+     "after": " vitæ_ : Il reçut la respiration et la vie. Le Chaldéen trad",
+     "id": "6dc8003b",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print reads « Factus est in spirationem vitæ », with a space after « in » and no second « in- »."
+     }
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 1397,
+     "end": 1402,
+     "old": "cite,",
+     "a": "cite Platon,",
+     "b": "cite Platon,",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "cite Platon,",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       2
+      ]
+     },
+     "printed": {
+      "a": "on cite Platon, Xenocrate",
+      "b": "on cite Platon, Xenocrate"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "'Platon' was dropped.",
+      "b": "Platon dropped"
+     },
+     "before": "ereius, d'Archytas et de toute l'école pythagoricienne ; on ",
+     "after": " Xénocrate, Dicéarque, Aristote et Théophraste, et quantité ",
+     "id": "1acd480e",
+     "sample": false
+    },
+    {
+     "field": "footnotes[0].text",
+     "start": 260,
+     "end": 266,
+     "old": "Coeli,",
+     "a": "Cœli,",
+     "b": null,
+     "state": "differ",
+     "why": [],
+     "guard": {
+      "a": []
+     },
+     "new": null,
+     "edits": {
+      "a": [
+       2
+      ],
+      "b": []
+     },
+     "printed": {
+      "a": "semina Cœli",
+      "b": ""
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Latin keeps the printed ligature.",
+      "b": ""
+     },
+     "before": ", seductaque nuper ab alto Æthere, cognati retinebat semina ",
+     "after": " Quam satus Iapeto mistam fluvialibus undis Finxit in effigi",
+     "id": "cde4b0d0",
+     "opus": {
+      "choice": "other",
+      "text": "Cœli.",
+      "reason": "The print reads « cognati retinebat semina Cœli. », with the ligature œ and a full stop, not a comma."
+     }
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 148,
+   "read": "2027-01-02T04:49:46",
+   "text": "405d4baa94b1643e",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0324068,
+     "output_tokens": 944,
+     "input_tokens": 20442,
+     "seconds": 7.6,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.05594640000000001,
+     "output_tokens": 507,
+     "input_tokens": 19758,
+     "seconds": 6.6,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.038752600000000005,
+     "output_tokens": 300,
+     "input_tokens": 13937,
+     "seconds": 5.0,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 894,
+     "end": 905,
+     "old": "de l'entrer",
+     "a": "d'entrer",
+     "b": "d'entrer",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "d'entrer",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "avant que d'entrer dans",
+      "b": "avant que d'entrer dans"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Spurious \"de l'\"; print reads \"d'entrer\".",
+      "b": "spurious l' added"
+     },
+     "before": "jonction, et la division que fait ce même fleuve, avant que ",
+     "after": " dans la mer Persique. Il le met sur la rive orientale de ce",
+     "id": "4fea4f03",
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 1871,
+     "end": 1878,
+     "old": "écrivit",
+     "a": "écrivait",
+     "b": "écrivait",
+     "state": "settled",
+     "why": [
+      "the print, as a reader quotes it, is closer to the present text"
+     ],
+     "guard": {
+      "a": [
+       "the print, as a reader quotes it, is closer to the present text"
+      ],
+      "b": [
+       "the print, as a reader quotes it, is closer to the present text"
+      ]
+     },
+     "new": "écrivait",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "Moïse écrivoit la Genese",
+      "b": "Moïse écrivoit la Genese"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Imperfect tense in print.",
+      "b": "imperfect in print, not past historic"
+     },
+     "before": "'Euphrate, du Phase et de l'Araxe. Nous supposons que Moïse ",
+     "after": " la Genèse dans l'Arabie Pétrée, et qu'il fixe la situation ",
+     "id": "8ee95cc6",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads « Nous supposons que Moïse écri-voit la Genese », the imperfect, modernised « écrivait » (A and B agree)."
+     },
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 2011,
+     "end": 2019,
+     "old": "décrivit",
+     "a": "décrit",
+     "b": "décrit",
+     "state": "settled",
+     "why": [
+      "the print, as a reader quotes it, is closer to the present text"
+     ],
+     "guard": {
+      "a": [
+       "the print, as a reader quotes it, is closer to the present text"
+      ],
+      "b": [
+       "the print, as a reader quotes it, is closer to the present text"
+      ]
+     },
+     "new": "décrit",
+     "edits": {
+      "a": [
+       2
+      ],
+      "b": [
+       2
+      ]
+     },
+     "printed": {
+      "a": "qu'il décrit aux Israëlites",
+      "b": "qu'il décrit aux Israëlites"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Print reads \"décrit\".",
+      "b": "present tense in print"
+     },
+     "before": "t il parle, par rapport à ce pays. Nous croyons aussi qu'il ",
+     "after": " aux Israélites la situation du Paradis terrestre, par les v",
+     "id": "5c5dddb8",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads « Nous croïons aussi qu'il décrit aux Israëlites la situation », not « décrivit » (A and B agree)."
+     },
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  },
+  {
+   "page": 147,
+   "read": "2027-01-02T04:49:47",
+   "text": "46aae89a44a4b07b",
+   "models": {
+    "a": "sonnet",
+    "b": "opus"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": 0.0335101,
+     "output_tokens": 1016,
+     "input_tokens": 20771,
+     "seconds": 8.3,
+     "cached": false
+    },
+    "b": {
+     "cost_usd": 0.0720314,
+     "output_tokens": 1276,
+     "input_tokens": 20067,
+     "seconds": 13.1,
+     "cached": false
+    },
+    "opus": {
+     "cost_usd": 0.046539,
+     "output_tokens": 691,
+     "input_tokens": 13961,
+     "seconds": 9.3,
+     "cached": false
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "footnotes[0].text",
+     "start": 64,
+     "end": 72,
+     "old": "Origène,",
+     "a": "Origeniana,",
+     "b": "Origeniana,",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "Origeniana,",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "Origenian. liv. 11.",
+      "b": "Origenian. liv. II."
+     },
+     "print_error": false,
+     "notes": {
+      "a": "The work cited is Huet's Origeniana, not Origen.",
+      "b": "The work is Huet's Origeniana, not Origen himself"
+     },
+     "before": "z M. Huet de la situation du Paradis page 4, 5. Voyez aussi ",
+     "after": " livre 2, question 12, article 7, 8.",
+     "id": "0ec0643a",
+     "sample": false
+    },
+    {
+     "field": "footnotes[0].text",
+     "start": 91,
+     "end": 93,
+     "old": "2,",
+     "a": "12,",
+     "b": "12,",
+     "state": "settled",
+     "why": [
+      "a number or reference changes"
+     ],
+     "guard": {
+      "a": [
+       "a number or reference changes"
+      ],
+      "b": [
+       "a number or reference changes"
+      ]
+     },
+     "new": "12,",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       2
+      ]
+     },
+     "printed": {
+      "a": "q. 12.",
+      "b": "q. 12."
+     },
+     "print_error": false,
+     "notes": {
+      "a": "The print reads question 12.",
+      "b": "Print has question 12"
+     },
+     "before": "aradis page 4, 5. Voyez aussi Origeniana, livre 2, question ",
+     "after": " article 7, 8.",
+     "id": "57203034",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print reads \"liv. II. q. 12. art. 7. 8.\", so the question number is 12, not 2."
+     },
+     "sample": false
+    },
+    {
+     "field": "verses[0].latin",
+     "start": 52,
+     "end": 53,
+     "old": "a",
+     "a": null,
+     "b": "à",
+     "state": "kept",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": null,
+     "edits": {
+      "a": [],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "voluptatis à principio"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Printed Latin accent dropped"
+     },
+     "before": "Plantaverat autem Dominus Deus Paradisum voluptatis ",
+     "after": " principio : in quo posuit hominem quem formaverat.",
+     "id": "4b5ca11a",
+     "opus": {
+      "choice": "keep",
+      "text": "",
+      "reason": "The print has \"à principio\", but the accent is only an old typographic habit on the Latin preposition \"a\"; the wording is the same."
+     },
+     "sample": false
+    },
+    {
+     "field": "footnotes[5].text",
+     "start": 37,
+     "end": 40,
+     "old": "29.",
+     "a": null,
+     "b": "59.",
+     "state": "differ",
+     "why": [
+      "a number or reference changes",
+      "the print itself is corrected"
+     ],
+     "guard": {
+      "b": [
+       "a number or reference changes",
+       "the print itself is corrected"
+      ]
+     },
+     "new": null,
+     "edits": {
+      "a": [],
+      "b": [
+       3
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "n. 29."
+     },
+     "print_error": true,
+     "notes": {
+      "a": "",
+      "b": "The Seleucians, who denied a visible Paradise, are heresy 59 in Augustine's De haeresibus, not 29"
+     },
+     "before": "Saint Augustin, Des hérésies, numéro ",
+     "after": "",
+     "id": "16a666e3",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print reads \"Aug. de hæres. n. 29.\", a plain mistake: the Seleucians, who denied a visible Paradise, are heresy 59 in Augustine's De haeresibus (from memory, not looked up)."
+     }
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
+  }
+ ]
+}
