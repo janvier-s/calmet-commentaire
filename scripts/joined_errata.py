@@ -44,6 +44,23 @@ CONTEXT = {
     ("05_deuteronome", 397, "a"): ("le Seigneur ", " promise"),
     ("05_deuteronome", 401, "quam"): ("terram, ", " ei pollicitus"),
     ("05_deuteronome", 432, "à"): ("non seulement ", " ce qui arriva"),
+    ("01_genese", 226, "ou"): ("", " lui ai-je"),
+    ("01_genese", 259, "quatre cents"): ("la stade étant de ", ""),
+    ("01_genese", 340, "nommé"): ("Fleuve ", " _Axiaces_"),
+    ("01_genese", 362, "avec"): ("et ", " _Pharas_"),
+    ("01_genese", 420, "7."): ("parle au verset ", ""),
+    ("01_genese", 522, "la mer"): ("au-delà de ", " morte"),
+    ("01_genese", 537, "Elles"): ("", " avaient pris"),
+    ("01_genese", 544, "vous"): ("Je sais que ", " avez"),
+    ("01_genese", 561, "ou"): ("verger ", " un bois"),
+    ("01_genese", 686, "une"): ("signifie ", " espèce"),
+    ("01_genese", 697, "_Ma"): ("", " justice m'écoutera"),
+    ("01_genese", 724, "Iduméens"): ("Les ", " durant"),
+    ("01_genese", 748, "la"): ("Il ", " prit"),
+    ("01_genese", 749, "ou"): ("Tribus, ", " tout"),
+    ("01_genese", 768, "plus"): ("un ", " grand nombre"),
+    ("01_genese", 777, "les"): ("Voilà ", " fils"),
+    ("01_genese", 919, "vitem"): ("_Deligans ad ", ""),
 }
 
 
