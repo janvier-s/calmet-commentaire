@@ -29,6 +29,13 @@ whole book. Ten other pages then showed two small Latin slips, both fixed.
 
 See the Numbers section of `scripts/TODO.md`.
 
+## Later rules (January 2027)
+
+The 40 open cards are closed: 39 applied, 1 kept (Gémarre). Print slips are in `errata.json`.
+
+- 17:8 had verse 7's Latin. Restored from the print.
+- Settled items that were listed as open: 68 reads 4:7-14, 70 `in ea`, 174 Psalm 90:1, 284 "dans ce que tout le monde voit".
+
 ## Field changes by commit
 
 ## ab87f0c7b Bring the Numbers page files to the page schema

@@ -601,3 +601,8 @@ Page 881 ends in `Ga-_`. The lowercase l on page 882 gives `Galaad` across the p
 | 0938 | footnotes[(b)].text | …nius Mela, livre 1, chapitre 9. Mortuos simo obliti plangunt. | …nius Mela, livre 1, chapitre 9. Mortuos fimo obliti plangunt. |
 | 0940 | footnotes[(a)].text | Jérémie et Ézéchiel, verset 1. | Jérémie 41:5 ; Ézéchiel 5:1. |
 | 0942 | footnotes[(d)].text | Amos Verset 16. | Amos 5:16. |
+
+## Later rules (January 2027)
+
+Eleven print slips already corrected (or noted in `scripts/TODO.md`) are now in `errata.json`. Text unchanged. No agent
+review was run.

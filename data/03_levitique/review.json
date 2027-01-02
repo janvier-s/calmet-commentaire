@@ -114,6 +114,13 @@
    "msg": "The scan has “ure” where the text has “une”",
    "page": 68
   },
+  "03_levitique/0070/agent_differ/af6aaa8a": {
+   "book_dir": "03_levitique",
+   "kind": "agent_differ",
+   "msg": "falsove citavi_,\n_Non audituri numina vana Jovis_.\nMais dans → falsóve citavi_, | falsove citavi_,\n_Non audituri numina vana Jovis_.\nMais dans → falsóve citavi_,\n_Non audituri numina vana Jovis_.\nMais dans",
+   "page": 70,
+   "why": "Only an old Latin accent; spelling is modernised on purpose."
+  },
   "03_levitique/0071/ocr_gap/cbdf1795": {
    "book_dir": "03_levitique",
    "kind": "ocr_gap",
@@ -444,6 +451,20 @@
    "msg": "The scan has “fourreaux” where the text has “fourneaux”",
    "page": 147
   },
+  "03_levitique/0154/agent_differ/805b516f": {
+   "book_dir": "03_levitique",
+   "kind": "agent_differ",
+   "msg": "filia → filiá | filia → filiâ",
+   "page": 154,
+   "why": "Only an old Latin accent; spelling is modernised on purpose."
+  },
+  "03_levitique/0154/agent_differ/b61f54ae": {
+   "book_dir": "03_levitique",
+   "kind": "agent_differ",
+   "msg": "orabitque pro ea → orabitque pro eâ | orabitque pro ea → orabítque pro eâ",
+   "page": 154,
+   "why": "Only an old Latin accent; spelling is modernised on purpose."
+  },
   "03_levitique/0154/lemma_unknown_word/0e40efaa": {
    "book_dir": "03_levitique",
    "kind": "lemma_unknown_word",
@@ -479,6 +500,13 @@
    "kind": "ocr_italic",
    "msg": "The scan prints “Aaron” in italics; the text has it in roman",
    "page": 156
+  },
+  "03_levitique/0158/agent_differ/6422e64c": {
+   "book_dir": "03_levitique",
+   "kind": "agent_differ",
+   "msg": "Quod → Quòd",
+   "page": 158,
+   "why": "Only an old Latin accent; spelling is modernised on purpose."
   },
   "03_levitique/0159/first_no_lemma/6f7ee41c": {
    "book_dir": "03_levitique",
@@ -623,6 +651,13 @@
    "kind": "lemma_unknown_word",
    "msg": "Not in the Vulgate: ASSUMPTOQUE in “ASSUMPTOQUE THURIBULO.”: a name (add it to scripts/latin_names.txt), a misreading, French in the lemma, or a word cut in two?",
    "page": 199
+  },
+  "03_levitique/0203/agent_differ/9f48757e": {
+   "book_dir": "03_levitique",
+   "kind": "agent_differ",
+   "msg": "sua, → suà, | sua, → suâ,",
+   "page": 203,
+   "why": "Only an old Latin accent; spelling is modernised on purpose."
   },
   "03_levitique/0209/lemma_unknown_word/0e77f679": {
    "book_dir": "03_levitique",
@@ -815,6 +850,13 @@
    "kind": "hebrew_in_translation",
    "msg": "“ou” in the translation of “SIN AUTEM VIDUA, VEL REPUDIATA, ET ABSQU”: “Mais si étant veuve, ou répudiée, ou sans enfants,…”: commentary or a variant run into the translation?",
    "page": 283
+  },
+  "03_levitique/0284/agent_differ/6f005094": {
+   "book_dir": "03_levitique",
+   "kind": "agent_differ",
+   "msg": "15:5. → 15:30.",
+   "page": 284,
+   "why": "Kept as printed (earlier decision, TODO.md)."
   },
   "03_levitique/0285/hebrew_in_translation/f23360e0": {
    "book_dir": "03_levitique",
@@ -1062,6 +1104,13 @@
    "msg": "The first note (“Les Pharisiens dans la suite voulurent se distingu…”) has no latin_quote or french_translation, but the page before ends a sentence (…rémices, et la dîme, nommée, _therumah_.): a new note whose lemma was lost, or the next sentence of the same note?",
    "page": 354
   },
+  "03_levitique/0355/agent_differ/2fd6c3ac": {
+   "book_dir": "03_levitique",
+   "kind": "agent_differ",
+   "msg": "Rois 8:15-16. → Rois 8:15-17. | Rois 8:15-16. → Samuel 8:15-16.",
+   "page": 355,
+   "why": "The print's 3 Rois 8:15-16 is right."
+  },
   "03_levitique/0357/first_no_lemma/087c52a5": {
    "book_dir": "03_levitique",
    "kind": "first_no_lemma",
@@ -1145,6 +1194,7 @@
   "03_levitique/0067/ocr_italic/9def2973": "resolved",
   "03_levitique/0068/ocr_both/9917fe78": "false_positive",
   "03_levitique/0069/ocr_italic/de95f5bd": "resolved",
+  "03_levitique/0070/agent_differ/af6aaa8a": "false_positive",
   "03_levitique/0070/ocr_unscanned/3c6cea36": "resolved",
   "03_levitique/0071/ocr_gap/cbdf1795": "false_positive",
   "03_levitique/0071/ocr_italic/246f2e24": "resolved",
@@ -1173,6 +1223,7 @@
   "03_levitique/0077/ocr_italic/9cbd4232": "resolved",
   "03_levitique/0078/ocr_italic/4194b982": "resolved",
   "03_levitique/0078/ocr_italic/5e1fd25e": "resolved",
+  "03_levitique/0080/agent_differ/c22250e1": "resolved",
   "03_levitique/0080/first_no_lemma/be20b750": "false_positive",
   "03_levitique/0080/footnote_writeout/b5683054": "resolved",
   "03_levitique/0080/ocr_italic/233c3984": "resolved",
@@ -1263,6 +1314,7 @@
   "03_levitique/0122/ref_unsure/ff0e5160": "false_positive",
   "03_levitique/0123/broken_marker/26d6f541": "resolved",
   "03_levitique/0123/ocr_italic/50a2f02b": "resolved",
+  "03_levitique/0124/agent_differ/95120518": "resolved",
   "03_levitique/0124/footnote_no_period/6934aa4e": "resolved",
   "03_levitique/0125/ocr_italic/6b93dfd4": "resolved",
   "03_levitique/0125/ocr_word/5f433070": "resolved",
@@ -1319,6 +1371,8 @@
   "03_levitique/0152/footnote_asterisk/662559ec": "resolved",
   "03_levitique/0152/ocr_italic/5d3efcee": "resolved",
   "03_levitique/0153/footnote_no_period/c2956012": "resolved",
+  "03_levitique/0154/agent_differ/805b516f": "false_positive",
+  "03_levitique/0154/agent_differ/b61f54ae": "false_positive",
   "03_levitique/0154/lemma_unknown_word/0e40efaa": "false_positive",
   "03_levitique/0154/ocr_word/66a5d962": "false_positive",
   "03_levitique/0155/ocr_italic/97446e38": "false_positive",
@@ -1329,6 +1383,7 @@
   "03_levitique/0157/etc_for_et/c792e3c7": "resolved",
   "03_levitique/0157/ocr_italic/1804c96c": "resolved",
   "03_levitique/0157/ocr_italic/26d0679b": "resolved",
+  "03_levitique/0158/agent_differ/6422e64c": "false_positive",
   "03_levitique/0158/ocr_italic/02be2e18": "resolved",
   "03_levitique/0159/first_no_lemma/6f7ee41c": "false_positive",
   "03_levitique/0159/footnote_no_period/14aab8c0": "resolved",
@@ -1395,11 +1450,13 @@
   "03_levitique/0196/ocr_italic/fb29c104": "resolved",
   "03_levitique/0199/lemma_unknown_word/11352176": "false_positive",
   "03_levitique/0200/ocr_italic/a0f8cc2d": "resolved",
+  "03_levitique/0203/agent_differ/9f48757e": "false_positive",
   "03_levitique/0203/ocr_italic/971df035": "resolved",
   "03_levitique/0203/ocr_italic/b71cac06": "resolved",
   "03_levitique/0203/ocr_italic/d31eb106": "resolved",
   "03_levitique/0207/footnote_writeout/3aad8a2a": "resolved",
   "03_levitique/0207/ocr_italic/e9f85225": "resolved",
+  "03_levitique/0208/agent_differ/3e6f980d": "resolved",
   "03_levitique/0209/lemma_unknown_word/0e77f679": "false_positive",
   "03_levitique/0210/chapter_vulgate/84f14a92": "resolved",
   "03_levitique/0210/ocr_gap/854fbfef": "false_positive",
@@ -1471,6 +1528,7 @@
   "03_levitique/0249/ref_unsure/10eb29db": "false_positive",
   "03_levitique/0250/first_no_lemma/b0000792": "false_positive",
   "03_levitique/0250/ocr_italic/2c646bd9": "resolved",
+  "03_levitique/0251/agent_differ/0adc9a24": "resolved",
   "03_levitique/0251/footnote_asterisk/b78ad7d9": "resolved",
   "03_levitique/0251/footnote_writeout/78279c9a": "resolved",
   "03_levitique/0251/missing_footnote/575243f0": "resolved",
@@ -1491,6 +1549,7 @@
   "03_levitique/0262/ocr_italic/5f09fdf9": "resolved",
   "03_levitique/0262/ocr_italic/61a92d66": "resolved",
   "03_levitique/0262/ocr_italic/b10a7b11": "resolved",
+  "03_levitique/0263/agent_differ/614bcdff": "resolved",
   "03_levitique/0264/ocr_italic/00270f87": "resolved",
   "03_levitique/0264/ocr_italic/29146e62": "resolved",
   "03_levitique/0267/extra_footnotes/a29273ea": "resolved",
@@ -1528,6 +1587,7 @@
   "03_levitique/0282/ocr_italic/f55d1775": "resolved",
   "03_levitique/0282/stray_underscore/f49f7b4c": "resolved",
   "03_levitique/0283/hebrew_in_translation/31f5d9f8": "false_positive",
+  "03_levitique/0284/agent_differ/6f005094": "false_positive",
   "03_levitique/0284/ocr_word/6dfd1f06": "resolved",
   "03_levitique/0284/ocr_word/79b2843e": "resolved",
   "03_levitique/0284/ocr_word/925c5dd8": "resolved",
@@ -1660,6 +1720,7 @@
   "03_levitique/0352/footnote_no_period/e4b5b008": "resolved",
   "03_levitique/0353/ocr_unscanned/8a669c30": "false_positive",
   "03_levitique/0354/first_no_lemma/6f53a0b7": "false_positive",
+  "03_levitique/0355/agent_differ/2fd6c3ac": "false_positive",
   "03_levitique/0355/ocr_italic/9d25eefd": "resolved",
   "03_levitique/0356/footnote_writeout/84a101bd": "resolved",
   "03_levitique/0356/seam_missing/0355": "resolved",

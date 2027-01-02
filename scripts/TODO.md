@@ -118,13 +118,13 @@ Every reading below is as printed, unless it says otherwise.
   call is about asking for a king: 1 Rois 8?); intro 11 (f) Jérémie 27 (26?); intro 12 (h) and (k); intro 13 (e);
   intro 14 (c) 4 Rois 15:15; intro 17 (n) 1 Paralipomènes 2:54; intro 21 (k) Matthieu 5:2 (5:22?); intro 23 (i)
   Nombres 21:41 (22:41?); intro 25 (a) 2 Paralipomènes 9:16 (15:16?); intro 29 (e) Thesmophories.
-- [ ] The same in the commentary: 68 "chapitre 5:7-14" (4:7-14?); 94 (i) Pline 13; 121 verset 29; 178 (a) Exode 17:2;
+- [ ] The same in the commentary: 94 (i) Pline 13; 121 verset 29; 178 (a) Exode 17:2;
   294 (a) Isaïe 21:11.
 - [ ] Chronological table (intro 33-34): "quarante-neuf ans" at 2552 (about thirty-nine expected). Exode 30:2, 11 was
   changed to 30:11-12, and the date 2530 put in brackets in the text.
 - [ ] Names: intro "Labadias" (Zabadias?) and "Antigone Soceus"; 167 "Zinna" (the print has Ziuna).
 - [ ] 355 (a): the Samaritan Greek "πελάσας ἐπισχέσεως" is not certain. 424 (c): "chapitre 18" cannot be seen on the
   Vienna copy, where the end of the note is blank.
-- [ ] 70: the print has PANES SEMPER IN EO ERUNT; the Vulgate has "in ea".
-- [ ] 174: the Psalm number in the note printed as 91:1 is badly inked on our scan (90:1?).
-- [ ] 284: "dans tout ce que le monde voit"; one reading of the scan gives "dans ce que tout ce que".
+- [x] 70: the print has PANES SEMPER IN EO ERUNT; the Vulgate has "in ea". Corrected, in `errata.json`.
+- [x] 174: the Psalm number in the note printed as 91:1 is badly inked on our scan (90:1?). Set to 90:1.
+- [x] 284: "dans tout ce que le monde voit"; one reading of the scan gives "dans ce que tout ce que". Vienna confirms it; now "dans ce que tout le monde voit".

@@ -95,6 +95,14 @@
   "why": "The print reads \"on joint d'une matiére tres-naturelle\", a plain misprint for \"manière\", which both readers correct with certainty."
  },
  {
+  "page": 73,
+  "field": "footnotes[4].text",
+  "printed": "XXIII. 48.",
+  "text": "33:48",
+  "why": "Wrong number in the print, checked against the Vulgate.",
+  "by": "hand"
+ },
+ {
   "page": 74,
   "field": "footnotes[2].text",
   "printed": "טוף",
@@ -116,6 +124,22 @@
   "printed": "quatrième",
   "text": "quarantième",
   "why": "The print reads \"En la quatriéme année\", a plain mistake, since its own Latin has \"Quadragesimo anno\" and the commentary \"de la quarantiéme année\"; the correction is certain."
+ },
+ {
+  "page": 80,
+  "field": "footnotes[0].text",
+  "printed": "Deut. IX. 29.",
+  "text": "Deutéronome 9:23",
+  "why": "Wrong number in the print, checked against the Vulgate.",
+  "by": "hand"
+ },
+ {
+  "page": 83,
+  "field": "verses[1].latin",
+  "printed": "instructis",
+  "text": "instructi",
+  "why": "Printer's slip in the Latin (the lemma has INSTRUCTI).",
+  "by": "hand"
  },
  {
   "page": 84,
@@ -156,6 +180,14 @@
   "why": "The print reads \"habens & oppida\", but Tacitus, Hist. V.8, has \"habent et oppida\", so both readers' correction is right."
  },
  {
+  "page": 100,
+  "field": "footnotes[3].text",
+  "printed": "2. Reg. XXII. 30.",
+  "text": "2 Rois 12:30",
+  "why": "Wrong number in the print, checked against the Vulgate.",
+  "by": "hand"
+ },
+ {
   "page": 102,
   "field": "commentary[0].french_commentary",
   "printed": "pour le torrent de Jeboc",
@@ -184,6 +216,14 @@
   "printed": "πατρέοις",
   "text": "πατρίοις",
   "why": "The print's errata list (p. 37).",
+  "by": "hand"
+ },
+ {
+  "page": 107,
+  "field": "footnotes[2].text",
+  "printed": "ἀλάπλαις",
+  "text": "ἀλείπταις",
+  "why": "Printer's slip in the Greek.",
   "by": "hand"
  },
  {
@@ -222,6 +262,14 @@
   "printed": "étiez engagés",
   "text": "où vous serez engagés",
   "why": "The print's errata list (p. 45).",
+  "by": "hand"
+ },
+ {
+  "page": 123,
+  "field": "footnotes[0].text",
+  "printed": "Galat. III. 9.",
+  "text": "Galates 3:19",
+  "why": "Wrong number in the print, checked against the Vulgate.",
   "by": "hand"
  },
  {
@@ -267,6 +315,22 @@
   "printed": "arrosée",
   "text": "arrosé",
   "why": "The print reads \"le pays n'étant d'ailleurs arrosée\", a plain agreement mistake, since \"pays\" is masculine; \"arrosé\" is the certain correction."
+ },
+ {
+  "page": 149,
+  "field": "footnotes[1].text",
+  "printed": "3. Reg. XVIII. 8.",
+  "text": "2 Rois 8:8",
+  "why": "Wrong number in the print, checked against the Vulgate.",
+  "by": "hand"
+ },
+ {
+  "page": 153,
+  "field": "footnotes[1].text",
+  "printed": "ἀπαραιτήτους",
+  "text": "ἀπαραιτήτως",
+  "why": "Printer's slip in the Greek.",
+  "by": "hand"
  },
  {
   "page": 155,
@@ -318,6 +382,14 @@
   "printed": "11:14",
   "text": "24:6",
   "why": "The print reads \"Job XI. 14.\", a plain mistake: that verse has nothing on vintage, while Job 24:6 (\"vineam ejus ... vindemiant\") has the Hebrew verb לקש; A and B are identical."
+ },
+ {
+  "page": 187,
+  "field": "footnotes[2].text",
+  "printed": "Levit. VIII. 20.",
+  "text": "Lévitique 7:20",
+  "why": "Wrong number in the print, checked against the Vulgate.",
+  "by": "hand"
  },
  {
   "page": 187,
@@ -504,6 +576,14 @@
   "by": "hand"
  },
  {
+  "page": 279,
+  "field": "footnotes[3].text",
+  "printed": "3. Reg. IX. 2.",
+  "text": "3 Rois 9:21",
+  "why": "Wrong number in the print, checked against the Vulgate.",
+  "by": "hand"
+ },
+ {
   "page": 281,
   "field": "footnotes[6].text",
   "printed": "9:15.",
@@ -516,6 +596,14 @@
   "printed": "contraires aux ennemis d'un ... il peut",
   "text": "à l'usage des ennemis du Royaume ; car autrement le Général peut",
   "why": "The print's errata list (p. 214).",
+  "by": "hand"
+ },
+ {
+  "page": 290,
+  "field": "commentary[1].french_translation",
+  "printed": "Ils leveront leurs mains",
+  "text": "Ils laveront leurs mains",
+  "why": "Print \"leveront\"; the Latin has LAVABUNT.",
   "by": "hand"
  },
  {
@@ -682,11 +770,27 @@
   "why": "The print reads \"אמרת היום\" without the initial ה, a plain mistake: Deut 26:17 has האמרת, the same Hiphil as \"האמירך\" in the next line (A and B are identical)."
  },
  {
+  "page": 364,
+  "field": "footnotes[1].text",
+  "printed": "ἐκ καταλείμματα",
+  "text": "ἐγκαταλείμματα",
+  "why": "Printer's slip in the Greek.",
+  "by": "hand"
+ },
+ {
   "page": 366,
   "field": "verses[7].latin",
   "printed": "aëre,",
   "text": "aëre",
   "why": "The print reads \"& aëre , corrupto\", but the comma splitting noun from adjective is a plain misprint, and the Vulgate has \"aëre corrupto\"."
+ },
+ {
+  "page": 372,
+  "field": "footnotes[0].text",
+  "printed": "ויתך",
+  "text": "זיתך",
+  "why": "Printer's slip in the Hebrew.",
+  "by": "hand"
  },
  {
   "page": 376,
@@ -696,11 +800,27 @@
   "why": "The print reads « accoûtumée à une ville molle », a plain misprint for « vie molle » (Vulgate: « propter mollitiem »), which both readers correct with certainty."
  },
  {
+  "page": 382,
+  "field": "footnotes[0].text",
+  "printed": "Deut. VIII. 4.",
+  "text": "Deutéronome 12:8",
+  "why": "Wrong number in the print, checked against the Vulgate.",
+  "by": "hand"
+ },
+ {
   "page": 387,
   "field": "footnotes[1].text",
   "printed": "1 Rois 22",
   "text": "2 Rois 22",
   "why": "Printed 1 Rois 22. The smoke in Psalm 17:9 occurs in 2 Rois 22:9.",
+  "by": "hand"
+ },
+ {
+  "page": 389,
+  "field": "footnotes[2].text",
+  "printed": "Pſal. CXLVI. 20.",
+  "text": "Psaume 147:20",
+  "why": "Wrong number in the print, checked against the Vulgate.",
   "by": "hand"
  },
  {
@@ -720,6 +840,14 @@
   "by": "hand"
  },
  {
+  "page": 394,
+  "field": "verses[1].latin",
+  "printed": "multiplicitet",
+  "text": "multiplicet",
+  "why": "Printer's slip in the Latin.",
+  "by": "hand"
+ },
+ {
   "page": 396,
   "field": "verses[0].french",
   "printed": "?",
@@ -734,11 +862,35 @@
   "why": "The print has \"que le Seigneur à promise avec serment\", where \"à\" is a plain misprint for the auxiliary verb \"a\", so the readers' correction is certain."
  },
  {
+  "page": 398,
+  "field": "footnotes[6].text",
+  "printed": "אתה תורה",
+  "text": "את התורה",
+  "why": "Printer's slip in the Hebrew.",
+  "by": "hand"
+ },
+ {
   "page": 401,
   "field": "verses[1].latin",
   "printed": "quàm",
   "text": "quam",
   "why": "The print reads \"quàm ei pollicitus sum\", but this is the relative pronoun \"quam\", which takes no accent (v. 23 prints \"quam pollicitus sum\")."
+ },
+ {
+  "page": 404,
+  "field": "footnotes[0].text",
+  "printed": "Vide Num. IV. 6.",
+  "text": "Voyez Deutéronome 4:26",
+  "why": "Wrong reference in the print, checked against the Vulgate.",
+  "by": "hand"
+ },
+ {
+  "page": 406,
+  "field": "footnotes[3].text",
+  "printed": "אלה אמונ",
+  "text": "אל אמונה",
+  "why": "Printer's slip in the Hebrew.",
+  "by": "hand"
  },
  {
   "page": 407,
