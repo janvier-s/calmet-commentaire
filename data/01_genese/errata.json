@@ -474,6 +474,83 @@
   "why": "The print reads \"qu'il signifie un espece de fruit\", a plain gender slip, since the same page prints \"une espece de pomme\"; the correction \"une\" (A and B alike) is certain."
  },
  {
+  "page": 697,
+  "field": "commentary[0].french_commentary",
+  "printed": "(_Ma",
+  "text": "_Ma",
+  "why": "The print has \"Les 70. ( a ( Ma juftice\", where the second \"(\" is a misprinted closing parenthesis for the footnote call (a), not an opening parenthesis before Ma."
+ },
+ {
+  "page": 724,
+  "field": "commentary[1].french_commentary",
+  "printed": "Idumées",
+  "text": "Iduméens",
+  "why": "The print reads 'Les Idumées durant la cap-', which is a plain misprint for 'Les Iduméens' (used twice earlier in the same paragraph)."
+ },
+ {
+  "page": 729,
+  "field": "footnotes[2].text",
+  "printed": "18:11.",
+  "text": "28:24.",
+  "why": "The print reads \"Deut. XVIII.\", a plain misprint for Deut. 28:24 where \"pulvis\" (אבק) appears, so 28:24 is a certain correction."
+ },
+ {
+  "page": 733,
+  "field": "commentary[1].french_commentary",
+  "printed": "meilleur, sens",
+  "text": "meilleur sens,",
+  "why": "The print has \"un meilleur , ſens plus aiſé\", a plain misplaced comma that A rightly corrects to \"meilleur sens,\"."
+ },
+ {
+  "page": 734,
+  "field": "footnotes[5].text",
+  "printed": "Ligfoot.",
+  "text": "Lightfoot.",
+  "why": "The print reads \"Ligfoot.\" in footnote (f), which is a plain misprint for the scholar Lightfoot."
+ },
+ {
+  "page": 746,
+  "field": "commentary[0].french_commentary",
+  "printed": "qualité",
+  "text": "quantité",
+  "why": "The print reads \"ne marqueroit que la qualité du grain\", which is a plain misprint for \"quantité\" given the following clause \"un certain nombre de mesures de grains, sans exprimer la nature de grain\"."
+ },
+ {
+  "page": 748,
+  "field": "commentary[1].french_commentary",
+  "printed": "l'a",
+  "text": "la",
+  "why": "The print reads \"Il l'a prit\", which is a plain misprint for \"Il la prit\" (matching \"dormit\" and \"affligea\")."
+ },
+ {
+  "page": 749,
+  "field": "commentary[0].french_commentary",
+  "printed": "où",
+  "text": "ou",
+  "why": "The print reads 'Tribus, où tout le peuple descendu d'Israël', where 'où' is a plain print error for the conjunction 'ou'."
+ },
+ {
+  "page": 749,
+  "field": "verses[2].french",
+  "printed": "cultivez-là,",
+  "text": "cultivez-la,",
+  "why": "old spelling of pronoun la / Grave accent on the object pronoun la (should be la, not adverb là), repeated from print."
+ },
+ {
+  "page": 750,
+  "field": "commentary[0].latin_quote",
+  "printed": "INCIRCUNCISO,",
+  "text": "INCIRCUMCISO,",
+  "why": "The print has \"INCIRCUNCISO,\", a plain typo for \"INCIRCUMCISO,\" (compare \"incircumciso\" in v. 14 above)."
+ },
+ {
+  "page": 761,
+  "field": "commentary[3].french_translation",
+  "printed": "d'huile.",
+  "text": "l'huile.",
+  "why": "The print reads 'répandant de d'huile.', which is a plain typo for 'de l'huile.' (as in v. 14 above: 'y répandant de l'huile')."
+ },
+ {
   "page": 762,
   "field": "footnotes[1].text",
   "printed": "ויהי עד",
@@ -490,12 +567,26 @@
   "by": "hand"
  },
  {
+  "page": 768,
+  "field": "commentary[0].french_commentary",
+  "printed": "plus,",
+  "text": "plus",
+  "why": "The print reads \"un plus, grand nombre,\", which is a plain printer's error for \"un plus grand nombre\"."
+ },
+ {
   "page": 771,
   "field": "footnotes[2].text",
   "printed": "Jud. XXI. 25",
   "text": "Iud. 21:24",
   "why": "Dans la Vulgate, le chapitre 21 des Juges finit au verset 24, qui porte ces mots.",
   "by": "hand"
+ },
+ {
+  "page": 771,
+  "field": "footnotes[2].text",
+  "printed": "Juges 21:25.",
+  "text": "Iud. 21:24.",
+  "why": "The print reads \"(c) Jud. XXI. 25.\", which does not exist in the Vulgate, where the verse is Judges 21:24."
  },
  {
   "page": 877,

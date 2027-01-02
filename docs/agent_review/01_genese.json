@@ -113868,6 +113868,392 @@
    "items": {
     "01_genese/0774/no_translation/4aba5e16": "false_positive"
    }
+  },
+  {
+   "page": 772,
+   "read": "2027-01-02T14:00:35",
+   "text": "ec21f62c9bb2e5e0",
+   "models": {
+    "a": "agy:gemini-4-neon-low",
+    "b": "agy:gemini-helium-high",
+    "opus": "agy:gemini-4-neon-medium"
+   },
+   "usage": {
+    "a": {
+     "cost_usd": null,
+     "output_tokens": 3162,
+     "input_tokens": 20864,
+     "seconds": 38.3,
+     "cached": true
+    },
+    "b": {
+     "cost_usd": null,
+     "output_tokens": 17550,
+     "input_tokens": 20878,
+     "seconds": 65.1,
+     "cached": true
+    },
+    "opus": {
+     "cost_usd": null,
+     "output_tokens": 4927,
+     "input_tokens": 17792,
+     "seconds": 41.1,
+     "cached": true
+    }
+   },
+   "status": "applied",
+   "entries": [
+    {
+     "field": "commentary[1].french_translation",
+     "start": 9,
+     "end": 14,
+     "old": "fill.",
+     "a": "fille",
+     "b": "fille",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "fille",
+     "edits": {
+      "a": [
+       0
+      ],
+      "b": [
+       4
+      ]
+     },
+     "printed": {
+      "a": "Oolibama fille d'Ana",
+      "b": "Oolibama fille d'Ana"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Misread 'fille' as 'fill.'",
+      "b": "Word fille misread as abbreviation fill."
+     },
+     "before": "Oolibama ",
+     "after": " d'Ana, fille de Sébéon le Hévéen.",
+     "id": "04127961",
+     "sample": false
+    },
+    {
+     "field": "commentary[1].french_commentary",
+     "start": 35,
+     "end": 39,
+     "old": "les'",
+     "a": "les",
+     "b": "les",
+     "state": "apply",
+     "why": [],
+     "guard": {
+      "a": [],
+      "b": []
+     },
+     "new": "les",
+     "edits": {
+      "a": [
+       1
+      ],
+      "b": [
+       5
+      ]
+     },
+     "printed": {
+      "a": "entre les noms",
+      "b": "entre les noms"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Spurious apostrophe after 'les'",
+      "b": "Stray apostrophe after les not in the print"
+     },
+     "before": "On trouve quelque différence entre ",
+     "after": " noms des femmes d'Ésaü rapportés ici, et ceux qui sont marq",
+     "id": "a3333f5d",
+     "sample": false
+    },
+    {
+     "field": "commentary[1].french_commentary",
+     "start": 128,
+     "end": 138,
+     "old": "_Olibama_,",
+     "a": null,
+     "b": "_Oolibama_,",
+     "state": "kept",
+     "why": [],
+     "guard": {
+      "b": [
+       "the print itself is corrected"
+      ]
+     },
+     "new": null,
+     "edits": {
+      "a": [],
+      "b": [
+       6
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "Olibama, est"
+     },
+     "print_error": true,
+     "notes": {
+      "a": "",
+      "b": "Misprint missing an o; spelled Oolibama elsewhere on this page and in Genesis 36:2"
+     },
+     "before": "rtés ici, et ceux qui sont marqués aux chapitres 26. et 28. ",
+     "after": " est nommée Judith au chapitre 26:34. _Ada_ est appelée Base",
+     "id": "1ec6c8c9",
+     "opus": {
+      "choice": "keep",
+      "text": "",
+      "reason": "The print reads \"Olibama, est nommée\" with a single O."
+     },
+     "sample": false
+    },
+    {
+     "field": "commentary[2].french_commentary",
+     "start": 247,
+     "end": 255,
+     "old": "Sebeon_,",
+     "a": null,
+     "b": "Sebeon_ ;",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": "Sebeon_ ;",
+     "edits": {
+      "a": [],
+      "b": [
+       7
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "Filii Sebeon; Ana"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Print has a semicolon after Filii Sebeon, not a comma"
+     },
+     "before": "Mais les 70. et quelques exemplaires latins portent, _Filii ",
+     "after": " Ana fils de Sébéon : et cette manière de lire est confirmée",
+     "id": "50ec1849",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print has a semicolon in \"Filii Sebeon ; Ana fils de Sebeon\"."
+     },
+     "sample": false
+    },
+    {
+     "field": "commentary[2].french_commentary",
+     "start": 383,
+     "end": 393,
+     "old": "_Zébéon Hi",
+     "a": "_Zébéon_. _Hi",
+     "b": "_Zébéon. Hi",
+     "state": "differ",
+     "why": [
+      "italics change"
+     ],
+     "guard": {
+      "a": [
+       "italics change"
+      ],
+      "b": []
+     },
+     "new": null,
+     "edits": {
+      "a": [
+       2
+      ],
+      "b": [
+       8
+      ]
+     },
+     "printed": {
+      "a": "de Zebeon. Hi filii Sebeon",
+      "b": "Zebeon. Hi filii"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "Missing period after 'Zébéon'",
+      "b": "Missing period after Zébéon before the Latin quotation"
+     },
+     "before": "verset 24. de ce chapitre, où Ana est mis parmi les fils de ",
+     "after": " filii Sebeon, Aia et Ana, iste est Ana, etc._ On peut tradu",
+     "id": "f873c295",
+     "opus": {
+      "choice": "A",
+      "text": "",
+      "reason": "The print has a period in \"les fils de Zebeon. Hi filii Sebeon\", separating the italic name from the italic Latin quote."
+     }
+    },
+    {
+     "field": "verses[0].latin",
+     "start": 0,
+     "end": 4,
+     "old": "Esau",
+     "a": null,
+     "b": "Esaü",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": "Esaü",
+     "edits": {
+      "a": [],
+      "b": [
+       0
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "Esaü accepit"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Printed Latin keeps diaeresis on Esaü"
+     },
+     "before": "",
+     "after": " accepit uxores de filiabus Chanaan : Ada filiam Elon Hethæi",
+     "id": "ce2deba7",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print reads \"Esaü accepit uxores\" with a diaeresis over the u."
+     },
+     "sample": false
+    },
+    {
+     "field": "verses[0].french",
+     "start": 35,
+     "end": 36,
+     "old": ";",
+     "a": null,
+     "b": ":",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": ":",
+     "edits": {
+      "a": [],
+      "b": [
+       1
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "Cananéenes: Ada"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Print has a colon introducing the list of wives, not a semicolon"
+     },
+     "before": "Ésaü épousa des filles Cananéennes ",
+     "after": " Ada fille d'Elon Héthéen, et Oolibama fille d'Ana, qui étai",
+     "id": "563adbf0",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print has a colon in \"des filles Cananéenes: Ada\"."
+     },
+     "sample": false
+    },
+    {
+     "field": "verses[1].latin",
+     "start": 23,
+     "end": 30,
+     "old": "Ismael,",
+     "a": null,
+     "b": "Ismaël,",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": "Ismaël,",
+     "edits": {
+      "a": [],
+      "b": [
+       2
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "filiam Ismaël,"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Printed Latin keeps diaeresis on Ismaël"
+     },
+     "before": "Basemath quoque filiam ",
+     "after": " sororem Nabajoth.",
+     "id": "fb29391e",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print reads \"filiam Ismaël ,\" with a diaeresis over the e."
+     },
+     "sample": false
+    },
+    {
+     "field": "commentary[0].french_commentary",
+     "start": 534,
+     "end": 535,
+     "old": ";",
+     "a": null,
+     "b": ":",
+     "state": "settled",
+     "why": [],
+     "guard": {
+      "b": []
+     },
+     "new": ":",
+     "edits": {
+      "a": [],
+      "b": [
+       3
+      ]
+     },
+     "printed": {
+      "a": "",
+      "b": "chapitre : Venons-en"
+     },
+     "print_error": false,
+     "notes": {
+      "a": "",
+      "b": "Print has a colon before Venons-en, not a semicolon"
+     },
+     "before": " aux difficultés que l'on forme sur le texte de ce chapitre ",
+     "after": " Venons-en maintenant à l'explication littérale.",
+     "id": "bfa07b12",
+     "opus": {
+      "choice": "B",
+      "text": "",
+      "reason": "The print has a colon in \"le texte de ce chapitre : Venons-en\"."
+     },
+     "sample": false
+    }
+   ],
+   "added": [],
+   "errors": [],
+   "problems": [],
+   "items": {}
   }
  ]
 }
