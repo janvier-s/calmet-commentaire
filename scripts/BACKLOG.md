@@ -32,7 +32,7 @@ puts the entry in `errata.json`.
 
 ## Backlog
 
-`yes` done, `no` not done, `?` not known. Counts are from January 2, 2027.
+`yes` done, `part` done in part, `no` not done, `?` not known. Counts are from January 2, 2027.
 
 | Book | Every card ended (open cards) | No margin dates in text (possible hits) | Print slips in errata by hand | Rebuilt and tested after cards |
 |---|---|---|---|---|
@@ -44,6 +44,19 @@ puts the entry in `errata.json`.
 | Joshua | yes (0) | yes (0) | ? | ? |
 | Judith | no (1) | yes (0) | ? | ? |
 | Esther | no (8) | yes (0) | ? | ? |
+
+Checks added after Genesis was closed, marked from `docs/changes` only:
+
+| Book | Verse italics (`verse_italics.py`) | Italics from our scan (`ocr_gaps.py`) | Short skips (`absent.py`) | Punctuation and names (`punct.py`, `names.py`) | Note numbers reread after review | Open references and Latin settled | Two-reader review | Ten random pages read | Joined book and TEI built |
+|---|---|---|---|---|---|---|---|---|---|
+| Genesis | ? | ? | ? | ? | ? | ? | no | ? | ? |
+| Exodus | ? | ? | yes | yes | ? | ? | yes | yes | ? |
+| Leviticus | yes | ? | ? | yes | yes | ? | yes | yes | ? |
+| Numbers | ? | ? | ? | yes | ? | ? | yes | yes | ? |
+| Deuteronomy | yes | ? | ? | part | ? | yes | part | yes | yes |
+| Joshua | ? | ? | ? | ? | ? | ? | yes | yes | ? |
+| Judith | ? | yes | ? | yes | ? | ? | yes | part | ? |
+| Esther | ? | no | ? | part | ? | ? | yes | ? | ? |
 
 - Open cards are agent cards whose text is unchanged. For Numbers and Leviticus `review.json` records no
   decision on any agent card, so it is not known whether they were kept on purpose.
